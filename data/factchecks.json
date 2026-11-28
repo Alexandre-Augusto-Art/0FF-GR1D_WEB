@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T08:10:08.897Z",
+ "updatedAt": "2026-11-28T20:23:33.948Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -15,7 +15,7 @@
   {
    "name": "Boatos.org",
    "ok": true,
-   "count": 20
+   "count": 18
   },
   {
    "name": "E-farsas",
@@ -34,6 +34,22 @@
   }
  ],
  "items": [
+  {
+   "title": "O caso dos 117 candidatos que não revalidaram as notas ocorreu na Argentina, não no Brasil",
+   "link": "https://www.boatos.org/saude/o-caso-dos-117-candidatos-que-nao-revalidaram-as-notas-ocorreu-na-argentina-nao-no-brasil.html",
+   "source": "Boatos.org",
+   "date": "2026-11-28T17:37:06.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Boatos.org Boato – Um grupo de 117 candidatos a vagas de residência médica teria sido convocado para refazer uma prova após suspeita de fraude com inteligência artificial. Nenhum deles conseguiu revalidar a nota original, em um caso que teria ocorrido no Brasil. Análise Uma…"
+  },
+  {
+   "title": "É falso que Ronaldinho Gaúcho tenha morrido em novembro de 2026",
+   "link": "https://www.boatos.org/esporte/ronaldinho-gaucho-morreu-em-26-de-novembro-de-2026.html",
+   "source": "Boatos.org",
+   "date": "2026-11-28T17:35:36.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Ronaldinho Gaúcho teria morrido em 26 de novembro de 2026, aos 46 anos. Análise Uma imagem que circula nas redes sociais anuncia a suposta morte de Ronaldinho Gaúcho em 26 de novembro de 2026. A publicação utiliza o formato de uma homenagem póstuma, com a…"
+  },
   {
    "title": "É #FAKE que Familhão faz chamada de vídeo ou manda WhatsApp pedindo senha ou dinheiro para liberar prêmio; trata-se de golpe",
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/11/27/e-fake-que-familhao-faz-chamada-de-video-ou-manda-whatsapp-pedindo-senha-ou-dinheiro-para-liberar-premio-trata-se-de-golpe.ghtml",
