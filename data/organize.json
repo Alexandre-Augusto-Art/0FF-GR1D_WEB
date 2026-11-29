@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-11-29T00:02:31.377Z",
+ "updatedAt": "2026-11-29T17:52:26.994Z",
  "buscas": [
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 14,
-   "atos": 0
+   "manchetes": 45,
+   "atos": 2
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 15,
    "atos": 2
   },
   {
@@ -22,169 +22,169 @@
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 53,
-   "atos": 5
+   "manchetes": 54,
+   "atos": 1
   },
   {
    "busca": "BA",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 62,
+   "atos": 4
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 26,
+   "manchetes": 56,
    "atos": 2
   },
   {
    "busca": "DF",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
-  },
-  {
-   "busca": "ES",
-   "ok": true,
-   "manchetes": 58,
-   "atos": 1
-  },
-  {
-   "busca": "GO",
-   "ok": true,
-   "manchetes": 47,
-   "atos": 0
-  },
-  {
-   "busca": "MA",
-   "ok": true,
-   "manchetes": 19,
-   "atos": 0
-  },
-  {
-   "busca": "MT",
-   "ok": true,
-   "manchetes": 13,
-   "atos": 1
-  },
-  {
-   "busca": "MS",
-   "ok": true,
-   "manchetes": 24,
-   "atos": 0
-  },
-  {
-   "busca": "MG",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
-  },
-  {
-   "busca": "PA",
    "ok": true,
    "manchetes": 23,
    "atos": 1
   },
   {
+   "busca": "ES",
+   "ok": true,
+   "manchetes": 60,
+   "atos": 1
+  },
+  {
+   "busca": "GO",
+   "ok": true,
+   "manchetes": 23,
+   "atos": 0
+  },
+  {
+   "busca": "MA",
+   "ok": true,
+   "manchetes": 18,
+   "atos": 0
+  },
+  {
+   "busca": "MT",
+   "ok": true,
+   "manchetes": 14,
+   "atos": 0
+  },
+  {
+   "busca": "MS",
+   "ok": true,
+   "manchetes": 25,
+   "atos": 0
+  },
+  {
+   "busca": "MG",
+   "ok": true,
+   "manchetes": 31,
+   "atos": 0
+  },
+  {
+   "busca": "PA",
+   "ok": true,
+   "manchetes": 54,
+   "atos": 2
+  },
+  {
    "busca": "PB",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 13,
    "atos": 1
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 28,
+   "manchetes": 27,
    "atos": 1
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 51,
    "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 47,
-   "atos": 0
+   "manchetes": 17,
+   "atos": 1
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 90,
-   "atos": 18
+   "manchetes": 27,
+   "atos": 7
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 27,
    "atos": 2
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 28,
+   "manchetes": 27,
    "atos": 3
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 32,
-   "atos": 2
+   "manchetes": 12,
+   "atos": 1
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 30,
+   "manchetes": 27,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 30,
-   "atos": 1
+   "manchetes": 60,
+   "atos": 0
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 25,
-   "atos": 3
+   "manchetes": 51,
+   "atos": 6
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 12,
    "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 20,
+   "manchetes": 17,
    "atos": 1
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 29,
+   "manchetes": 60,
    "atos": 1
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 55,
-   "atos": 6
+   "manchetes": 54,
+   "atos": 8
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 27,
-   "atos": 9
+   "manchetes": 49,
+   "atos": 13
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 64,
    "atos": 4
   }
  ],
@@ -266,6 +266,29 @@
    "data": "2027-01-12"
   },
   {
+   "id": "4403fc703044",
+   "titulo": "São Paulo recebe 9ª Caminhada pelo fim da violência contra mulheres e meninas",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-11-29T14:50:28.000Z",
+   "fonte": {
+    "nome": "Blog do Amarildo",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ2JTbUR2TGJ4OHFLUWlLaWx2MjI3ZWJ1OFcyQ0QxSDBnQXZsNDlrclZERmMxSm1RYXdndldLRDI2QjJZT0Z2a1ZjWWZKVHE2bTBHamJRbFBCWWwtUnU5TzA2WUFpNlBjTUs5a0psdXFjZVY3VkgxR284RFRrelJkWmJBNG91aVR5V182d09YQkotS1ZLbUJQQmRBMlYxSkdOMnNhT3dMZG5FOFJ1?oc=5"
+   },
+   "cidade": "São Paulo"
+  },
+  {
+   "id": "46e53260b5ae",
+   "titulo": "Gota D'água - Sindae classifica venda da Bahiagás como traição aos baianos em protesto",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-11-29T11:16:19.000Z",
+   "fonte": {
+    "nome": "SINDAE-BA",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX0daQnBvbWduSi1Cc0VfTHNCWjg2endsYmwzakljTU5mZGJ6aVNqaVF6YXo5VS0zX0QzNVlnaDVMaEtyT0gxS1VxSXpIMGlENFExQ21QdWMzS1lnMHY2UFQyU1VtUFEtU1NNY0tuWkd1ZGZvRzlwbjQtNy1UZWpsZzk0am9fdVE0V19TMDJBX0RKTGVmNXJiUmp4V3NvM0txM0xXTjlSZjdvMDk0M3NmVTBiWVlGWE0?oc=5"
+   }
+  },
+  {
    "id": "466819a1dca7",
    "titulo": "Marcha Zumbi e Dandara leva luta contra o fascismo e a redução da maioridade penal às ruas de Porto Alegre",
    "tipo": "cobertura",
@@ -311,7 +334,13 @@
     "nome": "Bahia Notícias",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcUhQbTNpWEZIZFVUeXFYeFZwRlJTVmFUcmd0VmhYZzBnRVZNM1g4Yy1JU2J2emg1U2xlNFI5Rm00THR2ZWZPaEJMSWJjYzlLdm5VaGRqZ1dBaGZCMGt1STZJSF9FZ0V5RW9YdGhHeHlmOE41Q0xjSnRsS0hHVmNTR1RnUEt4QmZBZWFRN0VreUdvV19hcXlOc0duVnFmRkQwUHZuZ0hsRlV1LTlObGt0ZXhMUHBSVXd0RjNka21sem5INkxYeDRRZnB3?oc=5"
    },
-   "cidade": "Salvador"
+   "cidade": "Salvador",
+   "outrasFontes": [
+    {
+     "nome": "Voz da Bahia",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUno1UHdIMUt3dGY4bkhmNlU2T21CWXNXMTJxalZHd1ViZnN4WEpRc1VSTlptN1ZkdkdtUVNtY3Z4N21PMmI1YmJ5Tm9JNjhJYWd5U3RsVDI4bHRBY0pDQ3J3MFNucktOSURwYjJtSEVPYU9fTjBhMXN5cmhuWXVwRUpmWDZDRTA1elNGQ2xydUZTSmlFcWFwRXdoeWRocmpYUS1Ua2hHbDg3UHphSXFiUXVIRllLcXNOc1hpbkk1RlZXYXk4eVllQmZfSy1Udw?oc=5"
+    }
+   ]
   },
   {
    "id": "e2e501172964",
@@ -374,20 +403,20 @@
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSW96SWtqck42NW9FN3F5YVNNaDA3REd4VzJTcmR2cjktN1R6MHFibkFGektFN1N5eF9TRldQcGZqSTRnVG1LZkZrSTI0Q0tFemtIZ3RWNUhHVXRNRVYyX1dOR0FLZDNLWHV0R0QtaDNfNGtISHFaRENCN0xPRXdzTFRVV01FMEFpS1NNNGZmZHF2ekFRQkhxRV82aE51UXBPdFdibVpIMnZfLW1Jd3BjVGw0VGJHTS1fMWZRSm9YSHVRRkotWVJTYQ?oc=5"
     },
     {
-     "nome": "Ipê Brasília",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMzdseEVIdEVvTGVxVVlIS2NsOGJFWWZKRFFqNUZpNzNEdm5uei1OLXZGYktMdnZRazMyQWFuR2hJSUZ3S3ljQkJROUo4bjBZRndaRGtEa09uRDRrV014cmRJNGpLVHphbDlBNWFvZzB2QUY2ZzhUb01USGlhWDBOMWlCNktNN2JXZlp0cnlUQzlzc2RNLTIya0xILTFRQWotWlJlT2ZULTBfV3BxQ21tWVFB?oc=5"
-    },
-    {
      "nome": "BOM DIA SOROCABA",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOGI3YlhfcmdPTVE3alI4RTBvLWk4RHV4ckhWOERDckc5dU15TDYwVGhua195Q2VxeFVuTEFfUTRiQUhYSHBEOElpUWhhU0RmQVZEYVNMSTJtUkhtYjRjTEdmb3FYWlZFRUVKTjJJUFRicVUtWGwwc2owTlloaE1OWHBwdnVtMkI1VTh6MGFVRUhfNjNObVpOQ2ZCOTVzeFBuREZyNkNLeGhCUW13?oc=5"
     },
     {
-     "nome": "www.tribunadopovoto.com.br",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcU9uSDd6MmZLNThWd1hGY0lzZFF1QU1vOF9CWDc0OTJlVDdCaks3clNhc2kyTW5rN0ZGdFpPWGJmOEZqS2wwQ2ROeENpbnBpUVdhTVdtUEhwZTZIeFlrM2VSTkItQk1FSnUzdnBxWjhROTlPMUd1bks1Vmpod2ExaTladC1IeWlvVzJyUzFJR0czeGZmUW9QYWdqbHBuNm1aYWRjdWk1VUY4UmRfSGNmY011MnBwdl9j?oc=5"
+     "nome": "Tribuna do Povo",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzgzeG53QTBheEVQMmJEbkwxQTlud3ZwdnBwdlZvQmJRSnRFUkE4VmxXLWhERjBNR3hncEZHVzVEN21KbEJ0QnN0OTVDajBPVllmVlhTYkRZMkJJSjlkTkZTdjFaSDIxOWRZR2pXUG0tRzNRRV84WTU4R09LVHJkdVRTa2Q5MFdhVDUzblhHQi1DZ1I5UEcyOUNIT3NObWU2dDYwcTlZREh4d0RDVmZWbno5bw?oc=5"
     },
     {
-     "nome": "Vila Rica News",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGlPdFI5MklLOUlTWEZmMjhJTW5ZeTNsNEdsV3NNeUktZ3ZkN05oUFpNWjVCaXZhUmZCanlFQTZvbU85MDNwcG1KaXBIQWFyZGhaWl94SU5WWjhOMUMxeFN2azJmRUViWWhGSXBwT1Z0YzQ3aXlJYkRudUNTb2QwWThaT3F0bDJWeHlTOFpLTGRaZGliLXpnR3UyMHJ4T19DVWdPZktiUVBOSzEzX0E?oc=5"
+     "nome": "Alagonews",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcHBRci1qdkRDVWozaWRXSUM0RTZNZnAzZHpTMFBnSk9iWDZ3VjgyLUJBREVQemFsRWZ0UUVVTlJmR2xyamR1ekUzb21seUxzVXI5SGNFQVdOQWFsTkgxODJNNFJFZGx1Z0M3bklXQkwyYlNhcVU4c2JjZ0IxdXF5eUJtVkx3b1c4QXZhZEpvMkZZa1Z1Sl85NXd1cUxQWkhMNnptQg?oc=5"
+    },
+    {
+     "nome": "conexaoes.com.br",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbV9Cd0lqWmVEcEF1N0R1WTkwV2FjZ2JNdXJSakdCNlZvT0tvcG5NeE4yX3FJcGtZRU9jNUpVbDhFZDJ2R3VMYVk0S2hhVzRsVmVTdEJhaUlxVUdlNGNvVjRRU1VnRDNOeWRObHp6UUx0czl5LUYwNFl4WDAwZ2VnaGhZRnZhaHJsOG1lY2pjWU1UaTltejhDRWpXRzVZOTNqcVVvLXJiN1RVVjdDMDNVZ1o3QQ?oc=5"
     }
    ],
    "cidade": "Rio de Janeiro"
@@ -422,16 +451,22 @@
    ]
   },
   {
-   "id": "707603cc7a23",
+   "id": "2dbe23a218ee",
    "titulo": "Protesto bloqueia acesso à Câmara de Campinas e trava votação da reforma da Previdência Municipal",
    "tipo": "cobertura",
    "uf": "SP",
    "publicadoEm": "2026-11-27T13:28:34.000Z",
    "fonte": {
     "nome": "Hora Campinas",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTUxhQVRjWWVlVFVhRjFkOE1RUkZuM2R6MUFKM3RHdVAtNjlSZm5rTGZTd2RUcUNnSlZlS3I4TWJsdGRhWlFJTEhtOFVwZVRUTDNIbjk0RlpjU3hqR2k3LUNmekIxWDMzM2VtOWlEOWQ2VGxhT1hNVV9Xbk1OcTg4UFdkUTh1eGdWOHU4OGNnTG5Fd0lGSHNkczdHYnUxcEtFY2FpUm1CSUd3Vnk1dHZVTm5ZUDBROHE1MTlVN3hyb214SEVfUWN5M0d4NmppQVNw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWGZnVFU5VEU0bGdvQ2h2alRWNGxlU3BSaHEwR2dROUlmdTRmT0wwVXpXM1R1R0tDb0x3aDBzNjZCUXlYZ05YY2MzZnhWUDJjajFnQ3Q3UEZuVE9icjNaYUtVbVdFR1V4Um5pcFEzdzZVS3FGN0NSSkI2aHI1U2VoNmNMazJZcDVZMlp0QlpyZkpNcEY4ODFjLVdlZi1neENzTUYtRUxqZTRwcWhqenUyTGdwUDZkbjYyY052ZFpKQy1NNTNB?oc=5"
    },
-   "cidade": "Campinas"
+   "cidade": "Campinas",
+   "outrasFontes": [
+    {
+     "nome": "Hora Campinas",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTUxhQVRjWWVlVFVhRjFkOE1RUkZuM2R6MUFKM3RHdVAtNjlSZm5rTGZTd2RUcUNnSlZlS3I4TWJsdGRhWlFJTEhtOFVwZVRUTDNIbjk0RlpjU3hqR2k3LUNmekIxWDMzM2VtOWlEOWQ2VGxhT1hNVV9Xbk1OcTg4UFdkUTh1eGdWOHU4OGNnTG5Fd0lGSHNkczdHYnUxcEtFY2FpUm1CSUd3Vnk1dHZVTm5ZUDBROHE1MTlVN3hyb214SEVfUWN5M0d4NmppQVNw?oc=5"
+    }
+   ]
   },
   {
    "id": "9eb5afe08754",
@@ -488,28 +523,24 @@
    }
   },
   {
-   "id": "324b972d8b2b",
+   "id": "b074d4fe654c",
    "titulo": "Manifestação de trabalhadores do MST interditam a BR-155, em Marabá",
    "tipo": "cobertura",
    "uf": "PA",
    "publicadoEm": "2026-11-26T21:53:25.000Z",
    "fonte": {
     "nome": "G1",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOVBnVUhKR29mUnlyZHNFS2luZkJEZTRPbkh2ellMNFpPTGdtR21oMXNjWFlDWkpwMzJfUVQwbkhRVkhIdnVlbENUa0FkVEZwWGhXUU5JUjM3WXAzTWxFdGFaMTA0TGExV19LMHpxVG9tQUUzYm85N1AtV0RnVVd4UV9DcGpaMGJ6VDJYb0tRWjk3WUFmMWtUdEdpTFN6aGh2TEZyTlBZTU1jbEMzbnhxdHRuRHZVZ2FrOGxoV0NwS2plbjBVZUE2bWZPX3NXVmpiZ1BOMHN0eEVibWZRT0s2aFZPMWVmWjVCV1BRYzZTY9IB7wFBVV95cUxQOVBnVUhKR29mUnlyZHNFS2luZkJEZTRPbkh2ellMNFpPTGdtR21oMXNjWFlDWkpwMzJfUVQwbkhRVkhIdnVlbENUa0FkVEZwWGhXUU5JUjM3WXAzTWxFdGFaMTA0TGExV19LMHpxVG9tQUUzYm85N1AtV0RnVVd4UV9DcGpaMGJ6VDJYb0tRWjk3WUFmMWtUdEdpTFN6aGh2TEZyTlBZTU1jbEMzbnhxdHRuRHZVZ2FrOGxoV0NwS2plbjBVZUE2bWZPX3NXVmpiZ1BOMHN0eEVibWZRT0s2aFZPMWVmWjVCV1BRYzZTYw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMDJqOVNfWF83bWo4S2s1Z1I5VEQ0X1VvV21qVjRsSS1lQS13T3lieFA0bld6VU5yUXVQa1NDWXZpTkFlTllnaFk4YzBZWnZ3N0dvVjhabWVRb210OTdJUk40akx2VWZJSUxRLWVBR1FhQ01aTWJLM0p3TWpkU0hIOExSNVoyNldhbnJvUVlvUFNNeXA4Vjdva09LVU9MNFMtckd5UlFyZTlTa3V6ZGdRLV9GVVd1dDRNamwzQUcxZjVUb0F3VkVrYnFNYzR5VFEtMVF1NnlsZmFjbW9ERUxOZ9IB7wFBVV95cUxQOVBnVUhKR29mUnlyZHNFS2luZkJEZTRPbkh2ellMNFpPTGdtR21oMXNjWFlDWkpwMzJfUVQwbkhRVkhIdnVlbENUa0FkVEZwWGhXUU5JUjM3WXAzTWxFdGFaMTA0TGExV19LMHpxVG9tQUUzYm85N1AtV0RnVVd4UV9DcGpaMGJ6VDJYb0tRWjk3WUFmMWtUdEdpTFN6aGh2TEZyTlBZTU1jbEMzbnhxdHRuRHZVZ2FrOGxoV0NwS2plbjBVZUE2bWZPX3NXVmpiZ1BOMHN0eEVibWZRT0s2aFZPMWVmWjVCV1BRYzZTYw?oc=5"
    },
    "cidade": "Marabá",
    "outrasFontes": [
     {
      "nome": "G1",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMDJqOVNfWF83bWo4S2s1Z1I5VEQ0X1VvV21qVjRsSS1lQS13T3lieFA0bld6VU5yUXVQa1NDWXZpTkFlTllnaFk4YzBZWnZ3N0dvVjhabWVRb210OTdJUk40akx2VWZJSUxRLWVBR1FhQ01aTWJLM0p3TWpkU0hIOExSNVoyNldhbnJvUVlvUFNNeXA4Vjdva09LVU9MNFMtckd5UlFyZTlTa3V6ZGdRLV9GVVd1dDRNamwzQUcxZjVUb0F3VkVrYnFNYzR5VFEtMVF1NnlsZmFjbW9ERUxOZ9IB7wFBVV95cUxQOVBnVUhKR29mUnlyZHNFS2luZkJEZTRPbkh2ellMNFpPTGdtR21oMXNjWFlDWkpwMzJfUVQwbkhRVkhIdnVlbENUa0FkVEZwWGhXUU5JUjM3WXAzTWxFdGFaMTA0TGExV19LMHpxVG9tQUUzYm85N1AtV0RnVVd4UV9DcGpaMGJ6VDJYb0tRWjk3WUFmMWtUdEdpTFN6aGh2TEZyTlBZTU1jbEMzbnhxdHRuRHZVZ2FrOGxoV0NwS2plbjBVZUE2bWZPX3NXVmpiZ1BOMHN0eEVibWZRT0s2aFZPMWVmWjVCV1BRYzZTYw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOVBnVUhKR29mUnlyZHNFS2luZkJEZTRPbkh2ellMNFpPTGdtR21oMXNjWFlDWkpwMzJfUVQwbkhRVkhIdnVlbENUa0FkVEZwWGhXUU5JUjM3WXAzTWxFdGFaMTA0TGExV19LMHpxVG9tQUUzYm85N1AtV0RnVVd4UV9DcGpaMGJ6VDJYb0tRWjk3WUFmMWtUdEdpTFN6aGh2TEZyTlBZTU1jbEMzbnhxdHRuRHZVZ2FrOGxoV0NwS2plbjBVZUE2bWZPX3NXVmpiZ1BOMHN0eEVibWZRT0s2aFZPMWVmWjVCV1BRYzZTY9IB7wFBVV95cUxQOVBnVUhKR29mUnlyZHNFS2luZkJEZTRPbkh2ellMNFpPTGdtR21oMXNjWFlDWkpwMzJfUVQwbkhRVkhIdnVlbENUa0FkVEZwWGhXUU5JUjM3WXAzTWxFdGFaMTA0TGExV19LMHpxVG9tQUUzYm85N1AtV0RnVVd4UV9DcGpaMGJ6VDJYb0tRWjk3WUFmMWtUdEdpTFN6aGh2TEZyTlBZTU1jbEMzbnhxdHRuRHZVZ2FrOGxoV0NwS2plbjBVZUE2bWZPX3NXVmpiZ1BOMHN0eEVibWZRT0s2aFZPMWVmWjVCV1BRYzZTYw?oc=5"
     },
     {
      "nome": "G1",
      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPek12LWFiRXYxRkFsRkJZVm8wZGNsR1hjcmpuak9qMGhtbFZkdVlyR09TWjFXRlVGcGprb0NJZ2t0ZjR6MFljbzUwalpubVppdjRfNnJITTRRN3FsbDlfR0pNbzhmS1g0ejF1d1BZdjVZT25ZTy1aZ04yNEFtNkxOZUpOdC1lRWhNMnRtOHljSU14eVdZS0d1V244OGlQa2txX3hQODc1LU4xekRPTEVhNlhfSnhoQ1lLbFVzb1pFRGFOMmJsOHVJZGJGUW54ZG0weGUxdFBsM2xaNHcwbHhtYURoTnl0R2JKZjZiMjZJRdIB7wFBVV95cUxPek12LWFiRXYxRkFsRkJZVm8wZGNsR1hjcmpuak9qMGhtbFZkdVlyR09TWjFXRlVGcGprb0NJZ2t0ZjR6MFljbzUwalpubVppdjRfNnJITTRRN3FsbDlfR0pNbzhmS1g0ejF1d1BZdjVZT25ZTy1aZ04yNEFtNkxOZUpOdC1lRWhNMnRtOHljSU14eVdZS0d1V244OGlQa2txX3hQODc1LU4xekRPTEVhNlhfSnhoQ1lLbFVzb1pFRGFOMmJsOHVJZGJGUW54ZG0weGUxdFBsM2xaNHcwbHhtYURoTnl0R2JKZjZiMjZJRQ?oc=5"
-    },
-    {
-     "nome": "G1",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeTZhYkQtYmI3UmQ0a25HOUNBSEkwYU1QYllMN2p4WE1MUkZkWDNkNkR6cWlla3U3dkwyQXo5VWUzUFYwMnQ2S3ZiaW95WERpNE0wcW5tWXlIajdEd19ZektCSGM2dFoxdFczVzRFZVNjY2VYYkI1dF9NNDRSaHd3cm82bUlEcjhUMkYwallrdHdTMVJ0QkxXSG1Ub01feXRiNTcyeFBWdHlwekJBQUN3UnVhNENmdjRnSXhIc0FhVGg5TFQxelhlY19ndktIV2YtUDVvMklxR2t5WXVqQkFaedIB7wFBVV95cUxPek12LWFiRXYxRkFsRkJZVm8wZGNsR1hjcmpuak9qMGhtbFZkdVlyR09TWjFXRlVGcGprb0NJZ2t0ZjR6MFljbzUwalpubVppdjRfNnJITTRRN3FsbDlfR0pNbzhmS1g0ejF1d1BZdjVZT25ZTy1aZ04yNEFtNkxOZUpOdC1lRWhNMnRtOHljSU14eVdZS0d1V244OGlQa2txX3hQODc1LU4xekRPTEVhNlhfSnhoQ1lLbFVzb1pFRGFOMmJsOHVJZGJGUW54ZG0weGUxdFBsM2xaNHcwbHhtYURoTnl0R2JKZjZiMjZJRQ?oc=5"
     }
    ]
   },
@@ -523,13 +554,7 @@
     "nome": "News Rondônia",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZzNneC1kbXBESVdrd24xMjk4Q1pqVlZSdUk5RkhNSTljX0xwbGNDQ3llbGNpQUJZTmRVZERiQ25RZUZTd2g3ZVVHU3ZLZkhLWlBKVHNIYmtqUnp1Q0UzS1p3Y2xuMnBOSVpzM0Itdm9EYXoxLXp4VXhQOTBMMUFDaEJsQnJvLThKWl8wWTQ4Zk01bGxpMFQwRVdxWnkwWEJ2LVpqbTBoVHRna1JxMmtWdllPSkJPbVhJOGRZaktwZEM0a3c?oc=5"
    },
-   "cidade": "Porto Velho",
-   "outrasFontes": [
-    {
-     "nome": "Jornal Rondônia",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQnhTSmNnU0ZvdXc4cDlHV3dtZkgzM2xpQi15VFhKSU5IV3pKWFc2ZDRXRGJhcTd1dGF3VklhaU1VSnp2SVJTS1huYXV4S1RaNlowM1RtSTdMcUVEWjRuZmxIYUctandFRWp5SVAxTmRiTFhWSTJWaVA0U3hFV3NSaXM2aURGaFRMdzY5Ri1DNUhSS2Nrd3FoTjFSbVdmcGh0TmZxU2NhMWZSN09UY0RjMTJxVkxROGUzVTdPanJtRVZBREluRnV3Rw?oc=5"
-    }
-   ]
+   "cidade": "Porto Velho"
   },
   {
    "id": "e2dbb3966965",
@@ -614,100 +639,6 @@
    "cidade": "Porto Velho"
   },
   {
-   "id": "f43edb968166",
-   "titulo": "Servidores da Educação protestam em Manaus contra suspensão de plano de saúde",
-   "tipo": "cobertura",
-   "uf": "AM",
-   "publicadoEm": "2026-11-26T00:49:56.000Z",
-   "fonte": {
-    "nome": "G1",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZm5XeXNWQzhHSHoxZUlMV0E3YkJzWDlpRDVfZ0xMUk8xdV81YkItdmdJZjZtMWVhZXdXMjd3TUVJNlBWT2M3Y2FTVVA2R1I3ekFUVEZyMDQ2MjRYVTFqdW03MmJnY01EZ1ExcEZVLXhHN3AzNW13emFpQ2tERnA4TnBVWklKeGd2STdLUW5WMFZ0cE51clpaWjVWbnRncndsS05XV0FxVlhiRXBXOURYbnRQZXAyamxySGNpWTZ4cWZDT3N2S2tqNkJJam9WOHZT0gHfAUFVX3lxTE1JaE8yanVCU1ZlMG1GUmwyWFdZeDR3TG80NnpPNS1RVnk1bHpYZVgxSWEzWFN5QUhKZXNlYkk3N0hrVUJpVGgyeWdaQVZLZFNMUERDTXB5bGN2Y0p3MDJydVF2NUJ0S1lZYnR1SUdFOUQ3amxHZjk1SVU0NU5UUzd0ZWhpZGpJM2ZkVVI2aFRZQXFXS0U3dHNEckhrMXRGVlJ1YlNVcXFDRzF3Tks4TFdWaWdFcWgyM09ERUR5ZndUREcxQThteVNTNzRXWUpvdWNLU3N4YllhTlV3eHNXS2c?oc=5"
-   },
-   "cidade": "Manaus"
-  },
-  {
-   "id": "9d9b1a76e105",
-   "titulo": "Vídeo: Em protesto, Servidores de Salvador ameaçam boicotar Réveillon e Carnaval",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-11-25T23:20:15.000Z",
-   "fonte": {
-    "nome": "Farol da Bahia",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeXZUcDdhVC10RnB1ZlBpb3lpTjNGZ3R4ZGUyTzhVeVh0aF9NRERkYTM0MGMzUVQ1QXdNYVc2aDJJSy1xQmlNV082M25QRWJNbXVxRmlGbmhFX2xZaG9KU2NKSS1QdUFYQkNGemZkUE9qUzV1S3llUE53a2o1aXExWnFVZkFLZkdQWV9xbm9qU2g4bUI4VU5LQ2F4cC02N1Y5eDRGR2J3aV9DN1FVaXNCV0Z5Mk4zTFJhZlRkWWxFMXBqQQ?oc=5"
-   },
-   "cidade": "Salvador"
-  },
-  {
-   "id": "2170b0e40a6d",
-   "titulo": "Prefeitura de Salvador recebe prêmios, mas servidores protestam por auxílio-alimentação de R$ 13",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-11-25T16:49:00.000Z",
-   "fonte": {
-    "nome": "Panorama da Bahia",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS2F3Y0lGQzlvY3BCY01sc0ZBdVRTWXotM0Q1WmRnT1dXbXpNeHlVdzBvbEpRR3JITTNDeTMwWGFQR0tZMk1RSFVud25nSVl1MjZsdkZwN083RDJTTkZJUWpmWU12dnZlWXB1Sm00VTFYbmgzYzVyamlJQUd0SlhpY1U1LWo0dm5zeDlEN2xUb1JtQ0xwdklNbnNmSXhScXB2cEJSVzlEdzkxS2d2cVNCaVUtRnZYVjU0VXkyR1VRcW41YzFa?oc=5"
-   },
-   "cidade": "Salvador"
-  },
-  {
-   "id": "b11d258311c7",
-   "titulo": "Estudantes de Medicina da UnirG em Paraíso anunciam protesto após redução de vagas de internato em São Paulo",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-11-25T16:07:55.000Z",
-   "fonte": {
-    "nome": "Sou de Palmas",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWTBnVWhrcHc3bFpuWFlld0tUSklhX1IwNlpzTEsydVJkblRGaGZERGJJV1dzWDZpNHZ6RXNKVFRxSGQwY0JHZDNwQ1M2a191UnBjaGJLVzk1N3Z6ek5zTXd6c0w1bVpzaUE2RjRqdkp0TmhBdUNKNV9udTVpSHFXSWZnYi1rdXJhZDZMN2xCLXVOVThZenRTbmdyckQ2T0ZFUUk4cWNXdzVFUDlRWlFpVS10cllwb2VuYjhaUDdlQ1R0dENyNnkxQy13MXY0OXpQT3hEYWhqenVPSG1CT1hYUzNCTEVnb0RFdl9IUG9za2ZqRW0yTVE?oc=5"
-   },
-   "cidade": "São Paulo"
-  },
-  {
-   "id": "31b1604925d2",
-   "titulo": "Servidores da Prefeitura de Salvador protestam no Centro e cobram melhores condições de trabalho",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-11-25T15:36:38.000Z",
-   "fonte": {
-    "nome": "Portal Salvador FM",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR0tPd1B4enVZZU9ZQWxfSkg2ZHhjYk5nYkxkeDQwX3ZGdVRVb0t4M1dVOEo1NzRaTUdLZ1hfcUhrUHIyaTJSYy1MMDdkNTNEMF8zVkR3VzEwTmhKN0FBeEhmNmFUSkxhbXctYWxUZGxrd0d6NWh3clpoTDRNMzI2VEVzOGJNT2dudmtYekE2Q2JwR3lHQ0FzeGVURFlWbHg4SHVpc1BPZDRSLXVHdUZkb2t4X2F1WEYwYmJTZ0NfcUEwUzA3aExDRGZDRlY0NHUxSXdUTg?oc=5"
-   },
-   "cidade": "Salvador"
-  },
-  {
-   "id": "a9068daf7104",
-   "titulo": "Aldo Santos defende reparação histórica durante Marcha Antirracista de São Bernardo",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-11-25T15:25:39.000Z",
-   "fonte": {
-    "nome": "ABC Repórter",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOEl4TTFsUkV1ZDJHNnB0VTlLV3B6Y0RzY0tITnFfMWFNRVNpRHZ4VFRzdzV1QUIzVGdvVE9GTlAwRVVfUWtYaW9rRHNwVmFFVzJaa0VKbnR6TktVS1lYc1pJbTFySkJQaUlCc3NINFdoZGlQYUh5TENyTUNrVFJTdXZrRk52dU1lR09uWXlESQ?oc=5"
-   },
-   "cidade": "São Bernardo"
-  },
-  {
-   "id": "14a829e512d7",
-   "titulo": "Mulheres do Amazonas denunciam feminicídio em caminhada em Manaus",
-   "tipo": "cobertura",
-   "uf": "AM",
-   "publicadoEm": "2026-11-25T13:27:59.000Z",
-   "fonte": {
-    "nome": "BNC Amazonas",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMFdPVzhfbzhEbjJmSnhfLWFIdXo0ckZQLXFIcld2QnBjYTVNckl4SXphMXVMVjA2MGpHUHc5ZUgyald3SXV3VlpRel9qOTdLeDZiaDVBUW43S2pxOHk3c1U2Q2ZEYVBxWlk2TWtVeDRmRUswel9xRXZCNmRRcXY0RzdkbXJSaHdFNzY3Z3ZJQlduWlU0elU5NWJwbUFpaHVGMWE1Wkw0SQ?oc=5"
-   },
-   "cidade": "Manaus",
-   "outrasFontes": [
-    {
-     "nome": "Portal Mário Adolfo",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNXZfSEtuOUoyVm5hSjNaWUFUVGJSZk1pdEJIdnROVm51Sk1LMFVQUWdOZUxsdGZia1I3R3NwZEhjMW9MdXAxV3o4ZmxXRmhMcFFET1NYRlNzU1JxSDdFSkFWZk44S0U1aEpyM0Ixdnp1ZUEzSWlTNGZlY0dfZnA3aWlZY3FkbG9wSlhUVU1jdGhoYmpN?oc=5"
-    },
-    {
-     "nome": "A Crítica",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVExkZ3RHYlVXMVlKSXctY0dIWTViMjA3U05WSk1aVm96ZXlpajZyZ2dJcW42dVg1SVoxZEw4cVJ1RXNxOVlWeVJNVkhIYjcwd0JURXkyZEs1MWJMWmFTaE9ZeWEwSl9yUFcyV1hFOVBpRWdPZU04U1RvQ2w3c2Z5TVhfNHh2S3QzQV9YVkZ3WHBnbnhNX0dIcXJxSGxKVWpWQ3hqTEpR?oc=5"
-    }
-   ]
-  },
-  {
    "id": "66d4889e8110",
    "titulo": "Banco Inter dispensa mais de 200 em Minas Gerais e sindicato organiza ato",
    "tipo": "convocacao",
@@ -787,7 +718,13 @@
    "fonte": {
     "nome": "SISEJUFE",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFBxTEMwMllHeldFdmM0Q09nb2VRMkZGU1RXUWVOOEtKbXBYTmxSN2JGY2hZVnlFYWZCOW1zUV95OFl4dy1oSkFCQWhCaDFWSVJMNGYzd0p0am4xcEJoOXVEYXFxMWRuclBCM1VNUGJ5b09iaWZuNlVCQks3UjVQU1VobzBXVGk5SklONFVrTU9tZ0hkQS13WklPLWdBbGFJTkpJMEx6a1M0OVdCem91TzdtODB4alZDSy1qWkF6dU1Cdk5yM21V?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "vox97.com.br",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeGpRQTVGSFVpU0FpNEo5anIzZFFfVTBXd1k2QUVSQ2F5QWNQZDE4ZU9sV2twSkt3eWx2VUxvTDczbVhzTFhPUGgxbVYtN0Z2YkpITVRpdUdod2FNMGpzSGd4ZGZSYXpDQ3BxVURSM2hnZVZkYXBnWE5uQTVyLWlPd0V4QmxOTk5pVU83QWI2anB6OU43b3RkU2t0c0JSYmV6Q2t5NXNBYm1tcGFaMVdBRXhQWWtRdnA1R2NoR25rLTlFb213M2pWV3oxd1RhSmFYNmpDdXprNGxlUQ?oc=5"
+    }
+   ]
   },
   {
    "id": "b8b7a6a99e33",
@@ -805,29 +742,6 @@
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40NmFHdWU3WXlLWkt2djQ4UWE0WEhVcnVkd2YtbTAzTmVISElrRFpJOHc5WkZHcnRVc3ZOdEFpNDRINVJCVFE0bmx2ZHjSAcoBQVVfeXFMUGw3YUI5d1hYWldWRjVRNV9WU2NMTkZYQmE5c2w5eXlxQllBWWh0NmgyWk5tcFdncFM3LS15M1VuR2VJSzVuUHlnX3pMMmxYY2tRb2NKelBScDQxaGo3Wi02YnR1bk1fVUpKeWdONmdiY2dWNmJCbDBfNXBvZjNLMmhKVDdicjRxb2hLVElKZzBJYldZLUtCVDgtTS1scm10VVROaXE0cVY3Z01LWjgzV1JzTjFKUEx2WW42LWc3Q3ctMjN5RWl4WlpmZw?oc=5"
     }
    ]
-  },
-  {
-   "id": "b27ff521c0c6",
-   "titulo": "Reajuste de mensalidades causa revolta e estudantes de Medicina da Afya/Unima convocam protesto em Maceió",
-   "tipo": "convocacao",
-   "uf": "AL",
-   "publicadoEm": "2026-11-19T00:59:00.000Z",
-   "fonte": {
-    "nome": "Cadaminuto",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2JWUE5LX3dFdnNBeTZ5cGdsN3hMdjB2dER4b01US0oxX1JuRkJYcVM2NWlzalJRRW5ZdWp3MHctSFYtRllQRnF5TVVlZ1JXdEt6WFRLWER1azA0cVdHR0ptYjROQ2dsTUF0djh6RzkxdmRJQkpCdWJDNVlOYWk0ZmtLalVIc0xDQW1nRko1Vk9CaWI1enNKX1U1VGRTQVZLQnVwNVBnZVpSTkg2LTFsakN0MmM4MGZVdDhuSUxFd09IVGhvNHRVdFlaNElTTWJJYWo4WWtUWENTRkktNVZPdThVYzQ1ekVoOHc?oc=5"
-   },
-   "cidade": "Maceió"
-  },
-  {
-   "id": "987e61cff23d",
-   "titulo": "Marcha Zumbi e Dandara, debates e programação cultural marcam a semana da Consciência Negra no RS",
-   "tipo": "convocacao",
-   "uf": "RS",
-   "publicadoEm": "2026-11-18T19:09:00.000Z",
-   "fonte": {
-    "nome": "Brasil de Fato",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa1hEX2pTV2pGZWkxYzVaNHVRMVZKeWpPOEVNQVhORnkyYThkaFRIMWV1Z3pXQzJFelNaM19mc3JYc3FkNC1lNm4yRkd3M3lEYTlMTE9ZOEVfZUk5T1l6NGx2MjNFOGNvdjZZMjdSSVFiTXVhc2x2VDNLdFBDTU9uZ2hsajhvbzJRRzVYMHVFQTFsUTNRZXhBNFV0U3BEWVhsS2lyLU84NUJMS0dhTmRkT0lma2hiczQzbF9MeUp2Q2ZCOFVtRkZYYXdxb1BjWi0tSkNGOGw4WQ?oc=5"
-   }
   }
  ]
 }
