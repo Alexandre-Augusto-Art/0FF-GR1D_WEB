@@ -1,58 +1,58 @@
 {
- "updatedAt": "2026-11-28T17:33:41.014Z",
+ "updatedAt": "2026-11-29T00:02:31.377Z",
  "buscas": [
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 15,
+   "manchetes": 14,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 39,
+   "manchetes": 40,
    "atos": 2
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 35,
+   "manchetes": 36,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 53,
    "atos": 5
   },
   {
    "busca": "BA",
-   "ok": true,
-   "manchetes": 28,
-   "atos": 3
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 27,
+   "manchetes": 26,
    "atos": 2
   },
   {
    "busca": "DF",
-   "ok": true,
-   "manchetes": 23,
-   "atos": 1
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 58,
    "atos": 1
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 22,
+   "manchetes": 47,
    "atos": 0
   },
   {
@@ -64,73 +64,73 @@
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 37,
+   "manchetes": 13,
    "atos": 1
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 24,
    "atos": 0
   },
   {
    "busca": "MG",
-   "ok": true,
-   "manchetes": 27,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 53,
-   "atos": 2
+   "manchetes": 23,
+   "atos": 1
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 15,
+   "manchetes": 45,
    "atos": 1
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 55,
-   "atos": 0
+   "manchetes": 28,
+   "atos": 1
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 28,
+   "manchetes": 55,
    "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 17,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 91,
+   "manchetes": 90,
    "atos": 18
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 57,
    "atos": 2
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 28,
    "atos": 3
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 31,
+   "manchetes": 32,
    "atos": 2
   },
   {
@@ -142,19 +142,19 @@
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 30,
    "atos": 1
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 51,
-   "atos": 4
+   "manchetes": 25,
+   "atos": 3
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 18,
+   "manchetes": 45,
    "atos": 0
   },
   {
@@ -166,25 +166,25 @@
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 30,
+   "manchetes": 29,
    "atos": 1
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 54,
-   "atos": 5
+   "manchetes": 55,
+   "atos": 6
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 29,
-   "atos": 10
+   "manchetes": 27,
+   "atos": 9
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 31,
+   "manchetes": 61,
    "atos": 4
   }
  ],
@@ -374,10 +374,6 @@
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSW96SWtqck42NW9FN3F5YVNNaDA3REd4VzJTcmR2cjktN1R6MHFibkFGektFN1N5eF9TRldQcGZqSTRnVG1LZkZrSTI0Q0tFemtIZ3RWNUhHVXRNRVYyX1dOR0FLZDNLWHV0R0QtaDNfNGtISHFaRENCN0xPRXdzTFRVV01FMEFpS1NNNGZmZHF2ekFRQkhxRV82aE51UXBPdFdibVpIMnZfLW1Jd3BjVGw0VGJHTS1fMWZRSm9YSHVRRkotWVJTYQ?oc=5"
     },
     {
-     "nome": "BOM DIA GUARULHOS",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWMtOWRJaFV5MmhRaFJ5d3llYmM2N3hrU19SS2I4eGo4cTkzd3lHcFBCLVo5ZkE4TEdfYkw2SzFrdDFtQ0Nyb29qQjJPS3I0WU0wbmZJSEQtQi1kTVdTMHREbkF2VFhMaFVEdEpKREpQRWFOdW5nUFNfLWgzWGVMM2R1N0hSZWN4Ym9SYmdGcnlURnJQMnlTT3ZfYmFhdWZwWWFwNUJNZHIzZTd2?oc=5"
-    },
-    {
      "nome": "Ipê Brasília",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMzdseEVIdEVvTGVxVVlIS2NsOGJFWWZKRFFqNUZpNzNEdm5uei1OLXZGYktMdnZRazMyQWFuR2hJSUZ3S3ljQkJROUo4bjBZRndaRGtEa09uRDRrV014cmRJNGpLVHphbDlBNWFvZzB2QUY2ZzhUb01USGlhWDBOMWlCNktNN2JXZlp0cnlUQzlzc2RNLTIya0xILTFRQWotWlJlT2ZULTBfV3BxQ21tWVFB?oc=5"
     },
@@ -388,6 +384,10 @@
     {
      "nome": "www.tribunadopovoto.com.br",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcU9uSDd6MmZLNThWd1hGY0lzZFF1QU1vOF9CWDc0OTJlVDdCaks3clNhc2kyTW5rN0ZGdFpPWGJmOEZqS2wwQ2ROeENpbnBpUVdhTVdtUEhwZTZIeFlrM2VSTkItQk1FSnUzdnBxWjhROTlPMUd1bks1Vmpod2ExaTladC1IeWlvVzJyUzFJR0czeGZmUW9QYWdqbHBuNm1aYWRjdWk1VUY4UmRfSGNmY011MnBwdl9j?oc=5"
+    },
+    {
+     "nome": "Vila Rica News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGlPdFI5MklLOUlTWEZmMjhJTW5ZeTNsNEdsV3NNeUktZ3ZkN05oUFpNWjVCaXZhUmZCanlFQTZvbU85MDNwcG1KaXBIQWFyZGhaWl94SU5WWjhOMUMxeFN2azJmRUViWWhGSXBwT1Z0YzQ3aXlJYkRudUNTb2QwWThaT3F0bDJWeHlTOFpLTGRaZGliLXpnR3UyMHJ4T19DVWdPZktiUVBOSzEzX0E?oc=5"
     }
    ],
    "cidade": "Rio de Janeiro"
@@ -488,24 +488,28 @@
    }
   },
   {
-   "id": "b074d4fe654c",
+   "id": "324b972d8b2b",
    "titulo": "Manifestação de trabalhadores do MST interditam a BR-155, em Marabá",
    "tipo": "cobertura",
    "uf": "PA",
    "publicadoEm": "2026-11-26T21:53:25.000Z",
    "fonte": {
     "nome": "G1",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMDJqOVNfWF83bWo4S2s1Z1I5VEQ0X1VvV21qVjRsSS1lQS13T3lieFA0bld6VU5yUXVQa1NDWXZpTkFlTllnaFk4YzBZWnZ3N0dvVjhabWVRb210OTdJUk40akx2VWZJSUxRLWVBR1FhQ01aTWJLM0p3TWpkU0hIOExSNVoyNldhbnJvUVlvUFNNeXA4Vjdva09LVU9MNFMtckd5UlFyZTlTa3V6ZGdRLV9GVVd1dDRNamwzQUcxZjVUb0F3VkVrYnFNYzR5VFEtMVF1NnlsZmFjbW9ERUxOZ9IB7wFBVV95cUxQOVBnVUhKR29mUnlyZHNFS2luZkJEZTRPbkh2ellMNFpPTGdtR21oMXNjWFlDWkpwMzJfUVQwbkhRVkhIdnVlbENUa0FkVEZwWGhXUU5JUjM3WXAzTWxFdGFaMTA0TGExV19LMHpxVG9tQUUzYm85N1AtV0RnVVd4UV9DcGpaMGJ6VDJYb0tRWjk3WUFmMWtUdEdpTFN6aGh2TEZyTlBZTU1jbEMzbnhxdHRuRHZVZ2FrOGxoV0NwS2plbjBVZUE2bWZPX3NXVmpiZ1BOMHN0eEVibWZRT0s2aFZPMWVmWjVCV1BRYzZTYw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOVBnVUhKR29mUnlyZHNFS2luZkJEZTRPbkh2ellMNFpPTGdtR21oMXNjWFlDWkpwMzJfUVQwbkhRVkhIdnVlbENUa0FkVEZwWGhXUU5JUjM3WXAzTWxFdGFaMTA0TGExV19LMHpxVG9tQUUzYm85N1AtV0RnVVd4UV9DcGpaMGJ6VDJYb0tRWjk3WUFmMWtUdEdpTFN6aGh2TEZyTlBZTU1jbEMzbnhxdHRuRHZVZ2FrOGxoV0NwS2plbjBVZUE2bWZPX3NXVmpiZ1BOMHN0eEVibWZRT0s2aFZPMWVmWjVCV1BRYzZTY9IB7wFBVV95cUxQOVBnVUhKR29mUnlyZHNFS2luZkJEZTRPbkh2ellMNFpPTGdtR21oMXNjWFlDWkpwMzJfUVQwbkhRVkhIdnVlbENUa0FkVEZwWGhXUU5JUjM3WXAzTWxFdGFaMTA0TGExV19LMHpxVG9tQUUzYm85N1AtV0RnVVd4UV9DcGpaMGJ6VDJYb0tRWjk3WUFmMWtUdEdpTFN6aGh2TEZyTlBZTU1jbEMzbnhxdHRuRHZVZ2FrOGxoV0NwS2plbjBVZUE2bWZPX3NXVmpiZ1BOMHN0eEVibWZRT0s2aFZPMWVmWjVCV1BRYzZTYw?oc=5"
    },
    "cidade": "Marabá",
    "outrasFontes": [
     {
      "nome": "G1",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOVBnVUhKR29mUnlyZHNFS2luZkJEZTRPbkh2ellMNFpPTGdtR21oMXNjWFlDWkpwMzJfUVQwbkhRVkhIdnVlbENUa0FkVEZwWGhXUU5JUjM3WXAzTWxFdGFaMTA0TGExV19LMHpxVG9tQUUzYm85N1AtV0RnVVd4UV9DcGpaMGJ6VDJYb0tRWjk3WUFmMWtUdEdpTFN6aGh2TEZyTlBZTU1jbEMzbnhxdHRuRHZVZ2FrOGxoV0NwS2plbjBVZUE2bWZPX3NXVmpiZ1BOMHN0eEVibWZRT0s2aFZPMWVmWjVCV1BRYzZTY9IB7wFBVV95cUxQOVBnVUhKR29mUnlyZHNFS2luZkJEZTRPbkh2ellMNFpPTGdtR21oMXNjWFlDWkpwMzJfUVQwbkhRVkhIdnVlbENUa0FkVEZwWGhXUU5JUjM3WXAzTWxFdGFaMTA0TGExV19LMHpxVG9tQUUzYm85N1AtV0RnVVd4UV9DcGpaMGJ6VDJYb0tRWjk3WUFmMWtUdEdpTFN6aGh2TEZyTlBZTU1jbEMzbnhxdHRuRHZVZ2FrOGxoV0NwS2plbjBVZUE2bWZPX3NXVmpiZ1BOMHN0eEVibWZRT0s2aFZPMWVmWjVCV1BRYzZTYw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMDJqOVNfWF83bWo4S2s1Z1I5VEQ0X1VvV21qVjRsSS1lQS13T3lieFA0bld6VU5yUXVQa1NDWXZpTkFlTllnaFk4YzBZWnZ3N0dvVjhabWVRb210OTdJUk40akx2VWZJSUxRLWVBR1FhQ01aTWJLM0p3TWpkU0hIOExSNVoyNldhbnJvUVlvUFNNeXA4Vjdva09LVU9MNFMtckd5UlFyZTlTa3V6ZGdRLV9GVVd1dDRNamwzQUcxZjVUb0F3VkVrYnFNYzR5VFEtMVF1NnlsZmFjbW9ERUxOZ9IB7wFBVV95cUxQOVBnVUhKR29mUnlyZHNFS2luZkJEZTRPbkh2ellMNFpPTGdtR21oMXNjWFlDWkpwMzJfUVQwbkhRVkhIdnVlbENUa0FkVEZwWGhXUU5JUjM3WXAzTWxFdGFaMTA0TGExV19LMHpxVG9tQUUzYm85N1AtV0RnVVd4UV9DcGpaMGJ6VDJYb0tRWjk3WUFmMWtUdEdpTFN6aGh2TEZyTlBZTU1jbEMzbnhxdHRuRHZVZ2FrOGxoV0NwS2plbjBVZUE2bWZPX3NXVmpiZ1BOMHN0eEVibWZRT0s2aFZPMWVmWjVCV1BRYzZTYw?oc=5"
     },
     {
      "nome": "G1",
      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPek12LWFiRXYxRkFsRkJZVm8wZGNsR1hjcmpuak9qMGhtbFZkdVlyR09TWjFXRlVGcGprb0NJZ2t0ZjR6MFljbzUwalpubVppdjRfNnJITTRRN3FsbDlfR0pNbzhmS1g0ejF1d1BZdjVZT25ZTy1aZ04yNEFtNkxOZUpOdC1lRWhNMnRtOHljSU14eVdZS0d1V244OGlQa2txX3hQODc1LU4xekRPTEVhNlhfSnhoQ1lLbFVzb1pFRGFOMmJsOHVJZGJGUW54ZG0weGUxdFBsM2xaNHcwbHhtYURoTnl0R2JKZjZiMjZJRdIB7wFBVV95cUxPek12LWFiRXYxRkFsRkJZVm8wZGNsR1hjcmpuak9qMGhtbFZkdVlyR09TWjFXRlVGcGprb0NJZ2t0ZjR6MFljbzUwalpubVppdjRfNnJITTRRN3FsbDlfR0pNbzhmS1g0ejF1d1BZdjVZT25ZTy1aZ04yNEFtNkxOZUpOdC1lRWhNMnRtOHljSU14eVdZS0d1V244OGlQa2txX3hQODc1LU4xekRPTEVhNlhfSnhoQ1lLbFVzb1pFRGFOMmJsOHVJZGJGUW54ZG0weGUxdFBsM2xaNHcwbHhtYURoTnl0R2JKZjZiMjZJRQ?oc=5"
+    },
+    {
+     "nome": "G1",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeTZhYkQtYmI3UmQ0a25HOUNBSEkwYU1QYllMN2p4WE1MUkZkWDNkNkR6cWlla3U3dkwyQXo5VWUzUFYwMnQ2S3ZiaW95WERpNE0wcW5tWXlIajdEd19ZektCSGM2dFoxdFczVzRFZVNjY2VYYkI1dF9NNDRSaHd3cm82bUlEcjhUMkYwallrdHdTMVJ0QkxXSG1Ub01feXRiNTcyeFBWdHlwekJBQUN3UnVhNENmdjRnSXhIc0FhVGg5TFQxelhlY19ndktIV2YtUDVvMklxR2t5WXVqQkFaedIB7wFBVV95cUxPek12LWFiRXYxRkFsRkJZVm8wZGNsR1hjcmpuak9qMGhtbFZkdVlyR09TWjFXRlVGcGprb0NJZ2t0ZjR6MFljbzUwalpubVppdjRfNnJITTRRN3FsbDlfR0pNbzhmS1g0ejF1d1BZdjVZT25ZTy1aZ04yNEFtNkxOZUpOdC1lRWhNMnRtOHljSU14eVdZS0d1V244OGlQa2txX3hQODc1LU4xekRPTEVhNlhfSnhoQ1lLbFVzb1pFRGFOMmJsOHVJZGJGUW54ZG0weGUxdFBsM2xaNHcwbHhtYURoTnl0R2JKZjZiMjZJRQ?oc=5"
     }
    ]
   },
