@@ -1,0 +1,20 @@
+{
+  "_info": "Ferramentas que aparecem na aba TOOLS do app 2B. Para incluir uma, acrescente um item com um id novo: o app mostra o bloco e avisa quem ligou os avisos. page: caminho no site ou endereço https. ask (opcional): news, quote, acts ou gear, para a 2B responder na conversa. motif: orbs, rings, stripes, waves, floor, rays ou static. glyph: texto grande da arte. code: 2 letras do ícone.",
+  "tools": [
+    {"id": "w4k3", "title": "W4K3 PR0T0C0L", "glyph": "W4K3", "code": "W4", "color": "#E6E6E6", "motif": "orbs", "page": "w4k3-protocol.html", "ask": "news", "about": "Notícia e vídeo do dia"},
+    {"id": "motivacao", "title": "MOTIVAÇÃO DIÁRIA", "glyph": "M0T1V", "code": "M0", "color": "#00FF84", "motif": "rays", "page": "motivacao.html", "ask": "quote", "about": "Mensagem do dia"},
+    {"id": "organize", "title": "ORGANIZE-SE", "glyph": "4T0S", "code": "0R", "color": "#F43F5E", "motif": "floor", "page": "organize-se.html", "ask": "acts", "about": "Próximos atos"},
+    {"id": "checklist", "title": "O QUE LEVAR", "glyph": "K1T", "code": "K1", "color": "#FF6B00", "motif": "stripes", "page": "organize-se.html", "ask": "gear", "about": "Checklist de protesto"},
+    {"id": "factcheck", "title": "FACT CHECK", "glyph": "F4CT", "code": "FC", "color": "#22D3EE", "motif": "rings", "page": "fact-check.html", "about": "Verifique imagens, links e vídeos"},
+    {"id": "eventos", "title": "EVENTOS", "glyph": "3V3NT", "code": "EV", "color": "#FB923C", "motif": "floor", "page": "eventos.html", "about": "Onde eu vou estar"},
+    {"id": "facescan", "title": "F4C3 SC4N", "glyph": "F4C3", "code": "F4", "color": "#A3E635", "motif": "orbs", "page": "f4c3-sc4n.html", "about": "Seu disfarce protege você?"},
+    {"id": "bitchat", "title": "BITCHAT", "glyph": "B1T", "code": "BT", "color": "#FACC15", "motif": "waves", "page": "bitchat.html", "about": "Chat sem internet"},
+    {"id": "alttools", "title": "ALT3RN4T1V3 T00LS", "glyph": "4LT", "code": "AT", "color": "#22D3EE", "motif": "static", "page": "alt-tools.html", "about": "Saia das big techs"},
+    {"id": "catalogo", "title": "CATÁLOGO", "glyph": "C4T", "code": "CT", "color": "#D946EF", "motif": "stripes", "page": "catalogo.html", "about": "A coleção"},
+    {"id": "revolution", "title": "REVOLUTION ASSETS", "glyph": "R3V", "code": "RV", "color": "#FF6B00", "motif": "rays", "page": "revolution-assets.html", "about": "Itens para protesto"},
+    {"id": "diy", "title": "DIY", "glyph": "D1Y", "code": "DY", "color": "#FACC15", "motif": "static", "page": "diy.html", "about": "Projetos para fazer"},
+    {"id": "art", "title": "ARt", "glyph": "4Rt", "code": "AR", "color": "#FF2D55", "motif": "rings", "page": "art.html", "about": "Aplicativo AR"},
+    {"id": "tarot", "title": "TAROT", "glyph": "T4R0T", "code": "TR", "color": "#FACC15", "motif": "orbs", "page": "tarot.html", "about": "Descubra seu destino"},
+    {"id": "gacha", "title": "CYBER LUCK GACHA", "glyph": "G4CH4", "code": "GC", "color": "#38BDF8", "motif": "waves", "page": "https://alexandre-augusto-art.github.io/GachaProject/", "about": "Jogo"}
+  ]
+}
