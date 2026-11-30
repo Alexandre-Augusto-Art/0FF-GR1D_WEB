@@ -193,3 +193,5 @@
 @media (prefers-reduced-motion: reduce) {
   .tile-art--type b { transition: none; }
 }
+.hub .notify-cta + .app-cta { margin-top: -0.6rem; }
+.in-app .app-cta { display: none; }
