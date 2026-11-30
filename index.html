@@ -6,33 +6,11 @@
   <title>DEDSEC - HUB</title>
   <script src="js/in-app.js?v=1"></script>
   <link rel="stylesheet" href="css/style.css?v=11">
-  <link rel="stylesheet" href="css/app.css?v=1">
-  <link rel="stylesheet" href="css/hub.css?v=3">
+  <link rel="stylesheet" href="css/app.css?v=2">
+  <link rel="stylesheet" href="css/hub.css?v=4">
 </head>
 <body class="hub">
   <div class="hub-shell">
-
-    <!-- Barra de status do "app" -->
-    <div class="hub-status" aria-hidden="true">
-      <span>0FF GR1D</span>
-      <span class="hub-status-right">
-        <span id="hub-clock">--:--</span>
-        <span class="hub-signal"><i></i><i></i><i></i><i></i></span>
-        <span class="hub-battery"></span>
-      </span>
-    </div>
-
-    <!-- Barra de módulos -->
-    <div class="hub-meter">
-      <div class="hub-meter-bar" id="hub-meter-bar">
-        <span aria-hidden="true">♥</span>
-        <span id="hub-meter-text">-- / -- módulos online</span>
-      </div>
-      <div class="hub-meter-count" title="Módulos com novidade">
-        <svg class="hub-skull" viewBox="0 0 16 16" aria-hidden="true"><path fill="#000" d="M8 1C4.1 1 1.5 3.6 1.5 7c0 1.9.8 3.3 2 4.2V14h2v-1.5h1V14h3v-1.5h1V14h2v-2.8c1.2-.9 2-2.3 2-4.2C14.5 3.6 11.9 1 8 1zM5.3 9.5a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2zm5.4 0a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg>
-        <span id="hub-new-count">+0</span>
-      </div>
-    </div>
 
     <!-- Banner de operação (classe .header: o app 2B esconde) -->
     <header class="header hub-hero">
@@ -60,12 +38,12 @@
       </div>
       <div class="hub-grid">
         <a href="w4k3-protocol.html" class="tile" style="--c:#ff8a1f" data-new>
-          <span class="tile-art tile-art--img"><img src="assets/Banners/WakeUp.png" alt="" loading="lazy"></span>
+          <span class="tile-art tile-art--type" aria-hidden="true"><b class="pixel">06:00</b></span>
           <span class="tile-label"><span class="tile-ico" aria-hidden="true">⏰</span><span class="tile-text"><span class="tile-title">W4K3 PR0T0C0L</span><span class="tile-sub">Protocolo de Despertar</span></span></span>
           <span class="tile-badge">HOJE</span>
         </a>
         <a href="motivacao.html" class="tile" style="--c:#7cff3a">
-          <span class="tile-art tile-art--img"><img src="assets/Banners/Motivation.png" alt="" loading="lazy"></span>
+          <span class="tile-art tile-art--type" aria-hidden="true"><b>F0RÇ4!</b></span>
           <span class="tile-label"><span class="tile-ico" aria-hidden="true">⚡</span><span class="tile-text"><span class="tile-title">Motivação diária</span><span class="tile-sub">Energize seu dia</span></span></span>
         </a>
         <a href="fact-check.html" class="tile" style="--c:#22d3ee">
@@ -93,7 +71,7 @@
           <span class="tile-label"><span class="tile-ico" aria-hidden="true">🔌</span><span class="tile-text"><span class="tile-title">ALT3RN4T1V3 T00LS</span><span class="tile-sub">Saia das big techs</span></span></span>
         </a>
         <a href="catalogo.html" class="tile" style="--c:#e040fb">
-          <span class="tile-art tile-art--img"><img src="assets/Banners/Catalog.png" alt="" loading="lazy"></span>
+          <span class="tile-art tile-art--type" aria-hidden="true"><b>4RQU1V0</b></span>
           <span class="tile-label"><span class="tile-ico" aria-hidden="true">🗂️</span><span class="tile-text"><span class="tile-title">Catálogo</span><span class="tile-sub">Explore nossa coleção</span></span></span>
         </a>
         <a href="revolution-assets.html" class="tile" style="--c:#ff6b00">
@@ -113,11 +91,11 @@
       </div>
       <div class="hub-grid">
         <a href="art.html" class="tile" style="--c:#ff2b2b">
-          <span class="tile-art tile-art--img"><img src="assets/Banners/ARt.png" alt="" loading="lazy"></span>
+          <span class="tile-art tile-art--type" aria-hidden="true"><b class="pixel">&lt;AR&gt;</b></span>
           <span class="tile-label"><span class="tile-ico" aria-hidden="true">🥽</span><span class="tile-text"><span class="tile-title">ARt</span><span class="tile-sub">Aplicativo AR</span></span></span>
         </a>
         <a href="tarot.html" class="tile" style="--c:#b388ff">
-          <span class="tile-art tile-art--img"><img src="data/Tarot/The_Fool.png" alt="" loading="lazy" style="object-position: center 25%"></span>
+          <span class="tile-art tile-art--type" aria-hidden="true"><b>T4R0T</b></span>
           <span class="tile-label"><span class="tile-ico" aria-hidden="true">🔮</span><span class="tile-text"><span class="tile-title">Tarot</span><span class="tile-sub">Descubra seu destino</span></span></span>
         </a>
         <a href="https://alexandre-augusto-art.github.io/GachaProject/" class="tile" style="--c:#38bdf8">
@@ -153,25 +131,11 @@
 
   <script>
     (function () {
-      // Relógio da barra de status
-      const clock = document.getElementById('hub-clock');
       const pad = n => String(n).padStart(2, '0');
-      function tick() {
-        const d = new Date();
-        clock.textContent = pad(d.getHours()) + ':' + pad(d.getMinutes());
-      }
-      tick();
-      setInterval(tick, 15000);
 
       // Data de hoje no tile de Eventos
       const now = new Date();
       document.getElementById('hub-today').textContent = pad(now.getDate()) + '.' + pad(now.getMonth() + 1);
-
-      // Contadores da barra de módulos
-      const tiles = document.querySelectorAll('.tile');
-      const novos = document.querySelectorAll('.tile[data-new]').length;
-      document.getElementById('hub-meter-text').textContent = tiles.length + ' / ' + tiles.length + ' módulos online';
-      document.getElementById('hub-new-count').textContent = '+' + novos;
 
       // Setas das pontas da barra de baixo
       document.querySelectorAll('[data-scroll]').forEach(btn => {

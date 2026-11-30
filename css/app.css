@@ -1,8 +1,8 @@
 /* ===== Tema "app de celular" compartilhado =====
    .hub = a home (css/hub.css completa o resto).
-   .app = páginas internas: barra de status, banner de operação tingido
+   .app = páginas internas: banner de operação tingido
    com a cor da página (--c), conteúdo num painel e barra "Voltar" embaixo.
-   As barras são criadas por js/app-chrome.js. */
+   A barra de baixo é criada por js/app-chrome.js. */
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=VT323&display=swap');
 
 .hub, .app {
@@ -13,54 +13,19 @@
   --hub-nav-h: 64px;
 }
 
-/* ---------- barra de status ---------- */
-.hub-status {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: var(--hub-gray);
-  color: #000;
-  font-family: 'VT323', monospace;
-  font-size: 1.35rem;
-  padding: 0.2rem 0.9rem;
-  letter-spacing: 0.04em;
-}
-.hub-status-right { display: flex; align-items: center; gap: 0.6rem; }
-.hub-signal { display: inline-flex; align-items: flex-end; gap: 2px; height: 14px; }
-.hub-signal i { width: 4px; background: #000; display: block; }
-.hub-signal i:nth-child(1) { height: 4px; }
-.hub-signal i:nth-child(2) { height: 7px; }
-.hub-signal i:nth-child(3) { height: 10px; }
-.hub-signal i:nth-child(4) { height: 14px; }
-.hub-battery {
-  width: 26px; height: 13px; border: 2px solid #000; position: relative;
-  background: linear-gradient(90deg, #000 78%, transparent 78%);
-  background-clip: content-box; padding: 1px;
-}
-.hub-battery::after {
-  content: ''; position: absolute; right: -5px; top: 3px; width: 3px; height: 5px; background: #000;
-}
-
 /* =====================================================================
    PÁGINAS INTERNAS (body.app)
    ===================================================================== */
 .app {
   --c: #7cff3a;
-  --app-status-h: 34px;
   --app-bar-h: 52px;
   background: #000;
   background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1.2px);
   background-size: 6px 6px;
-  padding-top: var(--app-status-h);
   padding-bottom: calc(var(--app-bar-h) + 0.5rem);
 }
 .app #bg-triangles,
 .app .scanlines { display: none; }
-
-.app > .hub-status {
-  position: absolute; top: 0; left: 0; right: 0; z-index: 20;
-  height: var(--app-status-h);
-}
 
 /* ---------- banner de operação ---------- */
 .app .header {
@@ -224,15 +189,14 @@
   .app .content-section { padding: 1.1rem; }
 }
 
-/* dentro do app 2B: o app já tem status, banner e voltar próprios */
-.in-app .hub-status,
+/* dentro do app 2B: o app já tem banner e voltar próprios */
 .in-app .hub-nav,
 .in-app .app-bar { display: none !important; }
-.in-app .app { padding-top: 0; padding-bottom: 1rem; }
+.in-app .app { padding-bottom: 1rem; }
 .in-app .app .page-content { margin-top: 0.5rem; }
 .in-app .hub, .in-app .app { --hub-nav-h: 0px; --app-bar-h: 0px; }
 
 @media print {
-  .hub-status, .hub-nav, .app-bar { display: none !important; }
+  .hub-nav, .app-bar { display: none !important; }
   .app { padding: 0; background: #fff; }
 }
