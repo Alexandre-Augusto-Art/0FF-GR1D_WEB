@@ -1,25 +1,9 @@
 // Moldura "app de celular" das páginas internas (css/app.css, body.app).
-// Monta a barra de status, o rótulo do banner e a barra "Voltar" de baixo.
+// Monta o rótulo do banner e a barra "Voltar" de baixo.
 // A página escolhe o rótulo e a arte no <body>: data-kicker e data-hero.
 (function () {
   const body = document.body;
   if (!body || !body.classList.contains('app')) return;
-  const pad = n => String(n).padStart(2, '0');
-
-  // Barra de status
-  const status = document.createElement('div');
-  status.className = 'hub-status';
-  status.setAttribute('aria-hidden', 'true');
-  status.innerHTML =
-    '<span>0FF GR1D</span>' +
-    '<span class="hub-status-right"><span class="app-clock">--:--</span>' +
-    '<span class="hub-signal"><i></i><i></i><i></i><i></i></span>' +
-    '<span class="hub-battery"></span></span>';
-  body.prepend(status);
-  const clock = status.querySelector('.app-clock');
-  const tick = () => { const d = new Date(); clock.textContent = pad(d.getHours()) + ':' + pad(d.getMinutes()); };
-  tick();
-  setInterval(tick, 15000);
 
   // Banner: arte própria da página e rótulo "operação + título"
   const header = document.querySelector('.header');

@@ -1,5 +1,5 @@
 /* ===== HUB estilo "app de celular" (só a home, body.hub) =====
-   Barra de status cinza, barra de módulos magenta, banner de operação,
+   Banner de operação,
    grade de tiles com rótulo e barra de navegação embaixo. */
 
 .hub {
@@ -19,40 +19,6 @@
   max-width: 1100px;
   margin: 0 auto;
 }
-
-/* ---------- barra de módulos ---------- */
-.hub-meter {
-  display: flex;
-  gap: 6px;
-  padding: 0.6rem 0.6rem 0.4rem;
-}
-.hub-meter-bar {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  background: var(--hub-magenta);
-  color: #fff;
-  font-size: 1.45rem;
-  padding: 0.1rem 0.6rem;
-  position: relative;
-  overflow: hidden;
-}
-.hub-meter-bar::after {
-  /* parte "vazia" da barra */
-  content: '';
-  position: absolute; top: 0; bottom: 0; right: 0;
-  width: var(--empty, 0%);
-  background: #2a2a2a;
-}
-.hub-meter-bar > * { position: relative; z-index: 1; }
-.hub-meter-count {
-  display: flex; align-items: center; gap: 0.35rem;
-  background: var(--hub-gray); color: #000;
-  font-size: 1.45rem; padding: 0.1rem 0.7rem;
-  border: 3px solid #8a8a8a;
-}
-.hub-skull { width: 18px; height: 18px; }
 
 /* ---------- banner de operação (classe .header: o app 2B esconde) ---------- */
 .hub .header.hub-hero {
@@ -160,16 +126,6 @@
   overflow: hidden;
   background: #000;
 }
-/* arte com imagem: P&B com tinta da cor do módulo (duotone) */
-.tile-art img {
-  width: 100%; height: 100%; object-fit: cover; display: block;
-  filter: grayscale(1) contrast(1.5);
-  transition: transform 0.25s ease;
-}
-.tile-art--img::after {
-  content: ''; position: absolute; inset: 0;
-  background: var(--c); mix-blend-mode: multiply;
-}
 /* arte tipográfica: palavra gigante na cor do módulo sobre retícula */
 .tile-art--type {
   display: grid; place-items: center;
@@ -228,7 +184,6 @@
 .tile:hover .tile-label, .tile:focus-visible .tile-label { background: #f2f2f2; color: #000; }
 .tile:hover .tile-sub, .tile:focus-visible .tile-sub { color: #444; }
 .tile:hover .tile-ico, .tile:focus-visible .tile-ico { background: #000; filter: grayscale(1) invert(1); }
-.tile:hover .tile-art img { transform: scale(1.05); }
 .tile:hover .tile-art--type b { transform: rotate(-4deg) scale(1.06); }
 .tile:focus-visible { outline: 3px solid var(--hub-green); outline-offset: 2px; }
 
@@ -272,11 +227,10 @@
 .hub .footer { font-family: 'VT323', monospace; font-size: 1.2rem; background: transparent; }
 
 /* dentro do app 2B: o app já tem status e navegação próprios */
-.in-app .hub-status,
 .in-app .hub-nav { display: none; }
 .in-app .hub { padding-bottom: 1rem; }
 .in-app .hub .dsa-toggle { bottom: 1rem; }
 
 @media (prefers-reduced-motion: reduce) {
-  .tile-art img, .tile-art--type b { transition: none; }
+  .tile-art--type b { transition: none; }
 }
