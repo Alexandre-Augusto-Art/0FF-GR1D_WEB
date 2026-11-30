@@ -1,0 +1,238 @@
+/* ===== Tema "app de celular" compartilhado =====
+   .hub = a home (css/hub.css completa o resto).
+   .app = páginas internas: barra de status, banner de operação tingido
+   com a cor da página (--c), conteúdo num painel e barra "Voltar" embaixo.
+   As barras são criadas por js/app-chrome.js. */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=VT323&display=swap');
+
+.hub, .app {
+  --hub-gray: #d6d6d6;
+  --hub-label: #3b3b3b;
+  --hub-magenta: #c013c8;
+  --hub-green: #7cff3a;
+  --hub-nav-h: 64px;
+}
+
+/* ---------- barra de status ---------- */
+.hub-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--hub-gray);
+  color: #000;
+  font-family: 'VT323', monospace;
+  font-size: 1.35rem;
+  padding: 0.2rem 0.9rem;
+  letter-spacing: 0.04em;
+}
+.hub-status-right { display: flex; align-items: center; gap: 0.6rem; }
+.hub-signal { display: inline-flex; align-items: flex-end; gap: 2px; height: 14px; }
+.hub-signal i { width: 4px; background: #000; display: block; }
+.hub-signal i:nth-child(1) { height: 4px; }
+.hub-signal i:nth-child(2) { height: 7px; }
+.hub-signal i:nth-child(3) { height: 10px; }
+.hub-signal i:nth-child(4) { height: 14px; }
+.hub-battery {
+  width: 26px; height: 13px; border: 2px solid #000; position: relative;
+  background: linear-gradient(90deg, #000 78%, transparent 78%);
+  background-clip: content-box; padding: 1px;
+}
+.hub-battery::after {
+  content: ''; position: absolute; right: -5px; top: 3px; width: 3px; height: 5px; background: #000;
+}
+
+/* =====================================================================
+   PÁGINAS INTERNAS (body.app)
+   ===================================================================== */
+.app {
+  --c: #7cff3a;
+  --app-status-h: 34px;
+  --app-bar-h: 52px;
+  background: #000;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1.2px);
+  background-size: 6px 6px;
+  padding-top: var(--app-status-h);
+  padding-bottom: calc(var(--app-bar-h) + 0.5rem);
+}
+.app #bg-triangles,
+.app .scanlines { display: none; }
+
+.app > .hub-status {
+  position: absolute; top: 0; left: 0; right: 0; z-index: 20;
+  height: var(--app-status-h);
+}
+
+/* ---------- banner de operação ---------- */
+.app .header {
+  height: clamp(190px, 36vw, 320px);
+  border-bottom: 3px solid #000;
+}
+.app .header-image {
+  width: 100%; height: 100%; max-height: none;
+  object-fit: cover; object-position: center 30%;
+  filter: grayscale(1) contrast(1.35);
+}
+.app .header::before {
+  /* tinta da cor da página (duotone) */
+  content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: var(--c); mix-blend-mode: multiply;
+}
+.app .header::after {
+  content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background:
+    radial-gradient(rgba(0, 0, 0, 0.35) 1px, transparent 1.4px) 0 0 / 4px 4px,
+    linear-gradient(to bottom, transparent 40%, rgba(0, 0, 0, 0.92) 100%);
+}
+.app .header-overlay {
+  z-index: 2; background: none; padding: 0 0.5rem 0.9rem;
+}
+/* esconde o logo antigo até o script montar o rótulo */
+.app .header-overlay > :not(.app-hero-label) { display: none; }
+.app-hero-kicker {
+  display: inline-block;
+  background: #000; color: #fff;
+  font-family: 'VT323', monospace;
+  font-size: 1.4rem; letter-spacing: 0.12em;
+  padding: 0.05rem 0.8rem;
+}
+.app-hero-title {
+  display: block;
+  font-family: 'VT323', monospace;
+  font-size: clamp(2.6rem, 9vw, 4.4rem);
+  line-height: 0.95;
+  color: #fff;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-shadow: 3px 0 0 #ff1f8f, -3px 0 0 #18d4ff;
+}
+
+/* ---------- painel de conteúdo (com aba "i") ---------- */
+.app .page-content {
+  max-width: 960px;
+  margin: 1.2rem auto 0;
+  padding: 0 1.4rem 1.6rem;
+  background: #000;
+  border: 5px solid #5a5a5a;
+  border-top-width: 0;
+}
+.app .page-content::before {
+  /* faixa cinza do topo com a aba central */
+  content: '';
+  display: block;
+  height: 46px;
+  margin: 0 -1.4rem 1.2rem;
+  background:
+    linear-gradient(90deg, transparent calc(50% - 32px), #a9a9a9 calc(50% - 32px), #a9a9a9 calc(50% + 32px), transparent calc(50% + 32px)),
+    #5a5a5a;
+}
+.app .page-content::after {
+  /* "i" da aba */
+  content: 'i';
+  position: absolute; top: 6px; left: 50%; transform: translateX(-50%);
+  width: 34px; height: 34px; border-radius: 50%;
+  background: #000; color: #fff;
+  font: 700 1.3rem/34px 'Oswald', sans-serif; text-align: center;
+}
+
+/* o voltar de cima vira a barra de baixo (o script marca) */
+.app .back-button.app-moved { display: none; }
+
+.app .page-header {
+  border-bottom: 3px solid #e6e6e6;
+  margin: 0 auto 1.6rem;
+  padding-bottom: 1rem;
+  max-width: 640px;
+}
+.app .page-title {
+  /* o título já aparece no banner: aqui fica só para leitores de tela */
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+.app .page-subtitle {
+  font-family: 'VT323', monospace;
+  font-size: 1.6rem; line-height: 1.15;
+  color: var(--c);
+  opacity: 1;
+  letter-spacing: 0.04em;
+}
+
+/* blocos de conteúdo */
+.app .content-section {
+  background: #0b0b0b;
+  border: 2px solid #5a5a5a;
+  clip-path: none;
+}
+.app .content-section h2,
+.app .content-section h3 {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-shadow: none;
+}
+
+/* botões secundários no formato da caixa cinza do app */
+.app .back-button:not(.app-moved) {
+  background: var(--hub-gray);
+  color: #222;
+  border: 3px solid #8a8a8a;
+  clip-path: none;
+  font-family: 'VT323', monospace;
+  font-size: 1.35rem; font-weight: 400;
+  letter-spacing: 0.12em;
+  padding: 0.5rem 1.2rem;
+}
+.app .back-button:not(.app-moved):hover { background: #fff; color: #000; box-shadow: none; }
+
+.app .footer {
+  border-top: 0; opacity: 0.55;
+  font-family: 'VT323', monospace; font-size: 1.2rem;
+  margin-top: 1.5rem;
+}
+
+/* ---------- barra de baixo ("Voltar") ---------- */
+.app-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 900;
+  height: var(--app-bar-h);
+  display: flex; align-items: center; justify-content: space-between;
+  background: var(--hub-gray);
+  border-top: 3px solid #8a8a8a;
+  padding: 0 1rem;
+}
+.app-bar a {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  color: #000; text-decoration: none;
+  font-family: 'Oswald', sans-serif; font-weight: 500;
+  font-size: 1.5rem; letter-spacing: 0.02em;
+  padding: 0.2rem 0.3rem;
+}
+.app-bar a:hover, .app-bar a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+.app-bar-key {
+  width: 26px; height: 26px; border-radius: 50%;
+  background: #000; color: var(--hub-gray);
+  display: inline-grid; place-items: center;
+  font: 700 0.85rem/1 'Oswald', sans-serif;
+}
+
+/* chatbot acima da barra */
+.app .dsa-toggle { bottom: calc(var(--app-bar-h) + 1rem); }
+.app .dsa-panel { bottom: calc(var(--app-bar-h) + 1rem + 72px); }
+
+@media (max-width: 600px) {
+  .app .page-content { margin: 0.8rem 0.5rem 0; padding: 0 0.9rem 1.2rem; border-width: 0 4px 4px; }
+  .app .page-content::before { margin: 0 -0.9rem 1rem; }
+  .app .content-section { padding: 1.1rem; }
+}
+
+/* dentro do app 2B: o app já tem status, banner e voltar próprios */
+.in-app .hub-status,
+.in-app .hub-nav,
+.in-app .app-bar { display: none !important; }
+.in-app .app { padding-top: 0; padding-bottom: 1rem; }
+.in-app .app .page-content { margin-top: 0.5rem; }
+.in-app .hub, .in-app .app { --hub-nav-h: 0px; --app-bar-h: 0px; }
+
+@media print {
+  .hub-status, .hub-nav, .app-bar { display: none !important; }
+  .app { padding: 0; background: #fff; }
+}

@@ -6,326 +6,191 @@
   <title>DEDSEC - HUB</title>
   <script src="js/in-app.js?v=1"></script>
   <link rel="stylesheet" href="css/style.css?v=11">
+  <link rel="stylesheet" href="css/app.css?v=1">
+  <link rel="stylesheet" href="css/hub.css?v=3">
 </head>
-<body>
-  <!-- BG Triangles (dynamic mesh) -->
-  <canvas id="bg-triangles"></canvas>
-  
-  <!-- Scanlines effect -->
-  <div class="scanlines"></div>
+<body class="hub">
+  <div class="hub-shell">
 
-  <!-- Header com imagem Home -->
-  <header class="header">
-    <img src="assets/Banners/Home.jpg" alt="DEDSEC" class="header-image">
-    <div class="header-overlay">
-      <h1 class="logo glitch" data-text="DEDSEC">DEDSEC</h1>
-      <p class="subtitle">ACCESS GRANTED</p>
-    </div>
-  </header>
-
-  <main class="main-container">
-    <!-- Avisos da 2B: o bot e o passo a passo estão em docs/NOTIFICACOES.md -->
-    <a href="https://t.me/avisos_2B_bot?start=site" class="notify-cta" target="_blank" rel="noopener noreferrer">
-      <span class="notify-cta-icon" aria-hidden="true">🔔</span>
-      <span class="notify-cta-text">
-        <strong>Receber avisos da 2B no Telegram</strong>
-        <small>Você escolhe o que receber direto no bot</small>
+    <!-- Barra de status do "app" -->
+    <div class="hub-status" aria-hidden="true">
+      <span>0FF GR1D</span>
+      <span class="hub-status-right">
+        <span id="hub-clock">--:--</span>
+        <span class="hub-signal"><i></i><i></i><i></i><i></i></span>
+        <span class="hub-battery"></span>
       </span>
-    </a>
-
-    <div class="section-divider">
-      <span class="section-tag">// 01</span>
-      <h2 class="section-title">FERRAMENTAS</h2>
-      <span class="section-line"></span>
-    </div>
-    <div class="banner-grid">
-      <!-- Banner W4K3 PR0T0C0L -->
-      <a href="w4k3-protocol.html" class="banner-card banner-news">
-        <div class="banner-image" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #ffffff; text-shadow: 0 0 20px rgba(255, 255, 255, 0.8);">⏰</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">W4K3 PR0T0C0L</h2>
-          <p class="banner-subtitle">Protocolo de Despertar</p>
-        </div>
-      </a>
-
-      <!-- Banner Motivação -->
-      <a href="motivacao.html" class="banner-card banner-motivacao">
-        <div class="banner-image" style="background: linear-gradient(135deg, #052e16 0%, #14532d 50%, #052e16 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #00ff84; text-shadow: 0 0 20px rgba(0, 255, 132, 0.8);">⚡</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">MOTIVAÇÃO DIÁRIA</h2>
-          <p class="banner-subtitle">Energize seu dia</p>
-        </div>
-      </a>
-
-      <!-- Banner Fact Check -->
-      <a href="fact-check.html" class="banner-card banner-factcheck">
-        <div class="banner-image" style="background: linear-gradient(135deg, #04121a 0%, #0e3a4a 50%, #04121a 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #22d3ee; text-shadow: 0 0 20px rgba(34, 211, 238, 0.8);">🔍</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">FACT CHECK</h2>
-          <p class="banner-subtitle">Verifique imagens, links e vídeos</p>
-        </div>
-      </a>
-
-      <!-- Banner Eventos -->
-      <a href="eventos.html" class="banner-card banner-eventos">
-        <div class="banner-image" style="background: linear-gradient(135deg, #1a0d04 0%, #4a250e 50%, #1a0d04 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #fb923c; text-shadow: 0 0 20px rgba(251, 146, 60, 0.8);">📅</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">EVENTOS</h2>
-          <p class="banner-subtitle">Onde eu vou estar</p>
-        </div>
-      </a>
-
-      <!-- Banner Organize-se -->
-      <a href="organize-se.html" class="banner-card banner-organize">
-        <div class="banner-image" style="background: linear-gradient(135deg, #1a0410 0%, #4a0e2b 50%, #1a0410 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #f43f5e; text-shadow: 0 0 20px rgba(244, 63, 94, 0.8);">📍</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">ORGANIZE-SE</h2>
-          <p class="banner-subtitle">Manifestações perto de você</p>
-        </div>
-      </a>
-
-      <!-- Banner F4C3 SC4N -->
-      <a href="f4c3-sc4n.html" class="banner-card banner-facescan">
-        <div class="banner-image" style="background: linear-gradient(135deg, #0d1405 0%, #2a3d0c 50%, #0d1405 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #a3e635; text-shadow: 0 0 20px rgba(163, 230, 53, 0.8);">🎭</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">F4C3 SC4N</h2>
-          <p class="banner-subtitle">Seu disfarce protege sua identidade?</p>
-        </div>
-      </a>
-
-      <!-- Banner Bitchat -->
-      <a href="bitchat.html" class="banner-card banner-bitchat">
-        <div class="banner-image" style="background: linear-gradient(135deg, #1a1504 0%, #4a3b0e 50%, #1a1504 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #facc15; text-shadow: 0 0 20px rgba(250, 204, 21, 0.8);">📡</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">BITCHAT</h2>
-          <p class="banner-subtitle">Chat offline via Bluetooth</p>
-        </div>
-      </a>
-
-      <!-- Banner ALT3RN4T1V3 T00LS -->
-      <a href="alt-tools.html" class="banner-card banner-alttools">
-        <div class="banner-image" style="background: linear-gradient(135deg, #04161a 0%, #0e3f4a 50%, #04161a 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #22d3ee; text-shadow: 0 0 20px rgba(34, 211, 238, 0.8);">🔌</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">ALT3RN4T1V3 T00LS</h2>
-          <p class="banner-subtitle">Saia das big techs</p>
-        </div>
-      </a>
-
-      <!-- Banner Catálogo -->
-      <a href="catalogo.html" class="banner-card banner-catalogo">
-        <div class="banner-image" style="background: linear-gradient(135deg, #1e0a2e 0%, #4c1d6b 50%, #1e0a2e 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #d946ef; text-shadow: 0 0 20px rgba(217, 70, 239, 0.8);">🗂️</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">CATÁLOGO</h2>
-          <p class="banner-subtitle">Explore nossa coleção</p>
-        </div>
-      </a>
-
-      <!-- Banner Revolution Assets -->
-      <a href="revolution-assets.html" class="banner-card banner-proteste">
-        <div class="banner-image" style="background: linear-gradient(135deg, #1c1008 0%, #431407 50%, #1c1008 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #ff6b00; text-shadow: 0 0 20px rgba(255, 107, 0, 0.8);">✊</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">REVOLUTION ASSETS</h2>
-          <p class="banner-subtitle">Itens úteis para protesto</p>
-        </div>
-      </a>
-
-      <!-- Banner DIY -->
-      <a href="diy.html" class="banner-card banner-diy">
-        <div class="banner-image" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #facc15; text-shadow: 0 0 20px rgba(250, 204, 21, 0.8);">🔧</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">DIY</h2>
-          <p class="banner-subtitle">Projetos para fazer</p>
-        </div>
-      </a>
     </div>
 
-    <div class="section-divider">
-      <span class="section-tag">// 02</span>
-      <h2 class="section-title">ENTRETENIMENTO</h2>
-      <span class="section-line"></span>
-    </div>
-    <div class="banner-grid">
-      <!-- Banner ARt -->
-      <a href="art.html" class="banner-card banner-art">
-        <div class="banner-image" style="background: linear-gradient(135deg, #1a0505 0%, #450a0a 50%, #1a0505 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #ff0000; text-shadow: 0 0 20px rgba(255, 0, 0, 0.8);">🥽</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">ARt</h2>
-          <p class="banner-subtitle">Aplicativo AR</p>
-        </div>
-      </a>
-
-      <!-- Banner Tarot -->
-      <a href="tarot.html" class="banner-card banner-tarot">
-        <div class="banner-image" style="background: linear-gradient(135deg, #1a0a2e 0%, #16213e 50%, #0f3460 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #facc15; text-shadow: 0 0 20px rgba(250, 204, 21, 0.8);">🔮</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">TAROT</h2>
-          <p class="banner-subtitle">Descubra seu destino</p>
-        </div>
-      </a>
-
-      <!-- Banner Cyber Luck Gacha -->
-      <a href="https://alexandre-augusto-art.github.io/GachaProject/" class="banner-card banner-gacha">
-        <div class="banner-image" style="background: linear-gradient(135deg, #0b1020 0%, #172554 50%, #1e3a8a 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #38bdf8; text-shadow: 0 0 20px rgba(56, 189, 248, 0.8);">🎰</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">CYBER LUCK GACHA</h2>
-          <p class="banner-subtitle">Watch Dogs Style</p>
-        </div>
-      </a>
-
-      <!-- Banner Breach Protocol -->
-      <a href="https://alexandre-augusto-art.github.io/HackThePrice/" class="banner-card banner-breach">
-        <div class="banner-image" style="background: linear-gradient(135deg, #111827 0%, #1f2937 50%, #111827 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #22c55e; text-shadow: 0 0 20px rgba(34, 197, 94, 0.8);">💻</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">BREACH PROTOCOL</h2>
-          <p class="banner-subtitle">Mini-game</p>
-        </div>
-      </a>
-
-      <!-- Banner Combate com IA -->
-      <a href="https://alexandre-augusto-art.github.io/SSS_GameDemo/" class="banner-card banner-combate">
-        <div class="banner-image" style="background: linear-gradient(135deg, #1f1235 0%, #312e81 50%, #0f172a 100%); min-height: 300px; display: flex; align-items: center; justify-content: center;">
-          <span style="font-size: 4rem; color: #a78bfa; text-shadow: 0 0 20px rgba(167, 139, 250, 0.8);">⚔️</span>
-        </div>
-        <div class="banner-overlay">
-          <h2 class="banner-title">COMBATE COM IA</h2>
-          <p class="banner-subtitle">Demo jogável</p>
-        </div>
-      </a>
+    <!-- Barra de módulos -->
+    <div class="hub-meter">
+      <div class="hub-meter-bar" id="hub-meter-bar">
+        <span aria-hidden="true">♥</span>
+        <span id="hub-meter-text">-- / -- módulos online</span>
+      </div>
+      <div class="hub-meter-count" title="Módulos com novidade">
+        <svg class="hub-skull" viewBox="0 0 16 16" aria-hidden="true"><path fill="#000" d="M8 1C4.1 1 1.5 3.6 1.5 7c0 1.9.8 3.3 2 4.2V14h2v-1.5h1V14h3v-1.5h1V14h2v-2.8c1.2-.9 2-2.3 2-4.2C14.5 3.6 11.9 1 8 1zM5.3 9.5a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2zm5.4 0a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg>
+        <span id="hub-new-count">+0</span>
+      </div>
     </div>
 
-  </main>
+    <!-- Banner de operação (classe .header: o app 2B esconde) -->
+    <header class="header hub-hero">
+      <img src="assets/Banners/Home.jpg" alt="">
+      <div class="hub-hero-label">
+        <span class="hub-hero-kicker">OPERAÇÃO PRINCIPAL</span>
+        <h1 class="hub-hero-title">0FF GR1D</h1>
+      </div>
+    </header>
 
-  <footer class="footer">
-    <p>DEDSEC © 2024 | EXPECT US</p>
-  </footer>
+    <main class="main-container">
+      <!-- Avisos da 2B: o bot e o passo a passo estão em docs/NOTIFICACOES.md -->
+      <a href="https://t.me/avisos_2B_bot?start=site" class="notify-cta" target="_blank" rel="noopener noreferrer">
+        <span class="notify-cta-icon" aria-hidden="true">🔔</span>
+        <span class="notify-cta-text">
+          <strong>Receber avisos da 2B no Telegram</strong>
+          <small>Você escolhe o que receber direto no bot</small>
+        </span>
+      </a>
+
+      <div class="hub-section" id="ferramentas">
+        <span class="hub-section-ico" aria-hidden="true">01</span>
+        <h2>Ferramentas</h2>
+        <span class="hub-section-tag" aria-hidden="true">// TOOLS</span>
+      </div>
+      <div class="hub-grid">
+        <a href="w4k3-protocol.html" class="tile" style="--c:#ff8a1f" data-new>
+          <span class="tile-art tile-art--img"><img src="assets/Banners/WakeUp.png" alt="" loading="lazy"></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">⏰</span><span class="tile-text"><span class="tile-title">W4K3 PR0T0C0L</span><span class="tile-sub">Protocolo de Despertar</span></span></span>
+          <span class="tile-badge">HOJE</span>
+        </a>
+        <a href="motivacao.html" class="tile" style="--c:#7cff3a">
+          <span class="tile-art tile-art--img"><img src="assets/Banners/Motivation.png" alt="" loading="lazy"></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">⚡</span><span class="tile-text"><span class="tile-title">Motivação diária</span><span class="tile-sub">Energize seu dia</span></span></span>
+        </a>
+        <a href="fact-check.html" class="tile" style="--c:#22d3ee">
+          <span class="tile-art tile-art--type" aria-hidden="true"><b>F4K3?</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🔍</span><span class="tile-text"><span class="tile-title">Fact Check</span><span class="tile-sub">Imagens, links e vídeos</span></span></span>
+        </a>
+        <a href="eventos.html" class="tile" style="--c:#ff8a1f">
+          <span class="tile-art tile-art--type" aria-hidden="true"><b class="pixel" id="hub-today">--.--</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">📅</span><span class="tile-text"><span class="tile-title">Eventos</span><span class="tile-sub">Onde eu vou estar</span></span></span>
+        </a>
+        <a href="organize-se.html" class="tile" style="--c:#ff1f6b">
+          <span class="tile-art tile-art--type" aria-hidden="true"><b>R1S3<br>UP</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">📍</span><span class="tile-text"><span class="tile-title">Organize-se</span><span class="tile-sub">Manifestações perto de você</span></span></span>
+        </a>
+        <a href="f4c3-sc4n.html" class="tile" style="--c:#a3e635">
+          <span class="tile-art tile-art--type" aria-hidden="true"><b class="pixel">[ o_O ]</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🎭</span><span class="tile-text"><span class="tile-title">F4C3 SC4N</span><span class="tile-sub">Seu disfarce te protege?</span></span></span>
+        </a>
+        <a href="bitchat.html" class="tile" style="--c:#facc15">
+          <span class="tile-art tile-art--type" aria-hidden="true"><b class="pixel">))) BT (((</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">📡</span><span class="tile-text"><span class="tile-title">Bitchat</span><span class="tile-sub">Chat offline via Bluetooth</span></span></span>
+        </a>
+        <a href="alt-tools.html" class="tile" style="--c:#22d3ee">
+          <span class="tile-art tile-art--type" aria-hidden="true"><b>N0 B1G<br>T3CH</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🔌</span><span class="tile-text"><span class="tile-title">ALT3RN4T1V3 T00LS</span><span class="tile-sub">Saia das big techs</span></span></span>
+        </a>
+        <a href="catalogo.html" class="tile" style="--c:#e040fb">
+          <span class="tile-art tile-art--img"><img src="assets/Banners/Catalog.png" alt="" loading="lazy"></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🗂️</span><span class="tile-text"><span class="tile-title">Catálogo</span><span class="tile-sub">Explore nossa coleção</span></span></span>
+        </a>
+        <a href="revolution-assets.html" class="tile" style="--c:#ff6b00">
+          <span class="tile-art tile-art--type" aria-hidden="true"><b>KIT<br>PR0T3ST0</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">✊</span><span class="tile-text"><span class="tile-title">Revolution Assets</span><span class="tile-sub">Itens úteis para protesto</span></span></span>
+        </a>
+        <a href="diy.html" class="tile" style="--c:#facc15">
+          <span class="tile-art tile-art--type" aria-hidden="true"><b>D.1.Y</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🔧</span><span class="tile-text"><span class="tile-title">DIY</span><span class="tile-sub">Projetos para fazer</span></span></span>
+        </a>
+      </div>
+
+      <div class="hub-section" id="diversao">
+        <span class="hub-section-ico" aria-hidden="true">02</span>
+        <h2>Entretenimento</h2>
+        <span class="hub-section-tag" aria-hidden="true">// PLAY</span>
+      </div>
+      <div class="hub-grid">
+        <a href="art.html" class="tile" style="--c:#ff2b2b">
+          <span class="tile-art tile-art--img"><img src="assets/Banners/ARt.png" alt="" loading="lazy"></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🥽</span><span class="tile-text"><span class="tile-title">ARt</span><span class="tile-sub">Aplicativo AR</span></span></span>
+        </a>
+        <a href="tarot.html" class="tile" style="--c:#b388ff">
+          <span class="tile-art tile-art--img"><img src="data/Tarot/The_Fool.png" alt="" loading="lazy" style="object-position: center 25%"></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🔮</span><span class="tile-text"><span class="tile-title">Tarot</span><span class="tile-sub">Descubra seu destino</span></span></span>
+        </a>
+        <a href="https://alexandre-augusto-art.github.io/GachaProject/" class="tile" style="--c:#38bdf8">
+          <span class="tile-art tile-art--type" aria-hidden="true"><b class="pixel">7 7 7</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🎰</span><span class="tile-text"><span class="tile-title">Cyber Luck Gacha</span><span class="tile-sub">Watch Dogs Style</span></span></span>
+        </a>
+        <a href="https://alexandre-augusto-art.github.io/HackThePrice/" class="tile" style="--c:#22c55e">
+          <span class="tile-art tile-art--type" aria-hidden="true"><b class="pixel">1C 55<br>BD E9</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">💻</span><span class="tile-text"><span class="tile-title">Breach Protocol</span><span class="tile-sub">Mini-game</span></span></span>
+        </a>
+        <a href="https://alexandre-augusto-art.github.io/SSS_GameDemo/" class="tile" style="--c:#a78bfa">
+          <span class="tile-art tile-art--type" aria-hidden="true"><b>VS<br>A.I.</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true">⚔️</span><span class="tile-text"><span class="tile-title">Combate com IA</span><span class="tile-sub">Demo jogável</span></span></span>
+        </a>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>DEDSEC © 2024 | EXPECT US</p>
+    </footer>
+  </div>
+
+  <!-- Barra de navegação do "app" (o app 2B esconde) -->
+  <nav class="hub-nav" aria-label="Seções">
+    <button class="hub-nav-cap" type="button" data-scroll="up" aria-label="Voltar ao topo">︿</button>
+    <div class="hub-nav-links">
+      <a href="#ferramentas">Ferramentas</a>
+      <a href="#diversao">Diversão</a>
+      <a href="https://t.me/avisos_2B_bot?start=site" target="_blank" rel="noopener noreferrer">Avisos</a>
+    </div>
+    <button class="hub-nav-cap" type="button" data-scroll="down" aria-label="Ir para o fim">﹀</button>
+  </nav>
 
   <script>
-    // Background Triangles Animation (from GachaProject)
-    const triCanvas = document.getElementById('bg-triangles');
-    const triCtx = triCanvas ? triCanvas.getContext('2d') : null;
-
-    const TRI_CONFIG = {
-      rows: 2,
-      cols: 4,
-      amplitude: 90,
-      speed: 0.0002
-    };
-
-    let triPoints = [];
-    let triStartTime = performance.now();
-
-    function initTriangles() {
-      if (!triCanvas || !triCtx) return;
-      const w = window.innerWidth;
-      const h = window.innerHeight;
-      triCanvas.width = w;
-      triCanvas.height = h;
-
-      triPoints = [];
-      const { rows, cols } = TRI_CONFIG;
-      const margin = 0.18;
-      const spanX = 1 + margin * 2;
-      const spanY = 1 + margin * 2;
-      for (let y = 0; y <= rows; y++) {
-        for (let x = 0; x <= cols; x++) {
-          const px = (-margin + (x / cols) * spanX) * w;
-          const py = (-margin + (y / rows) * spanY) * h;
-          const phase = Math.random() * Math.PI * 2;
-          triPoints.push({ baseX: px, baseY: py, phase });
-        }
+    (function () {
+      // Relógio da barra de status
+      const clock = document.getElementById('hub-clock');
+      const pad = n => String(n).padStart(2, '0');
+      function tick() {
+        const d = new Date();
+        clock.textContent = pad(d.getHours()) + ':' + pad(d.getMinutes());
       }
-    }
+      tick();
+      setInterval(tick, 15000);
 
-    function getAccentColor() {
-      const cs = getComputedStyle(document.documentElement);
-      const c = cs.getPropertyValue('--accent-color').trim();
-      return c || '#ffffff';
-    }
+      // Data de hoje no tile de Eventos
+      const now = new Date();
+      document.getElementById('hub-today').textContent = pad(now.getDate()) + '.' + pad(now.getMonth() + 1);
 
-    function drawTriangles(time) {
-      if (!triCanvas || !triCtx || !triPoints.length) return;
-      const w = triCanvas.width;
-      const h = triCanvas.height;
-      triCtx.clearRect(0, 0, w, h);
+      // Contadores da barra de módulos
+      const tiles = document.querySelectorAll('.tile');
+      const novos = document.querySelectorAll('.tile[data-new]').length;
+      document.getElementById('hub-meter-text').textContent = tiles.length + ' / ' + tiles.length + ' módulos online';
+      document.getElementById('hub-new-count').textContent = '+' + novos;
 
-      const color = getAccentColor();
-      triCtx.strokeStyle = color;
-      triCtx.lineWidth = 0.7;
-      triCtx.globalAlpha = 0.35;
-
-      const { rows, cols, amplitude, speed } = TRI_CONFIG;
-      const t = (time - triStartTime);
-
-      const animated = triPoints.map(p => {
-        const offset = Math.sin(t * speed + p.phase);
-        const x = p.baseX + offset * amplitude;
-        const y = p.baseY + Math.cos(t * speed * 1.3 + p.phase) * amplitude * 0.6;
-        return { x, y };
+      // Setas das pontas da barra de baixo
+      document.querySelectorAll('[data-scroll]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const top = btn.dataset.scroll === 'up' ? 0 : document.body.scrollHeight;
+          window.scrollTo({ top, behavior: 'smooth' });
+        });
       });
 
-      const idx = (x, y) => y * (cols + 1) + x;
-
-      triCtx.beginPath();
-      for (let y = 0; y < TRI_CONFIG.rows; y++) {
-        for (let x = 0; x < TRI_CONFIG.cols; x++) {
-          const p0 = animated[idx(x, y)];
-          const p1 = animated[idx(x + 1, y)];
-          const p2 = animated[idx(x, y + 1)];
-          const p3 = animated[idx(x + 1, y + 1)];
-
-          triCtx.moveTo(p0.x, p0.y);
-          triCtx.lineTo(p1.x, p1.y);
-          triCtx.lineTo(p3.x, p3.y);
-
-          triCtx.moveTo(p0.x, p0.y);
-          triCtx.lineTo(p3.x, p3.y);
-          triCtx.lineTo(p2.x, p2.y);
-        }
-      }
-      triCtx.stroke();
-      triCtx.globalAlpha = 1;
-    }
-
-    function animateTriangles(time) {
-      drawTriangles(time || performance.now());
-      requestAnimationFrame(animateTriangles);
-    }
-
-    if (triCanvas && triCtx) {
-      initTriangles();
-      window.addEventListener('resize', initTriangles);
-      requestAnimationFrame(animateTriangles);
-    }
+      // Destaca a seção visível na barra de baixo
+      const links = document.querySelectorAll('.hub-nav-links a[href^="#"]');
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (!e.isIntersecting) return;
+          links.forEach(a => a.classList.toggle('is-active', a.getAttribute('href') === '#' + e.target.id));
+        });
+      }, { rootMargin: '-40% 0px -55% 0px' });
+      document.querySelectorAll('.hub-section').forEach(s => obs.observe(s));
+    })();
   </script>
 
   <script src="js/chatbot.js" defer></script>
