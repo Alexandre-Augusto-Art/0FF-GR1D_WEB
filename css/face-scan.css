@@ -272,7 +272,7 @@
 .in-app .fs-privacy .fs-heading { font-size: 0.85rem; margin-bottom: 0.4rem; }
 .in-app .fs-privacy .feed-text { font-size: 0.85rem; line-height: 1.5; margin: 0; }
 .in-app .fs-privacy .feed-text + .feed-text { display: none; } /* fala do chatbot, que o app esconde */
-.in-app .fs-status { margin-top: 0.5rem; font-size: 0.8rem; }
+.in-app .fs-privacy .fs-status { margin-top: 0.5rem; font-size: 0.8rem; }
 
 .in-app .fs-steps {
   grid-template-columns: 1fr 1fr;
