@@ -263,3 +263,61 @@
   .fs-btn { flex: 1 1 auto; text-align: center; }
   .fs-thumb { max-width: 160px; }
 }
+
+/* Botão com hidden (LIMPAR antes de ter foto) fica escondido de verdade. */
+.fs-btn[hidden] { display: none; }
+
+/* ===== Dentro do app 2B =====
+   Os dois passos lado a lado no topo, a privacidade em uma linha e a câmera em tela cheia. */
+.in-app .fs-privacy .fs-heading { font-size: 0.85rem; margin-bottom: 0.4rem; }
+.in-app .fs-privacy .feed-text { font-size: 0.85rem; line-height: 1.5; margin: 0; }
+.in-app .fs-privacy .feed-text + .feed-text { display: none; } /* fala do chatbot, que o app esconde */
+.in-app .fs-status { margin-top: 0.5rem; font-size: 0.8rem; }
+
+.in-app .fs-steps {
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+
+.in-app .fs-step { display: flex; flex-direction: column; margin-bottom: 0.75rem; }
+.in-app .fs-step .fs-heading { font-size: 1.05rem; margin-bottom: 0.4rem; }
+.in-app .fs-step .feed-text { font-size: 0.8rem; line-height: 1.45; flex: 1; }
+.in-app .fs-step-tag { font-size: 0.7rem; margin-bottom: 0.25rem; }
+
+.in-app .fs-actions { margin-top: 0.75rem; gap: 0.5rem; }
+.in-app .fs-step .fs-actions { flex-direction: column; }
+.in-app .fs-btn {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem 0.5rem;
+  text-align: center;
+}
+
+/* Câmera em tela cheia, botões ao alcance do polegar. */
+.in-app .fs-camera:not([hidden]) {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  clip-path: none;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+}
+
+.in-app .fs-camera video { flex: 1; max-height: none; min-height: 0; }
+
+.in-app .fs-camera .fs-actions {
+  flex-wrap: nowrap;
+  margin: 0;
+  padding: 0.75rem 0.75rem calc(0.75rem + env(safe-area-inset-bottom));
+  background: rgba(0, 0, 0, 0.85);
+}
+
+.in-app .fs-camera .fs-btn { flex: 1; }
+.in-app .fs-camera #fs-capture { flex: 2; }
+
+.in-app .fs-warning .fs-heading { font-size: 0.95rem; margin-bottom: 0.4rem; }
+.in-app .fs-warning .feed-text { font-size: 0.85rem; line-height: 1.5; }
