@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APP DA 2B - DEDSEC</title>
+  <script src="js/in-app.js?v=1"></script>
+  <link rel="stylesheet" href="css/style.css?v=11">
+  <link rel="stylesheet" href="css/app.css?v=3">
+  <style>
+    .tb-accent { color: #ff3b8f; }
+    .tb-section h2 { margin-bottom: 1rem; color: #ff3b8f; }
+    .tb-section p { line-height: 1.8; opacity: 0.9; margin-bottom: 1rem; }
+    .tb-section p:last-child { margin-bottom: 0; }
+
+    .tb-downloads {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+    .tb-download {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      padding: 1.25rem;
+      border: 2px solid #ff3b8f;
+      background: rgba(255, 59, 143, 0.06);
+      color: inherit;
+      text-decoration: none;
+      transition: box-shadow 0.2s, background 0.2s;
+      min-width: 0;
+    }
+    .tb-download:hover,
+    .tb-download:focus-visible {
+      background: rgba(255, 59, 143, 0.14);
+      box-shadow: 0 0 20px rgba(255, 59, 143, 0.45);
+    }
+    .tb-download-title {
+      font-size: 1.15rem;
+      font-weight: bold;
+      color: #ff3b8f;
+      letter-spacing: 0.05em;
+    }
+    .tb-download-meta { font-size: 0.85rem; opacity: 0.75; line-height: 1.5; }
+    .tb-hash { font-family: monospace; font-size: 0.7rem; opacity: 0.6; overflow-wrap: anywhere; }
+
+    .tb-list { list-style: none; padding: 0; margin: 0; }
+    .tb-list li {
+      position: relative;
+      padding-left: 1.6rem;
+      margin-bottom: 0.9rem;
+      line-height: 1.7;
+      opacity: 0.9;
+    }
+    .tb-list li::before {
+      content: '>';
+      position: absolute;
+      left: 0;
+      color: #ff3b8f;
+      font-weight: bold;
+    }
+    .tb-note {
+      font-size: 0.85rem;
+      opacity: 0.7;
+      margin-top: 1.25rem;
+      line-height: 1.6;
+    }
+    .tb-note a { color: #ff3b8f; }
+  </style>
+</head>
+<body class="app" data-kicker="FERRAMENTA" style="--c:#ff3b8f">
+  <!-- BG Triangles (dynamic mesh) -->
+  <canvas id="bg-triangles"></canvas>
+
+  <!-- Scanlines effect -->
+  <div class="scanlines"></div>
+
+  <header class="header">
+    <img src="assets/Banners/Home.jpg" alt="DEDSEC" class="header-image">
+    <div class="header-overlay">
+      <h1 class="logo glitch" data-text="DEDSEC">DEDSEC</h1>
+      <p class="subtitle">APP DA 2B</p>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <a href="index.html" class="back-button">← VOLTAR</a>
+
+    <div class="page-header">
+      <h1 class="page-title">APP DA 2B</h1>
+      <p class="page-subtitle">A IA do 0FF-GR1D no seu aparelho, sem servidor e sem conta</p>
+    </div>
+
+    <!-- O que é -->
+    <div class="content-section tb-section">
+      <h2>O QUE É</h2>
+      <p>
+        A 2B é a companheira de IA do 0FF-GR1D. A IA <strong class="tb-accent">roda no aparelho</strong>:
+        a conversa não vai para nenhum servidor, e depois de baixar o modelo ela funciona offline.
+      </p>
+      <ul class="tb-list">
+        <li><strong>Conversa</strong> no dia a dia, com personalidade de ativista hacker.</li>
+        <li><strong>Pesquisa crítica:</strong> pergunte sobre uma empresa, um governo ou uma notícia e ela pesquisa na Wikipédia, analisa quem lucra e quem paga o preço e responde com as fontes. Só sai do aparelho o assunto, e só se você deixar.</li>
+        <li><strong>Checa links e boatos</strong> sem abrir o link, com as regras do Fact Check.</li>
+        <li><strong>Notícia, mensagem do dia e próximos atos</strong> do site, com avisos quando sai novidade.</li>
+        <li><strong>Segurança digital e direitos:</strong> em golpe, conta invadida ou prisão, mostra o guia conferido em vez da IA.</li>
+        <li><strong>Botão de pânico</strong>, memória que você controla e inspetor do que saiu do aparelho.</li>
+      </ul>
+    </div>
+
+    <!-- Download -->
+    <div class="content-section tb-section" style="margin-top: 2rem;">
+      <h2>DOWNLOAD · 0.4.6</h2>
+      <p>Versão de teste. Os arquivos ficam no GitHub do projeto.</p>
+
+      <div class="tb-downloads">
+        <a class="tb-download" href="https://github.com/Alexandre-Augusto-Art/2B_companion/releases/download/v0.4.6/2B-companion-0.4.6-debug.apk" rel="noopener noreferrer">
+          <span class="tb-download-title">⬇ ANDROID (APK)</span>
+          <span class="tb-download-meta">84 MB · Android 10 ou mais novo</span>
+          <span class="tb-hash">SHA-256 e327df968d51a2464602ea788353a526c1e6c0b19f4dd8b92ca169057e986359</span>
+        </a>
+        <a class="tb-download" href="https://github.com/Alexandre-Augusto-Art/2B_companion/releases/download/v0.4.6/2B-companion-0.4.6-windows.zip" rel="noopener noreferrer">
+          <span class="tb-download-title">⬇ WINDOWS (ZIP)</span>
+          <span class="tb-download-meta">204 MB · Windows 10 ou 11, 64 bits</span>
+          <span class="tb-hash">SHA-256 ecb736293ba5b2ea325e65fd9ff1e4043ff302df15f1cfb80ec3b7a1d790f2b2</span>
+        </a>
+      </div>
+
+      <p class="tb-note">
+        Notas da versão e código-fonte em
+        <a href="https://github.com/Alexandre-Augusto-Art/2B_companion/releases/tag/v0.4.6" target="_blank" rel="noopener noreferrer">github.com/Alexandre-Augusto-Art/2B_companion</a>.
+      </p>
+    </div>
+
+    <!-- Como instalar -->
+    <div class="content-section tb-section" style="margin-top: 2rem;">
+      <h2>COMO INSTALAR</h2>
+      <ul class="tb-list">
+        <li><strong>Android:</strong> abra o APK baixado. O Android pede para permitir instalar apps desta fonte; permita só para o navegador que baixou.</li>
+        <li><strong>Windows:</strong> extraia o ZIP e abra <strong>2B Companion.exe</strong>, dentro da pasta. O Windows pode avisar que o app não é reconhecido: clique em "Mais informações" e "Executar assim mesmo".</li>
+        <li><strong>Modelo de IA:</strong> na primeira vez, baixe um em OTHERS &gt; Modelos. O Qwen3 0.6B tem cerca de 0,6 GB; o Gemma 4 E2B, mais esperto e que vê fotos, cerca de 2,5 GB. Prefira Wi-Fi.</li>
+      </ul>
+    </div>
+
+    <!-- Limites -->
+    <div class="content-section tb-section" style="margin-top: 2rem;">
+      <h2>ANTES DE USAR</h2>
+      <ul class="tb-list">
+        <li><strong>É versão de teste.</strong> No Windows ela abre e conversa; no Android ainda não foi testada num celular.</li>
+        <li><strong>Pode demorar:</strong> uma resposta com pesquisa leva cerca de 1 minuto num PC comum.</li>
+        <li><strong>A IA erra.</strong> Por isso ela mostra as fontes. Confira antes de repassar.</li>
+        <li><strong>Ela é uma IA</strong> e nunca finge ser humana.</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>DEDSEC © 2024 | EXPECT US</p>
+  </footer>
+
+  <script>
+    // Background Triangles Animation
+    const triCanvas = document.getElementById('bg-triangles');
+    const triCtx = triCanvas ? triCanvas.getContext('2d') : null;
+
+    const TRI_CONFIG = {
+      rows: 2,
+      cols: 4,
+      amplitude: 90,
+      speed: 0.0002
+    };
+
+    let triPoints = [];
+    let triStartTime = performance.now();
+
+    function initTriangles() {
+      if (!triCanvas || !triCtx) return;
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      triCanvas.width = w;
+      triCanvas.height = h;
+
+      triPoints = [];
+      const { rows, cols } = TRI_CONFIG;
+      const margin = 0.18;
+      const spanX = 1 + margin * 2;
+      const spanY = 1 + margin * 2;
+      for (let y = 0; y <= rows; y++) {
+        for (let x = 0; x <= cols; x++) {
+          const px = (-margin + (x / cols) * spanX) * w;
+          const py = (-margin + (y / rows) * spanY) * h;
+          const phase = Math.random() * Math.PI * 2;
+          triPoints.push({ baseX: px, baseY: py, phase });
+        }
+      }
+    }
+
+    function getAccentColor() {
+      const cs = getComputedStyle(document.documentElement);
+      const c = cs.getPropertyValue('--accent-color').trim();
+      return c || '#ffffff';
+    }
+
+    function drawTriangles(time) {
+      if (!triCanvas || !triCtx || !triPoints.length) return;
+      const w = triCanvas.width;
+      const h = triCanvas.height;
+      triCtx.clearRect(0, 0, w, h);
+
+      const color = getAccentColor();
+      triCtx.strokeStyle = color;
+      triCtx.lineWidth = 0.7;
+      triCtx.globalAlpha = 0.35;
+
+      const { rows, cols, amplitude, speed } = TRI_CONFIG;
+      const t = (time - triStartTime);
+
+      const animated = triPoints.map(p => {
+        const offset = Math.sin(t * speed + p.phase);
+        const x = p.baseX + offset * amplitude;
+        const y = p.baseY + Math.cos(t * speed * 1.3 + p.phase) * amplitude * 0.6;
+        return { x, y };
+      });
+
+      const idx = (x, y) => y * (cols + 1) + x;
+
+      triCtx.beginPath();
+      for (let y = 0; y < TRI_CONFIG.rows; y++) {
+        for (let x = 0; x < TRI_CONFIG.cols; x++) {
+          const p0 = animated[idx(x, y)];
+          const p1 = animated[idx(x + 1, y)];
+          const p2 = animated[idx(x, y + 1)];
+          const p3 = animated[idx(x + 1, y + 1)];
+
+          triCtx.moveTo(p0.x, p0.y);
+          triCtx.lineTo(p1.x, p1.y);
+          triCtx.lineTo(p3.x, p3.y);
+
+          triCtx.moveTo(p0.x, p0.y);
+          triCtx.lineTo(p3.x, p3.y);
+          triCtx.lineTo(p2.x, p2.y);
+        }
+      }
+      triCtx.stroke();
+      triCtx.globalAlpha = 1;
+    }
+
+    function animateTriangles(time) {
+      drawTriangles(time || performance.now());
+      requestAnimationFrame(animateTriangles);
+    }
+
+    if (triCanvas && triCtx) {
+      initTriangles();
+      window.addEventListener('resize', initTriangles);
+      requestAnimationFrame(animateTriangles);
+    }
+  </script>
+  <script src="js/chatbot.js" defer></script>
+  <script src="js/app-chrome.js?v=3" defer></script>
+</body>
+</html>
