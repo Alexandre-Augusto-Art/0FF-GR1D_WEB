@@ -1,4 +1,4 @@
-/* ===== DEDSEC ASSIST - chatbot ===== */
+/* ===== 2B - chatbot ===== */
 .dsa-toggle {
   position: fixed;
   right: 1.25rem;
@@ -17,6 +17,8 @@
   transition: background 0.2s, color 0.2s;
 }
 
+.dsa-icon { width: 38px; height: auto; display: block; margin: 0 auto; }
+
 .dsa-toggle:hover,
 .dsa-toggle.dsa-active {
   background: #00ff84;
@@ -25,7 +27,6 @@
 
 .dsa-toggle:focus-visible,
 .dsa-close:focus-visible,
-.dsa-chip:focus-visible,
 .dsa-send:focus-visible,
 .dsa-link:focus-visible {
   outline: 2px solid #ffffff;
@@ -158,30 +159,6 @@
 .dsa-link { color: #00ff84; }
 .dsa-link:hover { background: #00ff84; color: #000; }
 .dsa-soon { color: #facc15; }
-
-.dsa-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-}
-
-.dsa-chip {
-  background: transparent;
-  border: 1px solid rgba(255, 255, 255, 0.5);
-  color: #e0f2fe;
-  font-family: 'Rajdhani', sans-serif;
-  font-weight: 700;
-  font-size: 0.85rem;
-  padding: 0.3rem 0.6rem;
-  cursor: pointer;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.dsa-chip:hover {
-  border-color: #00ff84;
-  color: #00ff84;
-}
 
 .dsa-form {
   display: flex;

@@ -7,7 +7,7 @@
   <script src="js/in-app.js?v=1"></script>
   <link rel="stylesheet" href="css/style.css?v=11">
   <link rel="stylesheet" href="css/app.css?v=2">
-  <link rel="stylesheet" href="css/hub.css?v=4">
+  <link rel="stylesheet" href="css/hub.css?v=5">
 </head>
 <body class="hub">
   <div class="hub-shell">
@@ -118,17 +118,6 @@
     </footer>
   </div>
 
-  <!-- Barra de navegação do "app" (o app 2B esconde) -->
-  <nav class="hub-nav" aria-label="Seções">
-    <button class="hub-nav-cap" type="button" data-scroll="up" aria-label="Voltar ao topo">︿</button>
-    <div class="hub-nav-links">
-      <a href="#ferramentas">Ferramentas</a>
-      <a href="#diversao">Diversão</a>
-      <a href="https://t.me/avisos_2B_bot?start=site" target="_blank" rel="noopener noreferrer">Avisos</a>
-    </div>
-    <button class="hub-nav-cap" type="button" data-scroll="down" aria-label="Ir para o fim">﹀</button>
-  </nav>
-
   <script>
     (function () {
       const pad = n => String(n).padStart(2, '0');
@@ -137,26 +126,9 @@
       const now = new Date();
       document.getElementById('hub-today').textContent = pad(now.getDate()) + '.' + pad(now.getMonth() + 1);
 
-      // Setas das pontas da barra de baixo
-      document.querySelectorAll('[data-scroll]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const top = btn.dataset.scroll === 'up' ? 0 : document.body.scrollHeight;
-          window.scrollTo({ top, behavior: 'smooth' });
-        });
-      });
-
-      // Destaca a seção visível na barra de baixo
-      const links = document.querySelectorAll('.hub-nav-links a[href^="#"]');
-      const obs = new IntersectionObserver(entries => {
-        entries.forEach(e => {
-          if (!e.isIntersecting) return;
-          links.forEach(a => a.classList.toggle('is-active', a.getAttribute('href') === '#' + e.target.id));
-        });
-      }, { rootMargin: '-40% 0px -55% 0px' });
-      document.querySelectorAll('.hub-section').forEach(s => obs.observe(s));
     })();
   </script>
 
-  <script src="js/chatbot.js" defer></script>
+  <script src="js/chatbot.js?v=2" defer></script>
 </body>
 </html>

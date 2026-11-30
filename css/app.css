@@ -10,7 +10,6 @@
   --hub-label: #3b3b3b;
   --hub-magenta: #c013c8;
   --hub-green: #7cff3a;
-  --hub-nav-h: 64px;
 }
 
 /* =====================================================================
@@ -190,13 +189,12 @@
 }
 
 /* dentro do app 2B: o app já tem banner e voltar próprios */
-.in-app .hub-nav,
 .in-app .app-bar { display: none !important; }
 .in-app .app { padding-bottom: 1rem; }
 .in-app .app .page-content { margin-top: 0.5rem; }
-.in-app .hub, .in-app .app { --hub-nav-h: 0px; --app-bar-h: 0px; }
+.in-app .app { --app-bar-h: 0px; }
 
 @media print {
-  .hub-nav, .app-bar { display: none !important; }
+  .app-bar { display: none !important; }
   .app { padding: 0; background: #fff; }
 }
