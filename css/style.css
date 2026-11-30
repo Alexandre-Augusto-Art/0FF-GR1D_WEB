@@ -1154,3 +1154,30 @@ body {
   padding: 1rem;
   margin-bottom: 0.75rem;
 }
+
+/* Textos e títulos no tamanho de tela de celular. */
+.in-app .content-section h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.6rem;
+}
+
+.in-app .content-section p,
+.in-app .content-section li,
+.in-app .feed-text {
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+/* Loja (Revolution Assets): dois por linha, foto baixa. */
+.in-app .products-grid {
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  margin: 0.75rem 0;
+}
+
+.in-app .product-image-container { height: 110px; }
+.in-app .product-info { padding: 0.75rem; }
+.in-app .product-name { font-size: 0.95rem; }
+.in-app .product-description { font-size: 0.8rem; }
+.in-app .product-footer { flex-direction: column; align-items: stretch; gap: 0.5rem; padding-top: 0.6rem; }
+.in-app .product-buy-btn { min-height: 44px; text-align: center; }
