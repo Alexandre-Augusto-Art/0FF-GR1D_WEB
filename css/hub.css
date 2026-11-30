@@ -1,0 +1,282 @@
+/* ===== HUB estilo "app de celular" (só a home, body.hub) =====
+   Barra de status cinza, barra de módulos magenta, banner de operação,
+   grade de tiles com rótulo e barra de navegação embaixo. */
+
+.hub {
+  --hub-gray: #d6d6d6;
+  --hub-label: #3b3b3b;
+  --hub-magenta: #c013c8;
+  --hub-green: #7cff3a;
+  --hub-nav-h: 64px;
+  background: #000;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1.2px);
+  background-size: 6px 6px;
+  font-family: 'VT323', 'Share Tech Mono', monospace;
+  padding-bottom: calc(var(--hub-nav-h) + 1rem);
+}
+
+.hub-shell {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ---------- barra de módulos ---------- */
+.hub-meter {
+  display: flex;
+  gap: 6px;
+  padding: 0.6rem 0.6rem 0.4rem;
+}
+.hub-meter-bar {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--hub-magenta);
+  color: #fff;
+  font-size: 1.45rem;
+  padding: 0.1rem 0.6rem;
+  position: relative;
+  overflow: hidden;
+}
+.hub-meter-bar::after {
+  /* parte "vazia" da barra */
+  content: '';
+  position: absolute; top: 0; bottom: 0; right: 0;
+  width: var(--empty, 0%);
+  background: #2a2a2a;
+}
+.hub-meter-bar > * { position: relative; z-index: 1; }
+.hub-meter-count {
+  display: flex; align-items: center; gap: 0.35rem;
+  background: var(--hub-gray); color: #000;
+  font-size: 1.45rem; padding: 0.1rem 0.7rem;
+  border: 3px solid #8a8a8a;
+}
+.hub-skull { width: 18px; height: 18px; }
+
+/* ---------- banner de operação (classe .header: o app 2B esconde) ---------- */
+.hub .header.hub-hero {
+  position: relative;
+  height: clamp(220px, 42vw, 380px);
+  overflow: hidden;
+  border-bottom: 3px solid #000;
+}
+.hub-hero img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center 30%;
+  display: block;
+  filter: contrast(1.15) saturate(1.2);
+}
+.hub-hero::before {
+  /* retícula por cima da arte */
+  content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: radial-gradient(rgba(0, 0, 0, 0.35) 1px, transparent 1.4px);
+  background-size: 4px 4px;
+}
+.hub-hero::after {
+  content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(to bottom, transparent 45%, rgba(0, 0, 0, 0.9) 100%);
+}
+.hub-hero-label {
+  position: absolute; left: 50%; bottom: 0.9rem; transform: translateX(-50%);
+  z-index: 2; text-align: center; white-space: nowrap;
+}
+.hub-hero-kicker {
+  display: inline-block;
+  background: #000; color: #fff;
+  font-size: 1.4rem; letter-spacing: 0.12em;
+  padding: 0.05rem 0.8rem;
+}
+.hub-hero-title {
+  font-family: 'VT323', monospace;
+  font-size: clamp(3rem, 9vw, 4.6rem);
+  line-height: 0.9;
+  color: #fff;
+  letter-spacing: 0.08em;
+  text-shadow: 3px 0 0 #ff1f8f, -3px 0 0 #18d4ff;
+  margin: 0.15rem 0 0;
+}
+
+/* ---------- aviso (cartão cinza do app) ---------- */
+.hub .main-container { margin: 0 auto; padding: 1rem 0.6rem 0; max-width: none; }
+.hub .notify-cta {
+  display: flex; align-items: center; gap: 0.8rem;
+  background: var(--hub-gray); color: #222;
+  border: 3px solid #8a8a8a; border-radius: 0;
+  box-shadow: none;
+  padding: 0.6rem 0.9rem;
+  margin: 0 0 1.2rem;
+  text-decoration: none;
+  font-family: 'VT323', monospace;
+}
+.hub .notify-cta:hover { background: #fff; transform: none; }
+.hub .notify-cta-icon { filter: grayscale(1) contrast(2); font-size: 1.5rem; }
+.hub .notify-cta-text strong { display: block; font-size: 1.4rem; letter-spacing: 0.06em; color: #000; font-weight: 400; text-transform: uppercase; }
+.hub .notify-cta-text small { font-size: 1.15rem; color: #444; }
+
+/* ---------- cabeçalho de seção (estilo "YOUR MUSIC") ---------- */
+.hub-section {
+  display: flex; align-items: center; gap: 0.8rem;
+  border-top: 3px solid var(--hub-green);
+  border-bottom: 3px solid var(--hub-green);
+  background: #141414;
+  padding: 0.35rem 0.9rem;
+  margin: 1.6rem -0.6rem 0.8rem;
+  scroll-margin-top: 1rem;
+}
+.hub-section-ico {
+  width: 34px; height: 34px; border-radius: 50%;
+  border: 3px solid #8a8a8a; color: #8a8a8a;
+  display: grid; place-items: center; font-size: 0.9rem;
+  font-family: 'Oswald', sans-serif;
+}
+.hub-section h2 {
+  font-family: 'Oswald', sans-serif; font-weight: 700;
+  font-size: 2rem; letter-spacing: 0.02em; color: #d0d0d0;
+  margin: 0; text-transform: uppercase;
+}
+.hub-section-tag { margin-left: auto; color: var(--hub-green); font-size: 1.3rem; }
+
+/* ---------- grade de tiles ---------- */
+.hub-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+@media (min-width: 720px) { .hub-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .hub-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+.tile {
+  --c: #ffffff;
+  position: relative;
+  display: flex; flex-direction: column;
+  background: #000;
+  border: 2px solid #6b6b6b;
+  color: #fff; text-decoration: none;
+  outline: none;
+}
+.tile-art {
+  position: relative; display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #000;
+}
+/* arte com imagem: P&B com tinta da cor do módulo (duotone) */
+.tile-art img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  filter: grayscale(1) contrast(1.5);
+  transition: transform 0.25s ease;
+}
+.tile-art--img::after {
+  content: ''; position: absolute; inset: 0;
+  background: var(--c); mix-blend-mode: multiply;
+}
+/* arte tipográfica: palavra gigante na cor do módulo sobre retícula */
+.tile-art--type {
+  display: grid; place-items: center;
+  background:
+    radial-gradient(color-mix(in srgb, var(--c) 45%, transparent) 1.1px, transparent 1.5px) 0 0 / 6px 6px,
+    #050505;
+}
+.tile-art--type b {
+  font-family: 'Oswald', sans-serif; font-weight: 700;
+  font-size: clamp(1.8rem, 7vw, 3rem);
+  line-height: 0.9; text-align: center;
+  color: var(--c);
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  text-shadow: 3px 3px 0 #000, 5px 5px 0 color-mix(in srgb, var(--c) 35%, #000);
+  transform: rotate(-4deg);
+  padding: 0 0.3rem;
+  transition: transform 0.25s ease;
+}
+.tile-art--type b.pixel { font-family: 'VT323', monospace; font-weight: 400; font-size: clamp(2.2rem, 8vw, 3.6rem); }
+
+.tile-label {
+  display: flex; align-items: center; gap: 0.5rem;
+  background: linear-gradient(#4a4a4a, var(--hub-label));
+  border-top: 2px solid #6b6b6b;
+  padding: 0.25rem 0.5rem 0.3rem;
+  min-height: 2.6rem;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.tile-ico {
+  flex: none;
+  width: 1.6rem; height: 1.6rem;
+  display: grid; place-items: center;
+  background: #d6d6d6; border-radius: 50%;
+  font-size: 0.95rem;
+  filter: grayscale(1);
+}
+.tile-text { display: flex; flex-direction: column; min-width: 0; }
+.tile-title {
+  font-size: 1.3rem; line-height: 0.95; letter-spacing: 0.03em;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+.tile-sub {
+  font-size: 1.05rem; line-height: 1; color: #a8a8a8;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.tile-badge {
+  position: absolute; top: 6px; right: 6px; z-index: 2;
+  background: #e3172d; color: #fff;
+  font-size: 1.1rem; line-height: 1; padding: 0.1rem 0.35rem;
+}
+
+/* selecionado (hover / foco do teclado): rótulo vira branco, como no app */
+.tile:hover, .tile:focus-visible { border-color: #fff; }
+.tile:hover .tile-label, .tile:focus-visible .tile-label { background: #f2f2f2; color: #000; }
+.tile:hover .tile-sub, .tile:focus-visible .tile-sub { color: #444; }
+.tile:hover .tile-ico, .tile:focus-visible .tile-ico { background: #000; filter: grayscale(1) invert(1); }
+.tile:hover .tile-art img { transform: scale(1.05); }
+.tile:hover .tile-art--type b { transform: rotate(-4deg) scale(1.06); }
+.tile:focus-visible { outline: 3px solid var(--hub-green); outline-offset: 2px; }
+
+/* ---------- barra de navegação de baixo ---------- */
+.hub-nav {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 900;
+  height: var(--hub-nav-h);
+  display: flex; align-items: stretch;
+  background: #0b0b0b;
+  border-top: 3px solid var(--hub-green);
+}
+.hub-nav-cap {
+  flex: none; width: 64px;
+  background: #fff; color: #000;
+  display: grid; place-items: center;
+  font-size: 1.6rem; line-height: 0.6;
+  border: 0; cursor: pointer; font-family: 'Oswald', sans-serif;
+}
+.hub-nav-cap:first-child { clip-path: polygon(0 0, 78% 0, 100% 100%, 0 100%); }
+.hub-nav-cap:last-child { clip-path: polygon(22% 0, 100% 0, 100% 100%, 0 100%); }
+.hub-nav-links {
+  flex: 1; display: flex; justify-content: space-around; align-items: center;
+  border-bottom: 3px solid var(--hub-green);
+  margin: 0 -8px;
+}
+.hub-nav-links a {
+  font-family: 'Oswald', sans-serif; font-weight: 700;
+  font-size: clamp(1.1rem, 4.5vw, 1.7rem);
+  color: #8f8f8f; text-decoration: none; text-transform: uppercase;
+  padding: 0.2rem 0.4rem;
+}
+.hub-nav-links a:hover, .hub-nav-links a:focus-visible, .hub-nav-links a.is-active { color: var(--hub-green); }
+
+/* chatbot acima da barra */
+.hub .dsa-toggle { bottom: calc(var(--hub-nav-h) + 1rem); }
+.hub .dsa-panel { bottom: calc(var(--hub-nav-h) + 1rem + 72px); }
+@media (max-width: 480px) {
+  .hub .dsa-panel { height: calc(100vh - 7rem - var(--hub-nav-h)); }
+}
+
+.hub .footer { font-family: 'VT323', monospace; font-size: 1.2rem; background: transparent; }
+
+/* dentro do app 2B: o app já tem status e navegação próprios */
+.in-app .hub-status,
+.in-app .hub-nav { display: none; }
+.in-app .hub { padding-bottom: 1rem; }
+.in-app .hub .dsa-toggle { bottom: 1rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tile-art img, .tile-art--type b { transition: none; }
+}

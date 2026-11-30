@@ -6,6 +6,7 @@
   <title>BITCHAT - DEDSEC</title>
   <script src="js/in-app.js?v=1"></script>
   <link rel="stylesheet" href="css/style.css?v=11">
+  <link rel="stylesheet" href="css/app.css?v=1">
   <style>
     .bc-accent { color: #facc15; }
     .bc-section h2 { margin-bottom: 1rem; color: #facc15; }
@@ -66,7 +67,7 @@
     .bc-note a { color: #facc15; }
   </style>
 </head>
-<body>
+<body class="app" data-kicker="FERRAMENTA" style="--c:#facc15">
   <!-- BG Triangles (dynamic mesh) -->
   <canvas id="bg-triangles"></canvas>
 
@@ -258,5 +259,6 @@
     }
   </script>
   <script src="js/chatbot.js" defer></script>
+  <script src="js/app-chrome.js?v=1" defer></script>
 </body>
 </html>
