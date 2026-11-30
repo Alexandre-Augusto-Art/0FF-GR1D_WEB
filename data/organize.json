@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-11-29T17:52:26.994Z",
+ "updatedAt": "2026-11-30T00:48:42.414Z",
  "buscas": [
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 42,
    "atos": 2
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 15,
+   "manchetes": 16,
    "atos": 2
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 36,
+   "manchetes": 13,
    "atos": 0
   },
   {
@@ -28,7 +28,7 @@
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 61,
    "atos": 4
   },
   {
@@ -40,152 +40,152 @@
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 23,
+   "manchetes": 47,
    "atos": 1
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 62,
    "atos": 1
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 23,
+   "manchetes": 48,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 18,
+   "manchetes": 51,
    "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 14,
-   "atos": 0
+   "manchetes": 31,
+   "atos": 3
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 25,
+   "manchetes": 28,
    "atos": 0
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 31,
-   "atos": 0
+   "manchetes": 56,
+   "atos": 1
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 54,
-   "atos": 2
+   "manchetes": 49,
+   "atos": 1
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 13,
+   "manchetes": 47,
    "atos": 1
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 27,
-   "atos": 1
+   "manchetes": 26,
+   "atos": 0
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 25,
    "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 17,
-   "atos": 1
+   "manchetes": 45,
+   "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 27,
-   "atos": 7
+   "manchetes": 78,
+   "atos": 12
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 27,
+   "manchetes": 57,
    "atos": 2
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 27,
+   "manchetes": 51,
    "atos": 3
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 12,
+   "manchetes": 13,
    "atos": 1
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 27,
+   "manchetes": 26,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 59,
    "atos": 0
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 51,
-   "atos": 6
+   "manchetes": 26,
+   "atos": 3
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 12,
+   "manchetes": 11,
    "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 17,
+   "manchetes": 40,
    "atos": 1
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 61,
    "atos": 1
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 54,
-   "atos": 8
+   "manchetes": 28,
+   "atos": 3
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 49,
-   "atos": 13
+   "manchetes": 28,
+   "atos": 8
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 64,
-   "atos": 4
+   "manchetes": 59,
+   "atos": 3
   }
  ],
  "eventos": [
@@ -264,6 +264,17 @@
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT3lha1JxWTktbjhRUEU4ekQ5S1dhcUVuRDFXZzVGZXJBRFVkbk5ncXZMS283SEV1emFvYWg4d3FESnBYT1F0cHY0RmtNajBTM2NKT1hWRm95WE9yQzRBLUVYNElVYk5yclVvM2xoMzl5d21NdDZZSTRwcU8yYmdNZWU0N2luNWptYmNPMXFYVzZzbWVWWkJFOHkxR081c2R6Tkk0ZEg3enVrS3J3aklTeVBsU2k5ZWw0dXRlZkpfMGlEWHhoZnFzSkdhZWxQSEdYQjAtX0lZTV9RWkZ5QTFROEQzcnRHR2lP?oc=5"
    },
    "data": "2027-01-12"
+  },
+  {
+   "id": "09aaaaa81499",
+   "titulo": "Sintep-MT realiza Ato Púbico e protocola pautas ao governador de MT",
+   "tipo": "cobertura",
+   "uf": "MT",
+   "publicadoEm": "2026-11-29T21:14:00.000Z",
+   "fonte": {
+    "nome": "Sintep-MT",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSzJwOXktbXJkZGJXSFY1LWE3SnpxY0dNMjM3UnNQVXFiMUFzTHFSc1JzcHh5c0ZqbjNSYXRKcTg1MFNXcHZYV0dwV191cWQzNWhGNjJLXy00b1FmU1JOdVlUaVYzdHQ1dDFid08wX1ZDcnhyenlVOVgwcnRpb2lacmxRb2hYNDRMeGFNb0prakJnaUNUOEZtTzdnTHlrVVB5U3pDT0g2MzlyLUVZdVBQSXZmZUpMUHdjRFlEa0NlbEdCSXJ2Wnc?oc=5"
+   }
   },
   {
    "id": "4403fc703044",
@@ -399,6 +410,10 @@
    },
    "outrasFontes": [
     {
+     "nome": "pontaporaemdia",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaEliaV9SZWxZVUt2WkdTSGtoYjAxMzhEbWdjblQtVHB5aXVGWVRZTUZabmhZNFppZjE1UkxBenROSDlnTGI1cDVnaHRkam1lTHNYWi05N3E0Ti0tdEozeFVvclQ0el93cWxVYUp5NXVIa2lRdkhaeXY5blVuMGhTdEo5ZnV0VE93RW1kWVJNNC01S3ZJOHBUR1BZMmdIbjBSZzlENnV2Wjl6YXl6ZktwTQ?oc=5"
+    },
+    {
      "nome": "Agência Brasil",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSW96SWtqck42NW9FN3F5YVNNaDA3REd4VzJTcmR2cjktN1R6MHFibkFGektFN1N5eF9TRldQcGZqSTRnVG1LZkZrSTI0Q0tFemtIZ3RWNUhHVXRNRVYyX1dOR0FLZDNLWHV0R0QtaDNfNGtISHFaRENCN0xPRXdzTFRVV01FMEFpS1NNNGZmZHF2ekFRQkhxRV82aE51UXBPdFdibVpIMnZfLW1Jd3BjVGw0VGJHTS1fMWZRSm9YSHVRRkotWVJTYQ?oc=5"
     },
@@ -407,16 +422,12 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOGI3YlhfcmdPTVE3alI4RTBvLWk4RHV4ckhWOERDckc5dU15TDYwVGhua195Q2VxeFVuTEFfUTRiQUhYSHBEOElpUWhhU0RmQVZEYVNMSTJtUkhtYjRjTEdmb3FYWlZFRUVKTjJJUFRicVUtWGwwc2owTlloaE1OWHBwdnVtMkI1VTh6MGFVRUhfNjNObVpOQ2ZCOTVzeFBuREZyNkNLeGhCUW13?oc=5"
     },
     {
+     "nome": "www.tribunadopovoto.com.br",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcU9uSDd6MmZLNThWd1hGY0lzZFF1QU1vOF9CWDc0OTJlVDdCaks3clNhc2kyTW5rN0ZGdFpPWGJmOEZqS2wwQ2ROeENpbnBpUVdhTVdtUEhwZTZIeFlrM2VSTkItQk1FSnUzdnBxWjhROTlPMUd1bks1Vmpod2ExaTladC1IeWlvVzJyUzFJR0czeGZmUW9QYWdqbHBuNm1aYWRjdWk1VUY4UmRfSGNmY011MnBwdl9j?oc=5"
+    },
+    {
      "nome": "Tribuna do Povo",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzgzeG53QTBheEVQMmJEbkwxQTlud3ZwdnBwdlZvQmJRSnRFUkE4VmxXLWhERjBNR3hncEZHVzVEN21KbEJ0QnN0OTVDajBPVllmVlhTYkRZMkJJSjlkTkZTdjFaSDIxOWRZR2pXUG0tRzNRRV84WTU4R09LVHJkdVRTa2Q5MFdhVDUzblhHQi1DZ1I5UEcyOUNIT3NObWU2dDYwcTlZREh4d0RDVmZWbno5bw?oc=5"
-    },
-    {
-     "nome": "Alagonews",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcHBRci1qdkRDVWozaWRXSUM0RTZNZnAzZHpTMFBnSk9iWDZ3VjgyLUJBREVQemFsRWZ0UUVVTlJmR2xyamR1ekUzb21seUxzVXI5SGNFQVdOQWFsTkgxODJNNFJFZGx1Z0M3bklXQkwyYlNhcVU4c2JjZ0IxdXF5eUJtVkx3b1c4QXZhZEpvMkZZa1Z1Sl85NXd1cUxQWkhMNnptQg?oc=5"
-    },
-    {
-     "nome": "conexaoes.com.br",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbV9Cd0lqWmVEcEF1N0R1WTkwV2FjZ2JNdXJSakdCNlZvT0tvcG5NeE4yX3FJcGtZRU9jNUpVbDhFZDJ2R3VMYVk0S2hhVzRsVmVTdEJhaUlxVUdlNGNvVjRRU1VnRDNOeWRObHp6UUx0czl5LUYwNFl4WDAwZ2VnaGhZRnZhaHJsOG1lY2pjWU1UaTltejhDRWpXRzVZOTNqcVVvLXJiN1RVVjdDMDNVZ1o3QQ?oc=5"
     }
    ],
    "cidade": "Rio de Janeiro"
@@ -442,29 +453,23 @@
    "fonte": {
     "nome": "Perrengue Mato Grosso",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ2pBbG5jYUJrOHN3cmJ3U1FTMlhRUlY0dUJNMWt1RlVfaWpjZ2VISVJVOEE2NERwYTIzaFY5UUFXR2U5UW8yS240eTB5aTA0Q0JGZ2wzbUN5Sm9jNzFFaXNzXzRZUXE3dkc4UGo4NWQ5UVhwVmJYaWxEaW16N3VfbDZKRC1SZDJoVm1Fc041UlVRLVV2cjRCZndYVGR5dVhUZ0ZRb3NoVzNvV2dxa0lmdm5taG1laEg3UTNMa091MzNROWMyZ3MwQmdsRGVYTUJ5OGJNVFl0M3JIMXQwSzdYRWg3QndxQXEyV1E?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "O Matogrossense",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ3ZidzE3OW02cldDLW5JZ3oyMS1xQXBvNmRtZWlvYVVyQzVWcHptdTQwQVgwd1VyY1FPRldkS2otYXQ1ZU1LanZtaDkzbG45VVJWdjRMU2c2TEVDTEdIUm9YemRCVldlTTF1M2cwd3pPWnlYTWVvVU9DQTJhdjR4endtTHp5UW9jVnpfZFlKQ2RhOG96SkI5UFI0TFVZMWFBb2o4S1dkWUdhVGJjaklsTTZjYkJtdmppVElWaGh1UXZvMmIyV3dDelRpQ3B3NzBSODhwc3pTMjJIYjg3RFBuSA?oc=5"
-    }
-   ]
+   }
   },
   {
-   "id": "2dbe23a218ee",
+   "id": "707603cc7a23",
    "titulo": "Protesto bloqueia acesso à Câmara de Campinas e trava votação da reforma da Previdência Municipal",
    "tipo": "cobertura",
    "uf": "SP",
    "publicadoEm": "2026-11-27T13:28:34.000Z",
    "fonte": {
     "nome": "Hora Campinas",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWGZnVFU5VEU0bGdvQ2h2alRWNGxlU3BSaHEwR2dROUlmdTRmT0wwVXpXM1R1R0tDb0x3aDBzNjZCUXlYZ05YY2MzZnhWUDJjajFnQ3Q3UEZuVE9icjNaYUtVbVdFR1V4Um5pcFEzdzZVS3FGN0NSSkI2aHI1U2VoNmNMazJZcDVZMlp0QlpyZkpNcEY4ODFjLVdlZi1neENzTUYtRUxqZTRwcWhqenUyTGdwUDZkbjYyY052ZFpKQy1NNTNB?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTUxhQVRjWWVlVFVhRjFkOE1RUkZuM2R6MUFKM3RHdVAtNjlSZm5rTGZTd2RUcUNnSlZlS3I4TWJsdGRhWlFJTEhtOFVwZVRUTDNIbjk0RlpjU3hqR2k3LUNmekIxWDMzM2VtOWlEOWQ2VGxhT1hNVV9Xbk1OcTg4UFdkUTh1eGdWOHU4OGNnTG5Fd0lGSHNkczdHYnUxcEtFY2FpUm1CSUd3Vnk1dHZVTm5ZUDBROHE1MTlVN3hyb214SEVfUWN5M0d4NmppQVNw?oc=5"
    },
    "cidade": "Campinas",
    "outrasFontes": [
     {
      "nome": "Hora Campinas",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTUxhQVRjWWVlVFVhRjFkOE1RUkZuM2R6MUFKM3RHdVAtNjlSZm5rTGZTd2RUcUNnSlZlS3I4TWJsdGRhWlFJTEhtOFVwZVRUTDNIbjk0RlpjU3hqR2k3LUNmekIxWDMzM2VtOWlEOWQ2VGxhT1hNVV9Xbk1OcTg4UFdkUTh1eGdWOHU4OGNnTG5Fd0lGSHNkczdHYnUxcEtFY2FpUm1CSUd3Vnk1dHZVTm5ZUDBROHE1MTlVN3hyb214SEVfUWN5M0d4NmppQVNw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWGZnVFU5VEU0bGdvQ2h2alRWNGxlU3BSaHEwR2dROUlmdTRmT0wwVXpXM1R1R0tDb0x3aDBzNjZCUXlYZ05YY2MzZnhWUDJjajFnQ3Q3UEZuVE9icjNaYUtVbVdFR1V4Um5pcFEzdzZVS3FGN0NSSkI2aHI1U2VoNmNMazJZcDVZMlp0QlpyZkpNcEY4ODFjLVdlZi1neENzTUYtRUxqZTRwcWhqenUyTGdwUDZkbjYyY052ZFpKQy1NNTNB?oc=5"
     }
    ]
   },
@@ -537,10 +542,6 @@
     {
      "nome": "G1",
      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOVBnVUhKR29mUnlyZHNFS2luZkJEZTRPbkh2ellMNFpPTGdtR21oMXNjWFlDWkpwMzJfUVQwbkhRVkhIdnVlbENUa0FkVEZwWGhXUU5JUjM3WXAzTWxFdGFaMTA0TGExV19LMHpxVG9tQUUzYm85N1AtV0RnVVd4UV9DcGpaMGJ6VDJYb0tRWjk3WUFmMWtUdEdpTFN6aGh2TEZyTlBZTU1jbEMzbnhxdHRuRHZVZ2FrOGxoV0NwS2plbjBVZUE2bWZPX3NXVmpiZ1BOMHN0eEVibWZRT0s2aFZPMWVmWjVCV1BRYzZTY9IB7wFBVV95cUxQOVBnVUhKR29mUnlyZHNFS2luZkJEZTRPbkh2ellMNFpPTGdtR21oMXNjWFlDWkpwMzJfUVQwbkhRVkhIdnVlbENUa0FkVEZwWGhXUU5JUjM3WXAzTWxFdGFaMTA0TGExV19LMHpxVG9tQUUzYm85N1AtV0RnVVd4UV9DcGpaMGJ6VDJYb0tRWjk3WUFmMWtUdEdpTFN6aGh2TEZyTlBZTU1jbEMzbnhxdHRuRHZVZ2FrOGxoV0NwS2plbjBVZUE2bWZPX3NXVmpiZ1BOMHN0eEVibWZRT0s2aFZPMWVmWjVCV1BRYzZTYw?oc=5"
-    },
-    {
-     "nome": "G1",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPek12LWFiRXYxRkFsRkJZVm8wZGNsR1hjcmpuak9qMGhtbFZkdVlyR09TWjFXRlVGcGprb0NJZ2t0ZjR6MFljbzUwalpubVppdjRfNnJITTRRN3FsbDlfR0pNbzhmS1g0ejF1d1BZdjVZT25ZTy1aZ04yNEFtNkxOZUpOdC1lRWhNMnRtOHljSU14eVdZS0d1V244OGlQa2txX3hQODc1LU4xekRPTEVhNlhfSnhoQ1lLbFVzb1pFRGFOMmJsOHVJZGJGUW54ZG0weGUxdFBsM2xaNHcwbHhtYURoTnl0R2JKZjZiMjZJRdIB7wFBVV95cUxPek12LWFiRXYxRkFsRkJZVm8wZGNsR1hjcmpuak9qMGhtbFZkdVlyR09TWjFXRlVGcGprb0NJZ2t0ZjR6MFljbzUwalpubVppdjRfNnJITTRRN3FsbDlfR0pNbzhmS1g0ejF1d1BZdjVZT25ZTy1aZ04yNEFtNkxOZUpOdC1lRWhNMnRtOHljSU14eVdZS0d1V244OGlQa2txX3hQODc1LU4xekRPTEVhNlhfSnhoQ1lLbFVzb1pFRGFOMmJsOHVJZGJGUW54ZG0weGUxdFBsM2xaNHcwbHhtYURoTnl0R2JKZjZiMjZJRQ?oc=5"
     }
    ]
   },
