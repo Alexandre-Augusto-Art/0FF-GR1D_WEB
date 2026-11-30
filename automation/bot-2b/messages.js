@@ -6,6 +6,7 @@ const MAX_LEN = 3800;          // o Telegram aceita 4096
 const MAX_FACTCHECKS = 10;     // checagens listadas por resumo
 const MAX_POSTS = 3;           // W4K3 e Motivação: se acumular (PC desligado vários dias), só os mais recentes
 const ATOS_POR_BLOCO = 4;      // atos de um mesmo estado que ficam juntos na mesma mensagem
+const MAX_CAPTION = 1000;      // legenda de vídeo: o Telegram aceita 1024 caracteres visíveis
 
 // Uma fala por mensagem, escolhida pelo id (sempre a mesma para o mesmo conteúdo).
 const VOICE = {
@@ -46,6 +47,14 @@ function chunk(header, pieces, footer) {
   return parts.map(all);
 }
 
+/** Texto como o Telegram conta (sem as tags e com as entidades HTML resolvidas). */
+const visible = s => s.replace(/<[^>]*>/g, '').replace(/&(amp|lt|gt|quot);/g, 'x');
+/** Endereço público do vídeo da reflexão (só arquivos do próprio site, como o content-loader.js aceita). */
+function videoUrl(e) {
+  const src = e?.video?.src;
+  return typeof src === 'string' && /^assets\/videos\/[\w./-]+\.mp4$/.test(src) && !src.includes('..') ? SITE + src : null;
+}
+
 /** Dia de AAAA-MM-DD + n dias. */
 const addDays = (iso, n) => new Date(Date.parse(iso + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10);
 const WEEKDAY = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
@@ -53,29 +62,35 @@ const weekday = iso => WEEKDAY[new Date(iso + 'T12:00:00Z').getUTCDay()];
 
 // ---------- feeds ----------
 // label: nome no menu do bot; file: de onde vem; list(dados, agora): entradas (null = formato errado); id: id de cada uma;
-// relevant: quais viram aviso; format(entradas): mensagens prontas para o Telegram, [{ text, preview }].
+// relevant: quais viram aviso; ready: se já pode ser avisada (as que não estão prontas ficam para a próxima leitura);
+// format(entradas): mensagens prontas para o Telegram, [{ text, preview, video? }] (com video, o text vira a legenda).
 const FEEDS = {
   w4k3: {
     label: 'W4K3 PR0T0C0L (notícia do dia)',
     file: 'data/reflections.json',
     list: d => (Array.isArray(d) ? d : null),
     id: e => e.id,
+    // O vídeo da reflexão sai depois do texto (o render termina mais tarde): o aviso espera por ele.
+    // Se o vídeo não sair até o fim do dia seguinte, o aviso vai só com o texto.
+    ready: (e, now) => Boolean(videoUrl(e)) || !(e.date >= addDays(todayBR(now), -1)),
     format: entries => entries.slice(-MAX_POSTS).map(e => {
       const r = e.reflection || {};
       const n = e.news || {};
-      return {
-        text: join([
-          pick(VOICE.w4k3, e.id),
-          `<b>W4K3 PR0T0C0L · ${ddmm(e.date)}</b>`,
-          '',
-          `<b>${esc(r.title)}</b>`,
-          esc(cut(stripHtml(r.excerpt || r.content), 400)),
-          '',
-          n.link ? `📰 ${esc(n.source || 'Fonte')}: ${link(n.link, cut(n.title || n.link, 120))}` : null,
-          `▶ ${link(SITE + 'w4k3-protocol.html', 'Ler a reflexão completa')}`,
-        ]),
-        preview: false,
-      };
+      const video = videoUrl(e);
+      const text = size => join([
+        pick(VOICE.w4k3, e.id),
+        `<b>W4K3 PR0T0C0L · ${ddmm(e.date)}</b>`,
+        '',
+        `<b>${esc(cut(r.title || '', 150))}</b>`,
+        esc(cut(stripHtml(r.excerpt || r.content), size)),
+        '',
+        n.link ? `📰 ${esc(n.source || 'Fonte')}: ${link(n.link, cut(n.title || n.link, 120))}` : null,
+        `▶ ${link(SITE + 'w4k3-protocol.html', 'Ler a reflexão completa')}`,
+      ]);
+      if (!video) return { text: text(400), preview: false };
+      let size = 400;
+      while (size > 0 && visible(text(size)).length > MAX_CAPTION) size -= 50;
+      return { text: text(size), preview: false, video };
     }),
   },
 

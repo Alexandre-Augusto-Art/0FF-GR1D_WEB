@@ -10,7 +10,7 @@ function check(name, fn) {
   catch (err) { failed++; console.log(`✗  ${name}\n     ${err.message}`); }
 }
 const NOW = Date.parse('2026-11-17T12:00:00-03:00');
-const refl = id => ({ id, date: id, news: { title: 'Notícia', link: 'https://x.com/n', source: 'Nexo' }, reflection: { title: `Título <${id}>`, excerpt: 'Resumo & mais' } });
+const refl = (id, video = { src: `assets/videos/w4k3/${id}.mp4` }) => ({ id, date: id, news: { title: 'Notícia', link: 'https://x.com/n', source: 'Nexo' }, reflection: { title: `Título <${id}>`, excerpt: 'Resumo & mais' }, ...(video ? { video } : {}) });
 const ato = (id, extra = {}) => ({ id, titulo: `Ato ${id}.`, tipo: 'convocacao', uf: 'SP', cidade: 'São Paulo', data: '2026-11-18', publicadoEm: '2026-11-17T10:00:00Z', fonte: { nome: 'J', url: 'https://j.com/' + id }, ...extra });
 const fc = n => ({ title: `Checagem ${n}.`, link: `https://agencia.com/${n}`, source: 'Lupa', date: `2026-11-17T${String(n % 24).padStart(2, '0')}:00:00Z`, rating: 'FALSO' });
 
@@ -106,6 +106,35 @@ check('W4K3 acumulado: só os 3 mais recentes', () => {
   const s = withSubs({ 1: { topics: ['w4k3'], ufs: [] } }, { w4k3: ['x'] });
   collect(s, { w4k3: ['2026-11-12', '2026-11-15', '2026-11-13', '2026-11-14'].map(refl) }, NOW);
   assert.deepStrictEqual(s.outbox.map(m => /· (\d\d)\/11/.exec(m.text)[1]), ['13', '14', '15']);
+});
+check('W4K3: o aviso espera o vídeo e vai junto com ele', () => {
+  const s = withSubs({ 1: { topics: ['w4k3'], ufs: [] } }, { w4k3: ['2026-11-16'] });
+  assert.strictEqual(collect(s, { w4k3: [refl('2026-11-17', null)] }, NOW), 0, 'sem vídeo ainda: espera');
+  assert.deepStrictEqual(s.seen.w4k3, ['2026-11-16'], 'não marca o que está esperando');
+  assert.strictEqual(collect(s, { w4k3: [refl('2026-11-17')] }, NOW), 1);
+  assert.strictEqual(s.outbox[0].video, 'https://alexandre-augusto-art.github.io/0FF-GR1D_WEB/assets/videos/w4k3/2026-11-17.mp4');
+});
+check('W4K3: vídeo que não sai até o fim do dia seguinte não segura o aviso', () => {
+  const s = withSubs({ 1: { topics: ['w4k3'], ufs: [] } }, { w4k3: ['x'] });
+  const late = Date.parse('2026-11-18T23:00:00-03:00');
+  assert.strictEqual(collect(s, { w4k3: [refl('2026-11-17', null)] }, late), 0, 'no dia seguinte ainda espera');
+  assert.strictEqual(collect(s, { w4k3: [refl('2026-11-17', null)] }, late + 2 * 3600e3), 1);
+  assert.strictEqual(s.outbox[0].video, undefined);
+});
+check('W4K3: só vídeo do próprio site', () => {
+  const s = withSubs({ 1: { topics: ['w4k3'], ufs: [] } }, { w4k3: ['x'] });
+  for (const src of ['https://mal.com/v.mp4', 'assets/videos/../x.mp4', 'assets/videos/v.exe']) {
+    assert.strictEqual(collect(s, { w4k3: [refl('2026-11-17', { src })] }, NOW), 0, src);
+  }
+});
+check('W4K3: legenda do vídeo cabe no limite do Telegram', () => {
+  const s = withSubs({ 1: { topics: ['w4k3'], ufs: [] } }, { w4k3: ['x'] });
+  const e = refl('2026-11-17');
+  e.reflection = { title: 'T'.repeat(300), excerpt: '&'.repeat(900) };
+  e.news = { title: 'N'.repeat(300), link: 'https://x.com/' + 'a'.repeat(300), source: 'Fonte' };
+  collect(s, { w4k3: [e] }, NOW);
+  const visible = s.outbox[0].text.replace(/<[^>]*>/g, '').replace(/&(amp|lt|gt|quot);/g, 'x');
+  assert.ok(visible.length <= 1024, String(visible.length));
 });
 check('Motivação: frase e autor', () => {
   const s = withSubs({ 1: { topics: ['motivacao'], ufs: [] } }, { motivacao: ['x'] });

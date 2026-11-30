@@ -96,16 +96,30 @@ async function listen(state) {
   }
 }
 
+// Depois do primeiro envio, o Telegram devolve um id do vídeo: os outros assinantes recebem por ele, sem baixar de novo.
+const videoIds = new Map();
+
 async function deliver(state) {
   while (state.outbox.length) {
     const m = state.outbox[0];
     let wait = 0;
     try {
-      const { status, json } = await call('sendMessage', { chat_id: m.chat, text: m.text, parse_mode: 'HTML', link_preview_options: { is_disabled: !m.preview } });
+      const cached = m.video && videoIds.get(m.video);
+      const { status, json } = m.video
+        ? await call('sendVideo', { chat_id: m.chat, video: cached || m.video, caption: m.text, parse_mode: 'HTML', supports_streaming: true }, 120e3)
+        : await call('sendMessage', { chat_id: m.chat, text: m.text, parse_mode: 'HTML', link_preview_options: { is_disabled: !m.preview } });
       const outcome = deliveryOutcome(status, json);
       if (outcome === 'auth') { log(`token recusado (${status}): rode o install.ps1 de novo`); return; }
+      if (outcome === 'sent' && m.video && json.result?.video?.file_id) videoIds.set(m.video, json.result.video.file_id);
       if (outcome === 'wait') wait = (json.parameters?.retry_after || 30) * 1000;
-      else {
+      else if (outcome === 'drop' && cached) {
+        videoIds.delete(m.video);       // id recusado: tenta de novo pelo endereço do vídeo
+      } else if (outcome === 'drop' && m.video) {
+        // vídeo recusado (o Telegram não conseguiu baixar, por exemplo): o aviso vai só com o texto
+        log(`vídeo do aviso ${m.feed} recusado (${json.description}): vai só o texto`);
+        delete m.video;
+        saveState(state);
+      } else {
         if (outcome === 'drop') log(`aviso ${m.feed} recusado: ${json.description}`);
         if (outcome === 'gone') forget(state, m.chat);
         state.outbox = state.outbox.filter(x => x !== m);   // a fila pode ter mudado enquanto enviava
@@ -143,7 +157,7 @@ async function main() {
     const datas = await fetchFeeds();
     for (const [key, feed] of Object.entries(FEEDS)) {
       const list = ((datas[key] && feed.list(datas[key], Date.now())) || []).filter(e => !feed.relevant || feed.relevant(e, Date.now()));
-      for (const m of feed.format(list.slice(0, key === 'w4k3' || key === 'motivacao' ? 1 : 5))) console.log(`\n----- ${key} -----\n${m.text}`);
+      for (const m of feed.format(list.slice(0, key === 'w4k3' || key === 'motivacao' ? 1 : 5))) console.log(`\n----- ${key} -----\n${m.video ? `[vídeo: ${m.video}]\n` : ''}${m.text}`);
     }
     return;
   }
