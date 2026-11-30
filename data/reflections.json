@@ -1,5 +1,103 @@
 [
   {
+    "id": "2026-11-30",
+    "date": "2026-11-30",
+    "news": {
+      "title": "ChatGPT terá integração nativa com o Android como o Gemini, afirma site",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/chatgpt-para-android-pode-ficar-quase-tao-util-quanto-o-gemini-indica-vazamento/",
+      "summary": "Encontradas dentro do app ChatGPT, linhas de código sugerem que a IA da OpenAI será capaz de iniciar chamadas, enviar mensagens e controlar a mídia do celular",
+      "source": "Estadão",
+      "publishedDate": "2026-11-30"
+    },
+    "reflection": {
+      "title": "OpenAI quer ler sua tela do celular",
+      "content": "<p>Acorda. Isso é com você. Você acha que está apenas trocando uma ideia com o celular? Pensa de novo.</p>\n<p><strong>A OpenAI quer ler suas mensagens e controlar suas chamadas de voz.</strong></p>\n<p>Te venderam um assistente inteligente. É apenas um espião de bolso.</p>\n<p>Segundo o Estadão, linhas de código sugerem que a IA poderá tirar uma captura da tela para compreender o contexto.</p>\n<p>Suas conversas privadas e contatos salvos agora podem ser lidos por uma máquina.</p>\n<p><strong>Sejamos claros: quem controla a tela do seu celular decide o que você vê.</strong></p>\n<p><strong>Você pede uma ajuda. Ela lê sua vida.</strong></p>\n<p>Hora de acordar. Dá para esperar o próximo comando de voz. Ou dá para abrir o celular e cortar as permissões desse aplicativo hoje.</p>\n<p><strong>Agora você sabe a verdade. Resistir é sua única opção.</strong></p>",
+      "excerpt": "OpenAI planeja integrar ChatGPT ao Android para ler sua tela e controlar funções do celular.",
+      "beats": [
+        {
+          "lado": "chamado",
+          "fala": "Acorda. Isso é com você. Você acha que está apenas trocando uma ideia com o celular? Pensa de novo.",
+          "legenda": "APENAS TROCANDO",
+          "cena": "mascara"
+        },
+        {
+          "lado": "acusacao",
+          "fala": "A OpenAI quer ler suas mensagens e controlar suas chamadas de voz.",
+          "legenda": "MENSAGENS E CONTROLAR",
+          "cena": "marca"
+        },
+        {
+          "lado": "promessa",
+          "fala": "Te venderam um assistente inteligente. É apenas um espião de bolso.",
+          "legenda": "assistente inteligente",
+          "cena": "comercial"
+        },
+        {
+          "lado": "prova",
+          "fala": "Segundo o Estadão, linhas de código sugerem que a IA poderá tirar uma captura da tela para compreender o contexto.",
+          "legenda": "CÓDIGO SUGEREM",
+          "cena": "manchete"
+        },
+        {
+          "lado": "rosto",
+          "fala": "Suas conversas privadas e contatos salvos agora podem ser lidos por uma máquina.",
+          "legenda": "CONVERSAS PRIVADAS",
+          "cena": "dinheiro"
+        },
+        {
+          "lado": "leitura",
+          "fala": "Sejamos claros: quem controla a tela do seu celular decide o que você vê.",
+          "legenda": "SEJAMOS CLAROS",
+          "cena": "mascara"
+        },
+        {
+          "lado": "faca",
+          "fala": "Você pede uma ajuda. Ela lê sua vida.",
+          "legenda": "PEDE UMA AJUDA",
+          "cena": "cartela"
+        },
+        {
+          "lado": "escolha",
+          "fala": "Hora de acordar. Dá para esperar o próximo comando de voz. Ou dá para abrir o celular e cortar as permissões desse aplicativo hoje.",
+          "legenda": "E VOCÊ?",
+          "cena": "portas"
+        },
+        {
+          "lado": "assinatura",
+          "fala": "Agora você sabe a verdade. Resistir é sua única opção.",
+          "legenda": "",
+          "cena": "assinatura"
+        }
+      ],
+      "denuncia": {
+        "alvo": "OpenAI",
+        "situacao": "plano",
+        "vitima": "usuários de celular",
+        "jaz": "SUA PRIVACIDADE"
+      }
+    },
+    "sources": [
+      {
+        "title": "ChatGPT terá integração nativa com o Android como o Gemini, afirma site",
+        "link": "https://www.estadao.com.br/tecmundo/produto-e-review/chatgpt-para-android-pode-ficar-quase-tao-util-quanto-o-gemini-indica-vazamento/",
+        "source": "Estadão",
+        "date": "2026-11-30"
+      }
+    ],
+    "tags": [
+      "reflexão",
+      "notícia",
+      "antisistema",
+      "crítica",
+      "notícia-do-dia",
+      "OpenAI"
+    ],
+    "video": {
+      "src": "assets/videos/w4k3/2026-11-30.mp4",
+      "poster": "assets/videos/w4k3/2026-11-30.jpg"
+    }
+  },
+  {
     "id": "2026-11-27",
     "date": "2026-11-27",
     "news": {
