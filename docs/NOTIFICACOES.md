@@ -5,7 +5,7 @@ conversa com ela, e cada pessoa escolhe ali o que quer receber:
 
 | Aviso | Quando chega |
 |---|---|
-| W4K3 PR0T0C0L | reflexão nova publicada |
+| W4K3 PR0T0C0L | reflexão nova, **junto com o vídeo** (o aviso espera o vídeo ficar pronto; se ele não sair até o fim do dia seguinte, vai só o texto) |
 | Motivação Diária | frase nova |
 | Organize-se | atos **convocados** que ainda vão acontecer, numa mensagem por rodada. A pessoa pode escolher os estados; atos nacionais também chegam |
 | Fact Check | resumo das checagens novas das agências (as 10 mais recentes) |

@@ -4,7 +4,7 @@
  *   offset,                                  próxima atualização do Telegram a ler
  *   seen:   { feed: [ids já tratados] },
  *   subs:   { chatId: { topics: [feed], ufs: [UF] } },   ufs vazio = todos os estados
- *   outbox: [{ chat, feed, text, preview }]  avisos prontos, ainda não entregues
+ *   outbox: [{ chat, feed, text, preview, video? }]  avisos prontos, ainda não entregues (video: URL; text vira a legenda)
  * }
  * Só existe entrada em subs para quem tem algum aviso ligado. Nada além disso é guardado sobre a pessoa.
  */
@@ -119,7 +119,8 @@ function collect(state, datas, now = Date.now()) {
       continue;
     }
     const seen = new Set(state.seen[key]);
-    const fresh = entries.filter(e => !seen.has(feed.id(e)));
+    // o que ainda não está pronto (W4K3 sem o vídeo) não é marcado: volta na próxima leitura
+    const fresh = entries.filter(e => !seen.has(feed.id(e)) && (!feed.ready || feed.ready(e, now)));
     if (!fresh.length) continue;
     // O state é gravado inteiro (com a fila) de uma vez, então nada se perde no meio.
     // Os ids que saíram do feed continuam aqui: uma notícia que some e volta não é avisada de novo.
