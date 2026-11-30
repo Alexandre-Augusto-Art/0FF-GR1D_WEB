@@ -1,6 +1,6 @@
 {
-  "greeting": "Conexão estabelecida. Sou o assistente da DEDSEC. Pergunte sobre qualquer ferramenta do site ou escolha um tópico abaixo.",
-  "fallback": "Não encontrei nada sobre isso no sistema. Tente reformular ou escolha um dos tópicos abaixo.",
+  "greeting": "Conexão estabelecida. Sou a 2B. Pergunte sobre qualquer ferramenta do site.",
+  "fallback": "Não encontrei nada sobre isso no sistema. Tente reformular a pergunta.",
   "entries": [
     {
       "id": "site",
