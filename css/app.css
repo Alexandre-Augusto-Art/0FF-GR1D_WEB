@@ -1,8 +1,8 @@
 /* ===== Tema "app de celular" compartilhado =====
    .hub = a home (css/hub.css completa o resto).
    .app = páginas internas: banner de operação tingido
-   com a cor da página (--c), conteúdo num painel e barra "Voltar" embaixo.
-   A barra de baixo é criada por js/app-chrome.js. */
+   com a cor da página (--c) e conteúdo num painel com barra própria
+   (Voltar + "i" com a explicação da página), criada por js/app-chrome.js. */
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=VT323&display=swap');
 
 .hub, .app {
@@ -17,11 +17,10 @@
    ===================================================================== */
 .app {
   --c: #7cff3a;
-  --app-bar-h: 52px;
   background: #000;
   background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1.2px);
   background-size: 6px 6px;
-  padding-bottom: calc(var(--app-bar-h) + 0.5rem);
+  padding-bottom: 1rem;
 }
 .app #bg-triangles,
 .app .scanlines { display: none; }
@@ -79,26 +78,61 @@
   border: 5px solid #5a5a5a;
   border-top-width: 0;
 }
-.app .page-content::before {
-  /* faixa cinza do topo com a aba central */
-  content: '';
-  display: block;
+/* barra cinza do topo do painel: Voltar à esquerda, aba "i" no centro */
+.app-panel-bar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: stretch;
   height: 46px;
-  margin: 0 -1.4rem 1.2rem;
-  background:
-    linear-gradient(90deg, transparent calc(50% - 32px), #a9a9a9 calc(50% - 32px), #a9a9a9 calc(50% + 32px), transparent calc(50% + 32px)),
-    #5a5a5a;
+  margin: 0 -1.4rem;
+  background: #5a5a5a;
 }
-.app .page-content::after {
-  /* "i" da aba */
-  content: 'i';
-  position: absolute; top: 6px; left: 50%; transform: translateX(-50%);
+.app-back {
+  justify-self: start; align-self: center;
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  margin-left: 0.5rem;
+  background: var(--hub-gray); color: #000;
+  border: 2px solid #8a8a8a;
+  font-family: 'Oswald', sans-serif; font-weight: 500;
+  font-size: 1.05rem; letter-spacing: 0.04em; text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.1rem 0.7rem;
+}
+.app-back::before { content: '◀'; font-size: 0.8rem; }
+.app-back:hover, .app-back:focus-visible { background: #fff; }
+.app-info-btn {
+  width: 64px;
+  display: grid; place-items: center;
+  background: #a9a9a9;
+  border: 0; cursor: pointer; padding: 0;
+}
+.app-info-btn span {
   width: 34px; height: 34px; border-radius: 50%;
   background: #000; color: #fff;
   font: 700 1.3rem/34px 'Oswald', sans-serif; text-align: center;
 }
+.app-info-btn:hover, .app-info-btn[aria-expanded="true"] { background: var(--c); }
+.app-back:focus-visible, .app-info-btn:focus-visible { outline: 3px solid var(--c); outline-offset: 2px; }
 
-/* o voltar de cima vira a barra de baixo (o script marca) */
+/* explicação da página (abre pelo "i") */
+.app-info {
+  margin: 0 -1.4rem;
+  padding: 1rem 1.4rem 1.1rem;
+  background: #161616;
+  border-bottom: 3px solid var(--c);
+}
+.app-info[hidden] { display: none; }
+.app-info-title {
+  display: block;
+  font-family: 'VT323', monospace;
+  font-size: 1.35rem; letter-spacing: 0.1em;
+  color: var(--c);
+  margin-bottom: 0.35rem;
+}
+.app-info p { margin: 0; line-height: 1.55; color: #e6e6e6; }
+.app-panel-spacer { height: 1.2rem; }
+
+/* o "← VOLTAR" antigo do topo vai para a barra do painel (o script marca) */
 .app .back-button.app-moved { display: none; }
 
 .app .page-header {
@@ -154,47 +188,18 @@
   margin-top: 1.5rem;
 }
 
-/* ---------- barra de baixo ("Voltar") ---------- */
-.app-bar {
-  position: fixed; left: 0; right: 0; bottom: 0; z-index: 900;
-  height: var(--app-bar-h);
-  display: flex; align-items: center; justify-content: space-between;
-  background: var(--hub-gray);
-  border-top: 3px solid #8a8a8a;
-  padding: 0 1rem;
-}
-.app-bar a {
-  display: inline-flex; align-items: center; gap: 0.5rem;
-  color: #000; text-decoration: none;
-  font-family: 'Oswald', sans-serif; font-weight: 500;
-  font-size: 1.5rem; letter-spacing: 0.02em;
-  padding: 0.2rem 0.3rem;
-}
-.app-bar a:hover, .app-bar a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
-.app-bar-key {
-  width: 26px; height: 26px; border-radius: 50%;
-  background: #000; color: var(--hub-gray);
-  display: inline-grid; place-items: center;
-  font: 700 0.85rem/1 'Oswald', sans-serif;
-}
-
-/* chatbot acima da barra */
-.app .dsa-toggle { bottom: calc(var(--app-bar-h) + 1rem); }
-.app .dsa-panel { bottom: calc(var(--app-bar-h) + 1rem + 72px); }
-
 @media (max-width: 600px) {
   .app .page-content { margin: 0.8rem 0.5rem 0; padding: 0 0.9rem 1.2rem; border-width: 0 4px 4px; }
-  .app .page-content::before { margin: 0 -0.9rem 1rem; }
+  .app-panel-bar, .app-info { margin-left: -0.9rem; margin-right: -0.9rem; }
+  .app-info { padding-left: 0.9rem; padding-right: 0.9rem; }
   .app .content-section { padding: 1.1rem; }
 }
 
-/* dentro do app 2B: o app já tem banner e voltar próprios */
-.in-app .app-bar { display: none !important; }
-.in-app .app { padding-bottom: 1rem; }
+/* dentro do app 2B: o app já tem banner e voltar próprios (o "i" continua) */
+.in-app .app-back { display: none; }
 .in-app .app .page-content { margin-top: 0.5rem; }
-.in-app .app { --app-bar-h: 0px; }
 
 @media print {
-  .app-bar { display: none !important; }
+  .app-panel-bar, .app-info { display: none !important; }
   .app { padding: 0; background: #fff; }
 }
