@@ -1,71 +1,71 @@
 {
- "updatedAt": "2026-11-30T22:35:35.392Z",
+ "updatedAt": "2026-12-01T08:45:33.763Z",
  "buscas": [
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 16,
-   "atos": 0
+   "manchetes": 45,
+   "atos": 1
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 16,
+   "manchetes": 42,
    "atos": 1
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 38,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 21,
+   "manchetes": 50,
    "atos": 3
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 29,
+   "manchetes": 30,
    "atos": 1
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 29,
+   "manchetes": 30,
    "atos": 3
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 56,
    "atos": 0
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 67,
-   "atos": 4
+   "manchetes": 32,
+   "atos": 2
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 50,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 24,
+   "manchetes": 25,
    "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 28,
-   "atos": 2
+   "manchetes": 29,
+   "atos": 1
   },
   {
    "busca": "MS",
@@ -76,156 +76,119 @@
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 31,
    "atos": 0
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 33,
-   "atos": 1
+   "manchetes": 18,
+   "atos": 0
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 11,
    "atos": 2
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 25,
-   "atos": 0
+   "manchetes": 59,
+   "atos": 2
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 21,
+   "manchetes": 25,
    "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 17,
+   "manchetes": 12,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
    "manchetes": 18,
-   "atos": 4
+   "atos": 2
   },
   {
    "busca": "RN",
    "ok": true,
    "manchetes": 25,
-   "atos": 3
+   "atos": 0
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 55,
-   "atos": 4
+   "manchetes": 57,
+   "atos": 2
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 42,
+   "manchetes": 12,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 26,
+   "manchetes": 9,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 29,
+   "manchetes": 28,
    "atos": 0
   },
   {
    "busca": "SP",
    "ok": true,
    "manchetes": 30,
-   "atos": 3
+   "atos": 2
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 42,
+   "manchetes": 8,
    "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 42,
    "atos": 1
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 62,
    "atos": 2
   },
   {
    "busca": "movimentos",
    "ok": true,
    "manchetes": 52,
-   "atos": 4
+   "atos": 2
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 30,
-   "atos": 8
+   "manchetes": 56,
+   "atos": 9
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 59,
-   "atos": 4
+   "manchetes": 29,
+   "atos": 1
   }
  ],
  "eventos": [
-  {
-   "id": "eac695e966b7",
-   "titulo": "Professores instalam greve em ato na frente da ALE-AM nesta segunda",
-   "tipo": "convocacao",
-   "uf": "AM",
-   "publicadoEm": "2026-11-30T08:00:00.000Z",
-   "fonte": {
-    "nome": "Amazonas1",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc2daYWRNUWZ6SVgtVjh1S0xlMldOUF9Ub1dyX3pnZnNCUUJUVU9GMFp1NnFwc25jWkRNbTZ1bmxQcDdsM1d0X2x5WUlnSWl0OHdyR2drQWNxc2ZkM0swUTJnSXFEOEh6ZnEzOUdmT3pWRjBCTDlJY29TQ3RKN1NmOUp5cjlNMThqXzI4Xy05ZmdGYlBHSFZWNQ?oc=5"
-   },
-   "data": "2026-11-30"
-  },
-  {
-   "id": "662e388aa6dd",
-   "titulo": "Palestina Livre: segunda-feira (30/11) é dia de ato no Rio de Janeiro -",
-   "tipo": "convocacao",
-   "uf": "RJ",
-   "publicadoEm": "2026-11-26T14:09:01.000Z",
-   "fonte": {
-    "nome": "Sindipetro RJ -",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX04zMUp4VkVXNFZrQUVhWTZBcWJlTlhlWmJUdjlDbkhlemNOX3Z0T2xhYlNYYkpyWlotUElNVWhUeGdkUlVBOUhEUmVzdWMxU0N0VElLdUg1anRSUjdOS1MydmtyUEJxYVhuenVHaGZrZG5ZMDFSb25NenFieHVqdVJsNlhlU19hZTU4VnFZN3lrYTJlZm80ag?oc=5"
-   },
-   "cidade": "Rio de Janeiro",
-   "data": "2026-11-30"
-  },
-  {
-   "id": "b968ad9ef3c5",
-   "titulo": "Manifestação de interesse para remoção de servidores da Seduc-MT começa em 30 de novembro",
-   "tipo": "convocacao",
-   "uf": "MT",
-   "publicadoEm": "2026-11-24T10:34:00.000Z",
-   "fonte": {
-    "nome": "Seduc - MT",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQXdmZVhWSU5sVUQ1cnFWbUdzNlNVb01QTEtpWmxNdG85Sk9hNTVCX3c0c1hwNlYzcGUzd2txbk5tOVVFZmNkNXlENTNqMHN4MWE3Q0JPS2FsZ2xQY1RXQTdCbEtTczhBZE9wZ01yVkZRRUgzVWw3MDJXSWFUR2lad0RvbFg2YXBfbzNHODNWMWtrYk5lWUlGNU5oMGZjSTlXRFZjNEJDSjNRd2xwaks0R2t2UVBFMnVjLUJ0QWNkUkktb0pfZFMwMmh5cWRTQmtUT2hraTllQnp1NVZ1anc?oc=5"
-   },
-   "data": "2026-11-30"
-  },
   {
    "id": "dc497ef69d97",
    "titulo": "Sindicatos deflagram greve geral com início em 12 de janeiro e servidores tomam as ruas em protesto contra Aurélio Goiano",
@@ -237,6 +200,18 @@
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT3lha1JxWTktbjhRUEU4ekQ5S1dhcUVuRDFXZzVGZXJBRFVkbk5ncXZMS283SEV1emFvYWg4d3FESnBYT1F0cHY0RmtNajBTM2NKT1hWRm95WE9yQzRBLUVYNElVYk5yclVvM2xoMzl5d21NdDZZSTRwcU8yYmdNZWU0N2luNWptYmNPMXFYVzZzbWVWWkJFOHkxR081c2R6Tkk0ZEg3enVrS3J3aklTeVBsU2k5ZWw0dXRlZkpfMGlEWHhoZnFzSkdhZWxQSEdYQjAtX0lZTV9RWkZ5QTFROEQzcnRHR2lP?oc=5"
    },
    "data": "2027-01-12"
+  },
+  {
+   "id": "e132b7ce38bd",
+   "titulo": "Médicos de UPAs no Rio fazem protesto e atendem apenas emergências devido à redução nos salários dos plantões, gerando caos no atendimento à população.",
+   "tipo": "cobertura",
+   "uf": "RJ",
+   "publicadoEm": "2026-12-01T02:30:00.000Z",
+   "fonte": {
+    "nome": "Repórter Maceió",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZWU4dEw3OV9OV2JmeUFGYkoySTZVNlNxaXk1S1c0S1pXQ0k5LWxXWEk4aS1BUXJNY0cxUDJGb1ZPbXNVNDFuTDdTNW4ydWRkZWpvUzk1VUgtWXBnTW1IeGtkcXdodEpQS1R5Q3V4ZXRHT05wVG5HQ0dXV1FPUWtyNmtNaTM1TWRpUjc2cTBOdkNDQkMxbzVCWGdwSkFoanljM2sxTFRrZU50SmtRMlByUGZVejh1T202amxUOTdxWXcyRUNEdHJzRFJEOHo2aTRTMW9JLXZvb0ZKVzhjcUY4X2Q2ckl3MUZuZjhHbFd4V1VnQVJDOVN5elgtZ0NfZWl5VlNxcE9CTEduV0dn?oc=5"
+   },
+   "cidade": "Rio de Janeiro"
   },
   {
    "id": "5d454ccd5bb9",
@@ -281,10 +256,6 @@
     {
      "nome": "ES Hoje",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNnR4SDJjQ2tVOTZCZ2pXb0Z2aGJhQlJPRXkxTkpBaFZ3ZVh2eG1NcE05MmF4UVRDZTFpQlJIM29YTFhKV1pGN2FpU1lvMk5ldVlnUzNSTmE4X25RaG9zcjJhVmFLMFVzQUpqTk5VOTJwZFRSVFdWV1RWNmJBVHM?oc=5"
-    },
-    {
-     "nome": "A Gazeta",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5"
     }
    ]
   },
@@ -439,41 +410,6 @@
    "cidade": "São Paulo"
   },
   {
-   "id": "e84fe63ad725",
-   "titulo": "Sindicato realiza protesto contra venda de ações da Bahiagás em Salvador",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-11-27T21:16:00.000Z",
-   "fonte": {
-    "nome": "MundoBA",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZzBZYnJ1VmtqTkw5U1dzV3NqY1gySjRkdGVzY0dTTGVDMzY1ZDdEa3Z2eTJ1T2VaWVZldElrYjJHaWMyaVNUMlVLVEViU0Mtc2hFaUhTNXVUbkRXWXJQdVg5ZXBXZkJ3SlhxR191ekF3YlljU0gwbS1sSFNqSWs0azVQdFZ6WGJzMkNTQ1ozbXVpQTBuQ1dhYnVWNUhUZFVEUUJkUThjSUg?oc=5"
-   },
-   "cidade": "Salvador"
-  },
-  {
-   "id": "dcedd9286df2",
-   "titulo": "VÍDEO: Manifestação contra privatização da Bahiagás reúne trabalhadores em Salvador",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-11-27T21:15:00.000Z",
-   "fonte": {
-    "nome": "Bahia Notícias",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcUhQbTNpWEZIZFVUeXFYeFZwRlJTVmFUcmd0VmhYZzBnRVZNM1g4Yy1JU2J2emg1U2xlNFI5Rm00THR2ZWZPaEJMSWJjYzlLdm5VaGRqZ1dBaGZCMGt1STZJSF9FZ0V5RW9YdGhHeHlmOE41Q0xjSnRsS0hHVmNTR1RnUEt4QmZBZWFRN0VreUdvV19hcXlOc0duVnFmRkQwUHZuZ0hsRlV1LTlObGt0ZXhMUHBSVXd0RjNka21sem5INkxYeDRRZnB3?oc=5"
-   },
-   "cidade": "Salvador"
-  },
-  {
-   "id": "e2e501172964",
-   "titulo": "Protesto de servidores termina em confusão e interrompe sessão no RS",
-   "tipo": "cobertura",
-   "uf": "RS",
-   "publicadoEm": "2026-11-27T20:40:51.000Z",
-   "fonte": {
-    "nome": "UOL Notícias",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVVp6QnJGSHB5OWpnRDQxR1pnWnVfWGQ5Q3NNZ3ZFZUF5RlNYa2lHVkQ4Q0drZjJvcFk3aWpvMHp4MVZwQnpONkpvLXI4RnBKZ2RYYjdEWHliZVIwUTZzLWlIWk1KWW9Sd25DNTJ6eFVfUGhDRS0yR0t4dEh2cnU4dGVBZ3EwU2Z6WXhwaldHSVBVQTJIb0xJa0h5Y3NzdDZ0X0dQcEhTY08wOWxnOE12MElVU3dvbTNweUlHQzBuNVBGRWo3SXJmSmlndXk4M2pqU1FWaDNn?oc=5"
-   }
-  },
-  {
    "id": "775f948b420b",
    "titulo": "Trabalhadores dos Correios na Paraíba aprovam estado de greve e preparam mobilização nacional",
    "tipo": "convocacao",
@@ -483,35 +419,6 @@
     "nome": "Brasil de Fato",
     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdWFLWV92TGhnbEEyWk1LRG5aZmIyZU4tcWc4QVV4VWxDVW9XVVNROW5JX002TGdUTTh6VEh3eFIzdjYzVmxoWUd6UDJReFEzZ21BSU41UEFSOHBfMFQ0QmozTW5TQ2FiTWczY1ZmNjVqa2xNY29HRmVKNUNuMU1lNko0elh1dHpVYk5vaXgzZWRXNHRoVEhtYXJDQXg2eHZ6LXZHRjJoS3VJNVQ5QzVZSWpQQmdHS0hMSUt2S0FBSEpIaVRNaFJNQm5JeTFKUDJneFU3Zm8tNWx6MjNuM29vaDdOOHVIM2VnVldHaFdQY2h6UzVfQXc?oc=5"
    }
-  },
-  {
-   "id": "7096f16da9bf",
-   "titulo": "Sampi Campinas: Camprev: sindicato critica PT, PCdoB e PSOL por manifestação",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-11-27T17:11:21.000Z",
-   "fonte": {
-    "nome": "sampi.net.br",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQXzhBa3FZOHB5SFA0dHhCMEhhOHBrb0Y3WF8xTG1acHR6U193R2hNaUxmVW5tQW1JMVZoczFUNlA4S2NLY1B2eGp5NzRiVWJyenFwelV1N3Bib3RTLXZnRzE4N1YzSWZlTUN6QURuVnBKQ2ZRY1YxX1otRFB3RTZwWXhELXBtMXFTd2ZQb1hGbjV2cUwzSDR1WEFKVS1QQjZlMENQcFplSlZYMXhsZUpqS0taaVYtZWNMTmJWX2NIVQ?oc=5"
-   },
-   "cidade": "Campinas"
-  },
-  {
-   "id": "c701b8bf8563",
-   "titulo": "Ato lembra duplo feminicídio no CEFET-RJ",
-   "tipo": "cobertura",
-   "uf": "RJ",
-   "publicadoEm": "2026-11-27T17:09:00.000Z",
-   "fonte": {
-    "nome": "Agência Brasil",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUTFuNkRXVVZlUUEzU2w1TVB1Snl0bGt0VU91SGpScWZPS2JoN0N1UTk3aDNsZktHV1QzUjZSMlpESmJBaVhUZzkybzhTQ3pOM0tDQ3lza1VzNzM3d3lLVzFCR21yckt5d0pIRVNRRkIzZ0pYYXVybzJ6VG5CVzJBMzhKTmhtTHdiSEFfMnNQaXNVQlBlZE5Wc2NsWmozd1pr?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Agência Brasil",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2lKOXloWG5RZEhrOW55MFpXVkprYUlvbjQxOUdRUXl6YVVHdjZ2NFRCTXVxUE5mV2JsN1dfd1hlM3haNURzU2pLRGVrYkxtTmNGU3FsY1htNXF2U0lKRTZuZ1RXcC1HVEduM1MzYWtuQnREZkk3UHpseXpEdDRZQUhRVnlKQ2NxbHVhMHRMTjNyWlZOWmFpUGVLUWpRQU5H?oc=5"
-    }
-   ]
   },
   {
    "id": "d7f585cf76f2",
@@ -548,59 +455,6 @@
    "cidade": "Rio de Janeiro"
   },
   {
-   "id": "c4c607e94bd3",
-   "titulo": "Cidade de Salvador (BA) é sacudida por manifestações contra o genocídio do povo preto, o ‘tesouraço’ e a extrema-direita",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-11-27T15:34:03.000Z",
-   "fonte": {
-    "nome": "A Nova Democracia",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPanVhZ0dFNG5SNEd3Z3V3YUk2NksxdGpsU21kT0FVbi05LTJfTzRSREp3TzB6T2ZlRUIyQTcxYzVvRzFlUXg1Z3VqaWVfX1I5NFBhS1QxVmtPRjBvNzhUSWJUODIzUW42SDdXMU84V1VyYVk5Yi1pUlljUk4tcXJ4aXZKVzNBREJRVzN5c0QwZm43S244M19kRHZqaHIxTldHWThRU3AwTERxUG9FY2VMLW5wZS1GZ0FfS3E5eUZzVXczQVFXNWxFRmdJSUFJWmdnVkVVQVpORTVmZ3hnXzRQeQ?oc=5"
-   },
-   "cidade": "Salvador"
-  },
-  {
-   "id": "32b2bb7fb025",
-   "titulo": "Seduc confirma datas e locais das formaturas militares após manifestação de pais e estudantes em Mato Grosso",
-   "tipo": "cobertura",
-   "uf": "MT",
-   "publicadoEm": "2026-11-27T14:51:00.000Z",
-   "fonte": {
-    "nome": "Perrengue Mato Grosso",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ2pBbG5jYUJrOHN3cmJ3U1FTMlhRUlY0dUJNMWt1RlVfaWpjZ2VISVJVOEE2NERwYTIzaFY5UUFXR2U5UW8yS240eTB5aTA0Q0JGZ2wzbUN5Sm9jNzFFaXNzXzRZUXE3dkc4UGo4NWQ5UVhwVmJYaWxEaW16N3VfbDZKRC1SZDJoVm1Fc041UlVRLVV2cjRCZndYVGR5dVhUZ0ZRb3NoVzNvV2dxa0lmdm5taG1laEg3UTNMa091MzNROWMyZ3MwQmdsRGVYTUJ5OGJNVFl0M3JIMXQwSzdYRWg3QndxQXEyV1E?oc=5"
-   }
-  },
-  {
-   "id": "6194c7520f82",
-   "titulo": "MST bloqueia BR-155 em protesto por desapropriação de fazenda em Marabá, no PA",
-   "tipo": "cobertura",
-   "uf": "PA",
-   "publicadoEm": "2026-11-27T13:53:05.000Z",
-   "fonte": {
-    "nome": "G1",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeTZhYkQtYmI3UmQ0a25HOUNBSEkwYU1QYllMN2p4WE1MUkZkWDNkNkR6cWlla3U3dkwyQXo5VWUzUFYwMnQ2S3ZiaW95WERpNE0wcW5tWXlIajdEd19ZektCSGM2dFoxdFczVzRFZVNjY2VYYkI1dF9NNDRSaHd3cm82bUlEcjhUMkYwallrdHdTMVJ0QkxXSG1Ub01feXRiNTcyeFBWdHlwekJBQUN3UnVhNENmdjRnSXhIc0FhVGg5TFQxelhlY19ndktIV2YtUDVvMklxR2t5WXVqQkFaedIB7wFBVV95cUxPek12LWFiRXYxRkFsRkJZVm8wZGNsR1hjcmpuak9qMGhtbFZkdVlyR09TWjFXRlVGcGprb0NJZ2t0ZjR6MFljbzUwalpubVppdjRfNnJITTRRN3FsbDlfR0pNbzhmS1g0ejF1d1BZdjVZT25ZTy1aZ04yNEFtNkxOZUpOdC1lRWhNMnRtOHljSU14eVdZS0d1V244OGlQa2txX3hQODc1LU4xekRPTEVhNlhfSnhoQ1lLbFVzb1pFRGFOMmJsOHVJZGJGUW54ZG0weGUxdFBsM2xaNHcwbHhtYURoTnl0R2JKZjZiMjZJRQ?oc=5"
-   },
-   "cidade": "Marabá"
-  },
-  {
-   "id": "707603cc7a23",
-   "titulo": "Protesto bloqueia acesso à Câmara de Campinas e trava votação da reforma da Previdência Municipal",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-11-27T13:28:34.000Z",
-   "fonte": {
-    "nome": "Hora Campinas",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTUxhQVRjWWVlVFVhRjFkOE1RUkZuM2R6MUFKM3RHdVAtNjlSZm5rTGZTd2RUcUNnSlZlS3I4TWJsdGRhWlFJTEhtOFVwZVRUTDNIbjk0RlpjU3hqR2k3LUNmekIxWDMzM2VtOWlEOWQ2VGxhT1hNVV9Xbk1OcTg4UFdkUTh1eGdWOHU4OGNnTG5Fd0lGSHNkczdHYnUxcEtFY2FpUm1CSUd3Vnk1dHZVTm5ZUDBROHE1MTlVN3hyb214SEVfUWN5M0d4NmppQVNw?oc=5"
-   },
-   "cidade": "Campinas",
-   "outrasFontes": [
-    {
-     "nome": "Hora Campinas",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWGZnVFU5VEU0bGdvQ2h2alRWNGxlU3BSaHEwR2dROUlmdTRmT0wwVXpXM1R1R0tDb0x3aDBzNjZCUXlYZ05YY2MzZnhWUDJjajFnQ3Q3UEZuVE9icjNaYUtVbVdFR1V4Um5pcFEzdzZVS3FGN0NSSkI2aHI1U2VoNmNMazJZcDVZMlp0QlpyZkpNcEY4ODFjLVdlZi1neENzTUYtRUxqZTRwcWhqenUyTGdwUDZkbjYyY052ZFpKQy1NNTNB?oc=5"
-    }
-   ]
-  },
-  {
    "id": "9eb5afe08754",
    "titulo": "Protesto de servidores atrasa sessão extraordinária na Câmara de Campinas",
    "tipo": "convocacao",
@@ -625,34 +479,6 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNODU4VEtucHJkTDFpcERTdHUycDJHTlZyMXI0ZUhMSVdnbk1sbGFBOGY2RzBfRW93SjRoX29HZ044aVRBQ0duOFdCMElPd1l1SERiQkZaWm1WemxYYkRpdTE1a2VkRWo5cm84VVJGSUUzbGlBRlhXeXk5UW5jeFRveTJISEVzMmxX?oc=5"
     }
    ]
-  },
-  {
-   "id": "6c49ab468fbe",
-   "titulo": "Protesto contra reforma da Previdência provoca tumulto em Câmara do RS",
-   "tipo": "cobertura",
-   "uf": "RS",
-   "publicadoEm": "2026-11-27T11:18:01.000Z",
-   "fonte": {
-    "nome": "G1",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMWh3d0FZcVNxNG9PQjRxOGZNdV8tazlGZmZKZ2dmanA5UW9CLXVEckxrQUhFbFVuNkQ1allsYlAtbXlCUDZFZG1DUDNReFhFN0RyR1B2OFJXMW4zZ2Nvc2ZSQjNvUktIUXVPY3Jpc3NpNmtRTXRTYk5FU2VqU21kRzBxTVdsWE96bUJhdVZfTy15Q0hUejMzb2JZV21NT0RVOVBiaHhiQ2hPeU52NVhyZXYtUTFsN05zZFJsdmJZclpRMlE3b0xCTl9QX3JOd9IB3AFBVV95cUxQSXhYV1otcmIyaTJQNWc2aVhjRkduQXRvWDJCZmlsaFA2U3JVRDh0bUJqNzRzd3psSEdERU9WaGtZdXVYbXhQMWo0X2RtVEVQN1JwbEpMc29kX3dJbWJoTzBqYkk4N1o4UVR1NWp4ODNNbHpxMEVqM3ZtVzdTc1hJZklnMUUyVWVyTDJGNXZnd2pwc2FobVZXbWwxMU16WC1yV2t1Y1VkMm9USk95M0FIckFvQTRyUnN1MWxSU0o2WTF4ckRvb1UzSzhfVUxwYmlYOERjQ3dHY1BkLWFN?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "G1",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeXdlU1lnRkJfU3pIUUFmUnQyeTBYTjU4N0RMUnl2MXNta3k5OV9la2FsWU1qNFdqeXdWR242Qk9IcWNzVmtWaDVCc3N1ckpQdUZQb1ppbzc4Skc4Tndpbk1NRkpnMk11NElxNE1RNUd0dTRVb1VmUExBWDZyR0lWY0xEaGdINklGRWNtdXFmSUl5SUxNTzZkTHIwLXdsMUt3Y2E3aE9HeTdxZ2ZQUU9CVkxyOWk5aEdwVkxFNtIBywFBVV95cUxPMUZ6amJvdU9wRDBqRHlKcUJ0bkRpNU0yQ0l1czc2cUk3eUxuaWdVQ1VxelQwYVh6QXRkekUtdmN5SDRFZWthaFNUTGJFQjBYRHJZNkZhU05OYS1HRVp0T0wxX0c0Skx6UlZaWjJycDVMQ2Zqdk1BMlNvX2xkUDJEZGt4WUhXc09DQVhHTEFoN0ZOTm85UDlrRGVVc2VLSGlMNk1Gd3h1TVloWVc4cnE1bHN5ZXlpdEVFNVg5Nkw4ZGVxM2M1SEwyMjFyMA?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "d432c082a5b3",
-   "titulo": "DF: ato no Gama reage a suposto caso de homofobia",
-   "tipo": "cobertura",
-   "uf": "DF",
-   "publicadoEm": "2026-11-27T06:01:00.000Z",
-   "fonte": {
-    "nome": "www.correiodamanha.com.br",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOREdWVXVHazQ4dDhRRkpIM19JNmpjU0I1ZzVqaGs2MWhuR09Za3VlR0hxdkRXQ2VpaWhtb3FESHY1N0NwZmJ4ejB4cW93RXc2YXVidy1oSFdwaFE5SUVMdFNibEJGeXptTkVVOC0zT19kRjh3NGhBSWtOTVpYQmFWMmNoN1g3cnZ0TF92ak1VQ0ppZDRxSWx0NG9HcXBlZmc0b3V1bm1kUUc5eEZ5a2RRUTFDc0ZIaVNZdTh2X2ZfRWxfSWJFa3lv?oc=5"
-   }
   },
   {
    "id": "a8abe28c4ccb",
