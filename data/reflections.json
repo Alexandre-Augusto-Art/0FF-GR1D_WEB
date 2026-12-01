@@ -1,5 +1,103 @@
 [
   {
+    "id": "2026-12-01",
+    "date": "2026-12-01",
+    "news": {
+      "title": "Resistência latino-americana frustra plano de dominação regional de Trump",
+      "link": "https://www.intercept.com.br/2026/11/30/trump-america-latina-derrotas-doutrina-donroe/",
+      "summary": "O avanço dos EUA sobre a América Latina parecia inevitável, mas a resistência à Doutrina Donroe já está dificultando a vida do governo Trump. O post Resistência latino-americana frustra plano de dominação regional de Trump apareceu primeiro em Intercept Brasil.",
+      "source": "Intercept Brasil",
+      "publishedDate": "2026-11-30"
+    },
+    "reflection": {
+      "title": "O governo Trump causou colapso em Cuba",
+      "content": "<p>Isto é uma transmissão do W4K3. Você acha que o preço da comida é o único custo? Repara.</p>\n<p><strong>O governo Trump roubou o prato de comida de cubanos com o embargo.</strong></p>\n<p>Te venderam resolver problemas. Entregaram um colapso humanitário.</p>\n<p>Segundo o Intercept Brasil, a ONU já alertava que Cuba enfrentava um colapso humanitário em decorrência do embargo.</p>\n<p>Mais de 240 civis perderam a vida em operações militares ilegais do governo Trump.</p>\n<p><strong>Sejamos claros: quem impõe o bloqueio para controlar a região também é responsável pelas mortes.</strong></p>\n<p><strong>Você assiste de longe. Eles impõem o bloqueio.</strong></p>\n<p>Hora de acordar. Dá para torcer para o próximo embargo não chegar. Ou dá para se juntar a quem já está lutando contra isso na sua cidade.</p>\n<p><strong>Agora você sabe a verdade. Resistir é sua única opção.</strong></p>",
+      "excerpt": "O plano de Trump para a região está deixando um rastro de mortes e fome.",
+      "beats": [
+        {
+          "lado": "chamado",
+          "fala": "Isto é uma transmissão do W4K3. Você acha que o preço da comida é o único custo? Repara.",
+          "legenda": "TRANSMISSÃO DO W4K3",
+          "cena": "mascara"
+        },
+        {
+          "lado": "acusacao",
+          "fala": "O governo Trump roubou o prato de comida de cubanos com o embargo.",
+          "legenda": "COMIDA DE CUBANOS",
+          "cena": "marca"
+        },
+        {
+          "lado": "promessa",
+          "fala": "Te venderam resolver problemas. Entregaram um colapso humanitário.",
+          "legenda": "te venderam resolver problemas. Entregaram um colapso humanitário",
+          "cena": "comercial"
+        },
+        {
+          "lado": "prova",
+          "fala": "Segundo o Intercept Brasil, a ONU já alertava que Cuba enfrentava um colapso humanitário em decorrência do embargo.",
+          "legenda": "COLAPSO HUMANITÁRIO",
+          "cena": "manchete"
+        },
+        {
+          "lado": "rosto",
+          "fala": "Mais de 240 civis perderam a vida em operações militares ilegais do governo Trump.",
+          "legenda": "240 CIVIS PERDERAM",
+          "cena": "fantoche"
+        },
+        {
+          "lado": "leitura",
+          "fala": "Sejamos claros: quem impõe o bloqueio para controlar a região também é responsável pelas mortes.",
+          "legenda": "RESPONSÁVEL PELAS MORTES",
+          "cena": "mascara"
+        },
+        {
+          "lado": "faca",
+          "fala": "Você assiste de longe. Eles impõem o bloqueio.",
+          "legenda": "IMPÕEM O BLOQUEIO",
+          "cena": "cartela"
+        },
+        {
+          "lado": "escolha",
+          "fala": "Hora de acordar. Dá para torcer para o próximo embargo não chegar. Ou dá para se juntar a quem já está lutando contra isso na sua cidade.",
+          "legenda": "E VOCÊ?",
+          "cena": "portas"
+        },
+        {
+          "lado": "assinatura",
+          "fala": "Agora você sabe a verdade. Resistir é sua única opção.",
+          "legenda": "",
+          "cena": "assinatura"
+        }
+      ],
+      "denuncia": {
+        "alvo": "Governo Trump",
+        "situacao": "fato",
+        "vitima": "Povo de Cuba e civis em operações militares",
+        "jaz": "SUA DIGNIDADE"
+      }
+    },
+    "sources": [
+      {
+        "title": "Resistência latino-americana frustra plano de dominação regional de Trump",
+        "link": "https://www.intercept.com.br/2026/11/30/trump-america-latina-derrotas-doutrina-donroe/",
+        "source": "Intercept Brasil",
+        "date": "2026-11-30"
+      }
+    ],
+    "tags": [
+      "reflexão",
+      "notícia",
+      "antisistema",
+      "crítica",
+      "notícia-do-dia",
+      "Governo Trump"
+    ],
+    "video": {
+      "src": "assets/videos/w4k3/2026-12-01.mp4",
+      "poster": "assets/videos/w4k3/2026-12-01.jpg"
+    }
+  },
+  {
     "id": "2026-11-30",
     "date": "2026-11-30",
     "news": {
