@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T20:44:02.469Z",
+ "updatedAt": "2026-12-01T02:45:39.832Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -15,7 +15,7 @@
   {
    "name": "Boatos.org",
    "ok": true,
-   "count": 18
+   "count": 20
   },
   {
    "name": "E-farsas",
@@ -34,6 +34,171 @@
   }
  ],
  "items": [
+  {
+   "title": "Golpe cita que Coca-Cola está dando R$ 300 de presente de Natal para quem responder a questionário e compartilhar no WhatsApp",
+   "link": "https://www.boatos.org/brasil/coca-cola-esta-dando-r-300-de-presente-de-natal-no-whatsapp.html",
+   "source": "Boatos.org",
+   "date": "2026-12-01T01:48:05.000Z",
+   "rating": "GOLPE",
+   "summary": "Boatos.org Boato – A Coca-Cola está dando R$ 300 de presente de Natal para quem responder a um questionário e compartilhar um link com amigos e grupos no WhatsApp. Análise Uma mensagem que circula nas redes sociais e no WhatsApp afirma que a Coca-Cola estaria oferecendo R$…"
+  },
+  {
+   "title": "É falso o site que anuncia vale-presente na Farmácias Pague Menos",
+   "link": "https://www.agencialupa.org/verificacao/2026/11/30/e-falso-o-site-que-anuncia-vale-presente-na-farmacias-pague-menos",
+   "source": "Agência Lupa",
+   "date": "2026-11-30T20:59:18.000Z",
+   "rating": "FALSO",
+   "summary": "Página usa logotipo da rede para coletar dados pessoais; promoção não existe"
+  },
+  {
+   "title": "É golpe site que oferece investimento em nome do Mercado Livre",
+   "link": "https://www.agencialupa.org/verificacao/2026/11/30/e-golpe-site-que-oferece-investimento-em-nome-do-mercado-livre",
+   "source": "Agência Lupa",
+   "date": "2026-11-30T20:52:10.000Z",
+   "rating": "GOLPE",
+   "summary": "Uma página na internet anuncia a possibilidade de investimento no Mercado Livre, alegando ganhos de 815% nos últimos cinco anos. Para solicitar informações, é preciso preencher um formulário com nome completo, e-mail e telefone. É falso, trata-se de um golpe. Por WhatsApp,…"
+  },
+  {
+   "title": "É falsa a capa de O Globo sobre fuga de Flávio Bolsonaro usando vestido; imagem foi criada por IA",
+   "link": "https://www.agencialupa.org/verificacao/2026/11/30/e-falsa-a-capa-de-o-globo-sobre-fuga-de-flavio-bolsonaro-usando-vestido-imagem-foi-criada-por-ia",
+   "source": "Agência Lupa",
+   "date": "2026-11-30T20:39:22.000Z",
+   "rating": "FEITO COM IA",
+   "summary": "Conteúdo viral foi gerado com uso de tecnologia da OpenAI"
+  },
+  {
+   "title": "É de 2022 o vídeo em que Gusttavo Lima comenta críticas a shows",
+   "link": "https://www.agencialupa.org/verificacao/2026/11/30/e-de-2022-o-video-em-que-gusttavo-lima-comenta-criticas-a-shows",
+   "source": "Agência Lupa",
+   "date": "2026-11-30T20:32:11.000Z",
+   "rating": "ANTIGO",
+   "summary": "Em 30 de maio de 2022, cantor fez uma live sobre a polêmica dos cachês pagos com dinheiro público"
+  },
+  {
+   "title": "Alexandre de Moraes não foi preso em aeroporto ao tentar fugir do Brasil",
+   "link": "https://www.agencialupa.org/verificacao/2026/11/30/alexandre-de-moraes-nao-foi-preso-em-aeroporto-ao-tentar-fugir-do-brasil",
+   "source": "Agência Lupa",
+   "date": "2026-11-30T20:24:27.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Publicação no Threads leva a um vídeo do YouTube que não apresenta provas da suposta prisão do ministro do STF"
+  },
+  {
+   "title": "É falso que o Pé-de-Meia Universitário foi cancelado por falta de verba",
+   "link": "https://www.agencialupa.org/verificacao/2026/11/30/e-falso-que-o-pe-de-meia-universitario-foi-cancelado-por-falta-de-verba",
+   "source": "Agência Lupa",
+   "date": "2026-11-30T20:12:46.000Z",
+   "rating": "FALSO",
+   "summary": "Ministro da Educação, Leonardo Barchini, anunciou que o pagamento inicia em março de 2027"
+  },
+  {
+   "title": "Caso de irregularidades em prova de Medicina ocorreu na Argentina, não no Brasil",
+   "link": "https://www.estadao.com.br/estadao-verifica/medicos-ia-prova-argentina",
+   "source": "Estadão Verifica",
+   "date": "2026-11-30T19:54:59.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "Vídeo mostra cobrança por auxílio em Pernambuco, não manifestação contra Lula",
+   "link": "https://www.estadao.com.br/estadao-verifica/video-mostra-cobranca-por-auxilio-em-pernambuco-nao-manifestacao-contra-lula",
+   "source": "Estadão Verifica",
+   "date": "2026-11-30T19:44:01.000Z",
+   "rating": "FORA DE CONTEXTO"
+  },
+  {
+   "title": "É falso que Thiago Lacerda tenha sido preso no Rio de Janeiro em 28 de novembro de 2026",
+   "link": "https://www.boatos.org/entretenimento/thiago-lacerda-foi-preso-no-rio-de-janeiro-em-28-de-novembro-de-2026.html",
+   "source": "Boatos.org",
+   "date": "2026-11-30T19:41:14.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – O ator Thiago Lacerda teria sido preso no Rio de Janeiro em 28 de novembro de 2026. Análise Uma publicação nas redes sociais afirma que o ator Thiago Lacerda teria sido preso no Rio de Janeiro em 28 de novembro de 2026. A mensagem é acompanhada por uma…"
+  },
+  {
+   "title": "Carro anunciado por R$ 9 mil nas redes não é vendido no Brasil e deve chegar com preço muito maior",
+   "link": "https://www.estadao.com.br/estadao-verifica/falso-carro-eletrico-chines-99-mil-reais",
+   "source": "Estadão Verifica",
+   "date": "2026-11-30T19:40:04.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "É falso que o apóstolo Valdemiro Santiago tenha morrido em novembro de 2026",
+   "link": "https://www.boatos.org/religiao/apostolo-valdemiro-santiago-morreu-em-novembro-de-2026.html",
+   "source": "Boatos.org",
+   "date": "2026-11-30T19:39:40.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – O apóstolo Valdemiro Santiago, fundador da Igreja Mundial do Poder de Deus, teria morrido em novembro de 2026. Análise Uma imagem que circula nas redes sociais anuncia a suposta morte do apóstolo Valdemiro Santiago, fundador da Igreja Mundial do Poder de…"
+  },
+  {
+   "title": "Vídeo em que padre Marcelo Rossi fez alerta sobre quatro pessoas que você nunca deve ajudar é deepfake criado por IA",
+   "link": "https://www.boatos.org/religiao/padre-marcelo-rossi-fez-alerta-sobre-quatro-pessoas-que-voce-nunca-deve-ajudar.html",
+   "source": "Boatos.org",
+   "date": "2026-11-30T19:36:04.000Z",
+   "rating": "FEITO COM IA",
+   "summary": "Boatos.org Boato – Padre Marcelo Rossi teria feito um alerta sobre quatro tipos de pessoas que ninguém deveria ajudar, incluindo pessoas ingratas, que não querem mudar, que se fazem de vítimas e que sugam a energia dos outros. Análise Circula nas redes sociais um vídeo que…"
+  },
+  {
+   "title": "Postagem omite que ação penal contra Trabuco foi arquivada por falta de provas",
+   "link": "https://www.estadao.com.br/estadao-verifica/postagem-omite-que-acao-penal-contra-trabuco-foi-arquivada-por-falta-de-provas",
+   "source": "Estadão Verifica",
+   "date": "2026-11-30T19:34:20.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "Autoatendimento no Atacadão existe desde 2018 e não tem relação com fim da escala 6x1",
+   "link": "https://www.estadao.com.br/estadao-verifica/autoatendimento-atacadao-nao-tem-relacao-6x1",
+   "source": "Estadão Verifica",
+   "date": "2026-11-30T19:29:07.000Z",
+   "rating": "ANTIGO"
+  },
+  {
+   "title": "Não há registro de chegada ao Brasil de 750 mil caixas inteligentes para supermercados",
+   "link": "https://www.estadao.com.br/estadao-verifica/navio-com-750-mil-caixas-inteligentes-para-supermercados-acaba-de-chegar-ao-brasil-falso",
+   "source": "Estadão Verifica",
+   "date": "2026-11-30T19:13:16.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "Vídeo de homem pegando pombos com rede foi gravado no México, e não na Argentina",
+   "link": "https://www.estadao.com.br/estadao-verifica/argentina-comum-carne-pombo-enganoso",
+   "source": "Estadão Verifica",
+   "date": "2026-11-30T19:00:07.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "Erros de digitação explicam registro de mesmo título de eleitor de mesários em cidades distantes",
+   "link": "https://www.estadao.com.br/estadao-verifica/erros-de-digitacao-explicam-registro-de-mesmo-titulo-de-eleitor-de-mesarios-em-cidades-distantes",
+   "source": "Estadão Verifica",
+   "date": "2026-11-30T18:53:47.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "É golpe site que promete cestas de Natal da Bauducco",
+   "link": "https://www.agencialupa.org/verificacao/2026/11/30/e-golpe-site-que-promete-cestas-de-natal-da-bauducco",
+   "source": "Agência Lupa",
+   "date": "2026-11-30T17:33:35.000Z",
+   "rating": "GOLPE",
+   "summary": "Empresa esclareceu que a campanha é uma ação fraudulenta"
+  },
+  {
+   "title": "Documento da USAID não inocenta Bolsonaro; autorização para transição já era conhecida",
+   "link": "https://www.estadao.com.br/estadao-verifica/enganoso-documento-usaid-transicao-governo-inocenta-bolsonaro-golpe",
+   "source": "Estadão Verifica",
+   "date": "2026-11-30T15:35:32.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "Postagem que atribui preço do peru a resultado da eleição presidencial usa vídeo de 2025",
+   "link": "https://www.estadao.com.br/estadao-verifica/preco-peru-sadia-nao-aumentou-apos-eleicao",
+   "source": "Estadão Verifica",
+   "date": "2026-11-30T13:31:22.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "Governo identifica mais de mil anúncios ilegais na Meta ligados a casas de apostas",
+   "link": "https://www.estadao.com.br/estadao-verifica/governo-identifica-mais-de-mil-anuncios-ilegais-na-meta-ligados-a-casas-de-apostas",
+   "source": "Estadão Verifica",
+   "date": "2026-11-30T11:01:55.000Z",
+   "rating": "CHECAGEM"
+  },
   {
    "title": "É falso que Donald Trump tenha enviado soldados americanos ao Brasil após a eleição de Lula",
    "link": "https://www.boatos.org/politica/donald-trump-enviou-soldados-dos-estados-unidos-ao-brasil-apos-a-eleicao-de-lula.html",
