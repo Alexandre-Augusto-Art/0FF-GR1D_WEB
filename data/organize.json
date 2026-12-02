@@ -1,160 +1,160 @@
 {
- "updatedAt": "2026-12-02T06:56:23.820Z",
+ "updatedAt": "2026-12-02T15:19:43.734Z",
  "buscas": [
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 13,
+   "manchetes": 44,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 40,
-   "atos": 0
+   "manchetes": 16,
+   "atos": 1
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 39,
+   "manchetes": 11,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 51,
-   "atos": 3
+   "manchetes": 20,
+   "atos": 1
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 32,
-   "atos": 1
+   "manchetes": 61,
+   "atos": 3
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 62,
    "atos": 2
   },
   {
    "busca": "DF",
-   "ok": true,
-   "manchetes": 27,
-   "atos": 0
-  },
-  {
-   "busca": "ES",
-   "ok": true,
-   "manchetes": 32,
-   "atos": 2
-  },
-  {
-   "busca": "GO",
-   "ok": true,
-   "manchetes": 18,
-   "atos": 0
-  },
-  {
-   "busca": "MA",
-   "ok": true,
-   "manchetes": 44,
-   "atos": 1
-  },
-  {
-   "busca": "MT",
-   "ok": true,
-   "manchetes": 46,
-   "atos": 2
-  },
-  {
-   "busca": "MS",
-   "ok": true,
-   "manchetes": 58,
-   "atos": 3
-  },
-  {
-   "busca": "MG",
-   "ok": true,
-   "manchetes": 65,
-   "atos": 2
-  },
-  {
-   "busca": "PA",
-   "ok": true,
-   "manchetes": 23,
-   "atos": 0
-  },
-  {
-   "busca": "PB",
-   "ok": true,
-   "manchetes": 14,
-   "atos": 1
-  },
-  {
-   "busca": "PR",
-   "ok": true,
-   "manchetes": 25,
-   "atos": 1
-  },
-  {
-   "busca": "PE",
-   "ok": true,
-   "manchetes": 56,
-   "atos": 0
-  },
-  {
-   "busca": "PI",
    "ok": false,
    "manchetes": 0,
    "atos": 0
   },
   {
+   "busca": "ES",
+   "ok": true,
+   "manchetes": 30,
+   "atos": 5
+  },
+  {
+   "busca": "GO",
+   "ok": true,
+   "manchetes": 19,
+   "atos": 0
+  },
+  {
+   "busca": "MA",
+   "ok": true,
+   "manchetes": 43,
+   "atos": 1
+  },
+  {
+   "busca": "MT",
+   "ok": true,
+   "manchetes": 49,
+   "atos": 2
+  },
+  {
+   "busca": "MS",
+   "ok": true,
+   "manchetes": 30,
+   "atos": 2
+  },
+  {
+   "busca": "MG",
+   "ok": true,
+   "manchetes": 31,
+   "atos": 1
+  },
+  {
+   "busca": "PA",
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
+  },
+  {
+   "busca": "PB",
+   "ok": true,
+   "manchetes": 13,
+   "atos": 2
+  },
+  {
+   "busca": "PR",
+   "ok": true,
+   "manchetes": 25,
+   "atos": 0
+  },
+  {
+   "busca": "PE",
+   "ok": true,
+   "manchetes": 55,
+   "atos": 1
+  },
+  {
+   "busca": "PI",
+   "ok": true,
+   "manchetes": 48,
+   "atos": 0
+  },
+  {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 51,
    "atos": 4
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 60,
    "atos": 1
   },
   {
    "busca": "RS",
    "ok": true,
    "manchetes": 54,
-   "atos": 1
+   "atos": 2
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 42,
-   "atos": 0
+   "manchetes": 10,
+   "atos": 2
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 20,
+   "manchetes": 17,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 63,
-   "atos": 1
+   "manchetes": 60,
+   "atos": 2
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 25,
-   "atos": 2
+   "manchetes": 57,
+   "atos": 3
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 13,
+   "manchetes": 12,
    "atos": 0
   },
   {
@@ -166,29 +166,42 @@
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 58,
-   "atos": 2
+   "manchetes": 29,
+   "atos": 1
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 26,
+   "manchetes": 27,
    "atos": 0
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 59,
-   "atos": 10
+   "manchetes": 60,
+   "atos": 12
   },
   {
    "busca": "pautas",
    "ok": true,
    "manchetes": 26,
-   "atos": 3
+   "atos": 2
   }
  ],
  "eventos": [
+  {
+   "id": "72574b00d1c9",
+   "titulo": "Prestadores de serviço da Secretaria Municipal de Saúde (SMS) realizam um protesto, nesta quarta-feira (2), em frente à sede da pasta, em Maceió. Os trabalhadores denunciam estar há dois meses sem receber salários e…",
+   "tipo": "convocacao",
+   "uf": "AL",
+   "publicadoEm": "2026-12-02T14:18:28.000Z",
+   "fonte": {
+    "nome": "Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aLVI0VHpaeGxoSXNkVy1GZG5FQUdMQUw3VVhXaXpzcmo2RHdtbGlOS3puOEF1b2dIZmhtWTkzLS1zNmlacmtlV2pHUUlsTkJGRHdKTUtR?oc=5"
+   },
+   "cidade": "Maceió",
+   "data": "2026-12-02"
+  },
   {
    "id": "dc497ef69d97",
    "titulo": "Sindicatos deflagram greve geral com início em 12 de janeiro e servidores tomam as ruas em protesto contra Aurélio Goiano",
@@ -202,6 +215,80 @@
    "data": "2027-01-12"
   },
   {
+   "id": "3cd7fbc19f9f",
+   "titulo": "PCdoB de Pernambuco e artistas promovem ato de solidariedade a Cuba no Recife",
+   "tipo": "cobertura",
+   "uf": "PE",
+   "publicadoEm": "2026-12-02T15:11:00.000Z",
+   "fonte": {
+    "nome": "Portal Fala News",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWjZqaHMzZV85S19XbXBkQ0k0UXlHRXA2cFRrd0Z0d1BmZlZza0RiZXp3Qzdhc2NrR1Y2cFhGWEhWZjNSeS1uNnBWTjVvSEdER2hCLUdjbFZ3Nld0SEpSdGhwTFhTVWxhblZfVlh5UTdJSWduMkR4aDhjQVZPd0dESEdWeFZrTkNWTWM5NVdn?oc=5"
+   },
+   "cidade": "Recife"
+  },
+  {
+   "id": "0de80244e1e9",
+   "titulo": "Motoboys realizam manifestação em frente à Assembleia Legislativa e ao TJ-RO",
+   "tipo": "cobertura",
+   "uf": "RO",
+   "publicadoEm": "2026-12-02T14:52:23.000Z",
+   "fonte": {
+    "nome": "Expressão Rondônia",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlZlZFJrRW14dTNjcTIwNUc0QmNYUXd6aEVEdDhZZnFCX2I2d0VMdm1Vd01wUE1PU2JuWnE0VVl6aS00Z3NiM0JJaEVNanJVX3hoTE5sRm4tM3gzN0pVU1l4QlZEMThLZUQyRzZzVXJiaUMxQ3Y0cklhU2tDcVctcERtNnZIRGl5cllfcVd0S0ZtMWRXOXI0eEozLU9HNjFLUWI3VHJPRmt1V1BfZkxB?oc=5"
+   }
+  },
+  {
+   "id": "d295de6fa1d6",
+   "titulo": "Sindipetro-BA realiza protesto após acidentes com trabalhadores na Bahia",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-02T12:39:16.000Z",
+   "fonte": {
+    "nome": "Bnews",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUt2UTBoRGZ1RWtqdlNjVFhvRFZiOUw0QTJxRjdXR0Y4VHdrQUxMa1c4VTBZcVVkUnBqMGVLV3VoN2hfU1hweXE2S2MtV0dfZlNOQVNOTnlaSUJjOUVZZkNZOGdsbHNBZExGdTFmY1RSQ3pwZzZ0SnNscjdzTWd2RzJBUHB2cWpycEdTZC05ZGpNMGNFV2gyNXBTR1BxQS1YZ19adEE0bGpiZU81SW9zZ05HeUdXRklIMGtN0gHAAUFVX3lxTFBFckNSeHJ5bUNHZWFvU1djQUF6TUxzT3kzZWFuQ292VUl4QXdXSVBDTzdYLTFlUFFqbFBXemVDMXJjYW9FU0xDMVhzbkFxWTFtMUdmdFJtZFFockhtOFZjYXpuYnN4WnpfQmNwYXlGLUVEbk9ubEhUZDZRcnkwNDZwaUJRZzNudlJJWExRa2ZUc3NuVVE0WFRMcTI2VFlQaEstNzVSaWZ2bzduLU42czNHRFY3bDBJR0lKUUlORFBfYw?oc=5"
+   }
+  },
+  {
+   "id": "761b6f4eeddd",
+   "titulo": "Terminais da Grande Vitória ficam lotados em nova manifestação do Sindirodoviários-ES",
+   "tipo": "cobertura",
+   "uf": "ES",
+   "publicadoEm": "2026-12-02T12:31:48.000Z",
+   "fonte": {
+    "nome": "G1",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOV0ZjejE3OTRTdEVjOVRob2pQM0FpYUF3bm9oS29iOFNoTHRJakFhdlp2T1Y4NmM1LWZRWkwxT01yQ1hsS3NWRG9TV0tVSG5rMUVqNXdHMEtsNG1taUFKTDJWbkFPMlhMLUJMRUxyaDJiU1VTUzloTlg3d0hFNEtFSmZjNnJsTGRITmVUd1lsOERUQzFkWlBnSXJuMGJmQWxXcjVWQy1PNHVFOENfQkJJRExvM0c3cFpRNGgxc1ItNWgyYUdoX01YX29HS09xQ1dFcEptUE9UV29vaEItT1p3c3c0UmZmNFhrd0d2TVc2TDZ1a3NhQ3fSAYQCQVVfeXFMTktPbkRUZ2tVRE9qbDVaX001bVdXTmRucXZYdFRNUmhKZVpwM0N2cmZ5WEdJRXh3UGlmVUVGNWQ1cjgycTdhdE1GcVVnTGdfM3RqTTgxT200clBTQnNTdFhNSExTaHg4LWo3QkJ4T2piVVhLZDkzb3ppN3V4ZXBpVmdhcTBfUXN3T0Y5aUVVT2h3OVJJNm9uRk5xQ1FaOWpOQzlaZXh2Q1BiU2k1M3I1WVpfZmk1MWRNV09HS3FTNFE4Y0FhRWowOEN3ZWdtOE8yNVdSZVlyQ1lVZ2NPemhzd0xFR2xGZXFMTGxQUmxkSERXbG1lc1pSQVgzdVd1UDRUTTlLNnM?oc=5"
+   }
+  },
+  {
+   "id": "2f1f7722408f",
+   "titulo": "Passageiros reclamam de falta de ônibus e filas em novo ato do Sindirodoviários-ES",
+   "tipo": "cobertura",
+   "uf": "ES",
+   "publicadoEm": "2026-12-02T12:28:27.000Z",
+   "fonte": {
+    "nome": "G1",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXczdnUzeUZEUDBhTGs0M25icV8wM2NlQ2FUMDVhblBseXRKT1FTYmVpN1dnLVN2MFRnX1FxNVdRd25XOWYzZ1BTVEFaWXRPU1pYTXJoelRJNGVFalZMdlZFemVMSlE3WGM0d0lLY1VCMl9qbHZyeFlkRktPYzZDMjF2YzgwR01TMXhHZXB3UHFhWnQ4eHAwcmpQZ3VNSE01YkFzUlRnbTlsTmR6VHB0eXBPd21Xb09sdlI1Vkk1WWJ4TGZLMzdJUnFITG9PZjNjSVhIXzI2cXo3S2ZOLUZ3Q09jY1ZXcTZsSlY4WnRSZUFMak9ha1BVdXN1Qk5KZGJW0gGAAkFVX3lxTE5ldzN2dTN5RkRQMGFMazQzbmJxXzAzY2VDYVQwNWFuUGx5dEpPUVNiZWk3V2ctU3YwVGdfUXE1V1F3blc5ZjNnUFNUQVpZdE9TWlhNcmh6VEk0ZUVqVkx2VkV6ZUxKUTdYYzR3SUtjVUIyX2psdnJ4WWRGS09jNkMyMXZjODBHTVMxeEdlcHdQcWFadDh4cDByalBndU1ITTViQXNSVGdtOWxOZHpUcHR5cE93bVdvT2x2UjVWSTVZYnhMZkszN0lScUhMb09mM2NJWEhfMjZxejdLZk4tRndDT2NjVldxNmxKVjhadFJlQUxqT2FrUFV1c3VCTkpkYlY?oc=5"
+   },
+   "outrasFontes": [
+    {
+     "nome": "G1",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGlDTFU4TVZQc2JZSWJCTFozZ2dROXl2NG51bGZVS2tvVFNYMnRiWnN5YklBS29qVWprUU5lR2Q2RmkyVmFOUjRORTgycHN2b0t4NW9qQVdxTUVzbG5sTFRiQVlCVkktak1Ga3pGRDhHVUZEeklhN2IzMkMtYzNuTVZ1d0lJLU5MMWlackoyQUlKTVFvUndKSWVRaEdlczhsMnFZbGJIVmtLRXBKWF9jREVBTmxjV1VNWEUxSlRnXzFqRFlwM1ZHcERrVGFiNW52cl8zeGlNSdIB5gFBVV95cUxNLVU0OElDbjZhZFFxbHlETXFxVVpSaUlRUDY0SVBTOGhDSTRReDdPQlRya0tRUFVHb3ZBQXVPb2hwbjFINWxoUENFUXJCZWRlM1pfM3pHZ3NoR3M3RWF3TjFWYTlGSXZtRUp2MmtBdEg2dFdaMmdQQmp3d19tdUtWekExTzBiQ2ZTSXhrUW1zSVdMQ1VPeDNDd3UybGtWSUJSSFdYVGpnSDVrM2tqbnNMclMxZjZ3NThsdEFSQnRJVTR1SlRVYnZWa0o2WTk1YkFSS3FmWlVjMjZJbkRLNzNIcXR6bXNNZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "0846b13744bd",
+   "titulo": "VÍDEO: Motoboys protestam e pedem intensificação da Lei Seca em Porto Velho",
+   "tipo": "cobertura",
+   "uf": "RO",
+   "publicadoEm": "2026-12-02T10:42:24.000Z",
+   "fonte": {
+    "nome": "Diário da Amazônia",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUl4eWk1S3dfcjMzYlpSRkZ2cTlnUnBBWkNVZUpDeDlWUFFyamJZWXhtNS1Rc2JXQTBTTFBUQjZaQ0F5UVhkVEZXMEd2VGVzcXZ6aF9aZXE5WTJwNXhuZ1VaVWRHbkIzNUhuekRNSHRRX1QySFp1b21FYjNrOHE5dXFiYmJDcUotWHBQd2FjdTdNeHR2RE5oVlI0d05GOXQtWjZmampmcFlJRGpkUW9tdTdITGlUVWtvZm5Qb2d3WFk?oc=5"
+   },
+   "cidade": "Porto Velho"
+  },
+  {
    "id": "e500a4d88b6c",
    "titulo": "Ato solene na Alesp reafirma apoio e solidariedade ao povo palestino",
    "tipo": "cobertura",
@@ -211,13 +298,7 @@
     "nome": "Assembleia Legislativa do Estado de São Paulo",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQME81NTJ2bTZEWDRIaUs2b2NmMXZjenlDNGF0eFZ6bGE3SkJBYkl4UkpXd3Q0OThValA5bm4zV0VQbUNwR0dFOHItY192VDlrR1hyVk42WENVaS1LS3BEdTdLWUNnQkJvZkxtR3UzLTFFam8wdVF2OFd6NjBqMmxjTVVpdzA3NDJoY3d2a2NLUUVfQmVMRnUxT0hLMFoxWWh0YkVsYjlrUjh6R1NpbnBIMFdGZw?oc=5"
    },
-   "cidade": "São Paulo",
-   "outrasFontes": [
-    {
-     "nome": "Assembleia Legislativa do Estado de São Paulo",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUnpfRGd4ejgwTWltNm9QaHlic0daNUMxOGpLcDAwOWNYeVF2b1JnbmUxbXhCSThNbTZFTXhKU0ppTU83WENIeHF2dWkteFlIcHhmazZfaFdZMDhtMFhqMTZyc1JzeWczYndCNUhfNlM2NElwWWZKMEVjdktuaFdWWWg1cXJVR3NZNkRUQUdIUkNqSzFUWXd4QnJvQnhScndVRGVFZVc0Qkt1SnA1TTk4eA?oc=5"
-    }
-   ]
+   "cidade": "São Paulo"
   },
   {
    "id": "fa0470320ea0",
