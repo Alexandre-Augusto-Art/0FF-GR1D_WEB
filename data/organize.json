@@ -1,46 +1,46 @@
 {
- "updatedAt": "2026-12-01T08:45:33.763Z",
+ "updatedAt": "2026-12-02T06:56:23.820Z",
  "buscas": [
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 45,
-   "atos": 1
+   "manchetes": 13,
+   "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 42,
-   "atos": 1
+   "manchetes": 40,
+   "atos": 0
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 38,
+   "manchetes": 39,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 51,
    "atos": 3
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 30,
+   "manchetes": 32,
    "atos": 1
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 30,
-   "atos": 3
+   "manchetes": 60,
+   "atos": 2
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 27,
    "atos": 0
   },
   {
@@ -52,140 +52,140 @@
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 18,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 25,
-   "atos": 0
+   "manchetes": 44,
+   "atos": 1
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 29,
-   "atos": 1
+   "manchetes": 46,
+   "atos": 2
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 57,
-   "atos": 2
+   "manchetes": 58,
+   "atos": 3
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 31,
-   "atos": 0
+   "manchetes": 65,
+   "atos": 2
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 18,
+   "manchetes": 23,
    "atos": 0
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 11,
-   "atos": 2
+   "manchetes": 14,
+   "atos": 1
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 59,
-   "atos": 2
+   "manchetes": 25,
+   "atos": 1
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 25,
+   "manchetes": 56,
    "atos": 0
   },
   {
    "busca": "PI",
-   "ok": true,
-   "manchetes": 12,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 18,
-   "atos": 2
+   "manchetes": 52,
+   "atos": 4
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 25,
-   "atos": 0
+   "manchetes": 62,
+   "atos": 1
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 57,
-   "atos": 2
+   "manchetes": 54,
+   "atos": 1
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 12,
+   "manchetes": 42,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 9,
+   "manchetes": 20,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 28,
-   "atos": 0
+   "manchetes": 63,
+   "atos": 1
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 30,
+   "manchetes": 25,
    "atos": 2
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 8,
+   "manchetes": 13,
    "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 42,
-   "atos": 1
+   "manchetes": 46,
+   "atos": 2
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 58,
    "atos": 2
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 52,
-   "atos": 2
+   "manchetes": 26,
+   "atos": 0
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 56,
-   "atos": 9
+   "manchetes": 59,
+   "atos": 10
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 29,
-   "atos": 1
+   "manchetes": 26,
+   "atos": 3
   }
  ],
  "eventos": [
@@ -202,6 +202,89 @@
    "data": "2027-01-12"
   },
   {
+   "id": "e500a4d88b6c",
+   "titulo": "Ato solene na Alesp reafirma apoio e solidariedade ao povo palestino",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-01T20:23:00.000Z",
+   "fonte": {
+    "nome": "Assembleia Legislativa do Estado de São Paulo",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQME81NTJ2bTZEWDRIaUs2b2NmMXZjenlDNGF0eFZ6bGE3SkJBYkl4UkpXd3Q0OThValA5bm4zV0VQbUNwR0dFOHItY192VDlrR1hyVk42WENVaS1LS3BEdTdLWUNnQkJvZkxtR3UzLTFFam8wdVF2OFd6NjBqMmxjTVVpdzA3NDJoY3d2a2NLUUVfQmVMRnUxT0hLMFoxWWh0YkVsYjlrUjh6R1NpbnBIMFdGZw?oc=5"
+   },
+   "cidade": "São Paulo",
+   "outrasFontes": [
+    {
+     "nome": "Assembleia Legislativa do Estado de São Paulo",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUnpfRGd4ejgwTWltNm9QaHlic0daNUMxOGpLcDAwOWNYeVF2b1JnbmUxbXhCSThNbTZFTXhKU0ppTU83WENIeHF2dWkteFlIcHhmazZfaFdZMDhtMFhqMTZyc1JzeWczYndCNUhfNlM2NElwWWZKMEVjdktuaFdWWWg1cXJVR3NZNkRUQUdIUkNqSzFUWXd4QnJvQnhScndVRGVFZVc0Qkt1SnA1TTk4eA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "fa0470320ea0",
+   "titulo": "Pela vida das mulheres: Cristo Redentor de Araguaína será cenário de ato contra o feminicídio",
+   "tipo": "cobertura",
+   "uf": "TO",
+   "publicadoEm": "2026-12-01T19:24:00.000Z",
+   "fonte": {
+    "nome": "AF Notícias",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1djLUF2VGVRWW1pWmg0SmlReTl0eHpSZjNyeS02blZZWXRORE1yY1NtRTVBVndkNnpCV2FLVFpLT0xudHgzVlo2S3RNdUNIc2g2UVlkZ0p0c1YtZEJGb2IwS0pyOV82WDk4b0szeGxlN1FXMHhQLXh0YzhTeWJCbk45WFhiYUlvVmhLWGtJNFZ5ZUl4WlVHanU5Q2JVM1oyYkh4TUNaMHV2MFEwYl9LQWZtQVFvTmJWTjBKUl9FYmxhMW9l?oc=5"
+   },
+   "cidade": "Araguaína"
+  },
+  {
+   "id": "2fe9301fecf6",
+   "titulo": "Ato em Florianópolis protesta contra ameaça de despejo à retomada Laklãnõ-Xokleng em Três Barras",
+   "tipo": "cobertura",
+   "uf": "SC",
+   "publicadoEm": "2026-12-01T18:23:48.000Z",
+   "fonte": {
+    "nome": "A Nova Democracia",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdnI3N3ZaMkRsZVJtcVdoYUNBenhzS1VvMFFYWG1IYTFfOFpXNElNSnAyQTR2b1dDY2hza29NV1o2bEdOY3N2cC1YVi1vRVYtME85cTlvZXZCdmsyWHNQZTdNcW95RUxTOUJ0QTlwY0pnUUF3UHowWWlBZjlRM1RpekhmM0xrTmJUc2RjWjJDb1RDeVZSUFZMaE1kakh5Sko3a3A0VXNYc3ZGTmhweHU4ck1JOWxZeG1VM25qRTd6WUFZYXBtQ0Fj?oc=5"
+   },
+   "cidade": "Florianópolis"
+  },
+  {
+   "id": "ba537bfa00d7",
+   "titulo": "Trabalhadores do transporte escolar fazem protesto em Governador Valadares",
+   "tipo": "cobertura",
+   "uf": "MG",
+   "publicadoEm": "2026-12-01T16:04:00.000Z",
+   "fonte": {
+    "nome": "G1",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUTVIb2QwdkNUUUVmeXZRR0ZLLUhKeTVUUHNES3pLMUtHQU1VcnV3cjJVaTNRWDJWb04yZDlYeDlvRTVsejI2T2x1VE9CWU5vSTR5VXc1NlJEc19CRndjMS1xQVJGQ19ObW1yLTJxWThBZVBpXzRpNHpYU1VncF9JS0U2eFFxdnFkcS1VY2twNFllWWs3Z0VuY0FBNHNHYUgzVzhyRGRRa1E2WGg3eU9OdE1aN3hWMDVvYXNZMlpxQW9xSUNQaU1VNk5WMWdlUkx1NHlqblpsZVNxcXh0Y19KUWUxMNIB8gFBVV95cUxQX194TmEtaVhBNXpfRzQ4T2FsUkotRGszU19xT1lZQ19jZktNd0xrOTVZc213bEJaaU5BRElUMmgtZUZTd0hRSHh1d1JaMm0za3JRdkNLUUZ3UmUwSmtQaW5OLTROSk1aZHROcDV0LU9YYzZTajdhV0VtSlBqcS1XdlZaRFRGcWNBbDJnU0FNOEt6TVF2NTVldkxSclgxWll2cWlUVUxtTXUwbFJFZ1phSjNzN2lqa1Utb2wwZGZybjVOLUJ1bWtzTUNJTFhCNlJqTTA3QWRRU0Z2Sm52TFFFeG8xYmJDRXZrMmExZnR1amRPQQ?oc=5"
+   },
+   "cidade": "Governador Valadares",
+   "outrasFontes": [
+    {
+     "nome": "G1",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQX194TmEtaVhBNXpfRzQ4T2FsUkotRGszU19xT1lZQ19jZktNd0xrOTVZc213bEJaaU5BRElUMmgtZUZTd0hRSHh1d1JaMm0za3JRdkNLUUZ3UmUwSmtQaW5OLTROSk1aZHROcDV0LU9YYzZTajdhV0VtSlBqcS1XdlZaRFRGcWNBbDJnU0FNOEt6TVF2NTVldkxSclgxWll2cWlUVUxtTXUwbFJFZ1phSjNzN2lqa1Utb2wwZGZybjVOLUJ1bWtzTUNJTFhCNlJqTTA3QWRRU0Z2Sm52TFFFeG8xYmJDRXZrMmExZnR1amRPQdIB8gFBVV95cUxQX194TmEtaVhBNXpfRzQ4T2FsUkotRGszU19xT1lZQ19jZktNd0xrOTVZc213bEJaaU5BRElUMmgtZUZTd0hRSHh1d1JaMm0za3JRdkNLUUZ3UmUwSmtQaW5OLTROSk1aZHROcDV0LU9YYzZTajdhV0VtSlBqcS1XdlZaRFRGcWNBbDJnU0FNOEt6TVF2NTVldkxSclgxWll2cWlUVUxtTXUwbFJFZ1phSjNzN2lqa1Utb2wwZGZybjVOLUJ1bWtzTUNJTFhCNlJqTTA3QWRRU0Z2Sm52TFFFeG8xYmJDRXZrMmExZnR1amRPQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ae2e6044c802",
+   "titulo": "A formalização do protesto foi feito pelo Sindicato Nacional dos Oficiais de Polícia, que diz tratar-se de uma \"violação flagrante do princípio da igualdade consagrado no artigo 13.º da Constituição\".",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-01T14:17:36.000Z",
+   "fonte": {
+    "nome": "Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOHYyOHpTMGw4RUlGTDFZVUQ3SHY5QTd2dWMwQnl1c2Y0dW9MTWVlNExNRE5WcVptdUYtaWhtcWZpLWpmVzNHMXVfa3N4X2RhVjR3SGczV3h2VGQxZEU1UWpCejFQc3diNHY5bl92QUV3SnY0NDlueDNlMU9qV0p3UWp3ZmhhVkUzX3BMcTNDbGwtUlV3aEs1N3BIeUlrY3dmTXlpbDVZNDlMRjQ3ZE81MllBZ2NGVld6ek5IemVITmYyTmdnRF9CR1RIb3BrakppNnNZaXFJV25VRU43cUpMbmZ4NEZjd3pXamdRdlVB?oc=5"
+   }
+  },
+  {
+   "id": "4ced26815106",
+   "titulo": "Ato Brasil pela Igualdade Racial encerra Mês da Consciência Negra em Brasília",
+   "tipo": "cobertura",
+   "uf": "DF",
+   "publicadoEm": "2026-12-01T13:34:09.000Z",
+   "fonte": {
+    "nome": "G1",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcnZoY0tXN0dqcGRORTdpT1hnNkxiVkJiQ2VMY1V5d25LZjc4RlFzVU1NNHphQlUwRlhQSi1XT25pQlpERzhyZExwUVhNSlhzZXlYdTBibUZmcUlMcUl5QXNDQndFYzdMN1JZN0REUk04d01wNldIUHdPUGpBLUgxamF5MWhubUFVZTVsYXVUc21PYktrSF90SWVhZGlqajRLWmRIaVh1Q2VuVVI3a25qWDFvNzhYWDdvVTRJSGtQMzhBWl9YMzhYRllzckw2bXU5VlF1cW9scGdtZFQ4aW5HbHVtZHp2MTAwLUHSAfgBQVVfeXFMTUFER0wtNTdlbUFKWUFJQjMzTkhvdzdqTWY4UWc3cldMT05iUU5FYVdjWTNDQmdOV3ZoQjVrR2tLX3ZpVks3bnpnZEFpcnBETzk0RG82R0RhQ1pxejVMb2lBRldQc1VTRTV2LXRTTFNDZkF6LWJ5d2xvTkk0T2twcy14STJnd0hPWHU5RXZSRVlKZmtEX3RHeU4ta1BDSGJtU2d5M1BWS0JPMmRWaG5JZFJmdDFyQWtjc0xiRGhMb0ZHZGZfRzNmbl9NTDJkdkQ5VTFsSC1wWm9VeWkwUHVzUW1OdVlZTnVLOFdEQTZXbTNUTWlhYU41cHg?oc=5"
+   },
+   "cidade": "Brasília"
+  },
+  {
    "id": "e132b7ce38bd",
    "titulo": "Médicos de UPAs no Rio fazem protesto e atendem apenas emergências devido à redução nos salários dos plantões, gerando caos no atendimento à população.",
    "tipo": "cobertura",
@@ -212,6 +295,23 @@
     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZWU4dEw3OV9OV2JmeUFGYkoySTZVNlNxaXk1S1c0S1pXQ0k5LWxXWEk4aS1BUXJNY0cxUDJGb1ZPbXNVNDFuTDdTNW4ydWRkZWpvUzk1VUgtWXBnTW1IeGtkcXdodEpQS1R5Q3V4ZXRHT05wVG5HQ0dXV1FPUWtyNmtNaTM1TWRpUjc2cTBOdkNDQkMxbzVCWGdwSkFoanljM2sxTFRrZU50SmtRMlByUGZVejh1T202amxUOTdxWXcyRUNEdHJzRFJEOHo2aTRTMW9JLXZvb0ZKVzhjcUY4X2Q2ckl3MUZuZjhHbFd4V1VnQVJDOVN5elgtZ0NfZWl5VlNxcE9CTEduV0dn?oc=5"
    },
    "cidade": "Rio de Janeiro"
+  },
+  {
+   "id": "22a0ebdc1d9e",
+   "titulo": "Lula entrega títulos de terra a 17 comunidades quilombolas em ato oficial",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-11-30T22:38:04.000Z",
+   "fonte": {
+    "nome": "SB24HORAS",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmRObFQ4ZExQUEdQQktnYXI0dmkzQWIzZ0FTQ0U3WDlsVU5SZkZMNXAxdXhPamp0WVZIbF9XM202MVBpMDNpY05KZU05TGZ0bWhOTnBrQVBWQi15dTh6RFU5Z0tHSUlyT1FIVTFTaGpOLVptemRtc0Y1Q3oybEVXZzhZZjNmOGlPSUxYUFBQRER4eW9rS2tJR3hpQy1PSmdH?oc=5"
+   },
+   "outrasFontes": [
+    {
+     "nome": "Hora do Povo",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRGU0TGV6bjdTTjV6aTJEbzZUZ0FPSzZkRnJzT3NvSzA3Q3RfMFFDSFh0Nlh0MnVFc2xiNm91dzI2eERpSDdVQkFId01sM3duclNMMDRicjBKRmNHdGNPbUdYbzFacmJjcmFNdU5jTGxCMkY3Z3VaSm12ckdaT29DUkJ6S0tFaXdjQ0pyMFYxTE9SMlJLelh0RE9ISkJua1RhTVp0VUMyTm41U1p0SjhrZG1reV9DZ3lkYWN4Y0FYZVNqOW4t?oc=5"
+    }
+   ]
   },
   {
    "id": "5d454ccd5bb9",
@@ -306,17 +406,6 @@
    }
   },
   {
-   "id": "f7e1d9aa8c30",
-   "titulo": "Protesto sindical bloqueia garagem e paralisa 24 linhas de ônibus na Grande SP",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-11-30T11:28:57.000Z",
-   "fonte": {
-    "nome": "VEJA SÃO PAULO",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmhqVl8wcVpkTVd6cFBkdGduX0tsbEJNUW1weVdJQVJaMk1JRHhZamNLUjN1b3FYNjBmX0s0LXpyN2owOV9XN1FSQUlLdVVJNmRMU1h0UXBJcURWTDBhaW9ORzcyT2VHeThOWlNEbFY4OXNyV2lySkotS3ZjQ1h4RXRLdTUxb1Q5UXM3TUUxMjhaT2xSdkk1dElXWFRKM3ZGWDhxWEoxeXFpUUtPM29UUXFOb2tWZw?oc=5"
-   }
-  },
-  {
    "id": "025ab1c3b1a1",
    "titulo": "Professores e pedagogos da Seduc entram em greve geral por tempo indeterminado em Manaus - Amazonas",
    "tipo": "cobertura",
@@ -338,6 +427,23 @@
     "nome": "A Crítica de Campo Grande",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVF9NbldnZmlCX21qT0JnZXlVSkFuZHZHWWhnTVFDTkVDWXVZSC1WX1MxZnRJelhDM0ZBMkxlOEMxVWxoNTI1MHNjUlFQTG1VYlRUQndneDB5Sm51bkYwX3AyeGlzTmJHbkhIUVVJeWlyQ1JzXzBKT3dZZW9iSUJ6YnJ0eVFjOVVRR1NJVQ?oc=5"
    }
+  },
+  {
+   "id": "a1810b534994",
+   "titulo": "Protesto de sindicalistas bloqueia garagem e paralisa ônibus em SP",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-11-30T09:48:29.000Z",
+   "fonte": {
+    "nome": "band.com.br",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaURiRXFva3JhMmI3ZEJBU05oMUotUEMtZWMwa1BIOWtwemV5RWFJdmpTTThhNEZ0N2JkWUQ4djE3eFh6eWZnZDZQMFhVZTVDbnhjS2xaZ0IyOHBKV3oyYnhrbE9tY1NjN2FkLUpRT2JpYThEMlRFOUZxa0oycDRzbW1qUmgtTjU0bDFrWUxEZXJ5T3lTRTJCSmpaOXRteGtqelh3TzRJeldmUQ?oc=5"
+   },
+   "outrasFontes": [
+    {
+     "nome": "VEJA SÃO PAULO",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmhqVl8wcVpkTVd6cFBkdGduX0tsbEJNUW1weVdJQVJaMk1JRHhZamNLUjN1b3FYNjBmX0s0LXpyN2owOV9XN1FSQUlLdVVJNmRMU1h0UXBJcURWTDBhaW9ORzcyT2VHeThOWlNEbFY4OXNyV2lySkotS3ZjQ1h4RXRLdTUxb1Q5UXM3TUUxMjhaT2xSdkk1dElXWFRKM3ZGWDhxWEoxeXFpUUtPM29UUXFOb2tWZw?oc=5"
+    }
+   ]
   },
   {
    "id": "830903c73e1b",
@@ -384,18 +490,6 @@
     "nome": "SINDAE-BA",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX0daQnBvbWduSi1Cc0VfTHNCWjg2endsYmwzakljTU5mZGJ6aVNqaVF6YXo5VS0zX0QzNVlnaDVMaEtyT0gxS1VxSXpIMGlENFExQ21QdWMzS1lnMHY2UFQyU1VtUFEtU1NNY0tuWkd1ZGZvRzlwbjQtNy1UZWpsZzk0am9fdVE0V19TMDJBX0RKTGVmNXJiUmp4V3NvM0txM0xXTjlSZjdvMDk0M3NmVTBiWVlGWE0?oc=5"
    }
-  },
-  {
-   "id": "466819a1dca7",
-   "titulo": "Marcha Zumbi e Dandara leva luta contra o fascismo e a redução da maioridade penal às ruas de Porto Alegre",
-   "tipo": "cobertura",
-   "uf": "RS",
-   "publicadoEm": "2026-11-28T03:48:00.000Z",
-   "fonte": {
-    "nome": "Brasil de Fato",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUHFYTzkyaXltR0o1eVRuc1JDbEotcmxaUHZGcWl4OTctZUJTbVJxMnVFNDJJSEdLVHVad0ZPeFJDaTNnVWxnYTByT3Y4eVV5UXdHampFNGFoX3czQld5N0owOVYzTmtFUVR6SHBOSHR2S2txX08wdUh1WTM3LWxUNDl0dmdLQ2U3Vndvazd3WTh0aXdMRm02YW1oVnR4OTVheFVUbXRiaFhDQWZ1blhQNEUtclJBbUlvS19lNEl2LXBmUTlHZ2tjTUtoM2NrT1hGWll0ZzRaZC1hSEt1ampLNXRMRUY?oc=5"
-   },
-   "cidade": "Porto Alegre"
   },
   {
    "id": "838d6c4a711a",
@@ -501,7 +595,13 @@
    "fonte": {
     "nome": "Brasil 247",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNGgtSDZ5VGZaY0NzRU5fRDZWX1N0M2RiRTZxQ2YyNXJCQkxNQVhvSnhvcTFFMV8xM1RIa1RxRHNPRzdhSUxsN0luR1RaR2FKZFI3eTl2ai1lQ1pUU19VaVVQd2doOHgyOVJKMGhudmRWR0owZF9OVkIxakRxbkZaeVVkWnBxbjRGa3B1QTVLemF5NFZUTjRvX2ZZdVBNZ2ZSWHI1alNsRnR2T0Q3RlE?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "Lavras24Horas",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQzRXbHJCR3lDU3F4ZXcwUHN5TlNOU19YbHA4NVdPYnNnTmRFMk1QVkZfenlmenN2VnJDRG9WaHp2ZHJ5NmdHVXI2eWZSRHdVQjN0N1M0VDJOUlhvUmxialpsSWs3VkRlYzNsTnBkVWZJN1c5MC0xaG82Vy1yZ3gtLTZlcnpzX1FFZXFxbHVSRGw0R3RSbmRkdDkyNy1Eb1FLX0tGQTM0NzhEbXJmRlZTa2NmSVdzX3ZCNDExOTc4Vi0?oc=5"
+    }
+   ]
   },
   {
    "id": "0f854c33eaf4",
