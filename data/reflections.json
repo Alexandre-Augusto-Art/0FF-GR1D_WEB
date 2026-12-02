@@ -1,5 +1,103 @@
 [
   {
+    "id": "2026-12-02",
+    "date": "2026-12-02",
+    "news": {
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "source": "Ars Technica (Tech Policy)",
+      "publishedDate": "2026-11-30"
+    },
+    "reflection": {
+      "title": "Apple é acusada de roubar segredos da OpenAI",
+      "content": "<p>Atenção, cidadãos conectados. Você acha que é só um aplicativo no seu celular? Repara.</p>\n<p><strong>A Apple é processada por roubar segredos comerciais da OpenAI.</strong></p>\n<p>Te venderam uma integração perfeita entre o iPhone e a IA.</p>\n<p>Segundo o Ars Technica, a OpenAI processou a Apple por roubar segredos e bloquear o acesso a fornecedores de hardware.</p>\n<p>Empresas de IA agora trocam acusações enquanto tentam competir no mercado de hardware.</p>\n<p><strong>Sejamos claros: quem controla o hardware decide quem tem voz no seu bolso.</strong></p>\n<p><strong>Você quer inovação. Eles querem o monopólio.</strong></p>\n<p>Hora de acordar. Dá para torcer por uma tecnologia que não seja dona de tudo. Ou dá para trocar pelo programa livre e levar mais gente junto.</p>\n<p><strong>Agora você sabe a verdade. Resistir é sua única opção.</strong></p>",
+      "excerpt": "Apple é processada pela OpenAI por suposto roubo de segredos e bloqueio de mercado de hardware.",
+      "beats": [
+        {
+          "lado": "chamado",
+          "fala": "Atenção, cidadãos conectados. Você acha que é só um aplicativo no seu celular? Repara.",
+          "legenda": "CIDADÃOS CONECTADOS",
+          "cena": "mascara"
+        },
+        {
+          "lado": "acusacao",
+          "fala": "A Apple é processada por roubar segredos comerciais da OpenAI.",
+          "legenda": "SEGREDOS COMERCIAIS",
+          "cena": "marca"
+        },
+        {
+          "lado": "promessa",
+          "fala": "Te venderam uma integração perfeita entre o iPhone e a IA.",
+          "legenda": "integração perfeita",
+          "cena": "comercial"
+        },
+        {
+          "lado": "prova",
+          "fala": "Segundo o Ars Technica, a OpenAI processou a Apple por roubar segredos e bloquear o acesso a fornecedores de hardware.",
+          "legenda": "OPENAI PROCESSOU",
+          "cena": "manchete"
+        },
+        {
+          "lado": "rosto",
+          "fala": "Empresas de IA agora trocam acusações enquanto tentam competir no mercado de hardware.",
+          "legenda": "ACUSAÇÕES ENQUANTO",
+          "cena": "multidao"
+        },
+        {
+          "lado": "leitura",
+          "fala": "Sejamos claros: quem controla o hardware decide quem tem voz no seu bolso.",
+          "legenda": "HARDWARE DECIDE",
+          "cena": "mascara"
+        },
+        {
+          "lado": "faca",
+          "fala": "Você quer inovação. Eles querem o monopólio.",
+          "legenda": "QUEREM O MONOPÓLIO",
+          "cena": "cartela"
+        },
+        {
+          "lado": "escolha",
+          "fala": "Hora de acordar. Dá para torcer por uma tecnologia que não seja dona de tudo. Ou dá para trocar pelo programa livre e levar mais gente junto.",
+          "legenda": "E VOCÊ?",
+          "cena": "portas"
+        },
+        {
+          "lado": "assinatura",
+          "fala": "Agora você sabe a verdade. Resistir é sua única opção.",
+          "legenda": "",
+          "cena": "assinatura"
+        }
+      ],
+      "denuncia": {
+        "alvo": "Apple",
+        "situacao": "acusacao",
+        "vitima": "OpenAI",
+        "jaz": "SUA ESCOLHA"
+      }
+    },
+    "sources": [
+      {
+        "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+        "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+        "source": "Ars Technica (Tech Policy)",
+        "date": "2026-11-30"
+      }
+    ],
+    "tags": [
+      "reflexão",
+      "notícia",
+      "antisistema",
+      "crítica",
+      "notícia-do-dia",
+      "Apple"
+    ],
+    "video": {
+      "src": "assets/videos/w4k3/2026-12-02.mp4",
+      "poster": "assets/videos/w4k3/2026-12-02.jpg"
+    }
+  },
+  {
     "id": "2026-12-01",
     "date": "2026-12-01",
     "news": {
