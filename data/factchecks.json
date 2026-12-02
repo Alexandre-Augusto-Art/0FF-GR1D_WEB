@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T02:45:39.832Z",
+ "updatedAt": "2026-12-02T03:11:11.028Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -34,6 +34,70 @@
   }
  ],
  "items": [
+  {
+   "title": "É falso que Maiara e Maraisa morreram em acidente de carro com um caminhão",
+   "link": "https://www.boatos.org/entretenimento/maiara-e-maraisa-morreram-em-acidente-de-carro-com-caminhao.html",
+   "source": "Boatos.org",
+   "date": "2026-12-01T21:14:39.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Maiara e Maraisa morreram em um acidente de carro envolvendo um caminhão. As cantoras também teriam sofrido problemas cardíacos e não resistido após dias de internação. Análise Circula nas redes sociais uma publicação que afirma que as cantoras Maiara e…"
+  },
+  {
+   "title": "É falso que Nelson Piquet foi sócio da FAET, fabricante de eletrodomésticos",
+   "link": "https://www.boatos.org/esporte/nelson-piquet-foi-socio-da-faet-fabricante-de-eletrodomesticos.html",
+   "source": "Boatos.org",
+   "date": "2026-12-01T21:14:04.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Nelson Piquet foi sócio da FAET, fabricante de eletrodomésticos, e participou de propagandas da empresa nos anos 1980. Análise Uma publicação que circula na internet apresenta uma imagem de Nelson Piquet fazendo propaganda de um produto da FAET, fabricante…"
+  },
+  {
+   "title": "Vídeo de mulher chorando não é do Afeganistão e não tem relação com a perda do direito ao nome",
+   "link": "https://www.boatos.org/mundo/video-mostra-mulher-afega-chorando-apos-perder-o-direito-ao-proprio-nome.html",
+   "source": "Boatos.org",
+   "date": "2026-12-01T21:12:02.000Z",
+   "rating": "ENGANOSO",
+   "summary": "Boatos.org Boato – Vídeo mostra uma mulher afegã chorando desesperadamente após receber a notícia de que perdeu o direito de utilizar seu próprio nome por determinação do Talibã. Análise Uma publicação nas redes sociais apresenta um vídeo de uma mulher vestindo uma burca…"
+  },
+  {
+   "title": "Vídeo de mulher de burca chorando não tem relação com proibição de nome no Afeganistão",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/01/video-de-mulher-de-burca-chorando-nao-tem-relacao-com-proibicao-de-nome-no-afeganistao",
+   "source": "Agência Lupa",
+   "date": "2026-12-01T20:31:52.000Z",
+   "rating": "ENGANOSO",
+   "summary": "Gravação original foi publicada no TikTok por um perfil que pede ajuda financeira para pessoas endividadas e em situação de vulnerabilidade"
+  },
+  {
+   "title": "É #FAKE mensagem no WhatsApp que se passa pela Bauducco, exibe link e promete cesta de Natal; trata-se de golpe",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/01/e-fake-mensagem-no-whatsapp-que-se-passa-pela-bauducco-exibe-link-e-promete-cesta-de-natal-trata-se-de-golpe.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-01T20:22:28.000Z",
+   "rating": "GOLPE",
+   "summary": "É #FAKE mensagem no WhatsApp que finge ser da Bauducco, oferece link e promete cesta de natal; é golpe Reprodução Circula no WhatsApp uma mensagem com link que promete uma \"cesta especial de Natal\" da Bauducco. É #FAKE. Selo Fake (Horizontal) g1 📲 Como o conteúdo chegou ao…"
+  },
+  {
+   "title": "Vídeo de manifestação fascista na Espanha não é de comemoração após eleições",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/01/video-de-manifestacao-fascista-na-espanha-nao-e-de-comemoracao-apos-eleicoes",
+   "source": "Agência Lupa",
+   "date": "2026-12-01T19:42:35.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Gravadas em 20 de novembro, imagens mostram ato em homenagem ao ditador Francisco Franco, cinco dias antes do pleito."
+  },
+  {
+   "title": "É #FAKE vídeo de ondas gigantes atingindo Cidade do Cabo, na África do Sul; conteúdo foi criado com IA",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/01/e-fake-video-de-ondas-gigantes-atingindo-cidade-do-cabo-na-africa-do-sul-conteudo-foi-criado-com-ia.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-01T13:57:21.000Z",
+   "rating": "FEITO COM IA",
+   "summary": "É #FAKE vídeo de ondas gigantes destruindo Cidade do Cabo, na África do Sul; conteúdo foi criado com IA Reprodução Circula nas redes sociais um vídeo que supostamente mostra ondas gigantes atingindo a área litorânea da Cidade do Cabo, na África do Sul. É #FAKE. Selo Fake…"
+  },
+  {
+   "title": "Desinformação e estigma marcam debate sobre PrEP e HIV nas redes",
+   "link": "https://www.agencialupa.org/reportagem/2026/12/01/desinformacao-e-estigma-marcam-debate-sobre-prep-e-hiv-nas-redes",
+   "source": "Agência Lupa",
+   "date": "2026-12-01T11:00:00.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Foto: Fabio Rodrigues-Pozzebom/ Agência Brasil Enquanto profilaxias como PrEP e PEP avançam, ataques morais, desinformação e desigualdades de acesso ainda dificultam o enfrentamento ao HIV e à aids"
+  },
   {
    "title": "Golpe cita que Coca-Cola está dando R$ 300 de presente de Natal para quem responder a questionário e compartilhar no WhatsApp",
    "link": "https://www.boatos.org/brasil/coca-cola-esta-dando-r-300-de-presente-de-natal-no-whatsapp.html",
