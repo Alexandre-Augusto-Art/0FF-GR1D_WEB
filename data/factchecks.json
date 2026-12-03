@@ -1,11 +1,10 @@
 {
- "updatedAt": "2026-12-02T03:11:11.028Z",
+ "updatedAt": "2026-12-03T07:55:52.035Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 404"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "Agência Lupa",
@@ -34,6 +33,130 @@
   }
  ],
  "items": [
+  {
+   "title": "Não há negociação para o retorno de Hernán Crespo ao São Paulo em 2027 com salário de R$ 1,7 milhão",
+   "link": "https://www.boatos.org/esporte/crespo-vai-voltar-ao-sao-paulo-em-2027-e-ganhar-r-17-milhao.html",
+   "source": "Boatos.org",
+   "date": "2026-12-02T21:04:08.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Boatos.org Boato – Hernán Crespo será o técnico do São Paulo em 2027 e receberá R$ 1,7 milhão por mês. O treinador argentino seria o principal alvo da diretoria após a saída de Dorival Júnior. Análise Uma publicação nas redes sociais afirma que o São Paulo estaria interessado…"
+  },
+  {
+   "title": "Não é verdade que governo Lula mandou comer insetos no lugar de carne vermelha",
+   "link": "https://www.boatos.org/politica/governo-lula-quer-que-brasileiros-comam-insetos-no-lugar-de-carne.html",
+   "source": "Boatos.org",
+   "date": "2026-12-02T21:02:47.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – O governo Lula considera excessivo o consumo de carne vermelha e propõe que a população substitua a picanha e outros cortes por insetos comestíveis. Análise Publicações que circulam nas redes sociais afirmam que o governo do presidente Luiz Inácio Lula da…"
+  },
+  {
+   "title": "É #FAKE mensagem de WhatsApp que se passa pela Coca-Cola, exibe link e promete R$ 300 como presente de Natal; trata-se de golpe",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/02/e-fake-mensagem-de-whatsapp-que-se-passa-pela-coca-cola-exibe-link-e-promete-r-300-como-presente-de-natal-trata-se-de-golpe.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-02T20:56:47.000Z",
+   "rating": "GOLPE",
+   "summary": "É #FAKE mensagem no WhatsApp que imita Coca-Cola, exibe link e promete presente de Natal de R$ 300; trata-se de golpe Reprodução Circula no WhatsApp uma mensagem que imita a identidade visual da Coca-Cola, exibe um link e promete R$ 300 como \"presente de Natal\". É #FAKE. Selo…"
+  },
+  {
+   "title": "O Governo vai obrigar o pobre a comer insetos no lugar da carne?",
+   "link": "https://www.e-farsas.com/o-governo-vai-obrigar-o-pobre-a-comer-insetos-no-lugar-da-carne.html",
+   "source": "E-farsas",
+   "date": "2026-12-02T20:17:51.000Z",
+   "rating": "CHECAGEM",
+   "summary": "É verdade que uma nova lei do Governo Federal vai obrigar que o pobre troque o consumo de carne por insetos? A notícia começou a se espalhar nas redes sociais no começo de dezembro de 2026 e afirma que o Governo Federal teria limitado o consumo de carne a apenas 28 gramas por…"
+  },
+  {
+   "title": "Atacadão instalou terminais de autoatendimento em 2018, não após o fim da escala 6x1",
+   "link": "https://www.aosfatos.org/noticias/atacadao-instalou-terminais-de-autoatendimento-em-2018-nao-apos-o-fim-da-escala-6x1",
+   "source": "Aos Fatos",
+   "date": "2026-12-02T19:53:42.000Z",
+   "rating": "CHECAGEM",
+   "summary": "<p style=\" margin-bottom:13px\">É falso que, após o fim da escala de trabalho 6x1, a rede de supermercados Atacadão teria trocado funcionários por caixas de autoatendimento, ao contrário do que alegam posts nas redes sociais. A tecnologia começou a ser adotada nas lojas em…"
+  },
+  {
+   "title": "Posts enganam ao insinuar que Planalto foi iluminado de vermelho em alusão ao PT",
+   "link": "https://www.aosfatos.org/noticias/posts-enganam-ao-insinuar-que-planalto-foi-iluminado-de-vermelho-em-alusao-ao-pt",
+   "source": "Aos Fatos",
+   "date": "2026-12-02T19:24:28.000Z",
+   "rating": "CHECAGEM",
+   "summary": "<p>O Palácio do Planalto não foi iluminado de vermelho em alusão ao PT, como insinuam postagens nas redes sociais. As luzes faziam parte de uma campanha pela semana da Consciência Negra, que ocorreu entre os dias 19 e 23 de novembro. As cores — vermelho, amarelo e verde —…"
+  },
+  {
+   "title": "É #FAKE que vídeo mostre festa com saudação nazista após avanço da extrema direita na eleição da Espanha; cena ocorreu 9 dias antes",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/02/e-fake-que-video-mostre-festa-com-saudacao-nazista-apos-avanco-da-extrema-direita-na-eleicao-da-espanha-cena-ocorreu-9-dias-antes.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-02T19:00:03.000Z",
+   "rating": "FALSO",
+   "summary": "É #FAKE que vídeo mostre festa com saudação nazista após avanço da extrema direita na eleição da Espanha; cena ocorreu 9 dias antes Reprodução Circula nas redes sociais o vídeo de um grupo de pessoas fazendo saudações nazistas enquanto cantam. As legendas alegam que seria uma…"
+  },
+  {
+   "title": "É falso que ondas HAARP estão associadas às chuvas no Sul do Brasil",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/02/e-falso-que-ondas-haarp-estao-associadas-as-chuvas-no-sul-do-brasil",
+   "source": "Agência Lupa",
+   "date": "2026-12-02T18:49:03.000Z",
+   "rating": "FALSO",
+   "summary": "Ondas emitidas pelo aparelho não tem capacidade de impactar clima"
+  },
+  {
+   "title": "Vídeo de mulheres acorrentadas pelo marido foi feito com inteligência artificial",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/02/video-de-mulheres-acorrentadas-pelo-marido-foi-feito-com-inteligencia-artificial",
+   "source": "Agência Lupa",
+   "date": "2026-12-02T17:14:22.000Z",
+   "rating": "FEITO COM IA",
+   "summary": "Imagem original é uma foto de 2003 em Erbil, no Iraque, onde três mulheres andam atrás de um homem sem estarem acorrentadas"
+  },
+  {
+   "title": "Lula não disse que mulheres e negros são incompetentes",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/02/lula-nao-disse-que-mulheres-e-negros-sao-incompetentes",
+   "source": "Agência Lupa",
+   "date": "2026-12-02T16:50:01.000Z",
+   "rating": "FALSO",
+   "summary": "Publicação distorce entrevista de 2024 em que presidente comenta a falta de diversidade em seu governo"
+  },
+  {
+   "title": "Lula não ‘entregou’ Rio São Francisco para a China",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/02/lula-nao-entregou-rio-sao-francisco-para-a-china",
+   "source": "Agência Lupa",
+   "date": "2026-12-02T14:21:58.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Publicações distorcem anúncios de parceria público-privada para a transposição do São Francisco; empresa responsável ainda não foi escolhida"
+  },
+  {
+   "title": "É falso que vídeo mostre mulher chorando ao descobrir que seu nome foi alterado no Afeganistão",
+   "link": "https://www.estadao.com.br/estadao-verifica/falso-video-mostre-afega-chorando-nome-alterado",
+   "source": "Estadão Verifica",
+   "date": "2026-12-02T13:11:12.000Z",
+   "rating": "FALSO"
+  },
+  {
+   "title": "Lápide registrada em vídeo que mostra o sobrenome ‘Inácio da Silva’ é de uma mulher, não de Lula",
+   "link": "https://www.estadao.com.br/estadao-verifica/falso-lapide-mostra-tumulo-lula",
+   "source": "Estadão Verifica",
+   "date": "2026-12-02T12:27:57.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "É #FAKE que Brasil autorizou a venda de 'carne' produzida por impressora 3D",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/02/e-fake-que-brasil-autorizou-a-venda-de-carne-produzida-por-impressora-3d.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-02T12:14:22.000Z",
+   "rating": "FALSO",
+   "summary": "É #FAKE que Brasil autorizou a venda de 'carne' produzida por impressora 3D Reprodução Circula nas redes sociais um vídeo alegando que o Brasil começou a comercializar carne produzida por impressoras 3D. É #FAKE. Selo Fake (Horizontal) g1 🔴 Como é o vídeo? Compartilhado no…"
+  },
+  {
+   "title": "É falso que Polícia Federal tenha omitido presença de Moraes em evento de Vorcaro em Londres",
+   "link": "https://www.estadao.com.br/estadao-verifica/e-falso-que-policia-federal-tenha-omitido-nome-de-moraes-de-festa-financiada-por-vorcaro-em-londres",
+   "source": "Estadão Verifica",
+   "date": "2026-12-02T12:05:12.000Z",
+   "rating": "FALSO"
+  },
+  {
+   "title": "Presença de metais na chuva do Rio Grande do Sul não indica manipulação do clima",
+   "link": "https://www.estadao.com.br/estadao-verifica/manipulacao-clima-chuva-rs-enchentes-el-nino",
+   "source": "Estadão Verifica",
+   "date": "2026-12-02T11:51:53.000Z",
+   "rating": "ENGANOSO"
+  },
   {
    "title": "É falso que Maiara e Maraisa morreram em acidente de carro com um caminhão",
    "link": "https://www.boatos.org/entretenimento/maiara-e-maraisa-morreram-em-acidente-de-carro-com-caminhao.html",
@@ -67,6 +190,14 @@
    "summary": "Gravação original foi publicada no TikTok por um perfil que pede ajuda financeira para pessoas endividadas e em situação de vulnerabilidade"
   },
   {
+   "title": "Governo Lula não alterou regras das aposentadorias",
+   "link": "https://www.aosfatos.org/noticias/governo-lula-novas-regras-aposentadoria",
+   "source": "Aos Fatos",
+   "date": "2026-12-01T20:29:03.000Z",
+   "rating": "FALSO",
+   "summary": "<p style=\" margin-bottom:13px\">É falso que mudanças na idade mínima e progressão de pontos necessários para solicitar a aposentadoria sejam medidas do governo Lula (PT), diferentemente do que alegam postagens nas redes sociais. Peças desinformativas usam de maneira…"
+  },
+  {
    "title": "É #FAKE mensagem no WhatsApp que se passa pela Bauducco, exibe link e promete cesta de Natal; trata-se de golpe",
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/01/e-fake-mensagem-no-whatsapp-que-se-passa-pela-bauducco-exibe-link-e-promete-cesta-de-natal-trata-se-de-golpe.ghtml",
    "source": "Fato ou Fake (g1)",
@@ -81,6 +212,14 @@
    "date": "2026-12-01T19:42:35.000Z",
    "rating": "CHECAGEM",
    "summary": "Gravadas em 20 de novembro, imagens mostram ato em homenagem ao ditador Francisco Franco, cinco dias antes do pleito."
+  },
+  {
+   "title": "Congresso não cortou R$ 488 milhões das universidades federais em 2027",
+   "link": "https://www.aosfatos.org/noticias/congresso-corte-orcamento-universidades",
+   "source": "Aos Fatos",
+   "date": "2026-12-01T15:32:18.000Z",
+   "rating": "FALSO",
+   "summary": "<p>Não é verdade que o Congresso Nacional cortou quase meio bilhão de reais do orçamento de 2027 das universidades federais, como afirmam publicações nas redes sociais. A redução foi aprovada em 2025 sobre o orçamento de 2026; posteriormente, o valor foi restituído por meio…"
   },
   {
    "title": "É #FAKE vídeo de ondas gigantes atingindo Cidade do Cabo, na África do Sul; conteúdo foi criado com IA",
@@ -123,6 +262,14 @@
    "summary": "Uma página na internet anuncia a possibilidade de investimento no Mercado Livre, alegando ganhos de 815% nos últimos cinco anos. Para solicitar informações, é preciso preencher um formulário com nome completo, e-mail e telefone. É falso, trata-se de um golpe. Por WhatsApp,…"
   },
   {
+   "title": "Vídeo de Jair Bolsonaro comendo no hospital foi gerado por IA",
+   "link": "https://www.aosfatos.org/noticias/jair-bolsonaro-hospital",
+   "source": "Aos Fatos",
+   "date": "2026-11-30T20:47:43.000Z",
+   "rating": "FEITO COM IA",
+   "summary": "<p style=\" margin-bottom:13px\">Foi gerado por IA (Inteligência Artificial) um vídeo que mostra Jair Bolsonaro comendo em um quarto de hospital durante recente internação. O conteúdo sintético foi criado a partir de uma gravação de maio de 2025. Atualmente, Bolsonaro está…"
+  },
+  {
    "title": "É falsa a capa de O Globo sobre fuga de Flávio Bolsonaro usando vestido; imagem foi criada por IA",
    "link": "https://www.agencialupa.org/verificacao/2026/11/30/e-falsa-a-capa-de-o-globo-sobre-fuga-de-flavio-bolsonaro-usando-vestido-imagem-foi-criada-por-ia",
    "source": "Agência Lupa",
@@ -145,6 +292,14 @@
    "date": "2026-11-30T20:24:27.000Z",
    "rating": "CHECAGEM",
    "summary": "Publicação no Threads leva a um vídeo do YouTube que não apresenta provas da suposta prisão do ministro do STF"
+  },
+  {
+   "title": "Vídeo de comemoração nazista não foi gravado após resultado das eleições espanholas",
+   "link": "https://www.aosfatos.org/noticias/comemoracao-nazista-eleicoes-espanholas",
+   "source": "Aos Fatos",
+   "date": "2026-11-30T20:23:01.000Z",
+   "rating": "CHECAGEM",
+   "summary": "<p>Não foi registrado após as eleições espanholas do último domingo (29) o vídeo que mostra dezenas de pessoas cantando e fazendo saudações nazistas, diferentemente do que afirmam postagens nas redes sociais. As peças de desinformação distorcem uma manifestação de uma…"
   },
   {
    "title": "É falso que o Pé-de-Meia Universitário foi cancelado por falta de verba",
@@ -304,6 +459,14 @@
    "summary": "É #FAKE que Familhão faz chamada ou manda WhatsApp pedindo senha ou dinheiro para liberar prêmio; é golpe Reprodução Golpistas estão fazendo chamadas de vídeo e enviando mensagens no WhatsApp em nome do Familhão, clube de benefícios que tem o apresentador Luciano Huck como…"
   },
   {
+   "title": "Trump não pediu em post investigação internacional sobre eleições brasileiras",
+   "link": "https://www.aosfatos.org/noticias/trump-investigacao-eleicoes-brasileiras",
+   "source": "Aos Fatos",
+   "date": "2026-11-27T21:29:31.000Z",
+   "rating": "FALSO",
+   "summary": "<p style=\" margin-bottom:13px\">É falso que o presidente dos EUA, Donald Trump, tenha publicado que pediu uma investigação internacional sobre as eleições brasileiras, como afirmam postagens nas redes sociais. As peças desinformativas usam uma publicação de um perfil no X que…"
+  },
+  {
    "title": "Repetição de registro de título de mesário não comprova fraude em eleição",
    "link": "https://www.agencialupa.org/verificacao/2026/11/27/repeticao-de-registro-de-titulo-de-mesario-nao-comprova-fraude-em-eleicao",
    "source": "Agência Lupa",
@@ -318,6 +481,14 @@
    "date": "2026-11-27T19:48:02.000Z",
    "rating": "FALSO",
    "summary": "Decisão do STF não proibe obtenção de medicamentos, mas faz restrições g1 Circulam nas redes sociais publicações alegando que o Supremo Tribunal Federal (STF) proibiu pacientes de recorrerem à Justiça para conseguir medicamentos fora da lista do Sistema Único de Saúde (SUS).…"
+  },
+  {
+   "title": "Vídeo não mostra túmulo do presidente Lula, mas de mulher que morreu em 2022",
+   "link": "https://www.aosfatos.org/noticias/tumulo-presidente-lula",
+   "source": "Aos Fatos",
+   "date": "2026-11-27T17:24:03.000Z",
+   "rating": "FORA DE CONTEXTO",
+   "summary": "<p>Não é verdade que um vídeo mostre o túmulo do presidente Lula (PT), como sugerem publicações nas redes sociais. A gravação, feita em São Paulo, mostra a lápide de Lourdes Inácio da Silva e não de Luiz Inácio Lula da Silva, nome completo do petista. O presidente está vivo e…"
   },
   {
    "title": "Redução de limite do cartão de crédito por BC não impacta todos os clientes",
@@ -429,6 +600,22 @@
    "summary": "Golpistas simulam reportagem jornalística para divulgar falsa promoção de Black Friday de fabricante de eletrônicos"
   },
   {
+   "title": "É falso que governo Trump pode prender Moraes a qualquer momento",
+   "link": "https://www.aosfatos.org/noticias/trump-prender-moraes",
+   "source": "Aos Fatos",
+   "date": "2026-11-26T21:41:23.000Z",
+   "rating": "FALSO",
+   "summary": "<p style=\" margin-bottom:13px\">É falso que o governo dos Estados Unidos pode prender a qualquer momento o ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes, como afirmam postagens nas redes sociais. Trump não tem autoridade para prender o magistrado. Peças…"
+  },
+  {
+   "title": "STF não proibiu totalmente ações judiciais para obter remédios; há exceções",
+   "link": "https://www.aosfatos.org/noticias/stf-acoes-judiciais-remedios-SUS",
+   "source": "Aos Fatos",
+   "date": "2026-11-26T18:48:01.000Z",
+   "rating": "FALSO",
+   "summary": "<p>Postagens enganam ao dizer que o STF (Supremo Tribunal Federal) decidiu que os medicamentos não disponíveis no SUS (Sistema Único de Saúde) não poderão mais ser obtidos por meio de pedidos judiciais. Na verdade, o plenário da Corte decidiu limitar esse tipo de…"
+  },
+  {
    "title": "É falso que receber valores via Pix corta automaticamente o BPC",
    "link": "https://www.agencialupa.org/verificacao/2026/11/26/e-falso-que-receber-valores-via-pix-corta-automaticamente-o-bpc",
    "source": "Agência Lupa",
@@ -450,6 +637,14 @@
    "source": "Estadão Verifica",
    "date": "2026-11-26T18:10:44.000Z",
    "rating": "CHECAGEM"
+  },
+  {
+   "title": "É de 2025, não atual, foto de Jair Bolsonaro cercado por equipe médica",
+   "link": "https://www.aosfatos.org/noticias/foto-jair-bolsonaro-medicos",
+   "source": "Aos Fatos",
+   "date": "2026-11-26T17:35:05.000Z",
+   "rating": "ANTIGO",
+   "summary": "<p style=\" margin-bottom:13px\">Não é recente uma foto de Jair Bolsonaro cercado por uma equipe médica dentro de um hospital, como afirmam postagens nas redes sociais. A imagem foi feita em 2025, quando o ex-presidente passou por uma cirurgia abdominal. Atualmente, Bolsonaro…"
   },
   {
    "title": "É golpe a promoção que promete caixas de presente de Natal da Casa Bauducco por meio de questionário",
@@ -541,7 +736,7 @@
    "source": "Aos Fatos",
    "date": "2026-11-25T19:49:39.000Z",
    "rating": "FORA DE CONTEXTO",
-   "summary": "<p>Bolsonaristas têm alegado de forma enganosa que relatório divulgado nesta quarta-feira (25) pelo governo norte-americano, chamado de “USAID Files”, teria provado que não existiu tentativa de golpe de Estado após as eleições de 2022. O documento citado, no entanto, não traz…"
+   "summary": "<p>Bolsonaristas têm alegado de forma enganosa que relatório divulgado nesta terça-feira (24) pelo governo norte-americano, chamado de “USAID Files”, teria provado que não existiu tentativa de golpe de Estado após as eleições de 2022. O documento citado, no entanto, não traz…"
   },
   {
    "title": "Fim da escala 6×1 não altera regras de desconto por falta injustificada",
@@ -1786,6 +1981,13 @@
    "summary": "É #FAKE que vídeo mostre postes explodindo e casa destelhada durante tornado em Chapecó; cena ocorreu nos EUA em 2024 Reprodução Circula nas redes sociais um vídeo que supostamente mostra postes explodindo e uma casa sendo destelhada em meio a destroços voando durante o…"
   },
   {
+   "title": "Vulcões submarinos não são responsáveis pelo El Niño, nem por aquecer oceanos",
+   "link": "https://www.estadao.com.br/estadao-verifica/vulcoes-submarinos-nao-sao-responsaveis-pelo-el-nino-e-por-aquecer-os-oceanos",
+   "source": "Estadão Verifica",
+   "date": "2026-11-06T14:32:50.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
    "title": "É #FAKE mensagem sobre 'Auxílio Reconstrução 2026'; golpe voltou a circular",
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/11/05/e-fake-mensagem-sobre-auxilio-reconstrucao-2026-golpe-voltou-a-circular.ghtml",
    "source": "Fato ou Fake (g1)",
@@ -1966,7 +2168,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/23/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-globo-no-2o-turno-das-eleicoes-2026.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-10-24T01:15:31.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Flávio Bolsonaro e Lula no estúdio do debate desta sexta-feira (23) Globo/Manoella Mello O Fato ou Fake, serviço de checagens do Grupo Globo, preparou uma cobertura especial para verificar as declarações feitas pelos candidatos Flávio Bolsonaro (PL) e Lula (PT) durante o…"
   },
   {
@@ -1974,7 +2176,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/10/23/fato-ou-fake-veja-como-enviar-sugestoes-participar-do-canal-no-whatsapp-e-seguir-nas-redes-sociais.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-10-23T22:01:18.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Banner Fato ou Fake Editoria de Arte/g1 O Fato ou Fake, serviço de checagem do Grupo Globo, foi lançado em 30 de julho de 2018. Participam da apuração equipes de g1, \"O Globo\", \"Extra\", \"Valor\", CBN, GloboNews e TV Globo. Jornalistas fazem um monitoramento diário para…"
   },
   {
@@ -1982,7 +2184,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/10/23/fato-ou-fake-existe-desde-2018-conheca-o-historico-do-servico-de-checagens-do-grupo-globo.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-10-23T15:29:36.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Fato ou Fake existe desde 2018; conheça o histórico do serviço de checagens do Grupo Globo O Fato ou Fake, serviço de checagem do Grupo Globo, reúne jornalistas de sete Redações: TV Globo, g1, GloboNews, \"O Globo\", \"Valor Econômico\", \"Extra\" e CBN. Criada em julho de 2018, a…"
   },
   {
@@ -1990,7 +2192,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/10/22/fato-ou-fake-entenda-como-funcionam-as-checagens-e-o-trabalho-da-equipe.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-10-23T00:35:49.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Fato ou Fake existe desde 2018; conheça o histórico do serviço de checagens do Grupo Globo Lançado em 2018, O Fato ou Fake, serviço de checagem do Grupo Globo, reúne profissionais das sete Redações: TV Globo, g1, GloboNews, \"O Globo\", \"Valor Econômico\", \"Extra\" e CBN e foi…"
   },
   {
@@ -2006,7 +2208,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/22/fato-ou-fake-reveja-as-checagens-das-entrevistas-de-flavio-bolsonaro-e-lula-e-do-debate-da-band.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-10-22T16:58:48.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "\"Fato ou Fake\" fará checagens das falas dos candidatos à presidência durante o debate O Fato ou Fake, serviço de checagens do Grupo Globo, verificou declarações dos candidatos Flávio Bolsonaro (PL) e Lula (PT) nas entrevistas à TV Globo e no debate da Band, no domingo (18).…"
   },
   {
@@ -2014,7 +2216,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/22/saiba-como-o-fato-ou-fake-checara-declaracoes-dos-candidatos-no-debate-de-2-turno-da-globo.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-10-22T16:42:25.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "\"Fato ou Fake\" fará checagens das falas dos candidatos à presidência durante o debate O Fato ou Fake, serviço de checagem do Grupo Globo, preparou uma cobertura especial para verificar as declarações dos candidatos Lula (PT) e Flávio Bolsonaro (PL) durante o debate da TV…"
   },
   {
@@ -2070,7 +2272,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-10-19T12:54:48.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Flávio Bolsonaro e Lula em debate na Band Renato Pizzutto/Band Os candidatos Flávio Bolsonaro (PL) e Lula (PT) participaram, neste domingo (18), de um debate do 2º turno da eleição presidencial organizado pelo Grupo Bandeirantes, em um pool formado por TV Gazeta, TV Cultura,…"
   },
   {
@@ -2078,7 +2280,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/16/veja-o-que-e-fato-ou-fake-na-entrevista-de-flavio-bolsonaro-a-globo-no-2o-turno-das-eleicoes-2026.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-10-17T01:44:47.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Flávio Bolsonaro (PL) já está na bancada para ser entrevistado por Renata Lo Prete. Globo/ Manoella Mello O candidato à Presidência da República Flávio Bolsonaro (PL) foi entrevistado nesta sexta-feira (16) pela TV Globo. Conduzida pela jornalista Renata Lo Prete diretamente…"
   },
   {
@@ -2086,7 +2288,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/15/veja-o-que-e-fato-ou-fake-na-entrevista-de-lula-a-globo-no-2o-turno-das-eleicoes-2026.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-10-16T02:09:53.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Lula dá entrevista ao JN Manuella Mello/Globo O presidente Lula (PT), candidato à reeleição, foi entrevistado nesta quinta-feira (15) pela TV Globo. Conduzida pela jornalista Renata Lo Prete diretamente dos Estúdios Globo, no Rio, e exibida ao vivo logo após o Jornal…"
   },
   {
@@ -2325,7 +2527,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/30/veja-o-que-e-fato-ou-fake-no-debate-da-globo-com-candidatos-ao-governo-do-distrito-federal.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-10-01T01:02:36.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Candidatos ao governo do DF no estúdio do debate da TV Globo Bruna Yamaguti/g1 A Globo promoveu, nesta terça-feira (29), um debate com candidatos ao Governo do Distrito Federal. Com mediação do jornalista Heraldo Pereira, o encontro, nos estúdios da TV Globo em Brasília, foi…"
   },
   {
@@ -2333,7 +2535,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/30/veja-o-que-e-fato-ou-fake-no-debate-da-globo-com-candidatos-ao-governo-de-minas-gerais.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-10-01T00:39:41.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Os candidatos Gabriel Azevedo (MDB), Alexandre Kalil (PDT), Patrus Ananias (PT), Cleitinho Azevedo (Republicanos), Flávio Roscoe (PL) e Mateus Simões (PSD) no estúdio da TV Globo em Minas para participar do debate entre candidatos ao governo de Minas Gerais Douglas…"
   },
   {
@@ -2341,7 +2543,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/30/veja-o-que-e-fato-ou-fake-no-debate-da-globo-com-candidatos-ao-governo-de-pernambuco.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-30T22:52:05.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Candidatos ao governo de PE: João Campos (PSB), Ivan Moraes (PSOL) e Raquel Lyra (PSD) Brenda Alcântara/Globo A Globo promoveu, nesta terça-feira (29), um debate com candidatos ao Governo de Pernambuco. Com mediação do jornalista Márcio Bonfim, o encontro, realizado nos…"
   },
   {
@@ -2349,7 +2551,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/30/veja-o-que-e-fato-ou-fake-no-debate-da-globo-com-candidatos-ao-governo-de-sao-paulo.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-30T17:34:59.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Os candidatos Fernando Haddad (PT) e Tarcísio de Freitas (Republicanos) no estúdio da TV Globo para participar do debate entre candidatos ao governo de São Paulo Bob Paulino/Globo A Globo promoveu, nesta terça-feira (29), um debate com candidatos ao Governo de São Paulo. Com…"
   },
   {
@@ -2357,7 +2559,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/30/veja-o-que-e-fato-ou-fake-no-debate-da-globo-com-candidatos-ao-governo-do-rio.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-30T16:34:59.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Os candidatos Douglas Ruas (PL), Eduardo Paes (PSD), William Siri (PSOL), André Marinho (NOVO) e Garotinho (Republicanos) no estúdio da TV Globo para participar do debate entre candidatos ao governo do Rio de Janeiro Globo/Manoella Mello A Globo promoveu, nesta terça-feira…"
   },
   {
@@ -2373,7 +2575,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/25/veja-o-que-e-fato-ou-fake-nos-debates-de-candidatos-ao-senado-por-sao-paulo-no-g1.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-26T00:48:07.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Debate do g1 com candidatos ao Senado por São Paulo (Marina Silva, Simone Tebet, Soninha Francine e Geraldo Rufino) Noah Denser/Divulgação O g1 promoveu, nesta sexta-feira (25), um debate com candidatos ao Senado por São Paulo. Com mediação da jornalista Ana Paula Campos, o…"
   },
   {
@@ -2397,7 +2599,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/24/veja-o-que-e-fato-ou-fake-nos-debates-de-candidatos-ao-senado-pelo-rio-de-janeiro-no-g1.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-24T19:14:31.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Benedita da Silva, Carlos Jordy, Carlos Portinho, Marcelo Crivella, Marcos Dias, Mônica Benício, Pedro Paulo e Waguinho, candidatos ao Senado pelo Rio durante debate no g1 Reprodução O g1 promoveu, nesta terça-feira (22), dois debates com candidatos ao Senado pelo Rio de…"
   },
   {
@@ -2421,7 +2623,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/22/veja-o-que-e-fato-ou-fake-nas-entrevistas-com-candidatos-ao-governo-de-minas-gerais-no-mg1.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-22T08:00:00.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Montagem mostra candidatos ao governo de Minas Gerais Flávio Roscoe (PL), Alexandre Kalil (PDT), Patrus Ananias (PT), Gabriel (MDB), Cleitinho (Republicanos) e Mateus Simões (PSD) MG1 Os candidatos ao governo de Minas Gerais Flávio Roscoe (PL), Alexandre Kalil (PDT), Patrus…"
   },
   {
@@ -2445,7 +2647,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/18/veja-o-que-e-fato-ou-fake-nas-entrevistas-com-candidatos-ao-governo-do-distrito-federal-no-df1.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-18T18:12:21.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Leandro Grass, Celina Leão, Paula Belmonte e José Roberto Arruda em entrevista ao DF1 Reprodução Os candidatos ao governo do Distrito Federal foram entrevistados pelo DF1 nesta semana. Conduzidas pelos jornalistas Heraldo Pereira e Natalia Godoy, as conversas sobre os…"
   },
   {
@@ -2453,7 +2655,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/18/veja-o-que-e-fato-ou-fake-nas-entrevistas-com-candidatos-ao-governo-de-pernambuco-no-ne1.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-18T08:00:01.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "João Campos (à esq.) e Raquel Lyra (à dir.) durante entrevista à TV Globo Reprodução/TV Globo Os candidatos ao governo de Pernambuco João Campos (PSB) e Raquel Lyra (PSD) foram entrevistados pelo NE1 nesta semana. Conduzidas pelos jornalistas Márcio Bonfim e Maristela Niz, as…"
   },
   {
@@ -2485,7 +2687,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/17/veja-o-que-e-fato-ou-fake-nas-entrevistas-com-candidatos-ao-governo-do-rio-de-janeiro-no-rj1.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-17T08:20:34.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Garotinho, Douglas Ruas e Eduardo Paes durante entrevista ao RJ1 Reprodução Os candidatos ao governo do Rio de Janeiro Anthony Garotinho (Republicanos), Douglas Ruas (PL) e Eduardo Paes (PSD) foram entrevistados pelo RJ1 nesta semana. Conduzidas pelos jornalistas Mariana…"
   },
   {
@@ -2501,7 +2703,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/16/veja-o-que-e-fato-ou-fake-nas-entrevistas-com-candidatos-ao-governo-de-sao-paulo-no-sp1.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-16T08:30:00.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Fernando Haddad (esq.) e Tarcísio de Freitas (dir.) durante sabatina no SP1 Reprodução Os candidatos ao governo de São Paulo Fernando Haddad (PT) e Tarcísio de Freitas (Republicanos) foram entrevistados pelo SP1 nesta semana. Conduzidas pelo jornalista Alan Severiano, as…"
   },
   {
@@ -2533,7 +2735,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/11/veja-o-que-e-fato-e-o-que-e-fake-na-entrevista-de-eduardo-paes-a-o-globo-extra-valor-e-cbn.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-11T23:17:04.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Sabatina candidatos ao Governo do Estado do Rio de Janeiro Eduardo Paes ( PSD) com os entrevistadores Leandro Resende, Chico Goes, Bernardo Mello Franco , Bianca Santos e Thiago Prado Ana Branco / Agência O Globo O candidato ao governo do Rio pelo PSD, Eduardo Paes, foi…"
   },
   {
@@ -2541,7 +2743,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/11/veja-o-que-e-fato-e-o-que-e-fake-no-debate-de-candidatos-ao-senado-pelo-distrito-federal-no-g1.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-11T22:58:35.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Os candidatos ao Senado pelo DF Erika Kokay (PT), Guto Felicio dos Santos (PSDB), Marley (Avante) e Ronaldo Fonseca (PSD). Os candidatos ao Senado pelo DF Erika Kokay (PT), Guto Felicio dos Santos (PSDB), Marley (Avante) e Ronaldo Fonseca (PSD). O g1 promoveu, nesta…"
   },
   {
@@ -2557,7 +2759,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/09/11/fato-ou-fake-veja-como-enviar-sugestoes-participar-do-canal-no-whatsapp-e-seguir-nas-redes-sociais.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-11T03:00:00.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Banner Fato ou Fake Editoria de Arte/g1 O Fato ou Fake, serviço de checagem do Grupo Globo, foi lançado em 30 de julho de 2018. Participam da apuração equipes de g1, \"O Globo\", \"Extra\", \"Valor\", CBN, GloboNews e TV Globo. Jornalistas fazem um monitoramento diário para…"
   },
   {
@@ -2565,7 +2767,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/10/veja-o-que-e-fato-e-o-que-e-fake-na-entrevista-de-anthony-garotinho-a-o-globo-extra-valor-e-cbn.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-10T22:51:53.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Anthony Garotinho (Republicanos), ao centro, participa de sabatina de 'O Globo', 'Extra', 'Valor' e CBN com os candidatos ao Governo do Rio de Janeiro Ana Branco/Agência O Globo O candidato ao governo do Rio pelo Republicanos, Anthony Garotinho, foi entrevistado nesta…"
   },
   {
@@ -2589,7 +2791,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/09/veja-o-que-e-fato-e-o-que-e-fake-na-entrevista-de-william-siri-a-o-globo-extra-valor-e-cbn.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-09T22:38:24.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "William Siri (PSOL), ao centro, participa de sabatina de 'O Globo', 'Extra', 'Valor' e CBN com os candidatos ao governo do Rio Ana Branco/Agência O Globo O candidato ao governo do Rio pelo PSOL, William Siri, foi entrevistado nesta quarta-feira (9) por \"O Globo\", \"Extra\",…"
   },
   {
@@ -2605,7 +2807,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/09/veja-o-que-e-fato-e-o-que-e-fake-nos-debates-de-candidatos-ao-senado-por-minas-gerais-no-g1.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-09T12:04:38.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "A partir da esquerda, candidatos ao Senado por MG em 2026: Aécio Neves (PSDB), Arcanjo Pimenta (MDB), Áurea Carolina (PSOL), Carlin Moura (Avante), Domingos Sávio (PL), Manoel Carvalho (MDB) e Marcelo Aro (PP) Gledston Tavares/Globo O g1 promoveu, nesta terça-feira (8), dois…"
   },
   {
@@ -2613,7 +2815,7 @@
    "link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/09/08/veja-o-que-e-fato-e-o-que-e-fake-na-entrevista-de-douglas-ruas-a-o-globo-extra-valor-e-cbn.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-09-08T22:50:30.000Z",
-   "rating": "FALSO",
+   "rating": "CHECAGEM",
    "summary": "Sabatina candidatos ao Governo do Estado do Rio de Janeiro - Douglas Ruas com os entrevistadores Leandro Resende, Chico Goes, Bernardo Mello Franco , Bianca Santos e Thiago Prado Ana Branco/Agência O Globo O candidato ao governo do Rio pelo PL, Douglas Ruas, foi entrevistado…"
   },
   {
