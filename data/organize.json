@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T02:27:13.914Z",
+ "updatedAt": "2026-12-03T02:35:32.600Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,32 +21,32 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 8,
+   "manchetes": 40,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 11,
+   "manchetes": 39,
    "atos": 1
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 33,
+   "manchetes": 9,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 52,
    "atos": 3
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 66,
-   "atos": 3
+   "manchetes": 32,
+   "atos": 2
   },
   {
    "busca": "CE",
@@ -63,31 +63,31 @@
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 60,
    "atos": 6
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 16,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 18,
+   "manchetes": 39,
    "atos": 1
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 55,
-   "atos": 2
+   "manchetes": 28,
+   "atos": 3
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 29,
+   "manchetes": 28,
    "atos": 1
   },
   {
@@ -99,7 +99,7 @@
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 28,
+   "manchetes": 49,
    "atos": 1
   },
   {
@@ -111,19 +111,19 @@
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 24,
    "atos": 1
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 27,
+   "manchetes": 54,
    "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 12,
+   "manchetes": 45,
    "atos": 0
   },
   {
@@ -153,13 +153,13 @@
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 22,
+   "manchetes": 4,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 63,
    "atos": 1
   },
   {
@@ -171,14 +171,14 @@
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 10,
    "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 43,
-   "atos": 3
+   "manchetes": 12,
+   "atos": 2
   },
   {
    "busca": "convocações",
@@ -189,19 +189,19 @@
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 26,
+   "manchetes": 52,
    "atos": 3
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 30,
-   "atos": 7
+   "manchetes": 57,
+   "atos": 10
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 26,
+   "manchetes": 55,
    "atos": 2
   }
  ],
@@ -3260,7 +3260,7 @@
    "titulo": "Ato na Assembleia Legislativa do RS marca os 50 anos da Chacina da Lapa",
    "tipo": "convocacao",
    "uf": "RS",
-   "publicadoEm": "2026-12-02T20:29:33.000Z",
+   "publicadoEm": "2026-12-02T20:31:20.000Z",
    "fonte": {
     "nome": "PCdoB",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaW9jaTBTZGJKdjBaWFJpcGtRQnFQMHo5cWJwVVViY0ptanplUFRrX3Utb2s5endaaG5mbXJwaHJUS0JicE5qX3dHaFVraXQ4b1MySXZzNGFDb2lTVWdmRG01Sjl6ZlBNazRVdjV4S051Y1RFY25OVy1rVzd1b3NVZW9qN1pUaU1jdjlxUDlqdzNXY0syaWdpVmtyXzlkd2xxeGNkZQ?oc=5"
@@ -3376,6 +3376,10 @@
     {
      "nome": "G1",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGlDTFU4TVZQc2JZSWJCTFozZ2dROXl2NG51bGZVS2tvVFNYMnRiWnN5YklBS29qVWprUU5lR2Q2RmkyVmFOUjRORTgycHN2b0t4NW9qQVdxTUVzbG5sTFRiQVlCVkktak1Ga3pGRDhHVUZEeklhN2IzMkMtYzNuTVZ1d0lJLU5MMWlackoyQUlKTVFvUndKSWVRaEdlczhsMnFZbGJIVmtLRXBKWF9jREVBTmxjV1VNWEUxSlRnXzFqRFlwM1ZHcERrVGFiNW52cl8zeGlNSdIB5gFBVV95cUxNLVU0OElDbjZhZFFxbHlETXFxVVpSaUlRUDY0SVBTOGhDSTRReDdPQlRya0tRUFVHb3ZBQXVPb2hwbjFINWxoUENFUXJCZWRlM1pfM3pHZ3NoR3M3RWF3TjFWYTlGSXZtRUp2MmtBdEg2dFdaMmdQQmp3d19tdUtWekExTzBiQ2ZTSXhrUW1zSVdMQ1VPeDNDd3UybGtWSUJSSFdYVGpnSDVrM2tqbnNMclMxZjZ3NThsdEFSQnRJVTR1SlRVYnZWa0o2WTk1YkFSS3FmWlVjMjZJbkRLNzNIcXR6bXNNZw?oc=5"
+    },
+    {
+     "nome": "G1",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLVU0OElDbjZhZFFxbHlETXFxVVpSaUlRUDY0SVBTOGhDSTRReDdPQlRya0tRUFVHb3ZBQXVPb2hwbjFINWxoUENFUXJCZWRlM1pfM3pHZ3NoR3M3RWF3TjFWYTlGSXZtRUp2MmtBdEg2dFdaMmdQQmp3d19tdUtWekExTzBiQ2ZTSXhrUW1zSVdMQ1VPeDNDd3UybGtWSUJSSFdYVGpnSDVrM2tqbnNMclMxZjZ3NThsdEFSQnRJVTR1SlRVYnZWa0o2WTk1YkFSS3FmWlVjMjZJbkRLNzNIcXR6bXNNZ9IB5gFBVV95cUxNLVU0OElDbjZhZFFxbHlETXFxVVpSaUlRUDY0SVBTOGhDSTRReDdPQlRya0tRUFVHb3ZBQXVPb2hwbjFINWxoUENFUXJCZWRlM1pfM3pHZ3NoR3M3RWF3TjFWYTlGSXZtRUp2MmtBdEg2dFdaMmdQQmp3d19tdUtWekExTzBiQ2ZTSXhrUW1zSVdMQ1VPeDNDd3UybGtWSUJSSFdYVGpnSDVrM2tqbnNMclMxZjZ3NThsdEFSQnRJVTR1SlRVYnZWa0o2WTk1YkFSS3FmWlVjMjZJbkRLNzNIcXR6bXNNZw?oc=5"
     }
    ]
   },
@@ -3534,6 +3538,10 @@
    "cidade": "Vitória",
    "outrasFontes": [
     {
+     "nome": "Folha Vitória",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNFlIUHVwajNNb0RvbncwOUNGYlVBVUdseUVKemtUamtGSFlKaDNXY3VCVzVoYzdVOC1mT2tlSHRxX2tHNlBGckRJb0RZcmJfbzUyUmhJS2o3Q0daeGpubWc1WklHeUhDWTJOczRVVEFnNHJhenpXaFRETkdFRGZvOWhNQkVkTkV2SVJFcmFyaHptY3Z1TzFBOEd6ZDdkNjBOVmM5ZXhsU0xLU0xPY1E2bjNlalhhQmY1WnVYNURjUENRZDNpOXlj?oc=5"
+    },
+    {
      "nome": "ES Hoje",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNnR4SDJjQ2tVOTZCZ2pXb0Z2aGJhQlJPRXkxTkpBaFZ3ZVh2eG1NcE05MmF4UVRDZTFpQlJIM29YTFhKV1pGN2FpU1lvMk5ldVlnUzNSTmE4X25RaG9zcjJhVmFLMFVzQUpqTk5VOTJwZFRSVFdWV1RWNmJBVHM?oc=5"
     }
@@ -3635,13 +3643,7 @@
     "nome": "Tua Rádio",
     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONW84amFHQU42d3hNaHNkak1keklvTDNSampLSWZSOUdZZVhvMC1FME9hZFByNU9vVFJCQjh6a1JHNkpHX0phUVlMVlAtVkh4cGVNdTFfVklDb1NaUThMbTFPVnF4MFpoS0Z5aEJSY0VNaTV6alh4T1d4V3lHMjV2RFJHbGRSZHFpQlJMclFyMHBadjNYTTVha21oWHh2ZmdiTlNrbEZZWHdLNXRHU0hDcUVNNHZxNUNja0ZPV2N4VWR2Ry1qS0FfWlBCWWpjU1ROaG5iSk5OVnJqTElxcG9Vc21JRmpYcEtXRmQxOTNUMWJ1emk4dHpNb2RSTVNLeWJRZ25DbW0zMA?oc=5"
    },
-   "cidade": "Caxias do Sul",
-   "outrasFontes": [
-    {
-     "nome": "Tua Rádio",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUTZhcUxJeVdBeTFMQVB0NW5lZDFhbDFvV2NyMlJaYmZ4dmdXMXZVQTQwbEtXWUpMU1I3T1d3bUNEVzljQklEOEQ2NHBqRjUwcVh0bkgxcTlReDNxN3VCTDV4NVUwaWhRYk5XSHh2SWFXWGJUNWdYNUtGWTdwU202S09IdENUd3NGSjFpei14a2Ftc0RrSjYxaGpBZjhMcWM3blpZYUlpcHN6UVZmdGJQci1Yc0Zjdk5kZ3ktdkhjQmlzS1hqZmZIX1ROY2FTSEtHNVdsUzNSeEIxYUF6VnBRUzNmNXduOUE?oc=5"
-    }
-   ]
+   "cidade": "Caxias do Sul"
   },
   {
    "id": "09aaaaa81499",
