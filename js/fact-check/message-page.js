@@ -163,6 +163,17 @@
   }
 
   $('fc-msg-form').addEventListener('submit', analyze);
+
+  /** Usado pela aba IMAGEM: o texto lido do print vira uma checagem de mensagem. */
+  window.FactCheckMessage = {
+    check(text) {
+      App.selectTab('mensagem');
+      const input = $('fc-msg-input');
+      input.value = text;
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      $('fc-msg-form').requestSubmit();
+    }
+  };
   $('fc-msg-clear').addEventListener('click', clear);
   $('fc-msg-smart-btn').addEventListener('click', smartSearch);
   loadBase().then(b => {

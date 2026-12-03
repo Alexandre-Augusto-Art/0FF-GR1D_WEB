@@ -195,9 +195,75 @@
     ]);
     UI.fill($('fc-image-reverse'), UI.REVERSE_SEARCH);
 
+    resetOcr(bitmap);
+
     UI.setStatus(status, '');
     $('fc-image-result').hidden = false;
     $('fc-image-result').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  /* ---------- TEXTO DA IMAGEM (OCR) ---------- */
+  const OCR = window.FactCheckOCR;
+  const OCR_AUTO = 'fc-ocr-auto';
+  let ocrImage = null, ocrRun = 0;
+  const store = {
+    get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* modo privado */ } }
+  };
+
+  function resetOcr(bitmap) {
+    ocrImage = bitmap;
+    ocrRun++;
+    $('fc-ocr').hidden = !OCR || !bitmap;
+    $('fc-ocr-out').hidden = true;
+    $('fc-ocr-progress').hidden = true;
+    $('fc-ocr-run').disabled = false;
+    UI.setStatus($('fc-ocr-status'), '');
+    // quem já baixou o leitor uma vez não precisa clicar de novo
+    if (OCR && bitmap && store.get(OCR_AUTO) === '1') runOcr();
+  }
+
+  async function runOcr() {
+    if (!ocrImage) return;
+    const run = ++ocrRun;
+    const btn = $('fc-ocr-run'), status = $('fc-ocr-status'), bar = $('fc-ocr-progress');
+    btn.disabled = true;
+    bar.hidden = false;
+    bar.firstElementChild.style.width = '0%';
+    UI.setStatus(status, 'PREPARANDO O LEITOR DE TEXTO...');
+    try {
+      const r = await OCR.read(ocrImage, p => {
+        if (run !== ocrRun) return;
+        bar.firstElementChild.style.width = Math.round(p.progress * 100) + '%';
+        UI.setStatus(status, p.stage === 'lendo' ? 'LENDO O TEXTO...' : p.stage === 'baixando' ? 'BAIXANDO O LEITOR DE TEXTO...' : 'PREPARANDO...');
+      });
+      if (run !== ocrRun) return; // outra imagem foi aberta no meio
+      store.set(OCR_AUTO, '1');
+      bar.hidden = true;
+      if (!r.text) {
+        UI.setStatus(status, 'Não achei texto legível nesta imagem.');
+        return;
+      }
+      $('fc-ocr-text').value = r.text;
+      $('fc-ocr-out').hidden = false;
+      UI.setStatus(status, r.confidence < 60
+        ? 'Texto lido, mas com muitas dúvidas: confira e corrija antes de checar.'
+        : 'Texto lido. Confira se está certo e clique em CHECAR.');
+    } catch (e) {
+      if (run !== ocrRun) return;
+      bar.hidden = true;
+      UI.setStatus(status, 'Não consegui ler o texto neste aparelho (sem internet para baixar o leitor?). Você pode digitar a manchete na aba MENSAGEM.', true);
+    } finally {
+      if (run === ocrRun) btn.disabled = false;
+    }
+  }
+
+  if (OCR) {
+    $('fc-ocr-run').addEventListener('click', runOcr);
+    $('fc-ocr-check').addEventListener('click', () => {
+      const text = $('fc-ocr-text').value.trim();
+      if (text && window.FactCheckMessage) window.FactCheckMessage.check(text);
+    });
   }
 
   /* ---------- VÍDEO ---------- */

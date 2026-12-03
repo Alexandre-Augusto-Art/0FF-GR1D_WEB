@@ -81,7 +81,7 @@
     {
       "id": "factcheck",
       "title": "Fact Check",
-      "answer": "O Fact Check tem quatro abas. LINK mostra para onde o link leva de verdade e se imita um site conhecido. IMAGEM lê os dados escondidos da foto (câmera, data, GPS, marca de IA), compara com a miniatura original e mostra retoques. VÍDEO separa as cenas para a busca reversa. MENSAGEM aponta truques de boato e golpe e procura se as agências já checaram. Tudo roda no seu aparelho: nada é enviado.",
+      "answer": "O Fact Check tem quatro abas. LINK mostra para onde o link leva de verdade e se imita um site conhecido. IMAGEM lê os dados escondidos da foto (câmera, data, GPS, marca de IA), compara com a miniatura original, mostra retoques e lê o texto de prints para procurar checagens. VÍDEO separa as cenas para a busca reversa. MENSAGEM aponta truques de boato e golpe e procura se as agências já checaram. Tudo roda no seu aparelho: nada é enviado.",
       "link": "fact-check.html",
       "examples": [
         "como sei se uma notícia é falsa",

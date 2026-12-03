@@ -43,7 +43,7 @@ descreve **o estado real**: quais fluxos existem, onde estão e o que está ou n
 | `fact-check.html`, aba MENSAGEM | `data/factchecks.json` (checagens recentes das agências) | **GitHub Actions**, não o n8n: `.github/workflows/factchecks.yml` roda `automation/factchecks/fetch.js` a cada 6 h e faz commit no `main`. Validado por `validateFactChecks` |
 
 Testes do Fact Check (também rodam na Action "Validar feeds"): `node tests/fact-check/link.test.js`,
-`node tests/fact-check/media.test.js` e `node tests/fact-check/text.test.js`.
+`node tests/fact-check/media.test.js`, `node tests/fact-check/text.test.js` e `node tests/fact-check/ocr.test.js`.
 
 O coletor das checagens não usa IA nem o PC de casa, por isso roda no GitHub. Ele faz `git pull --rebase`
 antes do push; os scripts locais (`run-w4k3.ps1`, `run-motivacao.ps1`) atualizam o clone logo antes de
