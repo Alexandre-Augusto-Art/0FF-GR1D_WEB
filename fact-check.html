@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Conexões externas liberadas só para o chatbot baixar a IA dele (jsDelivr e Hugging Face).
        Links, fotos, vídeos e mensagens são analisados aqui: nada é enviado. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdn.jsdelivr.net; worker-src 'self' blob:; connect-src 'self' https://cdn.jsdelivr.net https://huggingface.co https://*.huggingface.co https://*.hf.co; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; form-action 'none'; base-uri 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdn.jsdelivr.net; worker-src 'self' blob:; connect-src 'self' data: https://cdn.jsdelivr.net https://huggingface.co https://*.huggingface.co https://*.hf.co; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; form-action 'none'; base-uri 'self'">
   <meta name="referrer" content="no-referrer">
   <title>FACT CHECK - DEDSEC</title>
   <script src="js/in-app.js?v=1"></script>
   <link rel="stylesheet" href="css/style.css?v=11">
   <link rel="stylesheet" href="css/app.css?v=3">
-  <link rel="stylesheet" href="css/fact-check.css?v=2">
+  <link rel="stylesheet" href="css/fact-check.css?v=3">
 </head>
 <body class="app" data-kicker="FERRAMENTA" style="--c:#22d3ee">
   <!-- BG Triangles (dynamic mesh) -->
@@ -87,7 +87,7 @@
 
     <section class="content-section" id="fc-panel-imagem" role="tabpanel" aria-labelledby="fc-tab-imagem" hidden>
       <h2 class="fc-heading">ANALISAR UMA IMAGEM</h2>
-      <p class="feed-text">Foto, print ou meme. Eu leio os dados escondidos no arquivo, comparo com a miniatura que a câmera guarda e procuro retoques.</p>
+      <p class="feed-text">Foto, print ou meme. Eu leio os dados escondidos no arquivo, comparo com a miniatura que a câmera guarda, procuro retoques e leio o texto de prints.</p>
       <label class="fc-drop" id="fc-image-drop">
         <input type="file" id="fc-image-input" accept="image/*,.heic,.heif" hidden>
         <span class="fc-drop-main">ESCOLHER IMAGEM</span>
@@ -113,6 +113,24 @@
 
         <h3 class="fc-subheading">SINAIS</h3>
         <ul class="fc-signals" id="fc-image-signals"></ul>
+
+        <div id="fc-ocr" hidden>
+          <h3 class="fc-subheading">TEXTO DA IMAGEM</h3>
+          <p class="feed-text">É print de notícia ou de post? Eu leio o texto aqui no aparelho e procuro se as agências já checaram o assunto.</p>
+          <div class="fc-actions">
+            <button type="button" class="fc-btn" id="fc-ocr-run">LER O TEXTO</button>
+          </div>
+          <p class="fc-note" id="fc-ocr-note">Na primeira vez baixa o leitor de texto (cerca de 5 MB); depois fica guardado. A imagem não é enviada.</p>
+          <div class="fc-progress" id="fc-ocr-progress" hidden><span></span></div>
+          <p class="fc-note" id="fc-ocr-status" aria-live="polite"></p>
+          <div id="fc-ocr-out" hidden>
+            <label class="fc-label" for="fc-ocr-text">TEXTO ENCONTRADO (pode corrigir antes de checar)</label>
+            <textarea id="fc-ocr-text" class="fc-input" rows="6" spellcheck="true"></textarea>
+            <div class="fc-actions">
+              <button type="button" class="fc-btn" id="fc-ocr-check">CHECAR ESTE TEXTO</button>
+            </div>
+          </div>
+        </div>
 
         <div id="fc-image-thumb" hidden>
           <h3 class="fc-subheading">MINIATURA GUARDADA × FOTO</h3>
@@ -359,8 +377,9 @@
   <script src="js/fact-check/text.js?v=2" defer></script>
   <script src="js/fact-check/ui.js?v=1" defer></script>
   <script src="js/fact-check/page.js?v=2" defer></script>
-  <script src="js/fact-check/media-page.js?v=2" defer></script>
-  <script src="js/fact-check/message-page.js?v=1" defer></script>
+  <script src="js/fact-check/ocr.js?v=1" defer></script>
+  <script src="js/fact-check/media-page.js?v=3" defer></script>
+  <script src="js/fact-check/message-page.js?v=2" defer></script>
   <script src="js/chatbot.js?v=2" defer></script>
   <script src="js/app-chrome.js?v=3" defer></script>
 </body>
