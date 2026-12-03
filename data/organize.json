@@ -1,131 +1,148 @@
 {
- "updatedAt": "2026-12-02T15:19:43.734Z",
+ "updatedAt": "2026-12-03T02:27:13.914Z",
+ "creditos": [
+  {
+   "nome": "Esquerda nas Ruas",
+   "url": "https://esquerda-nas-ruas.com.br/",
+   "dados": "https://esquerda-nas-ruas.com.br/dados/",
+   "licenca": "CC BY 4.0",
+   "fontes": [
+    "Comitê Popular"
+   ]
+  }
+ ],
  "buscas": [
+  {
+   "busca": "Esquerda nas Ruas",
+   "ok": true,
+   "manchetes": 1494,
+   "atos": 120
+  },
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 8,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 16,
+   "manchetes": 11,
    "atos": 1
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 11,
+   "manchetes": 33,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 20,
-   "atos": 1
+   "manchetes": 51,
+   "atos": 3
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 66,
    "atos": 3
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 30,
    "atos": 2
   },
   {
    "busca": "DF",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 59,
    "atos": 0
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 30,
-   "atos": 5
+   "manchetes": 61,
+   "atos": 6
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 19,
+   "manchetes": 51,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 43,
+   "manchetes": 18,
    "atos": 1
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 55,
    "atos": 2
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 30,
-   "atos": 2
+   "manchetes": 29,
+   "atos": 1
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 31,
+   "manchetes": 66,
    "atos": 1
   },
   {
    "busca": "PA",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 28,
+   "atos": 1
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 13,
-   "atos": 2
+   "manchetes": 9,
+   "atos": 3
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 25,
-   "atos": 0
+   "manchetes": 53,
+   "atos": 1
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 55,
-   "atos": 1
+   "manchetes": 27,
+   "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 12,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 51,
-   "atos": 4
+   "manchetes": 20,
+   "atos": 2
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 26,
    "atos": 1
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 54,
-   "atos": 2
+   "manchetes": 50,
+   "atos": 5
   },
   {
    "busca": "RO",
@@ -136,50 +153,50 @@
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 17,
+   "manchetes": 22,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 60,
-   "atos": 2
+   "manchetes": 62,
+   "atos": 1
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 57,
-   "atos": 3
+   "manchetes": 59,
+   "atos": 6
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 12,
+   "manchetes": 40,
    "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 46,
-   "atos": 2
+   "manchetes": 43,
+   "atos": 3
   },
   {
    "busca": "convocações",
    "ok": true,
    "manchetes": 29,
-   "atos": 1
+   "atos": 3
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 27,
-   "atos": 0
+   "manchetes": 26,
+   "atos": 3
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 60,
-   "atos": 12
+   "manchetes": 30,
+   "atos": 7
   },
   {
    "busca": "pautas",
@@ -194,13 +211,3002 @@
    "titulo": "Prestadores de serviço da Secretaria Municipal de Saúde (SMS) realizam um protesto, nesta quarta-feira (2), em frente à sede da pasta, em Maceió. Os trabalhadores denunciam estar há dois meses sem receber salários e…",
    "tipo": "convocacao",
    "uf": "AL",
-   "publicadoEm": "2026-12-02T14:18:28.000Z",
+   "publicadoEm": "2026-12-03T02:05:33.000Z",
    "fonte": {
     "nome": "Instagram",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aLVI0VHpaeGxoSXNkVy1GZG5FQUdMQUw3VVhXaXpzcmo2RHdtbGlOS3puOEF1b2dIZmhtWTkzLS1zNmlacmtlV2pHUUlsTkJGRHdKTUtR?oc=5"
    },
    "cidade": "Maceió",
    "data": "2026-12-02"
+  },
+  {
+   "id": "enr-api-05500fcf-d9e8-4395-8f60-be83852b9597",
+   "titulo": "Audiência Pública: Que Sistema de Cultura nós queremos? (PL 817/2026)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-02",
+   "publicadoEm": "2026-11-30T18:15:27.919Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-sao-paulo-sp-camara-municipal-de-sao-paulo-salao-nobr/"
+   },
+   "hora": "12:00",
+   "local": "Câmara Municipal de São Paulo – Salão Nobre Presidente João Brasil Vita, 8º andar (e auditório virtual)",
+   "endereco": "Câmara Municipal de São Paulo – Salão Nobre Presidente João Brasil Vita, 8º andar (e auditório virtual)",
+   "online": true,
+   "notas": "Audiência pública sobre o PL 817/2026, projeto do Executivo que institui o Sistema Municipal de Cultura de São Paulo. Convocada pelo setorial de cultura do PT paulistano. Participação presencial ou virtual, com inscrição para o auditório virtual até 1º de dezembro às 17h.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Cultura PT Paulista",
+     "url": "https://www.instagram.com/p/DgXilaDx7C1/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-2929076a-c357-4e50-8c01-8475e7f1d4b2",
+   "titulo": "Reunião aberta do Movimento de Mulheres Olga Benario — ES",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "ES",
+   "cidade": "Vitória",
+   "data": "2026-12-02",
+   "publicadoEm": "2026-11-30T18:00:51.024Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-vitoria-es-online-google-meet/"
+   },
+   "hora": "19:30",
+   "local": "Online (Google Meet)",
+   "endereco": "Online (Google Meet)",
+   "online": true,
+   "notas": "Reunião online e aberta a todas as mulheres do Movimento de Mulheres Olga Benario no Espírito Santo, para construir a defesa da vida de mulheres e meninas. O link é enviado no dia por mensagem privada às interessadas.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Movimento Olga Benario ES",
+     "url": "https://www.instagram.com/p/DgQSkCcsv9k/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-b30371e7-d345-4861-90a6-3cd037ceb56c",
+   "titulo": "Audiência Pública Despejo Zero",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-02",
+   "publicadoEm": "2026-11-30T17:55:16.246Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-belo-horizonte-mg-assembleia-legislativa-de-minas-gerais-a/"
+   },
+   "hora": "16:00",
+   "local": "Assembleia Legislativa de Minas Gerais (ALMG)",
+   "endereco": "Assembleia Legislativa de Minas Gerais (ALMG)",
+   "notas": "Audiência pública convocada pelo mandato da deputada estadual Bella Gonçalves, com a Frente de Luta Despejo Zero, em defesa dos territórios e contra a gentrificação, dentro de uma semana de atividades pelo Despejo Zero.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Frente Despejo Zero BH",
+     "url": "https://www.instagram.com/p/DgTHX4VhTeK/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-0bd66d5f-4ae5-4d59-bb42-4f1ad69ecf52",
+   "titulo": "Aula aberta: a Reforma Tributária e o Ajuste Fiscal — impactos nas finanças públicas de Betim",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "MG",
+   "cidade": "Betim",
+   "data": "2026-12-02",
+   "publicadoEm": "2026-11-30T17:51:20.498Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-betim-mg-casa-marx-engels/"
+   },
+   "hora": "19:00",
+   "local": "Casa Marx-Engels",
+   "endereco": "Rua Rio de Janeiro, 855 - Jardim Brasília",
+   "notas": "Aula aberta com a economista e professora Pamela Lorrany Sabrinho sobre como a Reforma Tributária e o ajuste fiscal afetam a arrecadação e os gastos de Betim, para entender, debater e se organizar. Realização da Casa Marx-Engels.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Casa Marx-Engels",
+     "url": "https://www.instagram.com/p/DgXfdepxXek/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-4352fcb8-78ee-4939-8b0b-d056f01f2587",
+   "titulo": "Marcha pela Moradia e por Direitos — Diadema",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "caminhada",
+   "uf": "SP",
+   "cidade": "Diadema",
+   "data": "2026-12-02",
+   "publicadoEm": "2026-11-30T17:50:00.344Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-diadema-sp-porta-da-ocupacao-palestina-livre/"
+   },
+   "hora": "16:00",
+   "local": "Porta da Ocupação Palestina Livre",
+   "endereco": "Av. Alda, 469 - Centro",
+   "notas": "Marcha até a Prefeitura de Diadema em defesa das famílias da Ocupação Palestina Livre, que resistem há mais de um ano, e pelo direito à moradia digna: \"Prefeito Taka, receba as ocupações!\". Concentração na porta da ocupação. Convocada pelo MLB.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MLB SP",
+     "url": "https://www.instagram.com/p/DgSzwWAiXFU/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-9de84351-8213-42d5-b671-7f0d04f287a1",
+   "titulo": "Manifesto Cultural: Samba, Voz da Cultura Negra",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "DF",
+   "cidade": "Brasília",
+   "data": "2026-12-02",
+   "publicadoEm": "2026-11-26T20:44:32.851Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-brasilia-df-camara-dos-deputados-anexo-ii-plenario-1/"
+   },
+   "hora": "15:30",
+   "local": "Câmara dos Deputados – Anexo II, Plenário 10",
+   "endereco": "Câmara dos Deputados – Anexo II, Plenário 10",
+   "notas": "Encontro pelo Dia Nacional do Samba, com mulheres que vivem e constroem a cultura negra, em uma tarde de valorização do samba, da ancestralidade e da resistência do povo negro. Convocado pela deputada federal Carol Dartora, presidenta da Comissão de Cultura da Câmara.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Carol Dartora",
+     "url": "https://www.instagram.com/p/DgNUE4Xtb8I/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-29913faf-2e4a-4e9b-ab90-163dc11c3ffa",
+   "titulo": "Audiência Pública: Gestão de Resíduos Sólidos em Vilas e Favelas",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-02",
+   "publicadoEm": "2026-11-26T19:41:48.094Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-belo-horizonte-mg-plenario-camil-caram-camara-municipal-de/"
+   },
+   "hora": "10:00",
+   "local": "Plenário Camil Caram – Câmara Municipal de Belo Horizonte",
+   "endereco": "Av. dos Andradas, 3100",
+   "notas": "Audiência pública sobre o acúmulo de lixo, a falta de coleta seletiva e a política de resíduos nas vilas e favelas de BH, com moradoras, lideranças, cooperativas de reciclagem e a prefeitura. Convocada pelo Mandato do Bem Viver, da vereadora Luiza Dulci.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Luiza Dulci",
+     "url": "https://www.instagram.com/p/DgNUP5tqw5j/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-4093a192-8da3-448e-baca-9ed97403df28",
+   "titulo": "Sueli Carneiro: educação, antirracismo e transformação social",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "SP",
+   "cidade": "Jundiaí",
+   "data": "2026-12-02",
+   "publicadoEm": "2026-11-25T17:47:21.262Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-jundiai-sp-sesc-jundiai/"
+   },
+   "hora": "19:00",
+   "local": "Sesc Jundiaí",
+   "endereco": "Av. Antônio Frederico Ozanan, 6600 - Jardim Botânico",
+   "notas": "Conversa com a filósofa e escritora Sueli Carneiro, fundadora do Geledés – Instituto da Mulher Negra, sobre o papel da educação na construção de uma sociedade antirracista. Entrada gratuita, por ordem de chegada (classificação 16 anos). Parte do ciclo Os Oito Eixos da Contemporaneidade, realizado pelo Sempre um Papo e Sesc São Paulo.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Sempre um Papo",
+     "url": "https://www.instagram.com/p/DgEHFHRxGvG/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-bab0023e-71a0-49a2-badf-23737d3ff951",
+   "titulo": "Festival Indígena: 20 anos Aldeia Kauã Poty",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Uberlândia",
+   "data": "2026-12-02",
+   "publicadoEm": "2026-11-24T12:19:53.150Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-uberlandia-mg-ufu-campus-santa-monica-e-aldeia-kaua-po/"
+   },
+   "local": "UFU Campus Santa Mônica e Aldeia Kauã Poty",
+   "endereco": "UFU Campus Santa Mônica e Aldeia Kauã Poty",
+   "notas": "Festival Indígena comemorativo aos 20 anos da Aldeia Kauã Poty, de 02 a 05/12, com exibição de documentário, oficinas de grafismo, artesanato e atividades de valorização do movimento indígena.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Povo Tupinambá Yberaba",
+     "url": "https://www.instagram.com/p/DgGUq8oI_Ji/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-ec2e3223-7b2b-4a1f-b6d8-25b71cfd43fd",
+   "titulo": "Reunião Ampliada Contra o Populismo Penal",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-02",
+   "publicadoEm": "2026-11-24T12:19:31.787Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-belo-horizonte-mg-memorial-dos-direitos-humanos/"
+   },
+   "hora": "19:00",
+   "local": "Memorial dos Direitos Humanos",
+   "endereco": "Av. Afonso Pena, 2351, Centro",
+   "notas": "Reunião ampliada convocada pela Frente Popular Rua MG para construir estratégias coletivas contra o populismo penal, a redução da maioridade penal e a transformação da Guarda em Polícia Municipal em BH.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Frente Popular Rua MG",
+     "url": "https://www.instagram.com/p/DgGUq04BJow/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-25e8f765-b294-4c06-ba8c-e98317b62d98",
+   "titulo": "Festival 20 anos da Aldeia Kauã Poty",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Uberlândia",
+   "data": "2026-12-02",
+   "publicadoEm": "2026-11-19T17:01:05.651Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-uberlandia-mg-aldeia-kaua-poty/"
+   },
+   "local": "Aldeia Kauã Poty",
+   "endereco": "Av. Chapada dos Guimarães, 1395, São Jorge",
+   "notas": "Festival de 2 a 5 de dezembro com mesas-redondas, palestras e documentários sobre o movimento indígena de Uberlândia e região, na Aldeia Kauã Poty e na UFU (Campus Santa Mônica). Organização do povo Tupinambá Yberaba.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Povo Tupinambá Yberaba",
+     "url": "https://www.instagram.com/p/Df5cjReGrzb/"
+    }
+   ]
+  },
+  {
+   "id": "fe456dd2605b",
+   "titulo": "Cristo Redentor de Araguaína fica laranja nesta quinta em ato contra o feminicídio",
+   "tipo": "convocacao",
+   "uf": "TO",
+   "publicadoEm": "2026-12-02T20:08:00.000Z",
+   "fonte": {
+    "nome": "Surgiu",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRExROEFzRzRzMjFOaGJ6b1NXcWF2bVdsTUJXSW9NZjdYZEhXdzhsUGhiN1VuczVPRk9ycENGX3hELXYzM3pSNXJTS2JZQUplaXhfRUx4M3d2VFIyVERKY2J3SnIwMGRNcXdkS2pDY1M4dk92WGduaGhPUERYeHpQSmhDaHRFeFdNYWc?oc=5"
+   },
+   "cidade": "Araguaína",
+   "data": "2026-12-03"
+  },
+  {
+   "id": "enr-api-8c5f797b-af0b-4af4-a967-248495b6d8dd",
+   "titulo": "Manifestação Fora Damião — Despejo Zero Já!",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-03",
+   "publicadoEm": "2026-12-02T16:10:37.459Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-03-belo-horizonte-mg-entrada-do-parque-municipal/"
+   },
+   "hora": "17:30",
+   "local": "Entrada do Parque Municipal",
+   "endereco": "Av. Afonso Pena, 1377",
+   "notas": "Manifestação contra a gestão Álvaro Damião após o despejo da Kasa Invisível: Despejo Zero já e reparação à Kasa, em defesa da Casa da União Auxiliadora de Cegos e das ocupações Maria do Arraial e Carolina Maria de Jesus, contra o PL 574, por transporte digno, cidade limpa e fim do aumento na água e na luz.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Kasa Invisível",
+     "url": "https://www.instagram.com/p/Dgc3CrXFRPp/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-8a94006d-9968-4227-ad61-1a04270b0a8f",
+   "titulo": "Ato urgente: SP fora dos trilhos — contra o caos no trem e no metrô",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-03",
+   "publicadoEm": "2026-12-02T12:16:44.959Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-03-sao-paulo-sp-praca-da-se/"
+   },
+   "hora": "18:00",
+   "local": "Praça da Sé",
+   "endereco": "Praça da Sé",
+   "notas": "Ato urgente convocado pelo MTST contra o caos constante nas linhas de trem e metrô de São Paulo e a responsabilidade do governo Tarcísio. Concentração às 18h na Praça da Sé.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MTST",
+     "url": "https://www.instagram.com/p/Dga8cQNJUzx/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-f536533f-bc3b-4b88-8f27-411c8e298394",
+   "titulo": "Jornada em Defesa das Serras e das Águas: Quintais produtivos, mulheres e agroecologia",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "BA",
+   "cidade": "Itarantim",
+   "data": "2026-12-03",
+   "publicadoEm": "2026-12-02T12:06:14.299Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-03-itarantim-ba-comunidade-corgao/"
+   },
+   "hora": "14:30",
+   "local": "Comunidade Corgão",
+   "endereco": "Comunidade Corgão",
+   "notas": "Oficina prática de biogel e calda de manipueira, abrindo a Jornada Popular em Defesa das Serras e das Águas de Itarantim (3 a 7/12), que reúne comunidades rurais, agricultoras e agricultores familiares e organizações populares contra o avanço da mineração.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Observatório do Rio Pardo",
+     "url": "https://www.instagram.com/p/DgaXPxrEZj3/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-ab6ad08d-23ec-4307-b198-6e116b010450",
+   "titulo": "Audiência Pública Faveneves – urbanização de favelas em Ribeirão das Neves",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Ribeirão das Neves",
+   "data": "2026-12-03",
+   "publicadoEm": "2026-12-02T12:05:36.935Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-03-ribeirao-das-neves-mg-camara-municipal-de-ribeirao-das-neves/"
+   },
+   "hora": "18:00",
+   "local": "Câmara Municipal de Ribeirão das Neves",
+   "endereco": "Av. dos Nogueiras, 226 - Vila Esplanada",
+   "notas": "Audiência pública com a apresentação do projeto de pesquisa e extensão Faveneves, do IFMG Campus Ribeirão das Neves (coord. Dra. Maria das Graças de Oliveira), que mapeia e diagnostica favelas e comunidades urbanas do município para contribuir com sua urbanização. Convocada pela vereadora Marcela Menezes.",
+   "outrasFontes": [
+    {
+     "nome": "Post da vereadora Marcela Menezes",
+     "url": "https://www.instagram.com/p/Dgao418hOfx/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-7b62e3a2-f9a8-4d0f-bb7a-12eb5f489755",
+   "titulo": "Ato Fora Tarcísio! Inimigo das mulheres, amigo dos feminicidas",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-03",
+   "publicadoEm": "2026-12-02T12:05:18.068Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-03-sao-paulo-sp-sindsep/"
+   },
+   "hora": "19:00",
+   "local": "Sindsep",
+   "endereco": "Rua da Quitanda, 101 - Centro Histórico",
+   "notas": "Ato do Movimento de Mulheres Olga Benario e da Unidade Classista contra a violência do Estado sobre as mulheres trabalhadoras, após a PM desocupar com agressões uma ocupação que abrigaria um espaço de acolhimento de mulheres durante a campanha Novembro Vermelho. Pela vida das mulheres e das crianças.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Movimento Olga Benario SP",
+     "url": "https://www.instagram.com/p/DgYeBVXJqFp/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-c82919d2-ad3c-41a2-89ad-e41f7b6b4f0b",
+   "titulo": "Visita mediada ao Memorial dos Direitos Humanos + exposição \"Culatra\" (03/12)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-03",
+   "publicadoEm": "2026-12-01T11:05:05.876Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-03-belo-horizonte-mg-memorial-dos-direitos-humanos-ocupado/"
+   },
+   "hora": "10:00",
+   "local": "Memorial dos Direitos Humanos Ocupado",
+   "endereco": "Av. Afonso Pena, 2351",
+   "notas": "Visita mediada pela carceragem e pelos espaços do antigo DOPS/MG, hoje Memorial dos Direitos Humanos ocupado, com visita à exposição \"Culatra\". Inscrições gratuitas pelo formulário na bio do @ocupeomemorial.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Ocupe o Memorial",
+     "url": "https://www.instagram.com/p/DgYKnpThAhY/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-bb444798-8f4f-4609-9f84-b90cf0e990b8",
+   "titulo": "Cine Debate: Honestino — Pré-Bienal da UNE Meu País Piauí",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "PI",
+   "cidade": "Teresina",
+   "data": "2026-12-03",
+   "publicadoEm": "2026-12-01T10:57:07.020Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-03-teresina-pi-ufpi-sala-de-video-do-cchl/"
+   },
+   "hora": "14:00",
+   "local": "UFPI – Sala de Vídeo do CCHL",
+   "endereco": "UFPI – Sala de Vídeo do CCHL",
+   "notas": "Exibição do docudrama Honestino, sobre o líder estudantil e ex-presidente da UNE desaparecido pela ditadura em 1973, seguida de roda de conversa sobre memória, democracia e o legado da organização estudantil. Atividade da Juventude do 13 na Pré-Bienal da UNE.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Juventude do 13",
+     "url": "https://www.instagram.com/p/DgYZUWcNyQQ/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-27304842-c872-4a8e-91b7-5122510dd530",
+   "titulo": "Ato da Frente de Luta Despejo Zero — Kasa Invisível",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-03",
+   "publicadoEm": "2026-11-30T17:59:18.474Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-03-belo-horizonte-mg-kasa-invisivel/"
+   },
+   "hora": "16:00",
+   "local": "Kasa Invisível",
+   "endereco": "Av. Bias Fortes, 1034 - Lourdes",
+   "notas": "Ato da Frente de Luta Despejo Zero com concentração na Kasa Invisível, espaço ameaçado de despejo. Em defesa da Kasa Invisível, da Ocupação Maria do Arraial e de todas as comunidades ameaçadas, contra o PL 574/26 e rumo à Conferência Municipal de Políticas Urbanas.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Frente Despejo Zero BH",
+     "url": "https://www.instagram.com/p/DgQWfDUB29R/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-86417a5f-2152-44d1-9c51-47cb51cc41e5",
+   "titulo": "Sementes Enegrecidas — Do amor à raiva: os usos das emoções na práxis do feminismo negro",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "PB",
+   "cidade": "Campina Grande",
+   "data": "2026-12-03",
+   "publicadoEm": "2026-11-26T20:57:03.462Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-03-campina-grande-pb-centro-de-arte-e-cultura-da-uepb/"
+   },
+   "hora": "19:00",
+   "local": "Centro de Arte e Cultura da UEPB",
+   "endereco": "Av. Getúlio Vargas, 44 - Centro",
+   "notas": "Oficina com Bruna Santiago e Cláudia Kathyuscia sobre o processo de \"tornar-se negra\" e como emoções e subjetividades das mulheres negras viram instrumentos de luta política, a partir de bell hooks e Audre Lorde. Das 19h às 21h, com inscrição pelo link na bio. Realização do coletivo Enegrecida.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Enegrecida",
+     "url": "https://www.instagram.com/p/DgLEkC-hXC2/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-431a64fa-0f5a-46e5-aba9-942dee830e11",
+   "titulo": "Pré-Bienal da UNE: Meu País Piauí",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PI",
+   "cidade": "Teresina",
+   "data": "2026-12-03",
+   "publicadoEm": "2026-11-25T13:53:12.470Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-03-teresina-pi-ufpi/"
+   },
+   "hora": "08:00",
+   "local": "Ufpi",
+   "endereco": "Ufpi",
+   "notas": "Etapa estadual preparatória para a 15ª Bienal da UNE, nos dias 3 e 4 de dezembro, com música, dança, debates políticos, ciência, cultura popular e mobilização estudantil.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Juventude do PT do Piauí",
+     "url": "https://www.instagram.com/p/DgGfx1eNi7u/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-aa90ae03-852d-4dcd-ab8e-e68181562266",
+   "titulo": "25º Encontro Regional da ABRAPSO Minas",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-03",
+   "publicadoEm": "2026-11-25T13:41:02.482Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-03-belo-horizonte-mg-auditorio-nobre-do-cad-1-ufmg/"
+   },
+   "hora": "18:30",
+   "local": "Auditório Nobre do CAD 1 - UFMG",
+   "endereco": "Auditório Nobre do CAD 1 - UFMG",
+   "notas": "Abertura do encontro \"Psicologia Social para Transformar\", com homenagem aos 40 anos da ABRAPSO Minas e conferência de Áurea Carolina.",
+   "outrasFontes": [
+    {
+     "nome": "Post da ABRAPSO Minas",
+     "url": "https://www.instagram.com/p/DgGWGPNozcV/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-3f32ccfc-72b9-48a1-87e6-071c4b2e6922",
+   "titulo": "Leitura coletiva do Manifesto Comunista (3º encontro)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "DF",
+   "cidade": "Brasília",
+   "data": "2026-12-03",
+   "publicadoEm": "2026-11-19T17:00:33.116Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-03-brasilia-df-online-zoom/"
+   },
+   "hora": "18:00",
+   "local": "Online (Zoom)",
+   "endereco": "Online (Zoom)",
+   "online": true,
+   "notas": "Encontro online de leitura coletiva do Manifesto Comunista, aberto a quem nunca leu o texto. Inscrição pelo formulário na bio do Juntos DF; promoção do Juntos, Emancipa, Juntas e PSOL-DF.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Juntos DF",
+     "url": "https://www.instagram.com/p/DfnQrzqx6Pn/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-ab0983ad-08e4-487f-9123-f27ef1337a03",
+   "titulo": "Visita mediada ao Memorial dos Direitos Humanos + exposição \"Culatra\" (04/12)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-04",
+   "publicadoEm": "2026-12-01T11:05:23.914Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-04-belo-horizonte-mg-memorial-dos-direitos-humanos-ocupado/"
+   },
+   "hora": "10:00",
+   "local": "Memorial dos Direitos Humanos Ocupado",
+   "endereco": "Av. Afonso Pena, 2351",
+   "notas": "Visitas mediadas às 10h e às 15h pela carceragem e pelos espaços do antigo DOPS/MG, hoje Memorial dos Direitos Humanos ocupado, com visita à exposição \"Culatra\". Inscrições gratuitas pelo formulário na bio do @ocupeomemorial.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Ocupe o Memorial",
+     "url": "https://www.instagram.com/p/DgYKnpThAhY/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-a7805c37-c53e-427b-84aa-8c307b338743",
+   "titulo": "1º Encontro Estadual de Mulheres na Roda de Samba (RS)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "RS",
+   "cidade": "Porto Alegre",
+   "data": "2026-12-04",
+   "publicadoEm": "2026-11-19T21:42:53.837Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-04-porto-alegre-rs-hub-atividade/"
+   },
+   "hora": "09:00",
+   "local": "Hub Atividade",
+   "endereco": "Hub Atividade",
+   "notas": "Dia de formação, troca e articulação de mulheres sambistas, das 9h às 16h no Hub Atividade, com Dorina Guimarães, Fabiana Menine, Lila Borges e Luciana Fagundes. Às 19h, roda de samba no Espaço Cultural 512. Gratuito, sujeito à lotação.",
+   "outrasFontes": [
+    {
+     "nome": "Post do @de.roda",
+     "url": "https://www.instagram.com/p/Df5klS-MjEY/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-e246e9f4-f2b9-4ed3-94c8-b7d23ab4dc56",
+   "titulo": "4ª Jornada Antirracista: o futuro é ancestral",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "ES",
+   "cidade": "Vitória",
+   "data": "2026-12-04",
+   "publicadoEm": "2026-11-19T12:17:00.088Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-04-vitoria-es-plenario-dirceu-cardoso-assembleia-legis/"
+   },
+   "hora": "13:00",
+   "local": "Plenário Dirceu Cardoso, Assembleia Legislativa do Espírito Santo",
+   "endereco": "Plenário Dirceu Cardoso, Assembleia Legislativa do Espírito Santo",
+   "notas": "Encontro para refletir, trocar saberes e fortalecer a luta contra o racismo. Realização: Comissão de Defesa dos Direitos Humanos da Ales. Inscrições pelo link na bio de @camilavaladaopsol.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Camila Valadão",
+     "url": "https://www.instagram.com/p/DfrtwM-xQEb/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-cabd42f2-cb87-4988-848e-3dc54faf1942",
+   "titulo": "Jornada em Defesa das Serras e das Águas: Ato público em defesa das serras de Itarantim",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "BA",
+   "cidade": "Itarantim",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-12-02T12:07:59.927Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-itarantim-ba-comunidade-mandim-de-cima/"
+   },
+   "hora": "10:00",
+   "local": "Comunidade Mandim de Cima",
+   "endereco": "Comunidade Mandim de Cima",
+   "notas": "Ato público em defesa das serras de Itarantim contra a especulação mineral, parte da Jornada Popular em Defesa das Serras e das Águas (3 a 7/12). Água para o povo, não para a mineração!",
+   "outrasFontes": [
+    {
+     "nome": "Post do Observatório do Rio Pardo",
+     "url": "https://www.instagram.com/p/DgaXPxrEZj3/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-9483f702-d7a6-42a9-a010-2edae1e1e938",
+   "titulo": "Mulheres na luta: um debate intergeracional nos esportes de combate",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-12-02T12:04:19.321Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-sao-paulo-sp-espaco-cultural-elza-soares/"
+   },
+   "hora": "13:00",
+   "local": "Espaço Cultural Elza Soares",
+   "endereco": "Alameda Eduardo Prado, 474 - Campos Elíseos",
+   "notas": "Mesa da Casa Carlos Marighella, após a aula aberta de boxe, sobre desafios e conquistas das mulheres nos esportes de combate, com Aline Antunes (Boxe Sem Terra), Camila Mudrek (Coletivo de Autodefesa para Mulheres e Pessoas Trans), Paula Yurie (Escola Popular de Muay Thai) e Havellyn Marques (Boxe Autônomo).",
+   "outrasFontes": [
+    {
+     "nome": "Post da Casa Carlos Marighella",
+     "url": "https://www.instagram.com/p/DgbVcF3O1x-/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-9bd312cf-bc5a-4967-a67a-0c90bee97b92",
+   "titulo": "Reunião da Confraria de Homens Negros: Por que devemos nos organizar?",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "RJ",
+   "cidade": "Rio de Janeiro",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-12-01T11:06:37.838Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-rio-de-janeiro-rj-casarao-emoriyo/"
+   },
+   "hora": "10:00",
+   "local": "Casarão Emoriyô",
+   "endereco": "Rua do Rosário, 24 - Centro",
+   "notas": "Reunião aberta da Confraria de Homens Negros: encontro de escuta, troca e construção coletiva, com a pauta \"Por que devemos nos organizar?\". Os encontros acontecem quinzenalmente aos sábados a partir das 10h.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Confraria de Homens Negros",
+     "url": "https://www.instagram.com/p/DgX8rhdp6zn/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-b0098023-b3b3-4e5f-911f-2cc80db0f87a",
+   "titulo": "V Simpósio Nise da Silveira Além dos Muros: cultura, raça e resistência à lógica manicomial",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "RJ",
+   "cidade": "Rio de Janeiro",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-12-01T11:06:19.753Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-rio-de-janeiro-rj-online-youtube/"
+   },
+   "hora": "09:00",
+   "local": "Online (YouTube)",
+   "endereco": "Online (YouTube)",
+   "online": true,
+   "notas": "Simpósio online e gratuito do curso de pós-graduação O Mundo das Imagens, sobre a obra de Nise da Silveira, com debates sobre cultura, raça e resistência à lógica manicomial. Das 9h às 12h e das 14h às 17h, com inscrição pelo Sympla e transmissão no YouTube; apoio do Museu de Imagens do Inconsciente.",
+   "outrasFontes": [
+    {
+     "nome": "Post do curso O Mundo das Imagens",
+     "url": "https://www.instagram.com/p/Df2ppJoyGXd/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-20c747e3-77e0-42b9-9d3c-1cd7a281fae7",
+   "titulo": "Visita mediada ao Memorial dos Direitos Humanos + exposição \"Culatra\" (05/12)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-12-01T11:05:42.429Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-belo-horizonte-mg-memorial-dos-direitos-humanos-ocupado/"
+   },
+   "hora": "10:00",
+   "local": "Memorial dos Direitos Humanos Ocupado",
+   "endereco": "Av. Afonso Pena, 2351",
+   "notas": "Visitas mediadas às 10h e às 15h pela carceragem e pelos espaços do antigo DOPS/MG, hoje Memorial dos Direitos Humanos ocupado, com visita à exposição \"Culatra\". Inscrições gratuitas pelo formulário na bio do @ocupeomemorial.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Ocupe o Memorial",
+     "url": "https://www.instagram.com/p/DgYKnpThAhY/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-2cd8376e-6e43-414b-bd5b-f4a58a2b9dd1",
+   "titulo": "Plenária de Formação Política sobre a AE e o PT",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "RS",
+   "cidade": "Porto Alegre",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-12-01T10:56:29.016Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-porto-alegre-rs-sede-do-pt-porto-alegre/"
+   },
+   "hora": "08:30",
+   "local": "Sede do PT Porto Alegre",
+   "endereco": "Sede do PT Porto Alegre",
+   "notas": "Último encontro do ano da formação política da Articulação de Esquerda de Porto Alegre: plenária de estudo e debate sobre a AE e o PT, aberta à militância, filiados e simpatizantes.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Articulação de Esquerda POA",
+     "url": "https://www.instagram.com/p/DgYalnRhVA7/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-e17f1c18-ae0c-47e0-b13f-3debb732cd6c",
+   "titulo": "Plenária aberta: Construir o PSOL por uma esquerda radical e independente",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "AL",
+   "cidade": "Maceió",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-12-01T10:56:11.092Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-maceio-al-farol/"
+   },
+   "hora": "14:00",
+   "local": "Farol",
+   "endereco": "Rua da Harmonia, 21 - Farol",
+   "notas": "Plenária aberta convocada pelo Juntos! e pelo MES-PSOL para debater e organizar os rumos do PSOL e da esquerda em Alagoas, por uma alternativa política independente e radical no estado. Inscrições pelo link na bio do @juntosalagoas.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Juntos! Alagoas",
+     "url": "https://www.instagram.com/p/DgYXA5VsO07/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-05909f46-dcc9-441e-9b34-c79e7f5bbaab",
+   "titulo": "Akilombar – Festival de Artes Negras Kuá Ndanji",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "BA",
+   "cidade": "Salvador",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-11-30T18:15:09.419Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-salvador-ba-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Festival de artes negras do Coletivo Kuá Ndanji: um encontro de ancestralidade, identidade, resistência e celebração da cultura negra, como continuidade de uma construção coletiva de kilombo. O post marca o bairro Dom Avelar; horário e local exato ainda não divulgados.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Coletivo Kuá Ndanji",
+     "url": "https://www.instagram.com/p/DgXvNkcRz9h/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-f54c67ce-8abd-4ac0-80b1-31fd96e111ec",
+   "titulo": "Plenária Nacional Online: Organize sua Fúria Feminista",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-11-30T18:00:14.995Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-sao-paulo-sp-online/"
+   },
+   "hora": "10:00",
+   "local": "Online",
+   "endereco": "Online",
+   "online": true,
+   "notas": "Plenária nacional online do coletivo feminista Juntas para organizar as mulheres na linha de frente contra a extrema-direita e o neofascismo. Inscrição pelo link na bio do @coletivojuntas.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Juntas",
+     "url": "https://www.instagram.com/p/DgXnS74qNPZ/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-49f8759c-74a7-4534-9fef-35f0881a8134",
+   "titulo": "Oficina Aberta: Violência de Gênero",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "SP",
+   "cidade": "Santo André",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-11-30T17:54:56.884Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-santo-andre-sp-casa-carolina-maria-de-jesus/"
+   },
+   "hora": "14:00",
+   "local": "Casa Carolina Maria de Jesus",
+   "endereco": "Rua Sebastião Pereira, 39 - Vila Vitória",
+   "notas": "Oficina aberta para reconhecer, conversar e refletir sobre as diferentes formas de violência de gênero, com atividades interativas, jogo, café e informações sobre redes de apoio. Participação livre. Realização do NEG/UFABC com o Movimento de Mulheres Olga Benário e a Casa Carolina Maria de Jesus (nova data; antes marcada para outro dia).",
+   "outrasFontes": [
+    {
+     "nome": "Post do NEG UFABC",
+     "url": "https://www.instagram.com/p/DgQbDUdio-N/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-4d52729f-5cae-488f-8313-0baa919621a6",
+   "titulo": "Festival Nós por Nós: do bairro à universidade",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Uberlândia",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-11-30T17:50:19.789Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-uberlandia-mg-ufu-campus-santa-monica/"
+   },
+   "local": "UFU – Campus Santa Mônica",
+   "endereco": "UFU – Campus Santa Mônica",
+   "notas": "Festival cultural gratuito que aproxima as comunidades periféricas da universidade, com batalha de rima, slam, DJ set e oficinas de cultura urbana. Horário ainda não divulgado. Organizado pelo coletivo Nós por Nós.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Nós por Nós",
+     "url": "https://www.instagram.com/p/DgTQ4GMmg7W/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-ba177dfa-4e6e-49b4-b660-6080326cf843",
+   "titulo": "2º Congresso Estadual da Unidade Popular — Maranhão",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MA",
+   "cidade": "São Luís",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-11-30T17:49:01.852Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-sao-luis-ma-solar-maria-firmina-dos-reis/"
+   },
+   "hora": "14:00",
+   "local": "Solar Maria Firmina dos Reis",
+   "endereco": "Solar Maria Firmina dos Reis",
+   "notas": "Congresso estadual da Unidade Popular no Maranhão, com o tema \"Organizar o povo e derrotar o fascismo\", aberto a quem quer se organizar e se filiar ao partido na luta pelo socialismo. Convocado pela UP Maranhão.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Unidade Popular MA",
+     "url": "https://www.instagram.com/p/DgXlnLhKYmw/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-0c298448-e453-4476-97c0-fd0415f3ffdc",
+   "titulo": "Aula aberta: Psicologia Afropindorâmica",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "PI",
+   "cidade": "Parnaíba",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-11-26T20:35:10.815Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-parnaiba-pi-online-google-meet/"
+   },
+   "hora": "09:00",
+   "local": "Online (Google Meet)",
+   "endereco": "Online (Google Meet)",
+   "online": true,
+   "notas": "Aula aberta das 9h às 12h para estudantes e profissionais da psicologia autodeclarados negros, com a professora Manakuanda (Carla Fernanda de Lima), da UFDPar, coordenadora do NEGRACT e do Quilombo Ankh. Inscrição pelo link na bio do Re-orientar. Realização do NEGRACT e do Re-orientar.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Re-orientar",
+     "url": "https://www.instagram.com/p/DgNR75GFZ7r/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-6a97248a-e4da-42a2-ba45-1136932d9bae",
+   "titulo": "Ato Cultural Lula Presidente — Curitiba",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PR",
+   "cidade": "Curitiba",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-11-26T20:10:18.204Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-curitiba-pr-praca-19-de-dezembro/"
+   },
+   "local": "Praça 19 de Dezembro",
+   "endereco": "Praça 19 de Dezembro",
+   "notas": "Ato cultural nas ruas para celebrar a vitória do presidente Lula. Horário a confirmar: a legenda do post diz 14h e a arte diz 15h. Chamado pelo PT Curitiba.",
+   "outrasFontes": [
+    {
+     "nome": "Post do PT Curitiba",
+     "url": "https://www.instagram.com/p/Df8F-uji6ji/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-3f6d32a2-d2a8-4927-a5b0-f74c6660a447",
+   "titulo": "Convocação Futuros Negros",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PE",
+   "cidade": "Recife",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-11-24T12:20:14.288Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-recife-pe-museu-da-abolicao/"
+   },
+   "hora": "15:00",
+   "local": "Museu da Abolição",
+   "endereco": "Museu da Abolição",
+   "notas": "Tarde de economia negra, arte, pensamento e cultura, com podcast ao vivo, TEDx, feira de empreendedoras negras e banca literária negra.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Articulação Negra PE",
+     "url": "https://www.instagram.com/p/DgGYjIQFIvT/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-4ecf3bd7-093a-4477-8e99-577f7775bdc0",
+   "titulo": "Festival O Haiti É Aqui",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-11-19T16:56:48.216Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-sao-paulo-sp-fespsp/"
+   },
+   "local": "Fespsp",
+   "endereco": "Rua General Jardim, 522, Vila Buarque",
+   "notas": "Festival de solidariedade internacionalista ao povo haitiano, com ato político, feira de produtos, gastronomia e atrações culturais. Divulgação do MST São Paulo.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST São Paulo",
+     "url": "https://www.instagram.com/p/Df0YtS6P1xJ/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-cf43821b-d643-430b-b737-786b9d15068e",
+   "titulo": "Festa da vitória com Manuela d'Ávila",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "RS",
+   "cidade": "Porto Alegre",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-11-19T12:17:07.744Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-porto-alegre-rs-rua-da-casa-mel-cidade-baixa/"
+   },
+   "hora": "17:30",
+   "local": "Rua da Casa Mel, Cidade Baixa",
+   "endereco": "Rua da Casa Mel, Cidade Baixa",
+   "notas": "Manuela d'Ávila convida para comemorar a vitória e reafirmar que seguimos juntas e juntos: \"A nossa rebeldia e a nossa luta ajudaram a salvar o Brasil.\"",
+   "outrasFontes": [
+    {
+     "nome": "Post da Manuela d'Ávila",
+     "url": "https://www.instagram.com/p/Df4vEp0sR4y/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-fa97cd87-fa05-4f42-831b-55441cd8987c",
+   "titulo": "Festival Cultural de Fim de Ano do Movimento Olga Benario",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São Bernardo do Campo",
+   "data": "2026-12-05",
+   "publicadoEm": "2026-11-19T12:17:03.916Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-05-sao-bernardo-do-campo-sp-av-senador-vergueiro-4288/"
+   },
+   "hora": "12:00",
+   "local": "Av. Senador Vergueiro, 4288",
+   "endereco": "Av. Senador Vergueiro, 4288, Rudge Ramos",
+   "notas": "Das 12h às 20h: oficinas (ornamentos natalinos, fanzine, breakdance, estêncil), banquinhas e creche. Pré-inscrição a partir de 20/11; oficina R$ 15, valor solidário R$ 30 para apoiar o Olga SBC.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Ocupação Cleone Santos",
+     "url": "https://www.instagram.com/p/Df2jid7tmfB/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-71601c63-ce6f-4ec5-bed3-69112687914e",
+   "titulo": "Ato Nacional pela Tarifa Zero — Brasília",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "DF",
+   "cidade": "Brasília",
+   "data": "2026-12-06",
+   "publicadoEm": "2026-12-02T16:12:43.916Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-06-brasilia-df-museu-nacional-da-republica/"
+   },
+   "hora": "10:00",
+   "local": "Museu Nacional da República",
+   "endereco": "Museu Nacional da República",
+   "notas": "Parte da ação nacional pela Tarifa Zero: todo dia, paga pelos ricos e controlada pelo povo. Em Brasília, manifestação com ocupação cultural pelo Sistema Único de Mobilidade, para pressionar o Congresso a pautar as duas PECs da tarifa zero. Convocada pelo Movimento Passe Livre DF e Entorno.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MPL DF",
+     "url": "https://www.instagram.com/p/Dga8vuNPDqY/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-f474dcd2-fe23-491d-9e30-71c36091efa2",
+   "titulo": "Jornada em Defesa das Serras e das Águas: Mutirão de cercamento de nascente",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "BA",
+   "cidade": "Itarantim",
+   "data": "2026-12-06",
+   "publicadoEm": "2026-12-02T12:08:36.126Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-06-itarantim-ba-comunidade-corgao/"
+   },
+   "hora": "09:00",
+   "local": "Comunidade Corgão",
+   "endereco": "Comunidade Corgão",
+   "notas": "Mutirão de cercamento de nascente em defesa do Rio Pardo e do Rio Jequitinhonha, parte da Jornada Popular em Defesa das Serras e das Águas de Itarantim (3 a 7/12).",
+   "outrasFontes": [
+    {
+     "nome": "Post do Observatório do Rio Pardo",
+     "url": "https://www.instagram.com/p/DgaXPxrEZj3/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-92682ec8-740f-4424-8138-323129f57c77",
+   "titulo": "Feira Anarquista 2026 — Porto Alegre",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "RS",
+   "cidade": "Porto Alegre",
+   "data": "2026-12-06",
+   "publicadoEm": "2026-12-02T12:05:55.266Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-06-porto-alegre-rs-praca-do-aeromovel/"
+   },
+   "hora": "15:00",
+   "local": "Praça do Aeromóvel",
+   "endereco": "Praça do Aeromóvel",
+   "notas": "Feira anarquista com Biblioteca Kaos e Pandemia Distro a partir das 15h; às 17h, roda informativa sobre os motivos para se opor à nova fábrica de celulose da CMPC no Guaíba; às 18h, confecção de cartazes e faixas em defesa das águas e do território. Em caso de chuva, a feira acontece no Utopia e Luta (escadaria da Borges, 719).",
+   "outrasFontes": [
+    {
+     "nome": "Post da Teia dos Povos RS",
+     "url": "https://www.instagram.com/p/DgbVwXmxh7R/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-eb4833a1-eb91-46a4-8b17-39466ccfe1f6",
+   "titulo": "Visita mediada ao Memorial dos Direitos Humanos + exposição \"Culatra\" (06/12)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-06",
+   "publicadoEm": "2026-12-01T11:06:00.662Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-06-belo-horizonte-mg-memorial-dos-direitos-humanos-ocupado/"
+   },
+   "hora": "10:00",
+   "local": "Memorial dos Direitos Humanos Ocupado",
+   "endereco": "Av. Afonso Pena, 2351",
+   "notas": "Visita mediada às 10h pela carceragem e pelos espaços do antigo DOPS/MG, hoje Memorial dos Direitos Humanos ocupado, com visita à exposição \"Culatra\" (aberta no domingo das 14h às 16h). Inscrições gratuitas pelo formulário na bio do @ocupeomemorial.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Ocupe o Memorial",
+     "url": "https://www.instagram.com/p/DgYKnpThAhY/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-be26463d-c1b5-404d-99cb-be6cf6066f49",
+   "titulo": "Vivas, vivas, Nêgo Bispo! — Porto Alegre",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "RS",
+   "cidade": "Porto Alegre",
+   "data": "2026-12-06",
+   "publicadoEm": "2026-11-30T18:00:33.599Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-06-porto-alegre-rs-casarao-do-cirandar/"
+   },
+   "hora": "14:00",
+   "local": "Casarão do Cirandar",
+   "endereco": "Rua Duque de Caxias, 1297 - Centro Histórico",
+   "notas": "Tarde de histórias, conversas, capoeira e música em homenagem à vida e aos saberes de Nêgo Bispo, liderança quilombola e pensador da contracolonização, com a presença de sua filha Joana Maria (Quilombo Saco Curtume). Das 14h às 20h, entrada gratuita e sem inscrição.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Cirandar",
+     "url": "https://www.instagram.com/p/DgShi02vFeA/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-1c664d97-3e24-47cc-a035-066f4e833987",
+   "titulo": "Ato Nacional pela Tarifa Zero — Belo Horizonte",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-06",
+   "publicadoEm": "2026-11-26T19:36:08.122Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-06-belo-horizonte-mg-praca-raul-soares/"
+   },
+   "local": "Praça Raul Soares",
+   "endereco": "Praça Raul Soares",
+   "notas": "Ato nacional por tarifa zero no transporte público todos os dias, não só nos fins de semana e feriados. Convocado pela deputada Bella Gonçalves, que chama quem anda de ônibus a encher a praça. Horário ainda não divulgado.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Bella Gonçalves",
+     "url": "https://www.instagram.com/p/DgLExIGORX5/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-1d4074bb-ceb0-4598-a63f-04d03ab6a106",
+   "titulo": "17ª Feira Estadual da Reforma Agrária Cícero Guedes — 30 anos do MST-RJ (dia 1)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "RJ",
+   "cidade": "Rio de Janeiro",
+   "data": "2026-12-07",
+   "publicadoEm": "2026-12-02T16:15:07.712Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-07-rio-de-janeiro-rj-largo-da-carioca/"
+   },
+   "local": "Largo da Carioca",
+   "endereco": "Largo da Carioca",
+   "notas": "Feira do MST no Largo da Carioca, de 7 a 9 de dezembro, com comercialização de alimentos saudáveis de assentamentos, cultura e celebração da Reforma Agrária Popular, nos 30 anos do MST no Rio de Janeiro. Horário ainda não divulgado.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Rio de Janeiro",
+     "url": "https://www.instagram.com/p/DgaUasboDt-/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-d7ada377-e911-4229-8fb5-488b2f23ffcc",
+   "titulo": "Jornada em Defesa das Serras e das Águas: \"Cuidar da criação é louvar o Criador\" – Ecologia Integral",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "BA",
+   "cidade": "Itarantim",
+   "data": "2026-12-07",
+   "publicadoEm": "2026-12-02T12:09:12.406Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-07-itarantim-ba-centro-pastoral-dom-celso-jose/"
+   },
+   "hora": "18:30",
+   "local": "Centro Pastoral Dom Celso José",
+   "endereco": "Centro Pastoral Dom Celso José",
+   "notas": "Momento de formação sobre Ecologia Integral e a defesa das serras e das águas de Itarantim, encerrando a Jornada Popular em Defesa das Serras e das Águas (3 a 7/12) contra o avanço da especulação mineral.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Observatório do Rio Pardo",
+     "url": "https://www.instagram.com/p/DgaXPxrEZj3/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-05d30b1c-d55d-45af-87ff-96ce34ad09b9",
+   "titulo": "17ª Feira Estadual da Reforma Agrária Cícero Guedes — 30 anos do MST-RJ (dia 2)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "RJ",
+   "cidade": "Rio de Janeiro",
+   "data": "2026-12-08",
+   "publicadoEm": "2026-12-02T16:15:24.817Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-08-rio-de-janeiro-rj-largo-da-carioca/"
+   },
+   "local": "Largo da Carioca",
+   "endereco": "Largo da Carioca",
+   "notas": "Feira do MST no Largo da Carioca, de 7 a 9 de dezembro, com comercialização de alimentos saudáveis de assentamentos, cultura e celebração da Reforma Agrária Popular, nos 30 anos do MST no Rio de Janeiro. Horário ainda não divulgado.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Rio de Janeiro",
+     "url": "https://www.instagram.com/p/DgaUasboDt-/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-581a4f58-db27-4a1f-8872-cb28d9c2ccb7",
+   "titulo": "Fé no Futuro: Desafios para a esquerda brasileira",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "RJ",
+   "cidade": "Rio de Janeiro",
+   "data": "2026-12-08",
+   "publicadoEm": "2026-12-02T12:04:59.409Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-08-rio-de-janeiro-rj-lapa/"
+   },
+   "hora": "18:30",
+   "local": "Lapa",
+   "endereco": "Rua da Lapa, 107 - Lapa",
+   "notas": "Nova edição do Fé no Futuro, encontro de diálogo e reflexão sobre os desafios e caminhos da esquerda brasileira, com o Pastor Henrique Vieira e Ana Elisa. Entrada gratuita, com ingresso pedido comentando \"EU VOU\" no post; sujeito à lotação.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Pastor Henrique Vieira",
+     "url": "https://www.instagram.com/p/DgbCB6ghoPS/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-429a30d9-0bb1-4e2e-947e-f124519502c8",
+   "titulo": "Audiência Popular: Orçamento da Cultura — em defesa da Política de Estado da Cultura",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "ES",
+   "cidade": "Vitória",
+   "data": "2026-12-08",
+   "publicadoEm": "2026-12-01T10:56:48.321Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-08-vitoria-es-online-google-meet/"
+   },
+   "hora": "19:30",
+   "local": "Online (Google Meet)",
+   "endereco": "Online (Google Meet)",
+   "online": true,
+   "notas": "O Grito da Cultura ES convoca trabalhadoras e trabalhadores da cultura para uma audiência popular online sobre o orçamento estadual da cultura, em defesa de investimento estável, reestruturação da Secretaria de Estado da Cultura e do Sistema Estadual de Cultura. Inscrição pelo link na bio; o link da sala chega por e-mail.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Grito da Cultura ES",
+     "url": "https://www.instagram.com/p/DgYGh-SJ0Eg/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-98cc7544-3218-4b35-86f2-a4d399c26220",
+   "titulo": "Encontro Nacional Pop Rua 2026 (dia 1)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "DF",
+   "cidade": "Brasília",
+   "data": "2026-12-08",
+   "publicadoEm": "2026-11-30T18:15:46.098Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-08-brasilia-df-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Primeiro dia do Encontro Nacional de Políticas para a População em Situação de Rua, espaço de escuta e construção coletiva do novo Plano de Ação da Política Nacional para a População em Situação de Rua (habitação, assistência, saúde, trabalho e renda, educação, cultura e combate à violência). Inscrição pelo link na bio do MDHC; transmissão no YouTube do MDHC. Horário ainda não divulgado.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MDHC",
+     "url": "https://www.instagram.com/p/DgUxWGSjGKj/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-6d44c030-0202-42dd-aed6-1e1ccaedbf62",
+   "titulo": "III Seminário Internacional de Comunicação para a Integração",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-08",
+   "publicadoEm": "2026-11-19T11:59:03.583Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-08-sao-paulo-sp-online/"
+   },
+   "local": "Online",
+   "endereco": "Online",
+   "online": true,
+   "notas": "Evento virtual nos dias 8, 10, 15 e 17 de dezembro, promovido pelo Centro de Estudos da Mídia Alternativa Barão de Itararé, com jornalistas, comunicadores populares e organizações de mais de 13 países: comunicação popular frente à extrema-direita e às Big Techs. Inscrições até 4 de dezembro (link nos stories do MST).",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST",
+     "url": "https://www.instagram.com/p/Df5KaO3PwiV/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-2fcd8e56-9bc9-414d-b55e-87667a91221b",
+   "titulo": "Governo do Povo: Seminário de Participação Social",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "DF",
+   "cidade": "Brasília",
+   "data": "2026-12-08",
+   "publicadoEm": "2026-11-19T11:58:59.797Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-08-brasilia-df-local-a-confirmar/"
+   },
+   "local": "Local a confirmar",
+   "endereco": "Local a confirmar",
+   "notas": "Seminário de Participação Social do Governo Federal nos dias 8 e 9 de dezembro, em Brasília, para trocar experiências e construir os próximos passos da participação popular nas decisões do governo. Inscrição pelo link na bio e nos stories de @sgpresidencia. Local e horário ainda não divulgados.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Secretaria-Geral da Presidência",
+     "url": "https://www.instagram.com/reels/Df5lDTHqVWC/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-47db0268-0bee-4d24-b177-563ecbf89a4d",
+   "titulo": "17ª Feira Estadual da Reforma Agrária Cícero Guedes — 30 anos do MST-RJ (dia 3)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "RJ",
+   "cidade": "Rio de Janeiro",
+   "data": "2026-12-09",
+   "publicadoEm": "2026-12-02T16:15:42.864Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-09-rio-de-janeiro-rj-largo-da-carioca/"
+   },
+   "local": "Largo da Carioca",
+   "endereco": "Largo da Carioca",
+   "notas": "Feira do MST no Largo da Carioca, de 7 a 9 de dezembro, com comercialização de alimentos saudáveis de assentamentos, cultura e celebração da Reforma Agrária Popular, nos 30 anos do MST no Rio de Janeiro. Horário ainda não divulgado.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Rio de Janeiro",
+     "url": "https://www.instagram.com/p/DgaUasboDt-/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-7991e6c0-bd83-4196-9820-0a0039327c75",
+   "titulo": "O sistema cala, a floresta grita — Brasília",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "DF",
+   "cidade": "Brasília",
+   "data": "2026-12-09",
+   "publicadoEm": "2026-11-30T17:53:57.506Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-09-brasilia-df-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Ato nacional em defesa da Amazônia, das florestas e da vida, em vários estados no mesmo dia. Local e horário em Brasília passados pelo grupo do estado (contato pelo direct). Convocado por Arapiun e as frentes Voz Borari, Rede de Brigadas, Brigada de Ter e Guardiões Borari.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Arapiun",
+     "url": "https://www.instagram.com/p/DgVownRvwTy/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-a0b747b8-ba08-4472-9f26-0db6b809580d",
+   "titulo": "O sistema cala, a floresta grita — Belém",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PA",
+   "cidade": "Belém",
+   "data": "2026-12-09",
+   "publicadoEm": "2026-11-30T17:53:38.736Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-09-belem-pa-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Ato nacional em defesa da Amazônia, das florestas e da vida, em vários estados no mesmo dia. Local e horário em Belém passados pelo grupo do estado (contato pelo direct). Convocado por Arapiun e as frentes Voz Borari, Rede de Brigadas, Brigada de Ter e Guardiões Borari.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Arapiun",
+     "url": "https://www.instagram.com/p/DgVownRvwTy/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-c204d2b4-966f-447f-b215-0e0278abf7a6",
+   "titulo": "O sistema cala, a floresta grita — Manaus",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "AM",
+   "cidade": "Manaus",
+   "data": "2026-12-09",
+   "publicadoEm": "2026-11-30T17:53:20.276Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-09-manaus-am-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Ato nacional em defesa da Amazônia, das florestas e da vida, em vários estados no mesmo dia. Local e horário em Manaus passados pelo grupo do estado (contato pelo direct). Convocado por Arapiun e as frentes Voz Borari, Rede de Brigadas, Brigada de Ter e Guardiões Borari.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Arapiun",
+     "url": "https://www.instagram.com/p/DgVownRvwTy/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-530a5fb3-2667-426f-997e-d0ea7b8a5f30",
+   "titulo": "O sistema cala, a floresta grita — Belo Horizonte",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-09",
+   "publicadoEm": "2026-11-30T17:53:01.285Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-09-belo-horizonte-mg-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Ato nacional em defesa da Amazônia, das florestas e da vida, em vários estados no mesmo dia. Local e horário em Belo Horizonte passados pelo grupo do estado (contato pelo direct). Convocado por Arapiun e as frentes Voz Borari, Rede de Brigadas, Brigada de Ter e Guardiões Borari.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Arapiun",
+     "url": "https://www.instagram.com/p/DgVownRvwTy/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-70751894-67c3-4a36-ae2a-bd3b998920cb",
+   "titulo": "O sistema cala, a floresta grita — Rio de Janeiro",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "RJ",
+   "cidade": "Rio de Janeiro",
+   "data": "2026-12-09",
+   "publicadoEm": "2026-11-30T17:52:41.910Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-09-rio-de-janeiro-rj-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Ato nacional em defesa da Amazônia, das florestas e da vida, em vários estados no mesmo dia. Local e horário em Rio de Janeiro passados pelo grupo do estado (contato pelo direct). Convocado por Arapiun e as frentes Voz Borari, Rede de Brigadas, Brigada de Ter e Guardiões Borari.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Arapiun",
+     "url": "https://www.instagram.com/p/DgVownRvwTy/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-b287505a-a6d4-48a3-b4e6-eb55298e7d76",
+   "titulo": "O sistema cala, a floresta grita — São Paulo",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-09",
+   "publicadoEm": "2026-11-30T17:52:22.678Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-09-sao-paulo-sp-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Ato nacional em defesa da Amazônia, das florestas e da vida, em vários estados no mesmo dia. Local e horário em São Paulo passados pelo grupo do estado (contato pelo direct). Convocado por Arapiun e as frentes Voz Borari, Rede de Brigadas, Brigada de Ter e Guardiões Borari.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Arapiun",
+     "url": "https://www.instagram.com/p/DgVownRvwTy/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-38f81036-33b5-44bb-8e7a-468067b8034f",
+   "titulo": "Lançamento da Revista Retomada — Dossiê: Qual Brasil?",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "SP",
+   "cidade": "São Caetano do Sul",
+   "data": "2026-12-09",
+   "publicadoEm": "2026-11-30T17:52:01.183Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-09-sao-caetano-do-sul-sp-sede-do-psol-sao-caetano/"
+   },
+   "hora": "19:00",
+   "local": "Sede do PSOL São Caetano",
+   "endereco": "Rua Manoel Coelho, 672 - Centro",
+   "notas": "Lançamento da revista teórico-política do MES-PSOL com debate sobre a luta contra a extrema-direita e o futuro da esquerda socialista, com Gilberto Maringoni (UFABC) e Fabi Amorim, mediação de Pedro Mendonça. Debate a partir das 19h30. Divulgado por Bruna Biondi (PSOL).",
+   "outrasFontes": [
+    {
+     "nome": "Post da Bruna Biondi",
+     "url": "https://www.instagram.com/p/DgP5UjEOIEF/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-235d0c95-3abc-49e8-9c56-8adf9eee033e",
+   "titulo": "Pós-eleição: bora continuar!",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "RJ",
+   "cidade": "Rio de Janeiro",
+   "data": "2026-12-09",
+   "publicadoEm": "2026-11-26T19:35:45.675Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-09-rio-de-janeiro-rj-escola-afro-brasileira-maria-felipa-unid/"
+   },
+   "hora": "18:30",
+   "local": "Escola Afro-Brasileira Maria Felipa – Unidade Rio de Janeiro",
+   "endereco": "Av. Boulevard 28 de Setembro, 118 - Vila Isabel",
+   "notas": "Roda de conversa para compartilhar ideias e fortalecer as articulações coletivas depois da eleição, com as deputadas estaduais Dani Balbi e Renata Souza, Leandra Leal e participação de Juliana Alves. Evento gratuito e aberto ao público, chamado pela Escola Afro-Brasileira Maria Felipa.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Escola Maria Felipa",
+     "url": "https://www.instagram.com/p/DgNPn3rxo6_/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-4815deb6-53fa-43e7-93a7-e243e88e358b",
+   "titulo": "Curso \"A Fabricação do Gangsta: Masculinidades Negras na Cultura Hip-Hop\" (dia 1)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "BA",
+   "cidade": "Irecê",
+   "data": "2026-12-09",
+   "publicadoEm": "2026-11-19T22:16:02.820Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-09-irece-ba-uneb-campus-irece/"
+   },
+   "local": "UNEB – Campus Irecê",
+   "endereco": "UNEB – Campus Irecê",
+   "notas": "Curso de extensão do PPGEAFIN/UNEB com o Prof. Dr. Daniel dos Santos (DanDan) sobre cultura hip-hop, identidade e masculinidades negras. 30 vagas, carga horária de 20h, inscrição pelo site da UNEB (sge.uneb.br). Primeiro de dois dias (09 e 10/12).",
+   "outrasFontes": [
+    {
+     "nome": "Post do PPGEAFIN/UNEB",
+     "url": "https://www.instagram.com/p/DfsbysruNsY/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-66f35ff7-0ab8-4b13-a8a8-5c6487aead57",
+   "titulo": "2ª Semana dos Direitos Humanos no Memorial ocupado",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-09",
+   "publicadoEm": "2026-11-19T16:58:28.812Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-09-belo-horizonte-mg-memorial-dos-direitos-humanos-ocupado/"
+   },
+   "local": "Memorial dos Direitos Humanos (ocupado)",
+   "endereco": "Av. Afonso Pena, 2351",
+   "notas": "Semana de 9 a 13 de dezembro com abertura de exposições, shows, debates, oficinas, feira e homenagens no Memorial dos Direitos Humanos ocupado. Chamada do Ocupe o Memorial.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Ocupe o Memorial",
+     "url": "https://www.instagram.com/p/Df0h1AtMvS_/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-c8298cdd-62f9-4abf-99ab-1b4b08d8fb62",
+   "titulo": "Para além da mineração: cultura, CFEM e caminhos para a diversificação econômica",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "MG",
+   "cidade": "Itabira",
+   "data": "2026-12-10",
+   "publicadoEm": "2026-12-02T12:17:04.215Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-itabira-mg-sede-da-interassociacao-dos-amigos-dos-b/"
+   },
+   "hora": "17:00",
+   "local": "Sede da Interassociação dos Amigos dos Bairros de Itabira",
+   "endereco": "Av. Duque de Caxias, 980 - Esplanada da Estação",
+   "notas": "Lançamento da pesquisa do De Olho na CFEM e do IBASE sobre a compensação paga pelas mineradoras, com duas mesas: (1) apresentação e debate dos resultados, com vídeo sobre a CFEM; (2) movimentos populares, setor cultural e poder público debatem prioridades para cultura e diversificação econômica em Itabira. Com MAM e Comitê Nacional em Defesa dos Territórios frente à Mineração.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MAM",
+     "url": "https://www.instagram.com/p/DgaiCj3mGkD/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-b409e952-639a-431c-b35c-53163f1e51f9",
+   "titulo": "10D – Ato pelo Dia Internacional dos Direitos Humanos: pela vida das mulheres",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "RJ",
+   "cidade": "Rio de Janeiro",
+   "data": "2026-12-10",
+   "publicadoEm": "2026-12-02T12:04:41.073Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-rio-de-janeiro-rj-escadaria-da-camara-municipal-do-rio-de/"
+   },
+   "hora": "18:00",
+   "local": "Escadaria da Câmara Municipal do Rio de Janeiro",
+   "endereco": "Escadaria da Câmara Municipal do Rio de Janeiro",
+   "notas": "Os movimentos feministas convocam ato no Dia Internacional dos Direitos Humanos pela vida de todas as mulheres, contra o feminicídio e as violências de gênero, por memória e justiça às vítimas e pela proteção das crianças.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Marcha Mundial das Mulheres RJ",
+     "url": "https://www.instagram.com/p/Dga55lWokjI/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-8d765765-adea-4304-8703-f0f724e910f1",
+   "titulo": "Encontro Nacional Pop Rua 2026 (dia 3)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "DF",
+   "cidade": "Brasília",
+   "data": "2026-12-10",
+   "publicadoEm": "2026-11-30T18:16:22.100Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-brasilia-df-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Último dia do Encontro Nacional de Políticas para a População em Situação de Rua, espaço de escuta e construção coletiva do novo Plano de Ação da Política Nacional para a População em Situação de Rua. Inscrição pelo link na bio do MDHC; transmissão no YouTube do MDHC. Horário ainda não divulgado.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MDHC",
+     "url": "https://www.instagram.com/p/DgUxWGSjGKj/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-8f1d30d6-cecf-4c1f-a0c9-c9c403aaea06",
+   "titulo": "Lançamento do relatório \"Cozinhas Solidárias: combate à fome e territorialização da política\"",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "RJ",
+   "cidade": "Rio de Janeiro",
+   "data": "2026-12-10",
+   "publicadoEm": "2026-11-30T17:50:40.069Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-rio-de-janeiro-rj-cozinha-solidaria-da-lapa/"
+   },
+   "hora": "18:00",
+   "local": "Cozinha Solidária da Lapa",
+   "endereco": "Av. Mem de Sá, 25 - Lapa",
+   "notas": "Lançamento do relatório de Denise De Sordi (ENSP/Fiocruz e Instituto Alameda) sobre as cozinhas solidárias como resposta coletiva à fome, seguido de debate com o deputado Pastor Henrique Vieira, Ana Paula Perles (MTST) e Humberto Palmeira (MPA), mediação de Juliano Fiori. Realização do Instituto Alameda e do MTST.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Instituto Alameda",
+     "url": "https://www.instagram.com/p/DgQAj9uEVml/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-5b4cff3b-d680-4750-b8c1-8ac31fe5bb7a",
+   "titulo": "Capoeira Angola na Preservação Ancestral Afrodiaspórica (dia 1)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PR",
+   "cidade": "Curitiba",
+   "data": "2026-12-10",
+   "publicadoEm": "2026-11-26T20:58:35.098Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-curitiba-pr-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Primeiro de quatro dias de encontro com mestres, mestras, contramestres e lideranças tradicionais da capoeira angola de diferentes territórios, entre eles Mestre Boca do Rio, Mestra Brisa, Mestre Wilson, Mestre Célio e Mestre Grafiti, para a transmissão dos saberes afrodiaspóricos. Realização do Ponto de Cultura Zimba Curitiba.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Grupo Zimba Curitiba",
+     "url": "https://www.instagram.com/p/Df0XuImpWQU/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-80866b17-13ea-4bf1-a451-d5e3bbfb0f8e",
+   "titulo": "Curso \"A Fabricação do Gangsta: Masculinidades Negras na Cultura Hip-Hop\" (dia 2)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "BA",
+   "cidade": "Irecê",
+   "data": "2026-12-10",
+   "publicadoEm": "2026-11-19T22:16:09.132Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-irece-ba-uneb-campus-irece/"
+   },
+   "local": "UNEB – Campus Irecê",
+   "endereco": "UNEB – Campus Irecê",
+   "notas": "Curso de extensão do PPGEAFIN/UNEB com o Prof. Dr. Daniel dos Santos (DanDan) sobre cultura hip-hop, identidade e masculinidades negras. 30 vagas, carga horária de 20h, inscrição pelo site da UNEB (sge.uneb.br). Segundo de dois dias (09 e 10/12).",
+   "outrasFontes": [
+    {
+     "nome": "Post do PPGEAFIN/UNEB",
+     "url": "https://www.instagram.com/p/DfsbysruNsY/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-fa2e680d-6ae4-46b4-b571-52636a681421",
+   "titulo": "Feira Estadual da Reforma Agrária do Pará – Joaquim Ribeiro (dia 1)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PA",
+   "cidade": "Parauapebas",
+   "data": "2026-12-11",
+   "publicadoEm": "2026-12-02T16:16:01.874Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-11-parauapebas-pa-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Feira do MST Pará, de 11 a 13 de dezembro, com produção da agricultura familiar e agroecologia, música, debates, atividades culturais e espaços pedagógicos, num encontro entre campo e cidade. Local exato e horário ainda não divulgados.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Pará",
+     "url": "https://www.instagram.com/p/Dga9rlwFagm/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-4b19d453-55f5-4262-a77e-ce82333e03a8",
+   "titulo": "Feira de Saberes e Sabores da Reforma Agrária (dia 1)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PB",
+   "cidade": "João Pessoa",
+   "data": "2026-12-11",
+   "publicadoEm": "2026-12-01T11:21:23.928Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-11-joao-pessoa-pb-armazem-do-campo/"
+   },
+   "local": "Armazém do Campo",
+   "endereco": "Armazém do Campo",
+   "notas": "Primeiro dia da Feira de Saberes e Sabores da Reforma Agrária do MST Paraíba: alimentos, artesanato e cultura popular de assentamentos e acampamentos, num encontro entre campo e cidade. A programação cultural e o horário ainda serão divulgados.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Paraíba",
+     "url": "https://www.instagram.com/p/DgPkl00xKHg/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-33ffa1a8-4e3e-4dcd-9457-d51dc7e7249c",
+   "titulo": "Festival do MST Potiguar: Por Terra, Arte e Pão (dia 1)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "RN",
+   "cidade": "Natal",
+   "data": "2026-12-11",
+   "publicadoEm": "2026-11-30T17:59:38.376Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-11-natal-rn-praca-7-de-setembro-em-frente-a-pinacote/"
+   },
+   "local": "Praça 7 de Setembro, em frente à Pinacoteca (Cidade Alta)",
+   "endereco": "Praça 7 de Setembro, em frente à Pinacoteca (Cidade Alta)",
+   "notas": "Primeiro dia do Festival do MST Potiguar, com a Feira da Reforma Agrária Neide Cordeiro: música, arte, diversidade e produtos da Reforma Agrária Popular. Atração confirmada: Petrucio Amorim. Horário ainda não divulgado.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Potiguar",
+     "url": "https://www.instagram.com/p/DgQVLmNnS2Z/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-2b27f157-3299-45ce-a66f-4b3f390e2ce3",
+   "titulo": "Caravana de Direitos Humanos: Arte e Cultura ajudam comunidades a defender territórios",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "CE",
+   "cidade": "Fortaleza",
+   "data": "2026-12-11",
+   "publicadoEm": "2026-11-30T17:49:41.773Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-11-fortaleza-ce-sedih/"
+   },
+   "hora": "09:30",
+   "local": "Sedih",
+   "endereco": "Rua Assunção, 1100",
+   "notas": "Encontro de defensores e defensoras de direitos humanos e organizações sociais, das 9h30 às 17h, com feira de saberes e sabores, roda de saberes, seminário \"A Arte como Denúncia, Memória e Resistência nos Territórios\" e lançamento de cartilha de proteção para defensores. Organizado pelo CDVHS.",
+   "outrasFontes": [
+    {
+     "nome": "Post do CDVHS",
+     "url": "https://www.instagram.com/p/DgXZKJOFQ-f/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-31d5c8b5-4fc7-4804-be7c-5bcad4952501",
+   "titulo": "Capoeira Angola na Preservação Ancestral Afrodiaspórica (dia 2)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PR",
+   "cidade": "Curitiba",
+   "data": "2026-12-11",
+   "publicadoEm": "2026-11-26T20:58:53.229Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-11-curitiba-pr-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Segundo de quatro dias de encontro com mestres, mestras e lideranças tradicionais da capoeira angola de diferentes territórios do Brasil, para a transmissão dos saberes afrodiaspóricos. Realização do Ponto de Cultura Zimba Curitiba.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Grupo Zimba Curitiba",
+     "url": "https://www.instagram.com/p/Df0XuImpWQU/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-0d7a34be-a644-4760-88df-4130a6a34475",
+   "titulo": "FLUP PE — Filosofia e memória nas vozes do feminismo negro",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "PE",
+   "cidade": "Recife",
+   "data": "2026-12-11",
+   "publicadoEm": "2026-11-26T20:35:30.255Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-11-recife-pe-compaz-dom-helder-camara/"
+   },
+   "hora": "19:00",
+   "local": "COMPAZ Dom Hélder Câmara",
+   "endereco": "Rua Lourenço de Sá, 140 - Ilha Joana Bezerra / Coque",
+   "notas": "Mesa de abertura do seminário \"As Filhas das Filhas das Filhas\" da FLUP PE, sobre as contribuições do feminismo negro na construção de outras perspectivas de mundo, com Cidinha da Silva e Naná Sodré e mediação de Iaranda Barbosa. Gratuito e aberto ao público.",
+   "outrasFontes": [
+    {
+     "nome": "Post da FLUP PE",
+     "url": "https://www.instagram.com/p/DgKjE_slcb1/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-e1f6362b-7fed-4775-bd34-d4ed91efff25",
+   "titulo": "VI Encontro de Juventudes (dia 1)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "ES",
+   "cidade": "Conceição da Barra",
+   "data": "2026-12-11",
+   "publicadoEm": "2026-11-26T20:10:56.452Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-11-conceicao-da-barra-es-vila-de-itaunas/"
+   },
+   "local": "Vila de Itaúnas",
+   "endereco": "Vila de Itaúnas",
+   "notas": "Primeiro dia do VI Encontro de Juventudes, três dias de troca, diálogo e cultura dos povos de matrizes africanas. Kinho Tupinikim fala sobre \"Juventude Indígena, cuidando da mãe terra e lutando pela vida e a justiça climática\". Organizado pela Abatyba.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Abatyba",
+     "url": "https://www.instagram.com/p/DgNelbczQkJ/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-4a0749ad-a339-4102-b1cc-46039011a3ca",
+   "titulo": "II Feira Cultural da Agrobiodiversidade (dia 1)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-11",
+   "publicadoEm": "2026-11-26T19:32:31.879Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-11-belo-horizonte-mg-mercado-distrital-de-santa-tereza/"
+   },
+   "local": "Mercado Distrital de Santa Tereza",
+   "endereco": "Rua São Gotardo, 273 - Santa Tereza",
+   "notas": "Primeiro dia da II Feira Cultural da Agrobiodiversidade, com produtores de comunidades quilombolas, assentamentos, pescadores artesanais e extrativistas: alimentos saudáveis, artesanato, gastronomia e cultura popular, pela agricultura familiar e a autonomia dos territórios frente à mineração. Entrada gratuita. Realização do MAM (Movimento pela Soberania Popular na Mineração).",
+   "outrasFontes": [
+    {
+     "nome": "Post do MAM",
+     "url": "https://www.instagram.com/p/DgNw7bWmP5j/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-034c7e82-9e54-4966-b1fb-4677afa76bd3",
+   "titulo": "V Feira Estadual da Reforma Agrária e Agroecologia - MT",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MT",
+   "cidade": "Cuiabá",
+   "data": "2026-12-11",
+   "publicadoEm": "2026-11-20T13:47:52.571Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-11-cuiaba-mt-centro-cultural-casa-cuiabana/"
+   },
+   "hora": "07:00",
+   "local": "Centro Cultural Casa Cuiabana",
+   "endereco": "Rua General Valle, 181",
+   "notas": "V Feira Estadual da Reforma Agrária e Agroecologia, nos dias 11 e 12 de dezembro. Celebração da agricultura familiar e camponesa. Local e programação a serem divulgados.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Mato Grosso",
+     "url": "https://www.instagram.com/p/Df8LINjhacx/"
+    },
+    {
+     "nome": "Post do MST Mato Grosso (local confirmado)",
+     "url": "https://www.instagram.com/p/DgIH9NhhI0N/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-57a127e7-4968-498e-a194-4ef2116e037e",
+   "titulo": "VIII Conferência Municipal das Juventudes de Belo Horizonte",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-11",
+   "publicadoEm": "2026-11-19T17:00:10.375Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-11-belo-horizonte-mg-centro-de-referencia-das-juventudes-crj/"
+   },
+   "local": "Centro de Referência das Juventudes (CRJ)",
+   "endereco": "Rua Guaicurus, 50, Centro",
+   "notas": "Conferência de 11 e 12 de dezembro em que a juventude discute e propõe políticas públicas para o próximo ciclo. Convocada pelo COMJUVE BH.",
+   "outrasFontes": [
+    {
+     "nome": "Post do COMJUVE BH",
+     "url": "https://www.instagram.com/p/Df7L7Okhs6B/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-fc06c069-f1e2-4fdf-9755-cdbb6e0c30a1",
+   "titulo": "Feira e Festival da Reforma Agrária Neide Cordeiro",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "RN",
+   "cidade": "Natal",
+   "data": "2026-12-11",
+   "publicadoEm": "2026-11-19T16:57:15.420Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-11-natal-rn-local-a-confirmar/"
+   },
+   "local": "Local a confirmar",
+   "endereco": "Local a confirmar",
+   "notas": "Dois dias (11 e 12 de dezembro) de feira com produtos da Reforma Agrária de todo o RN, música, cultura, culinária e formação política, em homenagem à companheira Neide Cordeiro. O MST-RN ainda vai divulgar o local e a programação.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Potiguar",
+     "url": "https://www.instagram.com/p/Df5Ktq9nQCY/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-98d703c5-6758-4a46-850a-b5b83afed9ff",
+   "titulo": "Feira Estadual da Reforma Agrária do Pará – Joaquim Ribeiro (dia 2)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PA",
+   "cidade": "Parauapebas",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-12-02T16:16:31.784Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-parauapebas-pa-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Feira do MST Pará, de 11 a 13 de dezembro, com produção da agricultura familiar e agroecologia, música, debates, atividades culturais e espaços pedagógicos, num encontro entre campo e cidade. Local exato e horário ainda não divulgados.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Pará",
+     "url": "https://www.instagram.com/p/Dga9rlwFagm/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-32734dfa-c0e7-4a20-a47e-f069a9f7107f",
+   "titulo": "Feira de Saberes e Sabores da Reforma Agrária (dia 2)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PB",
+   "cidade": "João Pessoa",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-12-01T11:21:41.839Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-joao-pessoa-pb-armazem-do-campo/"
+   },
+   "local": "Armazém do Campo",
+   "endereco": "Armazém do Campo",
+   "notas": "Segundo dia da Feira de Saberes e Sabores da Reforma Agrária do MST Paraíba: alimentos, artesanato e cultura popular de assentamentos e acampamentos, num encontro entre campo e cidade. A programação cultural e o horário ainda serão divulgados.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Paraíba",
+     "url": "https://www.instagram.com/p/DgPkl00xKHg/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-4ec4b897-d6a0-490e-b766-20f889d8e704",
+   "titulo": "Feira de Natal da Casa Tina Martins — Semana dos Direitos Humanos",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-12-01T10:55:52.267Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-belo-horizonte-mg-memorial-dos-direitos-humanos-ocupado/"
+   },
+   "hora": "11:00",
+   "local": "Memorial dos Direitos Humanos Ocupado",
+   "endereco": "Av. Afonso Pena, 2351",
+   "notas": "Edição especial da Feira de Natal da Casa de Referência da Mulher Tina Martins, na 2ª Semana dos Direitos Humanos, realizada no Memorial dos Direitos Humanos ocupado. Das 11h às 18h; inscrições para expositoras pelo link na bio.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Casa Tina Martins",
+     "url": "https://www.instagram.com/p/DgYIVSQvoDp/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-d7c83dcc-5b90-4dab-8f89-8aecb7b01a82",
+   "titulo": "Festival do MST Potiguar: Por Terra, Arte e Pão (dia 2)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "RN",
+   "cidade": "Natal",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-11-30T17:59:56.583Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-natal-rn-praca-7-de-setembro-em-frente-a-pinacote/"
+   },
+   "local": "Praça 7 de Setembro, em frente à Pinacoteca (Cidade Alta)",
+   "endereco": "Praça 7 de Setembro, em frente à Pinacoteca (Cidade Alta)",
+   "notas": "Segundo dia do Festival do MST Potiguar, com a Feira da Reforma Agrária Neide Cordeiro: música, arte, diversidade e produtos da Reforma Agrária Popular. Atração confirmada: Petrucio Amorim. Horário ainda não divulgado.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Potiguar",
+     "url": "https://www.instagram.com/p/DgQVLmNnS2Z/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-4e5b96b0-4ffa-4c1a-ad8d-29dbb70b250b",
+   "titulo": "Encontro dos Amigos e Amigas do MST e da ENFF",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "Guararema",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-11-30T17:51:00.603Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-guararema-sp-escola-nacional-florestan-fernandes-enff/"
+   },
+   "hora": "09:00",
+   "local": "Escola Nacional Florestan Fernandes (ENFF)",
+   "endereco": "Rua José Francisco Raposo, 1140 - Parateí",
+   "notas": "Encontro anual de amigos e amigas do MST e da ENFF: café da manhã da Reforma Agrária às 9h, análise de conjuntura às 10h30, almoço com a Cozinha Dona Ilda e tarde cultural com cantadores do MST, além de Feira Popular da Reforma Agrária. Confirmação de presença por formulário na bio.",
+   "outrasFontes": [
+    {
+     "nome": "Post dos Amigos da ENFF",
+     "url": "https://www.instagram.com/p/DgXjWpIhZys/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-ac12da59-033f-4aba-8791-5bc51e2a02bb",
+   "titulo": "Capoeira Angola na Preservação Ancestral Afrodiaspórica (dia 3)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PR",
+   "cidade": "Curitiba",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-11-26T20:59:11.957Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-curitiba-pr-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Terceiro de quatro dias de encontro com mestres, mestras e lideranças tradicionais da capoeira angola de diferentes territórios do Brasil, para a transmissão dos saberes afrodiaspóricos. Realização do Ponto de Cultura Zimba Curitiba.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Grupo Zimba Curitiba",
+     "url": "https://www.instagram.com/p/Df0XuImpWQU/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-5a32921a-f379-44e1-80ce-d0a2ebd6850b",
+   "titulo": "Encontro da Juventude Revolucionária (dia 1)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-11-26T20:45:29.188Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-sao-paulo-sp-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Primeiro dia do encontro da juventude trabalhadora, estudantil e das periferias para debater os rumos da esquerda no país, com estudo dos clássicos marxistas, plenárias, oficinas e festa. Local e horário informados a quem se inscreve pelo formulário na bio. Organizado pela Rebeldia e o PSTU.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Rebeldia SP",
+     "url": "https://www.instagram.com/p/DfhgU7PoLTt/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-73388443-428e-439d-ad5c-f670c7306841",
+   "titulo": "FLUP PE — Encantados e encantamentos: o ancestral é a nossa identidade",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "PE",
+   "cidade": "Recife",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-11-26T20:35:48.868Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-recife-pe-compaz-dom-helder-camara/"
+   },
+   "hora": "15:00",
+   "local": "COMPAZ Dom Hélder Câmara",
+   "endereco": "Rua Lourenço de Sá, 140 - Ilha Joana Bezerra / Coque",
+   "notas": "Mesa do seminário \"As Filhas das Filhas das Filhas\" da FLUP PE sobre ancestralidade, memória e saberes ancestrais como parte das nossas identidades, com Cristiane Sobral e Sineide Macuxí e mediação de Maria Cristina Tavares. Gratuito e aberto ao público.",
+   "outrasFontes": [
+    {
+     "nome": "Post da FLUP PE",
+     "url": "https://www.instagram.com/p/DgKjE_slcb1/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-d9785d21-ba6a-4b8d-a330-2748f3607218",
+   "titulo": "VI Encontro de Juventudes (dia 2)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "ES",
+   "cidade": "Conceição da Barra",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-11-26T20:11:14.953Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-conceicao-da-barra-es-vila-de-itaunas/"
+   },
+   "local": "Vila de Itaúnas",
+   "endereco": "Vila de Itaúnas",
+   "notas": "Segundo dia do VI Encontro de Juventudes, três dias de troca, diálogo e cultura dos povos de matrizes africanas, com participação de Kinho Tupinikim sobre juventude indígena e justiça climática. Organizado pela Abatyba.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Abatyba",
+     "url": "https://www.instagram.com/p/DgNelbczQkJ/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-14c100b0-1b0d-42c1-a64e-b64bf77ea23b",
+   "titulo": "Vivas, Vivas Nêgo Bispo!",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PI",
+   "cidade": "São João do Piauí",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-11-26T19:42:28.856Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-sao-joao-do-piaui-pi-caldeirao-da-roca-de-quilombo-comunidade/"
+   },
+   "hora": "08:00",
+   "local": "Caldeirão da Roça de Quilombo – Comunidade Quilombola Saco Curtume",
+   "endereco": "Caldeirão da Roça de Quilombo – Comunidade Quilombola Saco Curtume",
+   "notas": "Dia de celebração da vida e dos ensinamentos de Nêgo Bispo: às 8h, seminário de abertura do Curso de Aperfeiçoamento em Educação Escolar Quilombola; às 17h, gira para Nêgo Bispo no Pé de Angico; às 18h, Festa do Mungunzá. Chamado pela Roça de Quilombo.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Roça de Quilombo",
+     "url": "https://www.instagram.com/p/DgNUunPRoLl/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-159dcd08-6e5b-4b04-a45c-ee4490d00daf",
+   "titulo": "II Feira Cultural da Agrobiodiversidade (dia 2)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-11-26T19:33:27.758Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-belo-horizonte-mg-mercado-distrital-de-santa-tereza/"
+   },
+   "local": "Mercado Distrital de Santa Tereza",
+   "endereco": "Rua São Gotardo, 273 - Santa Tereza",
+   "notas": "Segundo dia da II Feira Cultural da Agrobiodiversidade, com produtores de comunidades quilombolas, assentamentos, pescadores artesanais e extrativistas: alimentos saudáveis, artesanato, gastronomia e cultura popular, pela agricultura familiar e a autonomia dos territórios frente à mineração. Entrada gratuita. Realização do MAM (Movimento pela Soberania Popular na Mineração).",
+   "outrasFontes": [
+    {
+     "nome": "Post do MAM",
+     "url": "https://www.instagram.com/p/DgNw7bWmP5j/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-aeab7916-d448-4a76-a717-50ecba35423d",
+   "titulo": "XVI Feira Anarquista de São Paulo",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-11-25T14:50:20.705Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-sao-paulo-sp-arco-escola-cooperativa/"
+   },
+   "hora": "10:00",
+   "local": "Arco-Escola Cooperativa",
+   "endereco": "Rua Corinto, 652, Butantã",
+   "notas": "Feira anarquista aberta e gratuita, organizada pela Biblioteca Terra Livre (BTL), Centro de Cultura Social de SP (CCS-SP) e Núcleo de Estudos Libertários Carlo Aldegheri (NELCA).",
+   "outrasFontes": [
+    {
+     "nome": "Post da Feira Anarquista SP",
+     "url": "https://www.instagram.com/p/DgIQZCWq7i-/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-1f877cc9-c619-4ac3-bb53-c6e0f43a8d9c",
+   "titulo": "1º Encontro Estadual de Formação Política da Juventude do PT do Piauí",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PI",
+   "cidade": "Teresina",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-11-25T13:51:46.118Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-teresina-pi-centro-cultural-de-linguas-padre-raimund/"
+   },
+   "hora": "08:13",
+   "local": "Centro Cultural de Línguas Padre Raimundo José",
+   "endereco": "Centro Cultural de Línguas Padre Raimundo José",
+   "notas": "Encontro de formação política, troca de experiências e fortalecimento da organização da juventude petista no Piauí.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Juventude do PT Piauí",
+     "url": "https://www.instagram.com/p/DgF_jjUhOsx/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-670db92f-6036-426c-b6ad-b47e6743cebe",
+   "titulo": "Feira Comunista",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-11-25T13:39:47.966Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-sao-paulo-sp-praca-americo-jacomino-49/"
+   },
+   "hora": "13:00",
+   "local": "Praça Américo Jacomino, 49",
+   "endereco": "Praça Américo Jacomino, 49",
+   "notas": "Feira colaborativa de artistas, produtores e comerciantes de esquerda, com festival de música, promovida pela Casa Marx.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Casa Marx",
+     "url": "https://www.instagram.com/p/DgI25z6HWu2/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-c6e2ab4b-5565-4409-8d17-e1b8ed343917",
+   "titulo": "Parada do Orgulho PcD",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-11-24T12:20:34.644Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-belo-horizonte-mg-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Primeira Parada do Orgulho PcD em Belo Horizonte: festival gratuito e acessível com arte e música, feito por e para pessoas com deficiência. Local e programação completa a serem divulgados.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Parada do Orgulho PcD",
+     "url": "https://www.instagram.com/p/DgFP__GEXXD/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-50b882f6-4085-4973-8012-138ec6957878",
+   "titulo": "Reforma ou revolução? Rosa Luxemburgo: desafios da esquerda no Brasil",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-11-19T12:28:30.693Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-belo-horizonte-mg-casa-marx-bh-e-online/"
+   },
+   "hora": "15:00",
+   "local": "Casa Marx BH (e online)",
+   "endereco": "R. Tabaiares, 22, Floresta",
+   "online": true,
+   "notas": "Curso com Diana Assunção, autora de \"Rosa Luxemburgo, a águia da Revolução\" e dirigente do MRT. Presencial na Casa Marx BH e online.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Casa Marx BH",
+     "url": "https://www.instagram.com/p/Dfsf3QWmDZs/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-2b7eab70-352d-4602-9b04-5cdbea6641bf",
+   "titulo": "Feira Estadual da Reforma Agrária do Pará – Joaquim Ribeiro (dia 3)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PA",
+   "cidade": "Parauapebas",
+   "data": "2026-12-13",
+   "publicadoEm": "2026-12-02T16:16:51.792Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-parauapebas-pa-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Feira do MST Pará, de 11 a 13 de dezembro, com produção da agricultura familiar e agroecologia, música, debates, atividades culturais e espaços pedagógicos, num encontro entre campo e cidade. Local exato e horário ainda não divulgados.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Pará",
+     "url": "https://www.instagram.com/p/Dga9rlwFagm/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-5337754d-9fab-4982-b6d7-4efcaf10c7e9",
+   "titulo": "Feira de Saberes e Sabores da Reforma Agrária (dia 3)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PB",
+   "cidade": "João Pessoa",
+   "data": "2026-12-13",
+   "publicadoEm": "2026-12-01T11:21:59.561Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-joao-pessoa-pb-armazem-do-campo/"
+   },
+   "local": "Armazém do Campo",
+   "endereco": "Armazém do Campo",
+   "notas": "Último dia da Feira de Saberes e Sabores da Reforma Agrária do MST Paraíba: alimentos, artesanato e cultura popular de assentamentos e acampamentos, num encontro entre campo e cidade. A programação cultural e o horário ainda serão divulgados.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Paraíba",
+     "url": "https://www.instagram.com/p/DgPkl00xKHg/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-fb7fc5bf-5f5f-4a0e-87bd-aba985e18b95",
+   "titulo": "Capoeira Angola na Preservação Ancestral Afrodiaspórica (dia 4)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "PR",
+   "cidade": "Curitiba",
+   "data": "2026-12-13",
+   "publicadoEm": "2026-11-26T20:59:30.333Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-curitiba-pr-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Último dos quatro dias de encontro com mestres, mestras e lideranças tradicionais da capoeira angola de diferentes territórios do Brasil, para a transmissão dos saberes afrodiaspóricos. Realização do Ponto de Cultura Zimba Curitiba, com apoio de emenda da vereadora Giorgia Prates.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Grupo Zimba Curitiba",
+     "url": "https://www.instagram.com/p/Df0XuImpWQU/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-12779237-4883-4a45-82ad-6680f35c0264",
+   "titulo": "Encontro da Juventude Revolucionária (dia 2)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-13",
+   "publicadoEm": "2026-11-26T20:45:48.737Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-sao-paulo-sp-local-a-divulgar/"
+   },
+   "local": "Local a divulgar",
+   "endereco": "Local a divulgar",
+   "notas": "Segundo dia do encontro da juventude trabalhadora, estudantil e das periferias, com plenárias, oficinas e estudo dos clássicos marxistas. Local e horário informados a quem se inscreve pelo formulário na bio. Organizado pela Rebeldia e o PSTU.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Rebeldia SP",
+     "url": "https://www.instagram.com/p/DfhgU7PoLTt/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-0a0a65f2-c213-40a0-b177-954017bea0de",
+   "titulo": "FLUP PE — Existe futuro tecnológico para e com o protagonismo negro?",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "PE",
+   "cidade": "Recife",
+   "data": "2026-12-13",
+   "publicadoEm": "2026-11-26T20:36:07.596Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-recife-pe-compaz-dom-helder-camara/"
+   },
+   "hora": "15:30",
+   "local": "COMPAZ Dom Hélder Câmara",
+   "endereco": "Rua Lourenço de Sá, 140 - Ilha Joana Bezerra / Coque",
+   "notas": "Mesa do seminário \"As Filhas das Filhas das Filhas\" da FLUP PE sobre a presença negra na inovação, ciência e tecnologia, com Lu Ain_Zaila e Vinicius Nicéas e mediação de Janaina Martins. Gratuito e aberto ao público.",
+   "outrasFontes": [
+    {
+     "nome": "Post da FLUP PE",
+     "url": "https://www.instagram.com/p/DgKjE_slcb1/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-8f4c376c-9d83-464b-a883-2ef1595a4c6a",
+   "titulo": "VI Encontro de Juventudes (dia 3)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "ES",
+   "cidade": "Conceição da Barra",
+   "data": "2026-12-13",
+   "publicadoEm": "2026-11-26T20:11:33.340Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-conceicao-da-barra-es-vila-de-itaunas/"
+   },
+   "local": "Vila de Itaúnas",
+   "endereco": "Vila de Itaúnas",
+   "notas": "Terceiro e último dia do VI Encontro de Juventudes, três dias de troca, diálogo e cultura dos povos de matrizes africanas, com participação de Kinho Tupinikim sobre juventude indígena e justiça climática. Organizado pela Abatyba.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Abatyba",
+     "url": "https://www.instagram.com/p/DgNelbczQkJ/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-b239f913-f719-4660-9671-e2f64212a044",
+   "titulo": "II Feira Cultural da Agrobiodiversidade (dia 3)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-13",
+   "publicadoEm": "2026-11-26T19:33:54.760Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-belo-horizonte-mg-mercado-distrital-de-santa-tereza/"
+   },
+   "local": "Mercado Distrital de Santa Tereza",
+   "endereco": "Rua São Gotardo, 273 - Santa Tereza",
+   "notas": "Terceiro e último dia da II Feira Cultural da Agrobiodiversidade, com produtores de comunidades quilombolas, assentamentos, pescadores artesanais e extrativistas: alimentos saudáveis, artesanato, gastronomia e cultura popular, pela agricultura familiar e a autonomia dos territórios frente à mineração. Entrada gratuita. Realização do MAM (Movimento pela Soberania Popular na Mineração).",
+   "outrasFontes": [
+    {
+     "nome": "Post do MAM",
+     "url": "https://www.instagram.com/p/DgNw7bWmP5j/"
+    }
+   ]
+  },
+  {
+   "id": "enr-67119",
+   "titulo": "Caminhada em Rio de Janeiro · Concentração no Prédio do Relógio, em Alcântara, e destino na Praça de Nova Cidade",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "caminhada",
+   "uf": "RJ",
+   "cidade": "Rio de Janeiro",
+   "data": "2026-12-15",
+   "publicadoEm": "2026-12-02T16:22:16.733Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas · Comitê Popular",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-rio-de-janeiro-rj-concentracao-no-predio-do-relogio-em-alc/"
+   },
+   "hora": "21:00",
+   "local": "Concentração no Prédio do Relógio, em Alcântara, e destino na Praça de Nova Cidade",
+   "endereco": "Concentração no Prédio do Relógio, em Alcântara, e destino na Praça de Nova Cidade",
+   "notas": "Caminhada da Educação de São Gonçalo com Lula",
+   "outrasFontes": [
+    {
+     "nome": "Post da organização",
+     "url": "https://boralula.org/acao/2662"
+    },
+    {
+     "nome": "Comitê Popular",
+     "url": "https://comitepopular.org.br/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-134c8883-dd29-4307-9f9e-5f83c40b93e0",
+   "titulo": "39º Encontro Estadual do MST na Bahia (dia 1)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "BA",
+   "cidade": "Salvador",
+   "data": "2026-12-15",
+   "publicadoEm": "2026-12-02T16:17:12.543Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-salvador-ba-parque-de-exposicoes/"
+   },
+   "local": "Parque de Exposições",
+   "endereco": "Parque de Exposições",
+   "notas": "Encontro estadual do MST na Bahia, de 15 a 18 de dezembro, com celebração, debates e reflexões sobre os desafios da luta pela terra e da Reforma Agrária Popular, após os encontros de brigadas e regionais em todo o estado. Horário ainda não divulgado.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Bahia",
+     "url": "https://www.instagram.com/p/DgZw6F5BVul/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-1775c7bc-2c35-4cc9-b16e-936de7f8c22f",
+   "titulo": "Consulta pública do CNE: enfrentamento às violências machistas e homotransfóbicas nas escolas (até 15/12)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "DF",
+   "cidade": "Brasília",
+   "data": "2026-12-15",
+   "publicadoEm": "2026-12-01T11:04:46.578Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-brasilia-df-online/"
+   },
+   "local": "Online",
+   "endereco": "Online",
+   "online": true,
+   "notas": "Consulta pública aberta até 15 de dezembro sobre a minuta de parecer do Conselho Nacional de Educação, no contexto da ADI 5668, sobre o enfrentamento às violências machistas e homotransfóbicas nas escolas. A ANTRA convoca travestis, pessoas trans, coletivos, educadoras(es) e a sociedade civil a contribuir para que o parecer reconheça a luta LGBTI+. Data cadastrada = prazo final.",
+   "outrasFontes": [
+    {
+     "nome": "Post da ANTRA",
+     "url": "https://www.instagram.com/p/DgXokxjRbx7/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-6364deab-30df-46a1-964c-822fafb7cbc0",
+   "titulo": "39º Encontro Estadual do MST na Bahia (dia 2)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "BA",
+   "cidade": "Salvador",
+   "data": "2026-12-16",
+   "publicadoEm": "2026-12-02T16:17:31.892Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-16-salvador-ba-parque-de-exposicoes/"
+   },
+   "local": "Parque de Exposições",
+   "endereco": "Parque de Exposições",
+   "notas": "Encontro estadual do MST na Bahia, de 15 a 18 de dezembro, com celebração, debates e reflexões sobre os desafios da luta pela terra e da Reforma Agrária Popular, após os encontros de brigadas e regionais em todo o estado. Horário ainda não divulgado.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Bahia",
+     "url": "https://www.instagram.com/p/DgZw6F5BVul/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-e3bc7d1a-43f4-476d-8418-c67b0a75b14a",
+   "titulo": "39º Encontro Estadual do MST na Bahia (dia 3)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "BA",
+   "cidade": "Salvador",
+   "data": "2026-12-17",
+   "publicadoEm": "2026-12-02T16:17:51.359Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-17-salvador-ba-parque-de-exposicoes/"
+   },
+   "local": "Parque de Exposições",
+   "endereco": "Parque de Exposições",
+   "notas": "Encontro estadual do MST na Bahia, de 15 a 18 de dezembro, com celebração, debates e reflexões sobre os desafios da luta pela terra e da Reforma Agrária Popular, após os encontros de brigadas e regionais em todo o estado. Horário ainda não divulgado.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Bahia",
+     "url": "https://www.instagram.com/p/DgZw6F5BVul/"
+    }
+   ]
+  },
+  {
+   "id": "263367bd2eca",
+   "titulo": "Boulos deve se filiar ao PT em ato em SP em 18 de dezembro",
+   "tipo": "convocacao",
+   "uf": "SP",
+   "publicadoEm": "2026-12-02T19:50:00.000Z",
+   "fonte": {
+    "nome": "Repórter PB",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTWlCNFpGT2lpVTNUTDJtRkZ6VG9mQnVRdkwtLXhNcjFwVU02dHREdl96dzBheER0RGg3UElac25rcDVycWlHeVFFU2s1ejd4MnpsaElLRzJfZW92Sm52czV2WFJxc3dkS3htUjNpc21MaVFrN1J1RFlyQ2Z4Rk9LX010QVFaa05jUXRuUk9hWDlWTVlIV0hzZk1BZTB3aEROUzhmR29Qd1p3Q0J6NFoxdnVRZTlrXzg4NUFlV3pIc25hY1k?oc=5"
+   },
+   "data": "2026-12-18"
+  },
+  {
+   "id": "enr-api-c05ad3a3-3f25-414e-b00f-7da8b286efc0",
+   "titulo": "39º Encontro Estadual do MST na Bahia (dia 4)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "BA",
+   "cidade": "Salvador",
+   "data": "2026-12-18",
+   "publicadoEm": "2026-12-02T16:18:11.511Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-18-salvador-ba-parque-de-exposicoes/"
+   },
+   "local": "Parque de Exposições",
+   "endereco": "Parque de Exposições",
+   "notas": "Encontro estadual do MST na Bahia, de 15 a 18 de dezembro, com celebração, debates e reflexões sobre os desafios da luta pela terra e da Reforma Agrária Popular, após os encontros de brigadas e regionais em todo o estado. Horário ainda não divulgado.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MST Bahia",
+     "url": "https://www.instagram.com/p/DgZw6F5BVul/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-2ca9d8c5-f2de-4825-b2be-c1607b67552b",
+   "titulo": "Grupo de Estudos: Os Caminhos da Esquerda Leninista no Brasil (1º encontro)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "RJ",
+   "cidade": "Rio de Janeiro",
+   "data": "2026-12-19",
+   "publicadoEm": "2026-12-02T12:17:22.877Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-19-rio-de-janeiro-rj-sede-da-associacao-cultural-jose-marti-r/"
+   },
+   "hora": "09:30",
+   "local": "Sede da Associação Cultural José Martí-RJ",
+   "endereco": "Av. Treze de Maio, 23, salas 1623/1621 - Centro",
+   "notas": "Primeiro encontro do grupo de estudos promovido pela Associação Cultural José Martí-RJ e pelo Centro Ruy Mauro Marini, com encontros presenciais mensais aos sábados. São 30 vagas, com inscrição obrigatória pelo formulário do post.",
+   "outrasFontes": [
+    {
+     "nome": "Post da ACJM-RJ",
+     "url": "https://www.instagram.com/p/DgaQtrNxqlv/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-c734464d-50c0-4454-84bc-3d7500478a8b",
+   "titulo": "Encontro em Defesa das Águas e da Vida na Tekoá Pindó Mirim (dia 1)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "RS",
+   "cidade": "Porto Alegre",
+   "data": "2026-12-19",
+   "publicadoEm": "2026-11-30T17:54:19.079Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-19-porto-alegre-rs-tekoa-pindo-mirim-itapua/"
+   },
+   "local": "Tekoá Pindó Mirim – Itapuã",
+   "endereco": "Tekoá Pindó Mirim – Itapuã",
+   "notas": "Primeiro dia do encontro da Teia dos Povos em Luta do RS em defesa do Guaíba, das águas e da vida: mutirão de agrofloresta, rezos e rodas de conversa sobre a resistência contra os megaempreendimentos. Mais informações de participação em breve. Convite da Tekoá Pindó Mirim e da Teia dos Povos RS.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Teia dos Povos RS",
+     "url": "https://www.instagram.com/p/DgVGkgixEbX/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-83da4c38-3736-4163-90b3-3ca6214c26d9",
+   "titulo": "Encontro em Defesa das Águas e da Vida na Tekoá Pindó Mirim (dia 2)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "RS",
+   "cidade": "Porto Alegre",
+   "data": "2026-12-20",
+   "publicadoEm": "2026-11-30T17:54:37.014Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-20-porto-alegre-rs-tekoa-pindo-mirim-itapua/"
+   },
+   "local": "Tekoá Pindó Mirim – Itapuã",
+   "endereco": "Tekoá Pindó Mirim – Itapuã",
+   "notas": "Segundo dia do encontro da Teia dos Povos em Luta do RS em defesa do Guaíba, das águas e da vida: mutirão de agrofloresta, rezos e rodas de conversa sobre a resistência contra os megaempreendimentos. Mais informações de participação em breve. Convite da Tekoá Pindó Mirim e da Teia dos Povos RS.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Teia dos Povos RS",
+     "url": "https://www.instagram.com/p/DgVGkgixEbX/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-bca7c8fc-14e2-4fcd-9d5f-2a3cea7cce56",
+   "titulo": "Consulta Pública Nacional Vozes das Mulheres para a CSW71 (até 27/12)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "DF",
+   "cidade": "Brasília",
+   "data": "2026-12-27",
+   "publicadoEm": "2026-12-01T11:06:57.456Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-27-brasilia-df-online-plataforma-brasil-participativo/"
+   },
+   "local": "Online – plataforma Brasil Participativo",
+   "endereco": "Online – plataforma Brasil Participativo",
+   "online": true,
+   "notas": "Consulta pública do Ministério das Mulheres, aberta de 27/11 a 27/12, para reunir propostas da sociedade para a participação brasileira na 71ª Sessão da Comissão sobre a Situação da Mulher da ONU: igualdade de gênero, autonomia econômica, justiça climática, participação política e enfrentamento à violência. De 30/11 a 04/12 há diálogos temáticos virtuais. Data cadastrada = prazo final.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Ministério das Mulheres",
+     "url": "https://www.instagram.com/p/DgQT19wPrrH/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-ec0fdf23-e5d3-4939-8710-51cda4eeb715",
+   "titulo": "Muniz Sodré e a sabedoria do tempo: 60 anos de ECO-UFRJ",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "RJ",
+   "cidade": "Rio de Janeiro",
+   "data": "2027-01-12",
+   "publicadoEm": "2026-11-26T20:57:21.888Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2027-01-12-rio-de-janeiro-rj-ufrj-campus-praia-vermelha-auditorio-da/"
+   },
+   "local": "UFRJ Campus Praia Vermelha – Auditório da CPM e em frente ao Palácio da ECO",
+   "endereco": "UFRJ Campus Praia Vermelha – Auditório da CPM e em frente ao Palácio da ECO",
+   "notas": "Evento duplo que celebra os 85 anos de Muniz Sodré e os 60 anos da Escola de Comunicação da UFRJ, com financiamento do CNPq. Programação e horário ainda serão divulgados. Organizado pelo LECC/UFRJ.",
+   "outrasFontes": [
+    {
+     "nome": "Post do LECC/UFRJ",
+     "url": "https://www.instagram.com/p/DgIv7Orqdec/"
+    }
+   ]
   },
   {
    "id": "dc497ef69d97",
@@ -213,6 +3219,103 @@
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT3lha1JxWTktbjhRUEU4ekQ5S1dhcUVuRDFXZzVGZXJBRFVkbk5ncXZMS283SEV1emFvYWg4d3FESnBYT1F0cHY0RmtNajBTM2NKT1hWRm95WE9yQzRBLUVYNElVYk5yclVvM2xoMzl5d21NdDZZSTRwcU8yYmdNZWU0N2luNWptYmNPMXFYVzZzbWVWWkJFOHkxR081c2R6Tkk0ZEg3enVrS3J3aklTeVBsU2k5ZWw0dXRlZkpfMGlEWHhoZnFzSkdhZWxQSEdYQjAtX0lZTV9RWkZ5QTFROEQzcnRHR2lP?oc=5"
    },
    "data": "2027-01-12"
+  },
+  {
+   "id": "3b88ae94c192",
+   "titulo": "No Rio, professores protestam pelo fim da Lei da Minutagem",
+   "tipo": "cobertura",
+   "uf": "RJ",
+   "publicadoEm": "2026-12-02T23:09:00.000Z",
+   "fonte": {
+    "nome": "Agência Brasil",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV2lQbGxITUtidHB6dG9nM3czU0M1MEdoc0FtR0M4ZUFiamNiSE1YejdJZlRaTlRWaGFWbTEzRVp3LWg4b2J3dG9VdEwzWnVkOGw2MHlHM2ViMDVGU1hFcE9yVUpXRlNKN0JLMUhVVWJxbjBJYXM3dXJZaUdOSVBkbzlVZGRkUG80ejFONnJaQ01wNF9DOW42emZQM3NQNFdLaXZIU045a3lpN1d5RjNQcVlWV1JpMENlWlpGX2gxM2Y4RmkyeEdJXzVTV2tqOHdD?oc=5"
+   },
+   "cidade": "Rio de Janeiro"
+  },
+  {
+   "id": "146cfa63a52c",
+   "titulo": "FUPESP e sindicatos filiados participam de mobilização nacional contra juros altos em São Paulo",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-02T21:04:00.000Z",
+   "fonte": {
+    "nome": "FUPESP",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVeTJueEZzbzEwZTdsSks1b1U0MTR1Q1IyM0RwekViZG5KbTFTcy1UUUo3RGpocTNjMDNYUTZkX2tPU0RUUV9HWVZpUEdSYTNTNTU0Vk0zV0ktQQ?oc=5"
+   },
+   "cidade": "São Paulo"
+  },
+  {
+   "id": "5822095a8707",
+   "titulo": "Terceirizados da Pará 2000 fazem manifestação na Estação das Docas e cobram salários atrasados",
+   "tipo": "cobertura",
+   "uf": "PA",
+   "publicadoEm": "2026-12-02T20:39:49.000Z",
+   "fonte": {
+    "nome": "Portal Roma News",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWUNSTG5OZXJUYjVLSFNkaDZaN3FQNS1nLXlYSFd5YTlWUHBNRnR3bHhxYXRnVTdaVGl0SWctWUs4VklJSGVXWDJHNTZaSFp3VDNDLUVZN1A4Q1VORHQ3aEdkOVdfZGRhUnFJd2NYRERCSmp1X21jZHVrb280UVpmVElHNWtERG9PVEc4WnVhc21mWVBTc0dJVHVOWjlLbkhVdmtEWmtPNlpiM2FYT2pWLUVGa0U0bl9ZY2Mwelh4Q2V4ZjJKWGxJSFdRS19sUnBw?oc=5"
+   }
+  },
+  {
+   "id": "a0cde7c2773b",
+   "titulo": "Ato na Assembleia Legislativa do RS marca os 50 anos da Chacina da Lapa",
+   "tipo": "convocacao",
+   "uf": "RS",
+   "publicadoEm": "2026-12-02T20:29:33.000Z",
+   "fonte": {
+    "nome": "PCdoB",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaW9jaTBTZGJKdjBaWFJpcGtRQnFQMHo5cWJwVVViY0ptanplUFRrX3Utb2s5endaaG5mbXJwaHJUS0JicE5qX3dHaFVraXQ4b1MySXZzNGFDb2lTVWdmRG01Sjl6ZlBNazRVdjV4S051Y1RFY25OVy1rVzd1b3NVZW9qN1pUaU1jdjlxUDlqdzNXY0syaWdpVmtyXzlkd2xxeGNkZQ?oc=5"
+   }
+  },
+  {
+   "id": "be8294d273ea",
+   "titulo": "Redução da taxa de juros será tema de protesto em Porto Alegre",
+   "tipo": "cobertura",
+   "uf": "RS",
+   "publicadoEm": "2026-12-02T19:22:50.000Z",
+   "fonte": {
+    "nome": "Extra Classe",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDZ4RnJfUXI3bHEyOHBJZ1pnY1BYWVU1TUZuT0V4U3NtOFp6MFM1RFlkd01wMU9saGZyaE83QjdOc2tEdFRxdnlCLThlVF9WaThYZmFlN1FGcG1YLUhUVGpDWHc5eFhmc1RDM29EcmxkcXJHVVJNbXo4MGhjUW8wRXVZTXZNZm1wWWFNSTJZREhCQnJYdkZkNVBoRF9TWjVtQVZpNk96Tm1NQnZyQUs3VHBn?oc=5"
+   },
+   "cidade": "Porto Alegre"
+  },
+  {
+   "id": "9550c41dc733",
+   "titulo": "Centrais sindicais convocam mobilização nacional contra juros altos; participe!",
+   "tipo": "convocacao",
+   "uf": "BR",
+   "publicadoEm": "2026-12-02T19:18:47.000Z",
+   "fonte": {
+    "nome": "CSB Central dos Sindicatos Brasileiros",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNjRnLV81aFBwOEJleHBxSWdJZE5sdTUwV3E5LVJXWUh6aVZheFB2ZHJDaEhudEp0NF8tNHFvaWtTWGx0ZXRsZExkRnRjVXhTbDM4RVNKd3VJSThweHhBdGk5dU5LZFRpQUl3YzZoUW1sNTM0bnQ0UUZqZUVNSHVTSm0xMjJXMkh6WGpGMXpjeGhMZDA?oc=5"
+   },
+   "outrasFontes": [
+    {
+     "nome": "Vermelho",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcGp2cWpYLU9VRTVsMmprakRQSEQ4UUVVOTcwODdkMzNRSXBrbEhLNS1KdWZYcXFfQWFjYkZVZExkaFNPWHJISUJTNHdxTkkwQ2hsMzlKSUt5UXo5LTlOMkpfT3ZkbVNTcW54OWRrd0owczlTaTcyck5WMVZQUkFHRVVxQl91RWFSNmN5VGxadjlvVHNaUndQVkFBRmlucC1zdWh5WTdZa1ZFTHZHMGtVMlln?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "9e5c24167cd4",
+   "titulo": "Triênios são direitos: CPERS mobiliza categoria em Vigília na frente do TJRS",
+   "tipo": "cobertura",
+   "uf": "RS",
+   "publicadoEm": "2026-12-02T18:16:54.000Z",
+   "fonte": {
+    "nome": "CPERS - Sindicato",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmRYd3NaVWF6LUY0YjQ1dVlqMV9YZUt2MHlXUk1qT0J0ZkRpR1ZlNm9aMzRhVzRZUWN5TEZpR0NCQVBVa3g1emJhV09LWHpjX0dnQVJrVVNwMmdqSUZoMktybmtna2ZuTEZpRmhUVm9MbXJxSkRzTjQtQmdubElDNVZza3N6bnpGdFFsSWFrc0hpNG1zV0o0Z0NRNnFudw?oc=5"
+   }
+  },
+  {
+   "id": "62625332020b",
+   "titulo": "Do luto à mobilização nacional: Cáceres se une pela \"Lei Kátia Ramos\" para proteger trabalhadores de aplicativos",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-02T17:24:00.000Z",
+   "fonte": {
+    "nome": "Cáceres Notícias",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWXBsSkR6VktSazFPeXFVMVRZWlh2WlVDbnRDWGpIdGVmMkg3MzZmUWZoRDJVc3h2RC1pVE1MTER5LVYwSFd0Yzk3d2ZSYUdxQzBQSF9SNzAwRjFXRFIyUGJXNk5mNnJVNVhFcXBuNEZZTU1IcGlISGZNcjJhSXJYTXlLZ2dOQzZwWWNBQUhrbTF0LWd1SlI2OVJwaGc5X1BNdGpWQk9wdnh3dzctQUM5eENVSzQzMldFVkxiWWdEV2ZVc0xuRE9CSkZNTVUydFlzQjVtbjQtcmVpVmxJWUVYelpkWFlpR3lrVk9Ca0NOdw?oc=5"
+   }
   },
   {
    "id": "3cd7fbc19f9f",
@@ -431,10 +3534,6 @@
    "cidade": "Vitória",
    "outrasFontes": [
     {
-     "nome": "Folha Vitória",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNFlIUHVwajNNb0RvbncwOUNGYlVBVUdseUVKemtUamtGSFlKaDNXY3VCVzVoYzdVOC1mT2tlSHRxX2tHNlBGckRJb0RZcmJfbzUyUmhJS2o3Q0daeGpubWc1WklHeUhDWTJOczRVVEFnNHJhenpXaFRETkdFRGZvOWhNQkVkTkV2SVJFcmFyaHptY3Z1TzFBOEd6ZDdkNjBOVmM5ZXhsU0xLU0xPY1E2bjNlalhhQmY1WnVYNURjUENRZDNpOXlj?oc=5"
-    },
-    {
      "nome": "ES Hoje",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNnR4SDJjQ2tVOTZCZ2pXb0Z2aGJhQlJPRXkxTkpBaFZ3ZVh2eG1NcE05MmF4UVRDZTFpQlJIM29YTFhKV1pGN2FpU1lvMk5ldVlnUzNSTmE4X25RaG9zcjJhVmFLMFVzQUpqTk5VOTJwZFRSVFdWV1RWNmJBVHM?oc=5"
     }
@@ -527,16 +3626,22 @@
    ]
   },
   {
-   "id": "830903c73e1b",
+   "id": "622d02eaa959",
    "titulo": "Mais de 500 pessoas participam de caminhada pelo fim da violência contra mulheres em Caxias do Sul",
    "tipo": "cobertura",
    "uf": "RS",
    "publicadoEm": "2026-11-30T03:00:00.000Z",
    "fonte": {
     "nome": "Tua Rádio",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUTZhcUxJeVdBeTFMQVB0NW5lZDFhbDFvV2NyMlJaYmZ4dmdXMXZVQTQwbEtXWUpMU1I3T1d3bUNEVzljQklEOEQ2NHBqRjUwcVh0bkgxcTlReDNxN3VCTDV4NVUwaWhRYk5XSHh2SWFXWGJUNWdYNUtGWTdwU202S09IdENUd3NGSjFpei14a2Ftc0RrSjYxaGpBZjhMcWM3blpZYUlpcHN6UVZmdGJQci1Yc0Zjdk5kZ3ktdkhjQmlzS1hqZmZIX1ROY2FTSEtHNVdsUzNSeEIxYUF6VnBRUzNmNXduOUE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONW84amFHQU42d3hNaHNkak1keklvTDNSampLSWZSOUdZZVhvMC1FME9hZFByNU9vVFJCQjh6a1JHNkpHX0phUVlMVlAtVkh4cGVNdTFfVklDb1NaUThMbTFPVnF4MFpoS0Z5aEJSY0VNaTV6alh4T1d4V3lHMjV2RFJHbGRSZHFpQlJMclFyMHBadjNYTTVha21oWHh2ZmdiTlNrbEZZWHdLNXRHU0hDcUVNNHZxNUNja0ZPV2N4VWR2Ry1qS0FfWlBCWWpjU1ROaG5iSk5OVnJqTElxcG9Vc21JRmpYcEtXRmQxOTNUMWJ1emk4dHpNb2RSTVNLeWJRZ25DbW0zMA?oc=5"
    },
-   "cidade": "Caxias do Sul"
+   "cidade": "Caxias do Sul",
+   "outrasFontes": [
+    {
+     "nome": "Tua Rádio",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUTZhcUxJeVdBeTFMQVB0NW5lZDFhbDFvV2NyMlJaYmZ4dmdXMXZVQTQwbEtXWUpMU1I3T1d3bUNEVzljQklEOEQ2NHBqRjUwcVh0bkgxcTlReDNxN3VCTDV4NVUwaWhRYk5XSHh2SWFXWGJUNWdYNUtGWTdwU202S09IdENUd3NGSjFpei14a2Ftc0RrSjYxaGpBZjhMcWM3blpZYUlpcHN6UVZmdGJQci1Yc0Zjdk5kZ3ktdkhjQmlzS1hqZmZIX1ROY2FTSEtHNVdsUzNSeEIxYUF6VnBRUzNmNXduOUE?oc=5"
+    }
+   ]
   },
   {
    "id": "09aaaaa81499",
