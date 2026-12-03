@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T02:35:32.600Z",
+ "updatedAt": "2026-12-03T11:37:40.347Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -16,73 +16,73 @@
    "busca": "Esquerda nas Ruas",
    "ok": true,
    "manchetes": 1494,
-   "atos": 120
+   "atos": 109
   },
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 10,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 39,
-   "atos": 1
+   "manchetes": 42,
+   "atos": 0
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 9,
+   "manchetes": 32,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 55,
    "atos": 3
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 32,
+   "manchetes": 33,
    "atos": 2
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 30,
+   "manchetes": 61,
    "atos": 2
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 56,
    "atos": 0
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 61,
    "atos": 6
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 16,
+   "manchetes": 52,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 39,
+   "manchetes": 40,
    "atos": 1
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 28,
-   "atos": 3
+   "manchetes": 55,
+   "atos": 1
   },
   {
    "busca": "MS",
@@ -93,91 +93,91 @@
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 66,
+   "manchetes": 64,
    "atos": 1
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 25,
    "atos": 1
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 9,
-   "atos": 3
+   "manchetes": 46,
+   "atos": 2
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 24,
-   "atos": 1
+   "manchetes": 52,
+   "atos": 3
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 52,
    "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 12,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 20,
-   "atos": 2
+   "manchetes": 54,
+   "atos": 5
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 26,
+   "manchetes": 28,
    "atos": 1
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 51,
    "atos": 5
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 10,
+   "manchetes": 40,
    "atos": 2
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 4,
+   "manchetes": 26,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 63,
+   "manchetes": 28,
    "atos": 1
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 55,
    "atos": 6
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 10,
-   "atos": 0
+   "manchetes": 13,
+   "atos": 1
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 12,
+   "manchetes": 14,
    "atos": 2
   },
   {
@@ -189,311 +189,23 @@
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 50,
    "atos": 3
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 57,
-   "atos": 10
+   "manchetes": 61,
+   "atos": 11
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 54,
    "atos": 2
   }
  ],
  "eventos": [
-  {
-   "id": "72574b00d1c9",
-   "titulo": "Prestadores de serviço da Secretaria Municipal de Saúde (SMS) realizam um protesto, nesta quarta-feira (2), em frente à sede da pasta, em Maceió. Os trabalhadores denunciam estar há dois meses sem receber salários e…",
-   "tipo": "convocacao",
-   "uf": "AL",
-   "publicadoEm": "2026-12-03T02:05:33.000Z",
-   "fonte": {
-    "nome": "Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aLVI0VHpaeGxoSXNkVy1GZG5FQUdMQUw3VVhXaXpzcmo2RHdtbGlOS3puOEF1b2dIZmhtWTkzLS1zNmlacmtlV2pHUUlsTkJGRHdKTUtR?oc=5"
-   },
-   "cidade": "Maceió",
-   "data": "2026-12-02"
-  },
-  {
-   "id": "enr-api-05500fcf-d9e8-4395-8f60-be83852b9597",
-   "titulo": "Audiência Pública: Que Sistema de Cultura nós queremos? (PL 817/2026)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "SP",
-   "cidade": "São Paulo",
-   "data": "2026-12-02",
-   "publicadoEm": "2026-11-30T18:15:27.919Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-sao-paulo-sp-camara-municipal-de-sao-paulo-salao-nobr/"
-   },
-   "hora": "12:00",
-   "local": "Câmara Municipal de São Paulo – Salão Nobre Presidente João Brasil Vita, 8º andar (e auditório virtual)",
-   "endereco": "Câmara Municipal de São Paulo – Salão Nobre Presidente João Brasil Vita, 8º andar (e auditório virtual)",
-   "online": true,
-   "notas": "Audiência pública sobre o PL 817/2026, projeto do Executivo que institui o Sistema Municipal de Cultura de São Paulo. Convocada pelo setorial de cultura do PT paulistano. Participação presencial ou virtual, com inscrição para o auditório virtual até 1º de dezembro às 17h.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Cultura PT Paulista",
-     "url": "https://www.instagram.com/p/DgXilaDx7C1/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-2929076a-c357-4e50-8c01-8475e7f1d4b2",
-   "titulo": "Reunião aberta do Movimento de Mulheres Olga Benario — ES",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "ES",
-   "cidade": "Vitória",
-   "data": "2026-12-02",
-   "publicadoEm": "2026-11-30T18:00:51.024Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-vitoria-es-online-google-meet/"
-   },
-   "hora": "19:30",
-   "local": "Online (Google Meet)",
-   "endereco": "Online (Google Meet)",
-   "online": true,
-   "notas": "Reunião online e aberta a todas as mulheres do Movimento de Mulheres Olga Benario no Espírito Santo, para construir a defesa da vida de mulheres e meninas. O link é enviado no dia por mensagem privada às interessadas.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Movimento Olga Benario ES",
-     "url": "https://www.instagram.com/p/DgQSkCcsv9k/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-b30371e7-d345-4861-90a6-3cd037ceb56c",
-   "titulo": "Audiência Pública Despejo Zero",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "MG",
-   "cidade": "Belo Horizonte",
-   "data": "2026-12-02",
-   "publicadoEm": "2026-11-30T17:55:16.246Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-belo-horizonte-mg-assembleia-legislativa-de-minas-gerais-a/"
-   },
-   "hora": "16:00",
-   "local": "Assembleia Legislativa de Minas Gerais (ALMG)",
-   "endereco": "Assembleia Legislativa de Minas Gerais (ALMG)",
-   "notas": "Audiência pública convocada pelo mandato da deputada estadual Bella Gonçalves, com a Frente de Luta Despejo Zero, em defesa dos territórios e contra a gentrificação, dentro de uma semana de atividades pelo Despejo Zero.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Frente Despejo Zero BH",
-     "url": "https://www.instagram.com/p/DgTHX4VhTeK/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-0bd66d5f-4ae5-4d59-bb42-4f1ad69ecf52",
-   "titulo": "Aula aberta: a Reforma Tributária e o Ajuste Fiscal — impactos nas finanças públicas de Betim",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "MG",
-   "cidade": "Betim",
-   "data": "2026-12-02",
-   "publicadoEm": "2026-11-30T17:51:20.498Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-betim-mg-casa-marx-engels/"
-   },
-   "hora": "19:00",
-   "local": "Casa Marx-Engels",
-   "endereco": "Rua Rio de Janeiro, 855 - Jardim Brasília",
-   "notas": "Aula aberta com a economista e professora Pamela Lorrany Sabrinho sobre como a Reforma Tributária e o ajuste fiscal afetam a arrecadação e os gastos de Betim, para entender, debater e se organizar. Realização da Casa Marx-Engels.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Casa Marx-Engels",
-     "url": "https://www.instagram.com/p/DgXfdepxXek/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-4352fcb8-78ee-4939-8b0b-d056f01f2587",
-   "titulo": "Marcha pela Moradia e por Direitos — Diadema",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "caminhada",
-   "uf": "SP",
-   "cidade": "Diadema",
-   "data": "2026-12-02",
-   "publicadoEm": "2026-11-30T17:50:00.344Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-diadema-sp-porta-da-ocupacao-palestina-livre/"
-   },
-   "hora": "16:00",
-   "local": "Porta da Ocupação Palestina Livre",
-   "endereco": "Av. Alda, 469 - Centro",
-   "notas": "Marcha até a Prefeitura de Diadema em defesa das famílias da Ocupação Palestina Livre, que resistem há mais de um ano, e pelo direito à moradia digna: \"Prefeito Taka, receba as ocupações!\". Concentração na porta da ocupação. Convocada pelo MLB.",
-   "outrasFontes": [
-    {
-     "nome": "Post do MLB SP",
-     "url": "https://www.instagram.com/p/DgSzwWAiXFU/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-9de84351-8213-42d5-b671-7f0d04f287a1",
-   "titulo": "Manifesto Cultural: Samba, Voz da Cultura Negra",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "DF",
-   "cidade": "Brasília",
-   "data": "2026-12-02",
-   "publicadoEm": "2026-11-26T20:44:32.851Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-brasilia-df-camara-dos-deputados-anexo-ii-plenario-1/"
-   },
-   "hora": "15:30",
-   "local": "Câmara dos Deputados – Anexo II, Plenário 10",
-   "endereco": "Câmara dos Deputados – Anexo II, Plenário 10",
-   "notas": "Encontro pelo Dia Nacional do Samba, com mulheres que vivem e constroem a cultura negra, em uma tarde de valorização do samba, da ancestralidade e da resistência do povo negro. Convocado pela deputada federal Carol Dartora, presidenta da Comissão de Cultura da Câmara.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Carol Dartora",
-     "url": "https://www.instagram.com/p/DgNUE4Xtb8I/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-29913faf-2e4a-4e9b-ab90-163dc11c3ffa",
-   "titulo": "Audiência Pública: Gestão de Resíduos Sólidos em Vilas e Favelas",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "MG",
-   "cidade": "Belo Horizonte",
-   "data": "2026-12-02",
-   "publicadoEm": "2026-11-26T19:41:48.094Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-belo-horizonte-mg-plenario-camil-caram-camara-municipal-de/"
-   },
-   "hora": "10:00",
-   "local": "Plenário Camil Caram – Câmara Municipal de Belo Horizonte",
-   "endereco": "Av. dos Andradas, 3100",
-   "notas": "Audiência pública sobre o acúmulo de lixo, a falta de coleta seletiva e a política de resíduos nas vilas e favelas de BH, com moradoras, lideranças, cooperativas de reciclagem e a prefeitura. Convocada pelo Mandato do Bem Viver, da vereadora Luiza Dulci.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Luiza Dulci",
-     "url": "https://www.instagram.com/p/DgNUP5tqw5j/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-4093a192-8da3-448e-baca-9ed97403df28",
-   "titulo": "Sueli Carneiro: educação, antirracismo e transformação social",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "SP",
-   "cidade": "Jundiaí",
-   "data": "2026-12-02",
-   "publicadoEm": "2026-11-25T17:47:21.262Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-jundiai-sp-sesc-jundiai/"
-   },
-   "hora": "19:00",
-   "local": "Sesc Jundiaí",
-   "endereco": "Av. Antônio Frederico Ozanan, 6600 - Jardim Botânico",
-   "notas": "Conversa com a filósofa e escritora Sueli Carneiro, fundadora do Geledés – Instituto da Mulher Negra, sobre o papel da educação na construção de uma sociedade antirracista. Entrada gratuita, por ordem de chegada (classificação 16 anos). Parte do ciclo Os Oito Eixos da Contemporaneidade, realizado pelo Sempre um Papo e Sesc São Paulo.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Sempre um Papo",
-     "url": "https://www.instagram.com/p/DgEHFHRxGvG/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-bab0023e-71a0-49a2-badf-23737d3ff951",
-   "titulo": "Festival Indígena: 20 anos Aldeia Kauã Poty",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "MG",
-   "cidade": "Uberlândia",
-   "data": "2026-12-02",
-   "publicadoEm": "2026-11-24T12:19:53.150Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-uberlandia-mg-ufu-campus-santa-monica-e-aldeia-kaua-po/"
-   },
-   "local": "UFU Campus Santa Mônica e Aldeia Kauã Poty",
-   "endereco": "UFU Campus Santa Mônica e Aldeia Kauã Poty",
-   "notas": "Festival Indígena comemorativo aos 20 anos da Aldeia Kauã Poty, de 02 a 05/12, com exibição de documentário, oficinas de grafismo, artesanato e atividades de valorização do movimento indígena.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Povo Tupinambá Yberaba",
-     "url": "https://www.instagram.com/p/DgGUq8oI_Ji/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-ec2e3223-7b2b-4a1f-b6d8-25b71cfd43fd",
-   "titulo": "Reunião Ampliada Contra o Populismo Penal",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "MG",
-   "cidade": "Belo Horizonte",
-   "data": "2026-12-02",
-   "publicadoEm": "2026-11-24T12:19:31.787Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-belo-horizonte-mg-memorial-dos-direitos-humanos/"
-   },
-   "hora": "19:00",
-   "local": "Memorial dos Direitos Humanos",
-   "endereco": "Av. Afonso Pena, 2351, Centro",
-   "notas": "Reunião ampliada convocada pela Frente Popular Rua MG para construir estratégias coletivas contra o populismo penal, a redução da maioridade penal e a transformação da Guarda em Polícia Municipal em BH.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Frente Popular Rua MG",
-     "url": "https://www.instagram.com/p/DgGUq04BJow/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-25e8f765-b294-4c06-ba8c-e98317b62d98",
-   "titulo": "Festival 20 anos da Aldeia Kauã Poty",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "MG",
-   "cidade": "Uberlândia",
-   "data": "2026-12-02",
-   "publicadoEm": "2026-11-19T17:01:05.651Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-02-uberlandia-mg-aldeia-kaua-poty/"
-   },
-   "local": "Aldeia Kauã Poty",
-   "endereco": "Av. Chapada dos Guimarães, 1395, São Jorge",
-   "notas": "Festival de 2 a 5 de dezembro com mesas-redondas, palestras e documentários sobre o movimento indígena de Uberlândia e região, na Aldeia Kauã Poty e na UFU (Campus Santa Mônica). Organização do povo Tupinambá Yberaba.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Povo Tupinambá Yberaba",
-     "url": "https://www.instagram.com/p/Df5cjReGrzb/"
-    }
-   ]
-  },
   {
    "id": "fe456dd2605b",
    "titulo": "Cristo Redentor de Araguaína fica laranja nesta quinta em ato contra o feminicídio",
@@ -1230,6 +942,10 @@
     {
      "nome": "Post do PT Curitiba",
      "url": "https://www.instagram.com/p/Df8F-uji6ji/"
+    },
+    {
+     "nome": "Bem Paraná",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUEtvanVVT3lZQzdOZ3pBVTNKLThhb0plRlJscG9xWjZJRnZHZzdIam1XNjBNcjEwdlNXaFBkT1FGQnVzcXQ1N01LSjFYWkQ5OGZVSlQ5NTBkUG85VnlzWUg1OHRoelB6Zi0yRFVUR2Jia3hnb3hfNl9YTHBCdlB3bTREUTN5VFBGZ0cydVNUUnVWVUpQU3Z2NldOaGM2R2xjVmtaUW9ZclNpVkVYZlg4N3A5d2t3MDdGeXI4MnpMMmotUWMyNWZKbDdOQmZKMXpyNS1WVVZVeHo4SHA2ekw00gHkAUFVX3lxTE1zU2pWLThlMHRzUjJpbVhYQkxhWFo5cS1DMWRqNkF1SU1pTmtzd0FsTkgwckl3cmJFOWhDc0ZZb3BXMXVNWTVQczJydjZoVkhVYWtmamRkZVJzQ2pCbzZaZUF1LVhmbjRLSVZZVHBmbEVlOWNrRmxIc1pVSHhPQ0ppV0phcmZHR3hKYi0tYnlWMG1JckJ3RURzaEM1Y0N6cmw3b3Zoa0t1TkptaDVOWWNuTGxNYUtWNVp6a0JWQ2VKSEVCV2pKdG8wLXl1UGRvb05yZWpXR2VsRjhCa1RjRV92WFgtVQ?oc=5"
     }
    ]
   },
@@ -2933,7 +2649,7 @@
    "uf": "RJ",
    "cidade": "Rio de Janeiro",
    "data": "2026-12-15",
-   "publicadoEm": "2026-12-02T16:22:16.733Z",
+   "publicadoEm": "2026-12-03T09:01:57.203Z",
    "fonte": {
     "nome": "Esquerda nas Ruas · Comitê Popular",
     "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-rio-de-janeiro-rj-concentracao-no-predio-do-relogio-em-alc/"
@@ -3221,6 +2937,24 @@
    "data": "2027-01-12"
   },
   {
+   "id": "f7d207a73232",
+   "titulo": "Eletricitários realizam ato em Aracaju por reajuste salarial e denunciam sobrecarga na Energisa; Sinergia não descarta paralisação",
+   "tipo": "cobertura",
+   "uf": "SE",
+   "publicadoEm": "2026-12-03T11:18:00.000Z",
+   "fonte": {
+    "nome": "Fan F1",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOeVRjOFc0ajROcllVQ1dHSTJya1F2eGxuLUE5VlJQNzB5Z1prckt4MFluajAwRnFqNVliLUk5TG5FVXhWX2dVVEhqX2V6cW1EbXNvVEdLMVUxaHdYUGJ0ODZoX2M1N3ZoNzFVeGxrZGc0VFhKQjlpdlpLc21EVjU4eWdqX1czZVNxdV9ob0lYY1VJeWlQZXplbDBNQUR6Snprd2R2amhBZ2xyMWQ1V0VoWWV1eXRlTWRwY0dWYnRMdWJCVDJRLXRoeDI0ZXNGXzNXcnlEcHUybEdxWnY2Q2JEVDRSOHFyMVhFOXM0SHNSd3BwMzJ3?oc=5"
+   },
+   "cidade": "Aracaju",
+   "outrasFontes": [
+    {
+     "nome": "Imprensa 24h",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OeTZSblNtRTNXYjhaVEl4X0l3elBPa2ZJYVpDNFB2bjFqWnpNQzVKWGM5TmhwWmRLUmpRUVdHbWdIc3RVNXlUY0dmNjNRVEhEeU1VeXNHdEZzUGpLRDV5TTNNR2hGdk1SMWhFWHpndTNIZHBCNGZPOGxjMA?oc=5"
+    }
+   ]
+  },
+  {
    "id": "3b88ae94c192",
    "titulo": "No Rio, professores protestam pelo fim da Lei da Minutagem",
    "tipo": "cobertura",
@@ -3376,24 +3110,26 @@
     {
      "nome": "G1",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGlDTFU4TVZQc2JZSWJCTFozZ2dROXl2NG51bGZVS2tvVFNYMnRiWnN5YklBS29qVWprUU5lR2Q2RmkyVmFOUjRORTgycHN2b0t4NW9qQVdxTUVzbG5sTFRiQVlCVkktak1Ga3pGRDhHVUZEeklhN2IzMkMtYzNuTVZ1d0lJLU5MMWlackoyQUlKTVFvUndKSWVRaEdlczhsMnFZbGJIVmtLRXBKWF9jREVBTmxjV1VNWEUxSlRnXzFqRFlwM1ZHcERrVGFiNW52cl8zeGlNSdIB5gFBVV95cUxNLVU0OElDbjZhZFFxbHlETXFxVVpSaUlRUDY0SVBTOGhDSTRReDdPQlRya0tRUFVHb3ZBQXVPb2hwbjFINWxoUENFUXJCZWRlM1pfM3pHZ3NoR3M3RWF3TjFWYTlGSXZtRUp2MmtBdEg2dFdaMmdQQmp3d19tdUtWekExTzBiQ2ZTSXhrUW1zSVdMQ1VPeDNDd3UybGtWSUJSSFdYVGpnSDVrM2tqbnNMclMxZjZ3NThsdEFSQnRJVTR1SlRVYnZWa0o2WTk1YkFSS3FmWlVjMjZJbkRLNzNIcXR6bXNNZw?oc=5"
-    },
-    {
-     "nome": "G1",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLVU0OElDbjZhZFFxbHlETXFxVVpSaUlRUDY0SVBTOGhDSTRReDdPQlRya0tRUFVHb3ZBQXVPb2hwbjFINWxoUENFUXJCZWRlM1pfM3pHZ3NoR3M3RWF3TjFWYTlGSXZtRUp2MmtBdEg2dFdaMmdQQmp3d19tdUtWekExTzBiQ2ZTSXhrUW1zSVdMQ1VPeDNDd3UybGtWSUJSSFdYVGpnSDVrM2tqbnNMclMxZjZ3NThsdEFSQnRJVTR1SlRVYnZWa0o2WTk1YkFSS3FmWlVjMjZJbkRLNzNIcXR6bXNNZ9IB5gFBVV95cUxNLVU0OElDbjZhZFFxbHlETXFxVVpSaUlRUDY0SVBTOGhDSTRReDdPQlRya0tRUFVHb3ZBQXVPb2hwbjFINWxoUENFUXJCZWRlM1pfM3pHZ3NoR3M3RWF3TjFWYTlGSXZtRUp2MmtBdEg2dFdaMmdQQmp3d19tdUtWekExTzBiQ2ZTSXhrUW1zSVdMQ1VPeDNDd3UybGtWSUJSSFdYVGpnSDVrM2tqbnNMclMxZjZ3NThsdEFSQnRJVTR1SlRVYnZWa0o2WTk1YkFSS3FmWlVjMjZJbkRLNzNIcXR6bXNNZw?oc=5"
     }
    ]
   },
   {
-   "id": "0846b13744bd",
+   "id": "2964d1de5013",
    "titulo": "VÍDEO: Motoboys protestam e pedem intensificação da Lei Seca em Porto Velho",
    "tipo": "cobertura",
    "uf": "RO",
    "publicadoEm": "2026-12-02T10:42:24.000Z",
    "fonte": {
-    "nome": "Diário da Amazônia",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUl4eWk1S3dfcjMzYlpSRkZ2cTlnUnBBWkNVZUpDeDlWUFFyamJZWXhtNS1Rc2JXQTBTTFBUQjZaQ0F5UVhkVEZXMEd2VGVzcXZ6aF9aZXE5WTJwNXhuZ1VaVWRHbkIzNUhuekRNSHRRX1QySFp1b21FYjNrOHE5dXFiYmJDcUotWHBQd2FjdTdNeHR2RE5oVlI0d05GOXQtWjZmampmcFlJRGpkUW9tdTdITGlUVWtvZm5Qb2d3WFk?oc=5"
+    "nome": "Portal SGC",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mcjhzV0pfMndYb1BKeEJXZXBpMVlBTTJEaFpfM3dPRTNWeng1TWtGblJ4RTZxQ3JkZkpDZWJ0bWxwQjdJZmE1ZE5vdw?oc=5"
    },
-   "cidade": "Porto Velho"
+   "cidade": "Porto Velho",
+   "outrasFontes": [
+    {
+     "nome": "Diário da Amazônia",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUl4eWk1S3dfcjMzYlpSRkZ2cTlnUnBBWkNVZUpDeDlWUFFyamJZWXhtNS1Rc2JXQTBTTFBUQjZaQ0F5UVhkVEZXMEd2VGVzcXZ6aF9aZXE5WTJwNXhuZ1VaVWRHbkIzNUhuekRNSHRRX1QySFp1b21FYjNrOHE5dXFiYmJDcUotWHBQd2FjdTdNeHR2RE5oVlI0d05GOXQtWjZmampmcFlJRGpkUW9tdTdITGlUVWtvZm5Qb2d3WFk?oc=5"
+    }
+   ]
   },
   {
    "id": "e500a4d88b6c",
@@ -3441,13 +3177,7 @@
     "nome": "G1",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUTVIb2QwdkNUUUVmeXZRR0ZLLUhKeTVUUHNES3pLMUtHQU1VcnV3cjJVaTNRWDJWb04yZDlYeDlvRTVsejI2T2x1VE9CWU5vSTR5VXc1NlJEc19CRndjMS1xQVJGQ19ObW1yLTJxWThBZVBpXzRpNHpYU1VncF9JS0U2eFFxdnFkcS1VY2twNFllWWs3Z0VuY0FBNHNHYUgzVzhyRGRRa1E2WGg3eU9OdE1aN3hWMDVvYXNZMlpxQW9xSUNQaU1VNk5WMWdlUkx1NHlqblpsZVNxcXh0Y19KUWUxMNIB8gFBVV95cUxQX194TmEtaVhBNXpfRzQ4T2FsUkotRGszU19xT1lZQ19jZktNd0xrOTVZc213bEJaaU5BRElUMmgtZUZTd0hRSHh1d1JaMm0za3JRdkNLUUZ3UmUwSmtQaW5OLTROSk1aZHROcDV0LU9YYzZTajdhV0VtSlBqcS1XdlZaRFRGcWNBbDJnU0FNOEt6TVF2NTVldkxSclgxWll2cWlUVUxtTXUwbFJFZ1phSjNzN2lqa1Utb2wwZGZybjVOLUJ1bWtzTUNJTFhCNlJqTTA3QWRRU0Z2Sm52TFFFeG8xYmJDRXZrMmExZnR1amRPQQ?oc=5"
    },
-   "cidade": "Governador Valadares",
-   "outrasFontes": [
-    {
-     "nome": "G1",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQX194TmEtaVhBNXpfRzQ4T2FsUkotRGszU19xT1lZQ19jZktNd0xrOTVZc213bEJaaU5BRElUMmgtZUZTd0hRSHh1d1JaMm0za3JRdkNLUUZ3UmUwSmtQaW5OLTROSk1aZHROcDV0LU9YYzZTajdhV0VtSlBqcS1XdlZaRFRGcWNBbDJnU0FNOEt6TVF2NTVldkxSclgxWll2cWlUVUxtTXUwbFJFZ1phSjNzN2lqa1Utb2wwZGZybjVOLUJ1bWtzTUNJTFhCNlJqTTA3QWRRU0Z2Sm52TFFFeG8xYmJDRXZrMmExZnR1amRPQdIB8gFBVV95cUxQX194TmEtaVhBNXpfRzQ4T2FsUkotRGszU19xT1lZQ19jZktNd0xrOTVZc213bEJaaU5BRElUMmgtZUZTd0hRSHh1d1JaMm0za3JRdkNLUUZ3UmUwSmtQaW5OLTROSk1aZHROcDV0LU9YYzZTajdhV0VtSlBqcS1XdlZaRFRGcWNBbDJnU0FNOEt6TVF2NTVldkxSclgxWll2cWlUVUxtTXUwbFJFZ1phSjNzN2lqa1Utb2wwZGZybjVOLUJ1bWtzTUNJTFhCNlJqTTA3QWRRU0Z2Sm52TFFFeG8xYmJDRXZrMmExZnR1amRPQQ?oc=5"
-    }
-   ]
+   "cidade": "Governador Valadares"
   },
   {
    "id": "ae2e6044c802",
@@ -3483,6 +3213,18 @@
     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZWU4dEw3OV9OV2JmeUFGYkoySTZVNlNxaXk1S1c0S1pXQ0k5LWxXWEk4aS1BUXJNY0cxUDJGb1ZPbXNVNDFuTDdTNW4ydWRkZWpvUzk1VUgtWXBnTW1IeGtkcXdodEpQS1R5Q3V4ZXRHT05wVG5HQ0dXV1FPUWtyNmtNaTM1TWRpUjc2cTBOdkNDQkMxbzVCWGdwSkFoanljM2sxTFRrZU50SmtRMlByUGZVejh1T202amxUOTdxWXcyRUNEdHJzRFJEOHo2aTRTMW9JLXZvb0ZKVzhjcUY4X2Q2ckl3MUZuZjhHbFd4V1VnQVJDOVN5elgtZ0NfZWl5VlNxcE9CTEduV0dn?oc=5"
    },
    "cidade": "Rio de Janeiro"
+  },
+  {
+   "id": "930a9234e671",
+   "titulo": "Lula defende igualdade racial e combate ao racismo em ato em brasília",
+   "tipo": "cobertura",
+   "uf": "DF",
+   "publicadoEm": "2026-11-30T23:21:22.000Z",
+   "fonte": {
+    "nome": "Agora Litoral",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOalJBa2VvbldqUlZhVlY3Y2JmWFpDNnhuUGltU2pXR3p3VWluSWlYZ1MxNk5JWmpvNWpEWHl0djJJeFlZTkplcmNGZ0NKVlhQQThjUU9odzB5N2NhNlYtbGdzZUc5ck1PbWVGODl2cWFBTnVjc0N6X05zZHE0Y3ZoVXl0YkJFeVhXSFJ5amx3cF9ja19qU3M0S1BhaWVJaUxfdUFNT0xrbUI1MEZDeFE?oc=5"
+   },
+   "cidade": "Brasília"
   },
   {
    "id": "22a0ebdc1d9e",
@@ -3644,40 +3386,6 @@
     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONW84amFHQU42d3hNaHNkak1keklvTDNSampLSWZSOUdZZVhvMC1FME9hZFByNU9vVFJCQjh6a1JHNkpHX0phUVlMVlAtVkh4cGVNdTFfVklDb1NaUThMbTFPVnF4MFpoS0Z5aEJSY0VNaTV6alh4T1d4V3lHMjV2RFJHbGRSZHFpQlJMclFyMHBadjNYTTVha21oWHh2ZmdiTlNrbEZZWHdLNXRHU0hDcUVNNHZxNUNja0ZPV2N4VWR2Ry1qS0FfWlBCWWpjU1ROaG5iSk5OVnJqTElxcG9Vc21JRmpYcEtXRmQxOTNUMWJ1emk4dHpNb2RSTVNLeWJRZ25DbW0zMA?oc=5"
    },
    "cidade": "Caxias do Sul"
-  },
-  {
-   "id": "09aaaaa81499",
-   "titulo": "Sintep-MT realiza Ato Púbico e protocola pautas ao governador de MT",
-   "tipo": "cobertura",
-   "uf": "MT",
-   "publicadoEm": "2026-11-29T21:14:00.000Z",
-   "fonte": {
-    "nome": "Sintep-MT",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSzJwOXktbXJkZGJXSFY1LWE3SnpxY0dNMjM3UnNQVXFiMUFzTHFSc1JzcHh5c0ZqbjNSYXRKcTg1MFNXcHZYV0dwV191cWQzNWhGNjJLXy00b1FmU1JOdVlUaVYzdHQ1dDFid08wX1ZDcnhyenlVOVgwcnRpb2lacmxRb2hYNDRMeGFNb0prakJnaUNUOEZtTzdnTHlrVVB5U3pDT0g2MzlyLUVZdVBQSXZmZUpMUHdjRFlEa0NlbEdCSXJ2Wnc?oc=5"
-   }
-  },
-  {
-   "id": "4403fc703044",
-   "titulo": "São Paulo recebe 9ª Caminhada pelo fim da violência contra mulheres e meninas",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-11-29T14:50:28.000Z",
-   "fonte": {
-    "nome": "Blog do Amarildo",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ2JTbUR2TGJ4OHFLUWlLaWx2MjI3ZWJ1OFcyQ0QxSDBnQXZsNDlrclZERmMxSm1RYXdndldLRDI2QjJZT0Z2a1ZjWWZKVHE2bTBHamJRbFBCWWwtUnU5TzA2WUFpNlBjTUs5a0psdXFjZVY3VkgxR284RFRrelJkWmJBNG91aVR5V182d09YQkotS1ZLbUJQQmRBMlYxSkdOMnNhT3dMZG5FOFJ1?oc=5"
-   },
-   "cidade": "São Paulo"
-  },
-  {
-   "id": "46e53260b5ae",
-   "titulo": "Gota D'água - Sindae classifica venda da Bahiagás como traição aos baianos em protesto",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-11-29T11:16:19.000Z",
-   "fonte": {
-    "nome": "SINDAE-BA",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX0daQnBvbWduSi1Cc0VfTHNCWjg2endsYmwzakljTU5mZGJ6aVNqaVF6YXo5VS0zX0QzNVlnaDVMaEtyT0gxS1VxSXpIMGlENFExQ21QdWMzS1lnMHY2UFQyU1VtUFEtU1NNY0tuWkd1ZGZvRzlwbjQtNy1UZWpsZzk0am9fdVE0V19TMDJBX0RKTGVmNXJiUmp4V3NvM0txM0xXTjlSZjdvMDk0M3NmVTBiWVlGWE0?oc=5"
-   }
   },
   {
    "id": "838d6c4a711a",
