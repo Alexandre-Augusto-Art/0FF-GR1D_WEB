@@ -134,7 +134,44 @@
    * @returns {{ ok:boolean, error?:string, url?:URL, host?:string, hostUnicode?:string, parts?:object,
    *             trusted?:object|null, signals?:Array<{level,title,detail}>, verdict?:string, query?:string }}
    */
-  function analyze(input, cfg) {
+  /*
+   * Links "de passagem": redes e buscadores embrulham o endereço de destino no deles
+   * (l.instagram.com/?u=..., l.facebook.com/l.php?u=..., google.com/url?q=...).
+   * Quem decide se é golpe é o destino, não o Instagram.
+   */
+  const WRAPPERS = [
+    { hosts: ['l.instagram.com'], params: ['u'], name: 'Instagram' },
+    { hosts: ['l.facebook.com', 'lm.facebook.com', 'l.messenger.com'], params: ['u'], name: 'Facebook' },
+    { hosts: ['l.threads.com', 'l.threads.net'], params: ['u'], name: 'Threads' },
+    { hosts: ['google.com', 'www.google.com', 'google.com.br', 'www.google.com.br'], paths: ['/url'], params: ['q', 'url'], name: 'Google' },
+    { hosts: ['www.youtube.com', 'youtube.com', 'm.youtube.com'], paths: ['/redirect'], params: ['q'], name: 'YouTube' }
+  ];
+  function unwrap(url) {
+    const host = url.hostname.toLowerCase();
+    const w = WRAPPERS.find(x => x.hosts.includes(host) && (!x.paths || x.paths.includes(url.pathname)));
+    if (!w) return null;
+    for (const p of w.params) {
+      const v = url.searchParams.get(p);
+      if (v && /^https?:\/\//i.test(v)) return { target: v, by: w.name };
+    }
+    return null;
+  }
+
+  /** Perfil de rede social no caminho do link: instagram.com/portalg1/reel/... → "portalg1". */
+  const PROFILE_SKIP = /^(p|reel|reels|tv|stories|explore|accounts|share|watch|shorts|channel|c|user|video|status|hashtag|l\.php|story\.php|permalink\.php|groups|events|photo|photos|videos|i|intent|search|home|messages|direct)$/i;
+  // só nos endereços principais: em fb.watch, youtu.be e afins o caminho é o código do vídeo, não o perfil
+  const PROFILE_SITES = ['instagram.com', 'facebook.com', 'tiktok.com', 'x.com', 'twitter.com', 'threads.com', 'threads.net', 'youtube.com', 'kwai.com'];
+  function profileOf(url, trusted) {
+    const host = url.hostname.toLowerCase();
+    if (!trusted || trusted.type !== 'plataforma' || !PROFILE_SITES.some(d => host === d || host.endsWith('.' + d))) return null;
+    const seg = url.pathname.split('/').filter(Boolean);
+    if (!seg.length) return null;
+    const first = decodeURIComponent(seg[0]).replace(/^@/, '');
+    if (PROFILE_SKIP.test(first) || !/^[\w.]{2,40}$/.test(first)) return null;
+    return first;
+  }
+
+  function analyze(input, cfg, depth = 0) {
     const raw = extractUrl(input);
     if (!raw) return { ok: false, error: 'Não encontrei um link. Cole o endereço completo (ex.: https://site.com/noticia).' };
 
@@ -146,6 +183,18 @@
     }
     if (url.protocol !== 'http:' && url.protocol !== 'https:') {
       return { ok: false, error: 'Só analiso links http:// ou https://. Links "javascript:" ou "data:" nunca devem ser abertos.' };
+    }
+
+    const wrapped = depth < 3 ? unwrap(url) : null;
+    if (wrapped) {
+      const inner = analyze(wrapped.target, cfg, depth + 1);
+      if (inner.ok) {
+        inner.signals.unshift({ level: 'info', title: `LINK DE PASSAGEM DO ${wrapped.by.toUpperCase()}`,
+          detail: `${url.hostname} só repassa para outro site: ${inner.host}. O que vale é esse destino, ` +
+            `e foi ele que analisei. O nome do ${wrapped.by} no começo do link não garante nada.` });
+        inner.wrappedFrom = url;
+        return inner;
+      }
     }
 
     const host = url.hostname.replace(/\.$/, '').toLowerCase();
@@ -178,9 +227,12 @@
 
     // 2. Site conhecido ou imitação
     if (trusted && trusted.type === 'plataforma') {
-      add('info', 'REDE SOCIAL: QUEM POSTOU?',
+      const profile = profileOf(url, trusted);
+      add('info', profile ? `PERFIL: @${profile}` : 'REDE SOCIAL: QUEM POSTOU?',
         `${parts.domain} é mesmo o ${trusted.name}, mas qualquer pessoa publica lá. O site ser verdadeiro não diz nada ` +
-        'sobre o conteúdo: veja quem é o perfil, desde quando existe e se a informação aparece em veículos de imprensa.');
+        'sobre o conteúdo: veja quem é o perfil, desde quando existe e se a informação aparece em veículos de imprensa.' +
+        (profile ? ` Perfis falsos copiam nome e foto de jornais: confira se @${profile} é mesmo a conta oficial ` +
+          '(selo de verificado, número de seguidores, link no site do veículo).' : ''));
     } else if (trusted) {
       const what = {
         imprensa: 'veículo de imprensa', checagem: 'agência de checagem', governo: 'site do governo', servico: 'serviço'

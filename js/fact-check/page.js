@@ -8,7 +8,7 @@
   const UI = window.FactCheckUI;
   const { el } = UI;
   const $ = id => document.getElementById(id);
-  const RULES_URL = 'data/factcheck.json?v=2';
+  const RULES_URL = 'data/factcheck.json?v=3';
 
   const LINK_VERDICTS = {
     danger: { tag: 'ALERTA', text: 'Este link tem sinais fortes de golpe ou de site falso. Não abra e não repasse.' },

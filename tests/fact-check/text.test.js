@@ -68,7 +68,9 @@ check('veredito pelo título da checagem', () => {
     ['Site falso oferece Pix de R$ 500 em nome da Caixa; é golpe', 'GOLPE'],
     ['É #FATO: Foto mostra papa segurando carne em churrasco no Uruguai', 'VERDADEIRO'],
     ['O vídeo do cachorro lambendo um churrasquinho é real?', 'CHECAGEM'],
-    ['Voto distrital misto: entenda a proposta', 'CHECAGEM']
+    ['Voto distrital misto: entenda a proposta', 'CHECAGEM'],
+    ['Fato ou Fake: entenda como funcionam as checagens e o trabalho da equipe', 'CHECAGEM'],
+    ['Veja o que é #FATO ou #FAKE no debate da Globo com candidatos', 'CHECAGEM']
   ];
   for (const [title, want] of cases) assert.strictEqual(T.ratingOf(title), want, title);
 });
@@ -84,6 +86,16 @@ check('acha a checagem certa para uma mensagem', () => {
   assert.strictEqual(m[0].item.link, 'https://a/3', JSON.stringify(m.map(x => [x.item.link, x.score])));
   assert.ok(T.matchFactchecks('vacinas mudam o nosso DNA', items)[0].item.link === 'https://a/1');
   assert.strictEqual(T.matchFactchecks('receita de bolo de cenoura com cobertura', items).length, 0);
+});
+
+check('palavras de data e de manchete não puxam checagem sem relação', () => {
+  const items = [
+    { title: 'Veja o que é #FATO ou #FAKE na entrevista desta quarta-feira', link: 'https://a/1', source: 'X', date: '2026-11-01T00:00:00Z', rating: 'CHECAGEM' },
+    { title: 'Documento é tirado de contexto nesta quarta-feira', link: 'https://a/2', source: 'X', date: '2026-11-01T00:00:00Z', rating: 'FORA DE CONTEXTO' },
+    { title: 'Vídeo de tornado foi gravado em 2024 nos EUA, não em Chapecó', link: 'https://a/3', source: 'X', date: '2026-11-01T00:00:00Z', rating: 'ANTIGO' }
+  ];
+  const msg = 'O bacharel virou réu após a Justiça do Ceará aceitar, nesta quarta-feira (2), denúncia do Ministério Público. Vi no Instagram do g1';
+  assert.strictEqual(T.matchFactchecks(msg, items).length, 0, JSON.stringify(T.matchFactchecks(msg, items).map(m => m.shared)));
 });
 
 check('leitor de RSS: CDATA, entidades, utm e idioma', () => {

@@ -77,5 +77,28 @@ check('links de consulta levam o domínio .br ao Registro.br', () => {
   assert.ok(links[0].href.startsWith('https://registro.br/'));
 });
 
+check('desembrulha link de passagem do Instagram e analisa o destino', () => {
+  const r = run('https://l.instagram.com/?u=https%3A%2F%2Fcaixa-auxilio-2026.top%2Fsaque&e=AUBd');
+  assert.strictEqual(r.host, 'caixa-auxilio-2026.top');
+  assert.strictEqual(r.verdict, 'danger');
+  assert.strictEqual(r.signals[0].title, 'LINK DE PASSAGEM DO INSTAGRAM');
+});
+
+check('desembrulha google.com/url e l.facebook.com', () => {
+  assert.strictEqual(run('https://www.google.com/url?q=https://golpe.top/').host, 'golpe.top');
+  assert.strictEqual(run('https://l.facebook.com/l.php?u=https%3A%2F%2Fg1.globo.com%2Fa').verdict, 'ok');
+  assert.strictEqual(run('https://www.google.com/search?q=g1').host, 'www.google.com');
+});
+
+check('endereços curtos oficiais do Instagram não são imitação', () => {
+  assert.notStrictEqual(run('https://instagr.am/p/Dgd9UICB91M/').verdict, 'danger');
+});
+
+check('mostra o perfil do link de rede social', () => {
+  assert.strictEqual(run('https://www.instagram.com/portalg1/reel/DgdpTdJCRou/').signals[0].title, 'PERFIL: @portalg1');
+  assert.strictEqual(run('https://www.instagram.com/reel/DgdpTdJCRou/').signals[0].title, 'REDE SOCIAL: QUEM POSTOU?');
+  assert.ok(!run('https://fb.watch/abc123/').signals.some(s => s.title.startsWith('PERFIL')));
+});
+
 console.log(`\n${passed} ok, ${failed} falha(s)`);
 process.exit(failed ? 1 : 0);

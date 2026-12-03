@@ -111,7 +111,8 @@ async function main() {
     if (!it || !it.link || byLink.has(it.link)) continue;
     const t = Date.parse(it.date);
     if (isNaN(t) || t < cutoff || t > Date.now() + 86400000) continue;
-    byLink.set(it.link, it);
+    // recalcula o veredito também das antigas: quando a regra melhora, a base inteira se corrige
+    byLink.set(it.link, Object.assign({}, it, { rating: ratingOf(it.title) }));
   }
   const items = [...byLink.values()].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0)).slice(0, MAX_ITEMS);
   const data = { updatedAt: new Date().toISOString(), sources, items };

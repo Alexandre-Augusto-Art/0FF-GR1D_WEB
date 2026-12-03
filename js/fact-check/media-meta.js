@@ -258,7 +258,10 @@
       ai,
       textKeys: Object.keys(out.text),
       duration: out.duration || null,
-      brand: out.brand || null
+      brand: out.brand || null,
+      // Instagram, Facebook e afins entregam o vídeo em pedaços (DASH/CMAF): o arquivo saiu do servidor da rede,
+      // então a data dentro dele é a da publicação/conversão, não a da gravação.
+      streamed: /dash|cmf[ca2]/.test(out.brands || '')
     };
   }
 
@@ -313,7 +316,7 @@
 
   /** @param {Uint8Array} moov  bytes da caixa "moov" inteira (com cabeçalho) */
   function parseMp4Moov(moov, extra = {}) {
-    const out = { format: 'mp4', text: {}, meta: [], c2paBytes: [], brand: extra.brand || null };
+    const out = { format: 'mp4', text: {}, meta: [], c2paBytes: [], brand: extra.brand || null, brands: extra.brands || '' };
     const top = boxes(moov);
     const m = top.find(x => x.type === 'moov');
     if (!m) return summarize(out);
@@ -395,7 +398,8 @@
     const s = String(name || '');
     const m = s.match(/(20\d{2})[-_.]?(0[1-9]|1[0-2])[-_.]?(0[1-9]|[12]\d|3[01])(?:\D{1,4}([01]\d|2[0-3])[-_.]?([0-5]\d)[-_.]?([0-5]\d))?/);
     if (!m) return null;
-    const date = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +(m[4] || 12), +(m[5] || 0), +(m[6] || 0)));
+    // sem hora no nome ("IMG-20240501-WA0012"): começo do dia, senão um arquivo de hoje cairia "no futuro"
+    const date = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +(m[4] || 0), +(m[5] || 0), +(m[6] || 0)));
     if (isNaN(date) || date.getUTCDate() !== +m[3]) return null;
     const source = /WhatsApp|-WA\d/i.test(s) ? 'whatsapp' : /^(photo|video|file)_\d{4}-/i.test(s) ? 'telegram'
       : /screenshot|captura|print|screen ?shot|scr_/i.test(s) ? 'print' : 'camera';
@@ -442,7 +446,16 @@
 
     const taken = parseDate(m.taken);
     const modified = parseDate(m.modified);
-    if (taken) {
+    if (m.streamed) {
+      add('info', 'BAIXADO DE UMA REDE SOCIAL',
+        'O arquivo tem o formato que Instagram, Facebook e outras plataformas usam para transmitir vídeo. Ele foi salvo de lá, ' +
+        'não veio da câmera de quem gravou. A data dentro dele é de quando a rede processou o vídeo, não de quando foi gravado: ' +
+        'procure o post original e veja se alguém publicou antes.');
+    }
+    if (taken && m.streamed) {
+      add('info', `PROCESSADO EM ${fmtDate(taken).split(',')[0]}`,
+        `A rede social processou este arquivo em ${fmtDate(taken)}. O vídeo pode ter sido gravado bem antes.`);
+    } else if (taken) {
       const days = Math.floor((now - taken) / 86400000);
       if (days > 7) {
         add('warn', `GRAVADO EM ${fmtDate(taken).split(',')[0]}`,
@@ -458,7 +471,9 @@
     }
     const nd = extra.nameDate;
     if (nd && !(taken && Math.abs(taken - nd.date) < 86400000 * 2)) {
-      const days = Math.floor((now - nd.date) / 86400000);
+      // o nome usa a hora local do aparelho e a conta usa UTC: até um dia "no futuro" ainda é hoje
+      let days = Math.floor((now - nd.date) / 86400000);
+      if (days === -1) days = 0;
       const when = nd.hasTime ? fmtDate(nd.date) : fmtDate(nd.date).split(',')[0];
       const how = { whatsapp: 'chegou ou foi salvo pelo WhatsApp', telegram: 'foi salvo pelo Telegram', print: 'é um print feito', camera: 'foi gravado ou salvo' }[nd.source];
       if (days >= 0) {
