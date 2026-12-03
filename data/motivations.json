@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-03",
+    "content": "Liberdade é a liberdade de dizer que dois mais dois são quatro. Se isso for concedido, todo o resto decorre.",
+    "author": "Winston Smith — 1984 (George Orwell) (1949)",
+    "work": "1984 (George Orwell)",
+    "kind": "livro",
+    "bankId": "1984-dois-mais-dois"
+  },
+  {
     "date": "2026-12-02",
     "content": "Um homem escolhe. Um escravo obedece.",
     "author": "Andrew Ryan — BioShock (2007)",
