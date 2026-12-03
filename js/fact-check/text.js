@@ -17,7 +17,10 @@
     'ser sao foi era sera estao esta estou tem ter tinha teve ha havia vai vao seu sua seus suas meu minha nosso nossa ' +
     'olha olhem veja vejam midia info mas porem entao tambem so ate apos sobre entre todo toda todos todas outro outra mesmo mesma ao aos at the of and ' +
     'e eh diz dizem disse afirma mostra mostram video foto imagem post publicacao texto mensagem verdade falso fake ' +
-    'boato checagem checado enganoso antigo noticia noticias brasil hoje agora urgente compartilhe').split(' '));
+    'boato checagem checado enganoso antigo noticia noticias brasil hoje agora urgente compartilhe ' +
+    // datas e palavras de manchete que aparecem em tudo ("nesta quarta-feira", "veja o que é fato ou fake")
+    'neste nesta nessa nesse ontem amanha semana mes ano feira segunda segundo terca quarta quinta sexta sabado domingo ' +
+    'novo nova novos novas extra grupo grupos caso casos saiu sai fato fatos instagram insta whatsapp zap g1 globo').split(' '));
 
   /** Palavras "fortes" do texto: sem acento, sem stopword, cortadas em 6 letras ("vacinas" e "vacinação" -> "vacina"). */
   function terms(text) {
@@ -39,7 +42,8 @@
   ];
 
   function ratingOf(title) {
-    const t = norm(title);
+    // "Fato ou Fake" é o nome da seção do g1, não um veredito
+    const t = norm(title).replace(/#?fato ou #?fake/g, ' ');
     for (const [re, label] of RATINGS) {
       // "O vídeo ... é real?" é pergunta, não veredito
       if (re.test(t)) return label === 'VERDADEIRO' && /\?\s*$/.test(t) ? 'CHECAGEM' : label;
@@ -157,6 +161,7 @@
    * @param {Array<{title,link,source,date,rating?,summary?}>} items
    * @returns {Array<{item, score, shared:string[]}>} melhores primeiro
    */
+  const MIN_MATCH = 0.55;
   function matchFactchecks(text, items, limit = 5) {
     const q = [...new Set(terms(text))];
     if (!q.length || !Array.isArray(items) || !items.length) return [];
@@ -171,6 +176,8 @@
       const shared = q.filter(w => d.has(w));
       if (shared.length < 2) return;
       const score = shared.reduce((s, w) => s + idf(w), 0) / Math.sqrt(qWeight * Math.max(4, d.size) / 4);
+      // abaixo disso são duas palavras comuns em comum por acaso, não o mesmo assunto
+      if (score < MIN_MATCH) return;
       out.push({ item: items[i], score, shared });
     });
     return out.sort((a, b) => b.score - a.score).slice(0, limit);

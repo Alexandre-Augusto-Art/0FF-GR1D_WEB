@@ -205,7 +205,7 @@
 
   /** Anda pelas caixas do MP4 sem ler o arquivo todo e devolve só a "moov" (onde ficam os metadados). */
   async function readMoov(file) {
-    let o = 0, brand = null;
+    let o = 0, brand = null, brands = '';
     for (let guard = 0; o + 8 <= file.size && guard < 200; guard++) {
       const h = await readBytes(file, o, o + 16);
       let size = ((h[0] << 24) >>> 0) + (h[1] << 16) + (h[2] << 8) + h[3];
@@ -213,12 +213,16 @@
       if (size === 1) size = (((h[8] << 24) >>> 0) + (h[9] << 16) + (h[10] << 8) + h[11]) * 4294967296 + ((h[12] << 24) >>> 0) + (h[13] << 16) + (h[14] << 8) + h[15];
       else if (size === 0) size = file.size - o;
       if (size < 8) break;
-      if (type === 'ftyp') brand = M.latin1(h, 8, 12);
-      if (type === 'moov') return { moov: await readBytes(file, o, o + Math.min(size, 60 * 1024 * 1024)), brand };
+      if (type === 'ftyp') {
+        brand = M.latin1(h, 8, 12);
+        const end = Math.min(size, 256);
+        if (end > 16) brands = M.latin1(await readBytes(file, o + 16, o + end), 0, end - 16);
+      }
+      if (type === 'moov') return { moov: await readBytes(file, o, o + Math.min(size, 60 * 1024 * 1024)), brand, brands };
       if (!/^[\x20-\x7e©]{4}$/.test(type)) break;
       o += size;
     }
-    return { moov: null, brand };
+    return { moov: null, brand, brands };
   }
 
   function seek(video, t) {
@@ -304,8 +308,8 @@
 
     let meta;
     try {
-      const { moov, brand } = await readMoov(file);
-      meta = moov ? M.parseMp4Moov(moov, { brand }) : M.parseMp4Moov(new Uint8Array(0), { brand });
+      const { moov, brand, brands } = await readMoov(file);
+      meta = M.parseMp4Moov(moov || new Uint8Array(0), { brand, brands });
       if (!moov) meta.format = /webm|mkv/i.test(file.name) || /webm|matroska/.test(file.type) ? 'webm' : meta.format;
     } catch (e) {
       meta = M.parseMp4Moov(new Uint8Array(0));

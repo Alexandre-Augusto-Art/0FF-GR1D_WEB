@@ -175,8 +175,8 @@ check('lixo não quebra a leitura', () => {
 check('data no nome do arquivo (WhatsApp, Telegram, prints)', () => {
   const cases = [
     ['WhatsApp Image 2024-05-01 at 10.20.30.jpeg', '2024-05-01T10:20:30', 'whatsapp'],
-    ['IMG-20240501-WA0012.jpg', '2024-05-01T12:00:00', 'whatsapp'],
-    ['VID-20231224-WA0003.mp4', '2023-12-24T12:00:00', 'whatsapp'],
+    ['IMG-20240501-WA0012.jpg', '2024-05-01T00:00:00', 'whatsapp'],
+    ['VID-20231224-WA0003.mp4', '2023-12-24T00:00:00', 'whatsapp'],
     ['photo_2025-02-03_08-09-10.jpg', '2025-02-03T08:09:10', 'telegram'],
     ['Screenshot_20260101-235959.png', '2026-01-01T23:59:59', 'print'],
     ['PXL_20240501_102030123.jpg', '2024-05-01T10:20:30', 'camera']
@@ -207,6 +207,22 @@ check('MP4: data de criação, duração, programa e GPS', () => {
   assert.ok(m.gps && Math.abs(m.gps.lat + 22.9068) < 1e-3, 'gps: ' + JSON.stringify(m.gps));
   const t = M.signalsFor(m, 'video', { now: NOW }).signals.map(s => s.title);
   assert.ok(t.includes('GRAVADO EM 05/06/2021') && t.includes('TEM LOCALIZAÇÃO (GPS)') && t.includes('PROGRAMA'), t.join(' | '));
+});
+
+check('arquivo do WhatsApp de hoje (sem hora no nome) ainda mostra a data', () => {
+  // 00:30 no Brasil = 03:30 UTC; o nome traz só o dia
+  const now = new Date('2026-12-03T03:30:00Z');
+  const r = M.signalsFor(M.parseImage(buildJpeg({})), 'image', { now, nameDate: M.filenameDate('IMG-20261203-WA0004.jpg') });
+  assert.ok(r.signals.some(s => s.title === 'NOME DO ARQUIVO: 03/12/2026'), r.signals.map(s => s.title).join(' | '));
+});
+
+check('vídeo salvo de rede social (DASH): data é de processamento, não de gravação', () => {
+  const bytes = new Uint8Array(fs.readFileSync(MP4));
+  const moov = M.boxes(bytes).find(b => b.type === 'moov');
+  const m = M.parseMp4Moov(bytes.subarray(moov.start, moov.end), { brand: 'mp41', brands: 'iso8isommp41dashvp09cmfc' });
+  assert.ok(m.streamed);
+  const t = M.signalsFor(m, 'video', { now: NOW }).signals.map(s => s.title);
+  assert.ok(t.includes('BAIXADO DE UMA REDE SOCIAL') && t.includes('PROCESSADO EM 05/06/2021') && !t.some(x => x.startsWith('GRAVADO')), t.join(' | '));
 });
 
 console.log(`\n${passed} ok, ${failed} falha(s)`);
