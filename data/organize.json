@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T11:37:40.347Z",
+ "updatedAt": "2026-12-03T19:59:41.668Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,188 +21,188 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 10,
+   "manchetes": 44,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 42,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 32,
+   "manchetes": 9,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 55,
-   "atos": 3
+   "manchetes": 22,
+   "atos": 0
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 33,
-   "atos": 2
+   "manchetes": 63,
+   "atos": 3
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 28,
    "atos": 2
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 56,
-   "atos": 0
+   "manchetes": 27,
+   "atos": 1
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 61,
-   "atos": 6
+   "manchetes": 27,
+   "atos": 5
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 20,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 41,
    "atos": 1
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 32,
    "atos": 1
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 28,
+   "manchetes": 64,
    "atos": 1
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 30,
    "atos": 1
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 25,
+   "manchetes": 23,
    "atos": 1
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 15,
    "atos": 2
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 54,
    "atos": 3
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 52,
-   "atos": 0
+   "manchetes": 27,
+   "atos": 1
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 12,
+   "manchetes": 13,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 54,
-   "atos": 5
+   "manchetes": 60,
+   "atos": 7
   },
   {
    "busca": "RN",
    "ok": true,
    "manchetes": 28,
-   "atos": 1
+   "atos": 0
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 51,
-   "atos": 5
+   "manchetes": 25,
+   "atos": 4
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 40,
-   "atos": 2
+   "manchetes": 12,
+   "atos": 3
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 26,
+   "manchetes": 30,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 28,
-   "atos": 1
+   "manchetes": 59,
+   "atos": 2
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 55,
-   "atos": 6
+   "manchetes": 30,
+   "atos": 7
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 13,
-   "atos": 1
+   "manchetes": 44,
+   "atos": 2
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 14,
-   "atos": 2
+   "manchetes": 49,
+   "atos": 3
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 29,
-   "atos": 3
+   "manchetes": 58,
+   "atos": 5
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 50,
-   "atos": 3
+   "manchetes": 53,
+   "atos": 5
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 61,
-   "atos": 11
+   "manchetes": 29,
+   "atos": 8
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 54,
-   "atos": 2
+   "manchetes": 28,
+   "atos": 6
   }
  ],
  "eventos": [
@@ -945,7 +945,7 @@
     },
     {
      "nome": "Bem Paraná",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUEtvanVVT3lZQzdOZ3pBVTNKLThhb0plRlJscG9xWjZJRnZHZzdIam1XNjBNcjEwdlNXaFBkT1FGQnVzcXQ1N01LSjFYWkQ5OGZVSlQ5NTBkUG85VnlzWUg1OHRoelB6Zi0yRFVUR2Jia3hnb3hfNl9YTHBCdlB3bTREUTN5VFBGZ0cydVNUUnVWVUpQU3Z2NldOaGM2R2xjVmtaUW9ZclNpVkVYZlg4N3A5d2t3MDdGeXI4MnpMMmotUWMyNWZKbDdOQmZKMXpyNS1WVVZVeHo4SHA2ekw00gHkAUFVX3lxTE1zU2pWLThlMHRzUjJpbVhYQkxhWFo5cS1DMWRqNkF1SU1pTmtzd0FsTkgwckl3cmJFOWhDc0ZZb3BXMXVNWTVQczJydjZoVkhVYWtmamRkZVJzQ2pCbzZaZUF1LVhmbjRLSVZZVHBmbEVlOWNrRmxIc1pVSHhPQ0ppV0phcmZHR3hKYi0tYnlWMG1JckJ3RURzaEM1Y0N6cmw3b3Zoa0t1TkptaDVOWWNuTGxNYUtWNVp6a0JWQ2VKSEVCV2pKdG8wLXl1UGRvb05yZWpXR2VsRjhCa1RjRV92WFgtVQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3J3bDNpWWJyMGpBM0s5aTJuWWtPTzFoYV9BMXJXMHNzcDd6bzZDRENZajNXcG5CSDBBTnMzR0Q5ZF8wMTh4ekN1cXZuM0lGcGhBMVc5ZE03NGI3WklmalhZWUs3Nm5XR2E1VjZYZi1FcG0ySGljY3FZVDZSWjhKaDhpLXVMdWpiRmNlMS0yQUJpSVNnaWFVSExVSTcxMG1BUUNtTFMwZTI5OGRMOWN4SlpjNHdXTmtVcmg2U1JfalJDM0F1Q0xtNWVoONIB0AFBVV95cUxOM3JVY3M5aUMwcGdrV0V0cndrN0xpTXlKdWxfV1N0NVVIdlBCRHFCeVNETW9pc1ZiZl92bldKODhOam85SzNzZWJLT3FYclZGZGZqZ3pFc2RiSDhUVS02S3FPQ20tNVlJMk5QOTNGekxIUDF2bXdSVjQ0YjJUUjd2QmxyU0FJTEpxbEZNRmZyZ3BpOHE5Y2FsV2d6S0c1UXNncEtKVFQ0RzhJUGlaa0cwbDM2eUhYSTBoSHZpT1pRcDIzQnlPWGpGY1RoS3N0ZDRG?oc=5"
     }
    ]
   },
@@ -1245,6 +1245,32 @@
      "url": "https://www.instagram.com/p/DgaXPxrEZj3/"
     }
    ]
+  },
+  {
+   "id": "fa4727a0638e",
+   "titulo": "8 de dezembro, terça-feira, 10h, ato em São Paulo, na Avenida Paulista, contra os juros altos",
+   "tipo": "convocacao",
+   "uf": "SP",
+   "publicadoEm": "2026-12-03T14:22:54.000Z",
+   "fonte": {
+    "nome": "metalurgicos.org.br",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ2w4TWx5U3pfTTBkOEFPVkRzM1dzdnJOMU9fZnExZVVFM05DUS1rSEVHQkRpdVExOGl0dkM2Z0pOUFpDVEJWZmNoTlpVdHJmdWNQQjVMdTdwY3NxYU9OMnJKcjVNempPelhJQ1c4S09lVVpLVFJjQl9OUDRGZUNJQ2JFeDF0c1ZRNDkxbWJSN2x3MTBaYl9lM3o1dmNXbE1mY2FmcUh6aFRZd1p4aFhPQTQ3cFZBNmRyajZSdUo1VWZEUlQw?oc=5"
+   },
+   "cidade": "São Paulo",
+   "data": "2026-12-08",
+   "hora": "10:00"
+  },
+  {
+   "id": "f9fe9b2fba15",
+   "titulo": "Aposentados cobram melhorias na Saúde Petrobrás e convocam ato para 08/12 -",
+   "tipo": "convocacao",
+   "uf": "RJ",
+   "publicadoEm": "2026-12-03T14:07:54.000Z",
+   "fonte": {
+    "nome": "Sindipetro RJ -",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd0dtYlVSMzl6bWtzRU1ZbzZiMmZJdlJIcWJVdndXNGdldGIzc1dYczNsMjVRdVJoallxdGVjSWtKdkVLR1VVVlFYdUxQaXFBN25ZZllMYkI4UUZ2b2MyZjh1OEF5MDd1d0V1ZXo3eWVWeXRjM2tjY2pyNjB4RklubkJiSHVBcXI4RVZUZkxDeHl2SFRobkZuMkE4NWlXZE9QaVE?oc=5"
+   },
+   "data": "2026-12-08"
   },
   {
    "id": "enr-api-05d30b1c-d55d-45af-87ff-96ce34ad09b9",
@@ -2937,6 +2963,83 @@
    "data": "2027-01-12"
   },
   {
+   "id": "67d2fd17cd45",
+   "titulo": "RJ: Manifestantes realizam ato em defesa da Resistência Nacional Palestina na Central do Brasil",
+   "tipo": "cobertura",
+   "uf": "RJ",
+   "publicadoEm": "2026-12-03T19:48:33.000Z",
+   "fonte": {
+    "nome": "A Nova Democracia",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WajUyb0RnRmttNTExdjlDaGlsamRHc1ZIWGVsNVNtaXBCZFZEZ2FIRmIxVUlqQVRudTVYY1pmMTBoTG5SY21NaUxGaWc5OG1mU241dUJ4RTZzZTBjcjZ6TnhsbFNLRWJfQzF0dEVtN0VSVnFJT2tka2V3?oc=5"
+   }
+  },
+  {
+   "id": "b106feba3670",
+   "titulo": "Protesto na Prefeitura do Rio contra a minutagem reúne servidores",
+   "tipo": "cobertura",
+   "uf": "RJ",
+   "publicadoEm": "2026-12-03T19:19:12.000Z",
+   "fonte": {
+    "nome": "Povo na Rua",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jU1ZUR1JlOEZWM2Y0WVAxVlZ1aDMtaUZERWR1SmpZZm9ZV2JpSkZVNjRRNVJOaGNpSkl0ZTVIWW9VQW91Y1d4UUtJUGdGNlhfeWlPcVMwR1QtNzdVNWdHVEkzUl8wRXhxNlMyOVdxTzRjN2lGRnRKVHhR?oc=5"
+   },
+   "cidade": "Rio de Janeiro"
+  },
+  {
+   "id": "782a2d4caefd",
+   "titulo": "Manifestação em São Paulo pede direitos para mulheres afegãs: 'Silêncio não pode ser a nossa escolha'",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-03T16:49:01.000Z",
+   "fonte": {
+    "nome": "Globo",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU2FjV2pkTDdWbkt3WU5YRkRaRW9CTHhuRkhGbWtaM3J2YllOdEhtYnFjSWF1eXZLNnVGZXV3RjN6RGI4WDhJSi1yemo3MjlCTzNZSDRpdTZiaG9GS01BRG01dDd3NGY4WmVVU0ZrMDgza2NDU2Y1LWhxVy12enFTMmZzV0VLNHRXbkhTWkg0M1M4S3ZDSHhPYXlhVmQyUm90VzBPeUQ1eThnSVM0TDNTNy0wWkU0T2tSMGVwZGNjNC1ncnd1Z25udlc1ZW01R2NOVDZiSHNLcmdLZ9IB6AFBVV95cUxQVmNhUlhXd3ExSXZZZ1B5QjRtR09KbnhISkNJYWhTZ2xSTHIyVHpKaGpVWEdPOWgzVUtGV0ZGUHFNdnJWeFk2VF9lYm5mQlRYQlNJVE9fdVV4dWVxeVlkSHd1NFhEUDBGN0hRajZidWJJN3FRNVdJMVpRUmd1QThlUElxN1pHb19xMkNiZElUdXZTclE3RjhnQmRNU1BpYk1xUExUNk1ldlVaRXZBOEVjWXp1aWY5MERiaXMtMzBXd0hMdDl4dDB0N1pxS09VTXlvMHptdnctNGd4VXRXQi1EeUFOcUxMeFV2?oc=5"
+   },
+   "cidade": "São Paulo",
+   "outrasFontes": [
+    {
+     "nome": "Globo",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVmNhUlhXd3ExSXZZZ1B5QjRtR09KbnhISkNJYWhTZ2xSTHIyVHpKaGpVWEdPOWgzVUtGV0ZGUHFNdnJWeFk2VF9lYm5mQlRYQlNJVE9fdVV4dWVxeVlkSHd1NFhEUDBGN0hRajZidWJJN3FRNVdJMVpRUmd1QThlUElxN1pHb19xMkNiZElUdXZTclE3RjhnQmRNU1BpYk1xUExUNk1ldlVaRXZBOEVjWXp1aWY5MERiaXMtMzBXd0hMdDl4dDB0N1pxS09VTXlvMHptdnctNGd4VXRXQi1EeUFOcUxMeFV20gHoAUFVX3lxTFBWY2FSWFd3cTFJdllnUHlCNG1HT0pueEhKQ0lhaFNnbFJMcjJUekpoalVYR085aDNVS0ZXRkZQcU12clZ4WTZUX2VibmZCVFhCU0lUT191VXh1ZXF5WWRId3U0WERQMEY3SFFqNmJ1Ykk3cVE1V0kxWlFSZ3VBOGVQSXE3WkdvX3EyQ2JkSVR1dlNyUTdGOGdCZE1TUGliTXFQTFQ2TWV2VVpFdkE4RWNZenVpZjkwRGJpcy0zMFd3SEx0OXh0MHQ3WnFLT1VNeW8wem12dy00Z3hVdFdCLUR5QU5xTEx4VXY?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "e364f2f746fc",
+   "titulo": "Protestos contra despejos bloqueiam vias de São Paulo em mobilização por moradia digna",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-03T15:33:27.000Z",
+   "fonte": {
+    "nome": "TVT News",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1Nm9vdmZVN3JWTmdZNVlDVGs1Umk1UzF5T3drM0VQcVNhMVpWaHhLdkVONEY1bFRlTk00QjZrMzNGSEMya29vaEx6SFFSekhSZ3JiZkhsblRHc0x2d1ltYjliM1VpcExaN3hLQjNVZzNTaHd2UmpNVHJOOA?oc=5"
+   },
+   "cidade": "São Paulo"
+  },
+  {
+   "id": "78d1ffb0e8ac",
+   "titulo": "SC: Ato em defesa da Palestina reuniu manifestantes no Centro de Florianópolis",
+   "tipo": "cobertura",
+   "uf": "SC",
+   "publicadoEm": "2026-12-03T14:17:59.000Z",
+   "fonte": {
+    "nome": "A Nova Democracia",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS2RuZzE5OTFfbHo2cEMxTFhhLWl2YU9DQU4xX09JcUd4dWxWczYwVWo1TVd0ZWRmaklGU3JTTHpEQ2lCOUlLOE9qMEJqTS14SG1tRjdGaFNEd3J1c3ZNeUdUa09kWU9HLXpaUnZ4M1VpMWFIN1ZwQy1YOFlnSWVhaEU4UTlMbzVIRHhVWko0c05rM1FZT0NjZzk4QWJtZW1RaW5PWUlaaUN4UjlmQnc?oc=5"
+   },
+   "cidade": "Florianópolis"
+  },
+  {
+   "id": "a8923b58d4a2",
+   "titulo": "Ato político-cultural em solidariedade ao povo palestino reúne manifestantes em Brasília",
+   "tipo": "cobertura",
+   "uf": "DF",
+   "publicadoEm": "2026-12-03T12:38:54.000Z",
+   "fonte": {
+    "nome": "A Nova Democracia",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM1psZkF5UkdsNUpTOWZsVjZLYV9jLVZqX2JfREFDZVlYOTVHUzdvRldNV2J3eHFGdkd1OWkyV2t4REczeUhQalUxdmVZcVBhQWpIRDlTMDZOUlR0RG10eFZrWmxJT1FVcXJ3b0ZsUmVzeHFxaG16YmZocnNpbTVvMXhVZC13bENHZG5BTGV6U2NITUgzUnlfNmd4TnZ4S2ExMVZtc2p3a2wwbjdNUjVsRWZGaVZxX21FdllJUw?oc=5"
+   },
+   "cidade": "Brasília"
+  },
+  {
    "id": "f7d207a73232",
    "titulo": "Eletricitários realizam ato em Aracaju por reajuste salarial e denunciam sobrecarga na Energisa; Sinergia não descarta paralisação",
    "tipo": "cobertura",
@@ -2953,6 +3056,18 @@
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OeTZSblNtRTNXYjhaVEl4X0l3elBPa2ZJYVpDNFB2bjFqWnpNQzVKWGM5TmhwWmRLUmpRUVdHbWdIc3RVNXlUY0dmNjNRVEhEeU1VeXNHdEZzUGpLRDV5TTNNR2hGdk1SMWhFWHpndTNIZHBCNGZPOGxjMA?oc=5"
     }
    ]
+  },
+  {
+   "id": "efa3ce2820ac",
+   "titulo": "Após protesto, MPRO recebe motoboys e discute iniciativas para diminuir acidentes em Porto Velho",
+   "tipo": "cobertura",
+   "uf": "RO",
+   "publicadoEm": "2026-12-03T08:38:06.000Z",
+   "fonte": {
+    "nome": "Portal SGC",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT1pab19nWFNmNW16Rjh2dkU0ajV0eG9FaTYtVnNSZ2lNSnVoWHBFU1RIZ0FPOHNVTnZSTjV0SXZrU2l4Y2hWYkhFNWc0MWpPRDRaaEpmTkszNUFSNjRiWjMySnkzMWpjV1NybmNFci1HRWotbF9raloxa2ZlNjRFalVjQ2tlUlNKUXZBTmxyUjdLM3hqTWV2a3pVU043VzlQdWY5U28yMFd3MlJqWjRRbnZIeC1DaHNrRnFNT1M4VWZDdlVkSmZKZy1ybw?oc=5"
+   },
+   "cidade": "Porto Velho"
   },
   {
    "id": "3b88ae94c192",
@@ -3026,6 +3141,10 @@
     {
      "nome": "Vermelho",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcGp2cWpYLU9VRTVsMmprakRQSEQ4UUVVOTcwODdkMzNRSXBrbEhLNS1KdWZYcXFfQWFjYkZVZExkaFNPWHJISUJTNHdxTkkwQ2hsMzlKSUt5UXo5LTlOMkpfT3ZkbVNTcW54OWRrd0owczlTaTcyck5WMVZQUkFHRVVxQl91RWFSNmN5VGxadjlvVHNaUndQVkFBRmlucC1zdWh5WTdZa1ZFTHZHMGtVMlln?oc=5"
+    },
+    {
+     "nome": "Portal Verdade",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcXFoa0dQYTRabnoxeEpYbV9WRlpFNkRJVXZrbTNxdGNVb0Y4ZUJBdmFWZllBcVJBbFp4Q0xVRUpRVkNaWlJXZmp0OGRZbHg5bmJnWmoxN094UTVYMDRiZjZHWVI2NUU5YnRzWDRROElLSnF4TGZNVk5RQ3ZDWF9ReWNYMHUtcFBQWk5oTl92R3BoUndPbEZlNFhDdElpVUFZYTRfeUlaQ0hldw?oc=5"
     }
    ]
   },
@@ -3110,24 +3229,28 @@
     {
      "nome": "G1",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGlDTFU4TVZQc2JZSWJCTFozZ2dROXl2NG51bGZVS2tvVFNYMnRiWnN5YklBS29qVWprUU5lR2Q2RmkyVmFOUjRORTgycHN2b0t4NW9qQVdxTUVzbG5sTFRiQVlCVkktak1Ga3pGRDhHVUZEeklhN2IzMkMtYzNuTVZ1d0lJLU5MMWlackoyQUlKTVFvUndKSWVRaEdlczhsMnFZbGJIVmtLRXBKWF9jREVBTmxjV1VNWEUxSlRnXzFqRFlwM1ZHcERrVGFiNW52cl8zeGlNSdIB5gFBVV95cUxNLVU0OElDbjZhZFFxbHlETXFxVVpSaUlRUDY0SVBTOGhDSTRReDdPQlRya0tRUFVHb3ZBQXVPb2hwbjFINWxoUENFUXJCZWRlM1pfM3pHZ3NoR3M3RWF3TjFWYTlGSXZtRUp2MmtBdEg2dFdaMmdQQmp3d19tdUtWekExTzBiQ2ZTSXhrUW1zSVdMQ1VPeDNDd3UybGtWSUJSSFdYVGpnSDVrM2tqbnNMclMxZjZ3NThsdEFSQnRJVTR1SlRVYnZWa0o2WTk1YkFSS3FmWlVjMjZJbkRLNzNIcXR6bXNNZw?oc=5"
+    },
+    {
+     "nome": "G1",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLVU0OElDbjZhZFFxbHlETXFxVVpSaUlRUDY0SVBTOGhDSTRReDdPQlRya0tRUFVHb3ZBQXVPb2hwbjFINWxoUENFUXJCZWRlM1pfM3pHZ3NoR3M3RWF3TjFWYTlGSXZtRUp2MmtBdEg2dFdaMmdQQmp3d19tdUtWekExTzBiQ2ZTSXhrUW1zSVdMQ1VPeDNDd3UybGtWSUJSSFdYVGpnSDVrM2tqbnNMclMxZjZ3NThsdEFSQnRJVTR1SlRVYnZWa0o2WTk1YkFSS3FmWlVjMjZJbkRLNzNIcXR6bXNNZ9IB5gFBVV95cUxNLVU0OElDbjZhZFFxbHlETXFxVVpSaUlRUDY0SVBTOGhDSTRReDdPQlRya0tRUFVHb3ZBQXVPb2hwbjFINWxoUENFUXJCZWRlM1pfM3pHZ3NoR3M3RWF3TjFWYTlGSXZtRUp2MmtBdEg2dFdaMmdQQmp3d19tdUtWekExTzBiQ2ZTSXhrUW1zSVdMQ1VPeDNDd3UybGtWSUJSSFdYVGpnSDVrM2tqbnNMclMxZjZ3NThsdEFSQnRJVTR1SlRVYnZWa0o2WTk1YkFSS3FmWlVjMjZJbkRLNzNIcXR6bXNNZw?oc=5"
     }
    ]
   },
   {
-   "id": "2964d1de5013",
+   "id": "0846b13744bd",
    "titulo": "VÍDEO: Motoboys protestam e pedem intensificação da Lei Seca em Porto Velho",
    "tipo": "cobertura",
    "uf": "RO",
    "publicadoEm": "2026-12-02T10:42:24.000Z",
    "fonte": {
-    "nome": "Portal SGC",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mcjhzV0pfMndYb1BKeEJXZXBpMVlBTTJEaFpfM3dPRTNWeng1TWtGblJ4RTZxQ3JkZkpDZWJ0bWxwQjdJZmE1ZE5vdw?oc=5"
+    "nome": "Diário da Amazônia",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUl4eWk1S3dfcjMzYlpSRkZ2cTlnUnBBWkNVZUpDeDlWUFFyamJZWXhtNS1Rc2JXQTBTTFBUQjZaQ0F5UVhkVEZXMEd2VGVzcXZ6aF9aZXE5WTJwNXhuZ1VaVWRHbkIzNUhuekRNSHRRX1QySFp1b21FYjNrOHE5dXFiYmJDcUotWHBQd2FjdTdNeHR2RE5oVlI0d05GOXQtWjZmampmcFlJRGpkUW9tdTdITGlUVWtvZm5Qb2d3WFk?oc=5"
    },
    "cidade": "Porto Velho",
    "outrasFontes": [
     {
-     "nome": "Diário da Amazônia",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUl4eWk1S3dfcjMzYlpSRkZ2cTlnUnBBWkNVZUpDeDlWUFFyamJZWXhtNS1Rc2JXQTBTTFBUQjZaQ0F5UVhkVEZXMEd2VGVzcXZ6aF9aZXE5WTJwNXhuZ1VaVWRHbkIzNUhuekRNSHRRX1QySFp1b21FYjNrOHE5dXFiYmJDcUotWHBQd2FjdTdNeHR2RE5oVlI0d05GOXQtWjZmampmcFlJRGpkUW9tdTdITGlUVWtvZm5Qb2d3WFk?oc=5"
+     "nome": "Portal SGC",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mcjhzV0pfMndYb1BKeEJXZXBpMVlBTTJEaFpfM3dPRTNWeng1TWtGblJ4RTZxQ3JkZkpDZWJ0bWxwQjdJZmE1ZE5vdw?oc=5"
     }
    ]
   },
@@ -3280,10 +3403,6 @@
    "cidade": "Vitória",
    "outrasFontes": [
     {
-     "nome": "Folha Vitória",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNFlIUHVwajNNb0RvbncwOUNGYlVBVUdseUVKemtUamtGSFlKaDNXY3VCVzVoYzdVOC1mT2tlSHRxX2tHNlBGckRJb0RZcmJfbzUyUmhJS2o3Q0daeGpubWc1WklHeUhDWTJOczRVVEFnNHJhenpXaFRETkdFRGZvOWhNQkVkTkV2SVJFcmFyaHptY3Z1TzFBOEd6ZDdkNjBOVmM5ZXhsU0xLU0xPY1E2bjNlalhhQmY1WnVYNURjUENRZDNpOXlj?oc=5"
-    },
-    {
      "nome": "ES Hoje",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNnR4SDJjQ2tVOTZCZ2pXb0Z2aGJhQlJPRXkxTkpBaFZ3ZVh2eG1NcE05MmF4UVRDZTFpQlJIM29YTFhKV1pGN2FpU1lvMk5ldVlnUzNSTmE4X25RaG9zcjJhVmFLMFVzQUpqTk5VOTJwZFRSVFdWV1RWNmJBVHM?oc=5"
     }
@@ -3374,6 +3493,18 @@
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmhqVl8wcVpkTVd6cFBkdGduX0tsbEJNUW1weVdJQVJaMk1JRHhZamNLUjN1b3FYNjBmX0s0LXpyN2owOV9XN1FSQUlLdVVJNmRMU1h0UXBJcURWTDBhaW9ORzcyT2VHeThOWlNEbFY4OXNyV2lySkotS3ZjQ1h4RXRLdTUxb1Q5UXM3TUUxMjhaT2xSdkk1dElXWFRKM3ZGWDhxWEoxeXFpUUtPM29UUXFOb2tWZw?oc=5"
     }
    ]
+  },
+  {
+   "id": "290e59f690a5",
+   "titulo": "Recife resiste: ato em defesa da democracia no Monumento Tortura Nunca Mais",
+   "tipo": "cobertura",
+   "uf": "PE",
+   "publicadoEm": "2026-11-30T08:00:00.000Z",
+   "fonte": {
+    "nome": "Tribuna Online",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUREcEhpQnRKSnREVjc0dzd2Q1N4MFQ3cVB5VkxYaEJrNU80clc3aDVUV0NHM2tOS3FiTEE4dDhVSE1YNy1KTlRaS3YxZC0zdFd2SnlZdnVjbVhWVThXT1J6ZlRGdUljajhxeVdLQ0tTZko4dnpHTGFlZmZwMFJxaVQ3SXNOaEVXalNPRnhyVW85ekU5QXZtQlVJOWtqbHJndDZEQ1lCWnpuV0EwTjUwOWU4d09GR0JPV1owbmtocktrdw?oc=5"
+   },
+   "cidade": "Recife"
   },
   {
    "id": "622d02eaa959",
