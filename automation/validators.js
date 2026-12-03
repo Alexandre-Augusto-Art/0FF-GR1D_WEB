@@ -115,7 +115,10 @@ function validateMotivacao(data) {
  *     uf: "SP" | ... | "BR" (nacional, várias cidades), estados?: ["SP", "RJ"],
  *     cidade?: "São Paulo", data?: "AAAA-MM-DD" (dia do ato; sem data = conferir na fonte), hora?: "HH:MM",
  *     publicadoEm: "ISO 8601",
- *     fonte: { nome, url }, outrasFontes?: [ { nome, url } ] } ] }
+ *     origem?: "esquerda-nas-ruas" (agenda deles; sem origem = notícia), categoria?: "ato" | "aula-magna" | ...,
+ *     local?: "...", endereco?: "...", notas?: "...", online?: true,
+ *     fonte: { nome, url }, outrasFontes?: [ { nome, url } ] } ],
+ *   creditos?: [ { nome, url, dados, licenca, fontes: [ "..." ] } ] }   // exigido pela licença CC BY 4.0
  * O site filtra por estado no navegador.
  */
 const ORG_TIPOS = ['convocacao', 'cobertura'];
@@ -126,6 +129,12 @@ function validateOrganize(data) {
   if (!isObj(data)) return ['o arquivo deve ser um objeto {}'];
   if (!isIso(data.updatedAt)) errors.push('updatedAt: use data e hora ISO 8601');
   if (data.buscas !== undefined && !Array.isArray(data.buscas)) errors.push('buscas: deve ser uma lista');
+  if (data.creditos !== undefined && !(Array.isArray(data.creditos) && data.creditos.every(c => isObj(c) && isText(c.nome) && /^https?:\/\//.test(c.url || '')))) {
+    errors.push('creditos: lista de { nome, url }');
+  }
+  if ((data.eventos || []).some(e => e && e.origem === 'esquerda-nas-ruas') && !(data.creditos || []).some(c => c && c.nome === 'Esquerda nas Ruas')) {
+    errors.push('creditos: atos do Esquerda nas Ruas exigem o crédito (licença CC BY 4.0)');
+  }
   if (!Array.isArray(data.eventos)) return errors.concat('eventos: deve ser uma lista []');
   const ids = new Set();
   data.eventos.forEach((e, i) => {
@@ -142,6 +151,11 @@ function validateOrganize(data) {
     if (e.data !== undefined && !isDate(e.data)) errors.push(`${p}.data: use AAAA-MM-DD`);
     if (e.hora !== undefined && !TIME_RE.test(e.hora)) errors.push(`${p}.hora: use HH:MM`);
     if (!isIso(e.publicadoEm)) errors.push(`${p}.publicadoEm: use data e hora ISO 8601`);
+    for (const k of ['origem', 'categoria', 'local', 'endereco', 'notas']) {
+      if (e[k] !== undefined && !isText(e[k])) errors.push(`${p}.${k}: deve ser texto`);
+    }
+    if (e.online !== undefined && typeof e.online !== 'boolean') errors.push(`${p}.online: true ou false`);
+    if (e.origem === 'esquerda-nas-ruas' && (!e.data || !e.cidade)) errors.push(`${p}: ato da agenda precisa de data e cidade`);
     if (!isFonte(e.fonte)) errors.push(`${p}.fonte: precisa de nome e url (http/https)`);
     if (e.outrasFontes !== undefined && !(Array.isArray(e.outrasFontes) && e.outrasFontes.every(isFonte))) {
       errors.push(`${p}.outrasFontes: lista de { nome, url }`);

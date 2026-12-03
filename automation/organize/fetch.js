@@ -3,7 +3,12 @@
  * Roda no GitHub Actions (.github/workflows/organize.yml), sem IA e sem o PC de casa.
  * Uso local: node automation/organize/fetch.js [--dry-run]
  *
- * Como funciona:
+ * Fontes:
+ *  - Agenda do Esquerda nas Ruas (dados abertos CC BY 4.0, revisada por gente): fonte principal, com local,
+ *    endereço e horário. Veja esquerda-nas-ruas.js.
+ *  - Notícias (abaixo): completam com atos que saíram na imprensa e não estão na agenda deles.
+ *
+ * Como funciona a busca de notícias:
  *  1. Faz uma busca no Google Notícias (RSS) por estado e algumas buscas nacionais por movimentos.
  *  2. Fica só com manchetes que falam de ato/protesto E de uma pauta ou organização do campo popular
  *     (sindicatos, estudantes, sem-terra, sem-teto, feministas, antirracistas, contra o ajuste fiscal etc.),
@@ -16,6 +21,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { validateOrganize } = require('../validators.js');
+const ENR = require('./esquerda-nas-ruas.js');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const OUT = path.join(ROOT, 'data', 'organize.json');
@@ -129,7 +135,7 @@ const ABROAD_SOURCE_RE = /\.(pt|es|ar|ao|mz|cv|uy|cl|co|mx|fr|it|de|uk)(\/|$)/i;
 const OLD_RE = /(^|[^a-z])(ha (um|dois|tres|\d+) anos?|anos depois|aniversario do|relembr|memoria d[oa]|historia d[oa]|em \d{4}|ditadura militar|1964|1968|2013|jornadas de junho)($|[^a-z])/;
 
 // "manifestação" no sentido de parecer jurídico ou de opinião
-const NOT_ACT_RE = /(^|[^a-z])(pede manifestac|manifestac(ao|oes) d[aoe]s? (pgr|agu|congresso|governo|stf|ministerio|mp|defesa|camara|senado|tribunal|tcu|presidente|ministro)|manifesta (solidariedade|apoio|preocupacao|repudio)|ato (normativo|administrativo|institucional|de posse|declaratorio)|ato infracional|ato libidinoso|atos? de vandalismo|ato falho)($|[^a-z])/;
+const NOT_ACT_RE = /(^|[^a-z])(pede manifestac|manifestac(ao|oes) d[aoe]s? (pgr|agu|congresso|governo|stf|ministerio|mp|defesa|camara|senado|tribunal|tcu|presidente|ministro)|manifesta (solidariedade|apoio|preocupacao|repudio)|ato (normativo|administrativo|institucional|de posse|declaratorio|oficial)|cerimonia|ato infracional|ato libidinoso|atos? de vandalismo|ato falho)($|[^a-z])/;
 
 const FUTURE_RE = /(^|[^a-z])(convoc[a-z]*|marca(m|do|da|dos|das)?|agenda(m|do|da)?|programad[oa]s?|prepara(m)?|promete(m)?|planeja(m)?|chama(m)?|organiza(m)?|vao (realizar|fazer|ocupar|as ruas)|vai (realizar|fazer|ocupar|as ruas)|fara(o)?|realizara(o)?|acontece(ra)?|ocorre(ra)?|neste|nesta|amanha|proxim[oa]|para (o )?dia|dia \d{1,2}|convite|chamado|chamada)($|[^a-z])/;
 
@@ -344,6 +350,7 @@ function toEvent(item, now = Date.now()) {
   if (!LEFT_RE.test(t)) return null;
   if (RIGHT_RE.test(t)) return null;
   if (ABROAD_RE.test(t) || ABROAD_SOURCE_RE.test(item.sourceUrl || '')) return null;
+  if (/\d\.º/.test(item.title)) return null; // "artigo 13.º": grafia de Portugal
   if (OLD_RE.test(t)) return null;
   if (NOT_ACT_RE.test(t)) return null;
   const place = findPlace(item.title, item.sourceName);
@@ -407,6 +414,23 @@ function mergeEvents(list) {
   return out;
 }
 
+/**
+ * Notícia de um ato que já está na agenda do Esquerda nas Ruas vira só mais uma fonte desse ato.
+ * Mesmo estado, mesmo dia, mesma cidade (ou notícia sem cidade) e manchete parecida com título/local/descrição.
+ */
+function mergeNewsIntoAgenda(agenda, news) {
+  const out = [];
+  for (const n of news) {
+    const twin = n.data && n.tipo === 'convocacao' && agenda.find(a =>
+      a.uf === n.uf && a.data === n.data && (!n.cidade || norm(n.cidade) === norm(a.cidade)) &&
+      similar(n.titulo, [a.titulo, a.local, a.notas].filter(Boolean).join(' ')) >= 0.3);
+    if (!twin) { out.push(n); continue; }
+    twin.outrasFontes = twin.outrasFontes || [];
+    if (!twin.outrasFontes.some(f => f.url === n.fonte.url) && twin.outrasFontes.length < 6) twin.outrasFontes.push(n.fonte);
+  }
+  return out;
+}
+
 /* ---------- Buscas ---------- */
 const PROTEST_Q = '(ato OR manifestação OR protesto OR marcha OR passeata OR mobilização)';
 function queries() {
@@ -437,8 +461,29 @@ async function main() {
   let old = { eventos: [] };
   try { old = JSON.parse(fs.readFileSync(OUT, 'utf8').replace(/^﻿/, '')); } catch (e) { /* primeira vez */ }
 
-  const fresh = [];
+  const now = Date.now();
+  const today = brDate(now);
+  const oldList = Array.isArray(old.eventos) ? old.eventos : [];
   const buscas = [];
+
+  // 1. agenda do Esquerda nas Ruas
+  let agenda = [];
+  let creditos = Array.isArray(old.creditos) ? old.creditos : [];
+  try {
+    const json = await ENR.getEsquerdaNasRuas();
+    agenda = ENR.fromEsquerdaNasRuas(json, now);
+    creditos = [ENR.credito(json)];
+    buscas.push({ busca: 'Esquerda nas Ruas', ok: true, manchetes: json.events.length, atos: agenda.length });
+    console.log(`✓  Esquerda nas Ruas: ${json.events.length} atos na base, ${agenda.length} de hoje em diante`);
+  } catch (err) {
+    // fora do ar: mantém os atos deles que já tínhamos e ainda não passaram
+    agenda = oldList.filter(e => e && e.origem === ENR.ORIGEM && e.data >= today);
+    buscas.push({ busca: 'Esquerda nas Ruas', ok: false, manchetes: 0, atos: agenda.length });
+    console.log(`✗  Esquerda nas Ruas: ${String(err && err.message || err).slice(0, 120)} (mantidos ${agenda.length} atos de antes)`);
+  }
+
+  // 2. notícias
+  const fresh = [];
   for (const { label, q } of queries()) {
     try {
       const items = await getFeed(q);
@@ -454,32 +499,31 @@ async function main() {
   }
   if (!buscas.some(b => b.ok)) { console.log('Nenhuma busca respondeu: mantendo o arquivo como está.'); process.exit(1); }
 
-  // antigos que ainda valem (o Google só devolve 7 dias), passados de novo pelo filtro de prazo
-  const now = Date.now();
-  const today = brDate(now);
-  const keepOld = (Array.isArray(old.eventos) ? old.eventos : []).filter(e => {
-    if (!e || !e.fonte || !e.publicadoEm) return false;
+  // notícias antigas que ainda valem (o Google só devolve 7 dias), passadas de novo pelo filtro de prazo
+  const keepOld = oldList.filter(e => {
+    if (!e || !e.fonte || !e.publicadoEm || e.origem === ENR.ORIGEM) return false;
     const pub = brDate(Date.parse(e.publicadoEm));
     if (e.data) return e.data >= today;
     return addDays(pub, e.tipo === 'convocacao' ? UNDATED_DAYS : COVERAGE_DAYS) >= today;
   });
   const byLink = new Map();
   for (const e of [...fresh, ...keepOld]) if (!byLink.has(e.fonte.url)) byLink.set(e.fonte.url, e);
-  const eventos = mergeEvents([...byLink.values()]).sort((a, b) => {
+  const news = mergeNewsIntoAgenda(agenda, mergeEvents([...byLink.values()]));
+  const eventos = [...agenda, ...news].sort((a, b) => {
     const da = a.data || '9999', db = b.data || '9999';
     if (da !== db) return da < db ? -1 : 1;
     return a.publicadoEm < b.publicadoEm ? 1 : -1;
   });
 
-  const data = { updatedAt: new Date().toISOString(), buscas, eventos };
+  const data = { updatedAt: new Date().toISOString(), creditos, buscas, eventos };
   const errors = validateOrganize(data);
   if (errors.length) { console.log('✗  arquivo inválido:\n   ' + errors.slice(0, 20).join('\n   ')); process.exit(1); }
 
   const porUf = {};
   for (const e of eventos) porUf[e.uf] = (porUf[e.uf] || 0) + 1;
-  console.log(`\n${eventos.length} atos. Por estado: ${Object.entries(porUf).sort().map(([k, v]) => k + '=' + v).join(' ')}`);
+  console.log(`\n${eventos.length} atos (${agenda.length} da agenda do Esquerda nas Ruas, ${news.length} de notícias). Por estado: ${Object.entries(porUf).sort().map(([k, v]) => k + '=' + v).join(' ')}`);
   if (DRY) {
-    for (const e of eventos) console.log(`   ${e.uf} ${e.cidade || '-'} | ${e.data || 'sem data'} ${e.hora || ''} | ${e.tipo} | ${e.titulo}`);
+    for (const e of eventos) console.log(`   ${e.origem === ENR.ORIGEM ? 'ENR ' : 'NEWS'} ${e.uf} ${e.cidade || '-'} | ${e.data || 'sem data'} ${e.hora || ''} | ${e.tipo} | ${e.titulo}${e.outrasFontes && e.origem === ENR.ORIGEM && e.outrasFontes.some(f => /news\.google/.test(f.url)) ? '  [+notícia]' : ''}`);
     console.log('--dry-run: arquivo não gravado.');
     return;
   }
@@ -488,4 +532,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch(err => { console.error(err); process.exit(1); });
-module.exports = { parseFeed, toEvent, findPlace, findWhen, mergeEvents, decode, norm };
+module.exports = { parseFeed, toEvent, findPlace, findWhen, mergeEvents, mergeNewsIntoAgenda, decode, norm };

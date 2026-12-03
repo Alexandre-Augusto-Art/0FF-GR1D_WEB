@@ -23,8 +23,11 @@ descreve **o estado real**: quais fluxos existem, onde estão e o que está ou n
 - **Motivação Diária automatizada (2026-11-13)** com aprovação pelo Telegram: veja
   [Motivação Diária](#motivação-diária-desde-2026-11-13).
 - **Organize-se roda no GitHub Actions, não no n8n (desde 2026-11-17).** `.github/workflows/organize.yml`
-  roda `automation/organize/fetch.js` duas vezes por dia: busca no Google Notícias (RSS) os atos de esquerda e
-  de movimentos populares em cada estado, tira estado/cidade/data/hora da manchete e grava `data/organize.json`.
+  roda `automation/organize/fetch.js` duas vezes por dia. Fonte principal (desde 2026-12-02): a agenda do
+  **Esquerda nas Ruas** (`https://esquerda-nas-ruas.com.br/dados/atos.json`, dados abertos CC BY 4.0, revisada por
+  gente, com local, endereço e horário; leitor em `automation/organize/esquerda-nas-ruas.js`). Complemento: busca no
+  Google Notícias (RSS) os atos que saíram na imprensa, tira estado/cidade/data/hora da manchete e junta com o ato
+  da agenda quando é o mesmo. A licença exige crédito: `creditos` no JSON e o rodapé da lista na página.
 
 ## Quem lê o quê no site
 

@@ -78,5 +78,55 @@ check('validador aceita o formato e recusa UF errada', () => {
   assert.ok(validateOrganize({ updatedAt: new Date(NOW).toISOString(), eventos: [{ ...ev, uf: 'XX' }] }).length);
 });
 
+/* ---------- Esquerda nas Ruas ---------- */
+const { fromEsquerdaNasRuas, credito } = require('../../automation/organize/esquerda-nas-ruas.js');
+const { mergeNewsIntoAgenda } = require('../../automation/organize/fetch.js');
+const ENR_JSON = {
+  generatedAt: '2026-11-17T10:00:00Z', license: 'CC BY 4.0',
+  source: [{ name: 'Equipe Esquerda nas Ruas' }, { name: 'Comitê Popular' }],
+  events: [
+    { id: 'a1', slug: '2026-11-21-sao-paulo-sp-faria-lima', date: '2026-11-21', time: '15:00', city: 'São Paulo', state: 'SP', tipo: 'ato',
+      title: 'Ato contra os juros altos na Faria Lima', venue: 'Baleia da Faria Lima', address: 'Av. Brig. Faria Lima, 3477', notes: 'Convocado pela UNE.',
+      sources: [{ id: 'manual', name: 'Equipe Esquerda nas Ruas' }], links: [{ url: 'https://www.instagram.com/p/x/', label: 'Post da UNE' }],
+      officialUrl: 'https://www.instagram.com/p/x/', addedAt: '2026-11-15T12:00:00Z', url: 'https://esquerda-nas-ruas.com.br/atos/a1/' },
+    { id: 'a2', date: '2026-11-18', time: null, city: 'Aracaju', state: 'SE', tipo: 'caminhada', venue: 'Online (Google Meet)', address: '',
+      sources: [{ id: 'comitepopular', name: 'Comitê Popular', homepage: 'https://comitepopular.org.br/' }], links: [], url: 'https://esquerda-nas-ruas.com.br/atos/a2/' },
+    { id: 'velho', date: '2026-11-10', city: 'Recife', state: 'PE', url: 'https://esquerda-nas-ruas.com.br/atos/velho/' },
+    { id: 'sem-uf', date: '2026-11-20', city: 'Lisboa', state: 'XX', url: 'https://esquerda-nas-ruas.com.br/atos/x/' }
+  ]
+};
+
+check('Esquerda nas Ruas: atos futuros com local, endereço, hora e crédito', () => {
+  const evs = fromEsquerdaNasRuas(ENR_JSON, NOW);
+  assert.deepStrictEqual(evs.map(e => e.id), ['enr-a1', 'enr-a2']); // passado e UF inválida ficam de fora
+  const [a, b] = evs;
+  assert.strictEqual(a.hora, '15:00');
+  assert.strictEqual(a.local, 'Baleia da Faria Lima');
+  assert.strictEqual(a.endereco, 'Av. Brig. Faria Lima, 3477');
+  assert.strictEqual(a.fonte.nome, 'Esquerda nas Ruas');
+  assert.strictEqual(a.fonte.url, 'https://esquerda-nas-ruas.com.br/atos/a1/');
+  assert.strictEqual(a.outrasFontes.length, 1); // post e página oficial são o mesmo link
+  assert.strictEqual(b.titulo, 'Caminhada em Aracaju · Online (Google Meet)');
+  assert.strictEqual(b.online, true);
+  assert.strictEqual(b.fonte.nome, 'Esquerda nas Ruas · Comitê Popular');
+  assert.ok(!b.hora);
+  assert.deepStrictEqual(credito(ENR_JSON).fontes, ['Comitê Popular']);
+  const data = { updatedAt: new Date(NOW).toISOString(), creditos: [credito(ENR_JSON)], eventos: evs };
+  assert.deepStrictEqual(validateOrganize(data), []);
+  assert.ok(validateOrganize({ ...data, creditos: [] }).some(e => /CC BY/.test(e)), 'sem crédito tem que dar erro');
+});
+check('notícia do mesmo ato vira fonte extra do ato da agenda', () => {
+  const agenda = fromEsquerdaNasRuas(ENR_JSON, NOW);
+  const same = toEvent(item('UNE marca ato contra juros altos na Faria Lima neste sábado'), NOW);
+  const other = toEvent(item('Professores convocam ato em Campinas neste sábado'), NOW);
+  const rest = mergeNewsIntoAgenda(agenda, [same, other]);
+  assert.deepStrictEqual(rest.map(e => e.id), [other.id]);
+  assert.ok(agenda[0].outrasFontes.some(f => f.url === same.fonte.url));
+});
+check('notícia de cerimônia oficial e de Portugal não entram', () => {
+  assert.strictEqual(toEvent(item('Lula entrega títulos de terra a comunidades quilombolas em ato oficial'), NOW), null);
+  assert.strictEqual(toEvent(item('Sindicato denuncia violação do artigo 13.º da Constituição em protesto'), NOW), null);
+});
+
 console.log(`\n${passed} ok, ${failed} falhou`);
 process.exit(failed ? 1 : 0);

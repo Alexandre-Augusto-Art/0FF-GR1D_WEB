@@ -56,7 +56,7 @@
       color: #f43f5e; font-size: 1.2rem; letter-spacing: 0.08em; margin-bottom: 0.9rem;
     }
     .os-group-title small { font-size: 0.8rem; opacity: 0.6; color: var(--color-text); letter-spacing: 0.05em; }
-    .os-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+    .os-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 1rem; }
     .os-card {
       display: flex; flex-direction: column; gap: 0.6rem;
       padding: 1.1rem 1.2rem;
@@ -79,11 +79,23 @@
     .os-sources a { color: #f43f5e; }
     .os-sources a:hover, .os-sources a:focus-visible { color: #fff; }
     .os-empty { opacity: 0.75; padding: 1rem 0; line-height: 1.7; }
+    .os-badge.is-agenda { border-color: #22d3ee; color: #22d3ee; }
+    .os-badge.is-news { border-color: rgba(224, 242, 254, 0.4); opacity: 0.85; }
+    .os-addr { font-size: 0.88rem; line-height: 1.5; }
+    .os-addr strong { color: #fff; font-weight: 600; }
+    .os-addr span { display: block; opacity: 0.75; }
+    .os-map { color: #f43f5e; font-size: 0.82rem; }
+    .os-notes {
+      font-size: 0.85rem; line-height: 1.55; opacity: 0.8;
+      display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .os-credit { font-size: 0.82rem; line-height: 1.6; opacity: 0.8; margin-top: 1.5rem; border-top: 1px solid rgba(244, 63, 94, 0.3); padding-top: 1rem; }
+    .os-credit a { color: #f43f5e; }
 
     /* checklist */
     .os-progress { height: 6px; background: rgba(244, 63, 94, 0.15); margin: 0.5rem 0 1.25rem; }
     .os-progress > div { height: 100%; width: 0; background: #f43f5e; transition: width 0.25s; }
-    .os-cl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.25rem; }
+    .os-cl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 1.25rem; }
     .os-cl-box { border: 1px solid rgba(244, 63, 94, 0.45); padding: 1rem 1.1rem; background: rgba(0, 0, 0, 0.55); }
     .os-cl-box h3 { color: #f43f5e; font-size: 1rem; letter-spacing: 0.08em; margin-bottom: 0.75rem; }
     .os-cl-box ul { list-style: none; padding: 0; margin: 0; }
@@ -162,10 +174,18 @@
     <div class="content-section os-section os-hide-print" style="margin-top: 2rem;">
       <div class="os-warning">
         <strong class="os-accent">CONFIRA ANTES DE IR.</strong>
-        Esta lista é montada sozinha, todo dia, a partir de manchetes de jornais e sites de movimentos.
-        Data, hora e local podem mudar ou vir errados: abra a fonte e confirme nos perfis de quem convoca.
+        Os atos marcados como <strong style="color:#22d3ee">AGENDA</strong> vêm da agenda do Esquerda nas Ruas, revisada por gente.
+        Os marcados como <strong>NOTÍCIA</strong> são tirados sozinhos de manchetes e podem vir com data ou local errados.
+        Atos mudam de última hora: abra a fonte e confirme nos perfis de quem convoca.
       </div>
       <div id="os-events" aria-live="polite"></div>
+      <p class="os-credit" id="os-credit">
+        Agenda de atos: <a href="https://esquerda-nas-ruas.com.br/" target="_blank" rel="noopener noreferrer">Esquerda nas Ruas</a>,
+        dados abertos sob licença <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.
+        Notícias: Google Notícias.<br>
+        Sabe de um ato que não está aqui? Mande para o Esquerda nas Ruas:
+        <a href="mailto:esquerdanasruas@gmail.com">esquerdanasruas@gmail.com</a>. Assim ele aparece lá e aqui.
+      </p>
     </div>
 
     <!-- Checklist -->
@@ -269,22 +289,39 @@
         } else if (ev.tipo === 'convocacao') {
           badges.push('<span class="os-badge is-tbc">DATA A CONFIRMAR NA FONTE</span>');
         }
-        if (ev.tipo === 'cobertura') badges.push('<span class="os-badge is-live">ROLANDO / NOTÍCIA DO ATO</span>');
-        else badges.push('<span class="os-badge">CONVOCAÇÃO</span>');
+        const agenda = ev.origem === 'esquerda-nas-ruas';
+        if (agenda) {
+          badges.push('<span class="os-badge is-agenda">AGENDA</span>');
+          if (ev.categoria && ev.categoria !== 'ato') badges.push(`<span class="os-badge">${esc(ev.categoria.replace(/-/g, ' '))}</span>`);
+          if (ev.online) badges.push('<span class="os-badge is-live">ONLINE</span>');
+        } else if (ev.tipo === 'cobertura') badges.push('<span class="os-badge is-live">ROLANDO</span><span class="os-badge is-news">NOTÍCIA</span>');
+        else badges.push('<span class="os-badge is-news">NOTÍCIA</span>');
 
         let place;
         if (ev.uf === 'BR') place = ev.estados && ev.estados.length ? 'Vários estados: ' + ev.estados.join(', ') : 'Nacional / várias cidades';
         else place = ev.cidade ? ev.cidade + ' (' + ev.uf + ')' : (NAME[ev.uf] || ev.uf) + ', cidade a confirmar';
 
+        // local e endereço (agenda); "como chegar" abre o OpenStreetMap, sem rastreio do Google
+        let addr = '';
+        if (ev.local || ev.endereco) {
+          const where = [ev.endereco || ev.local, ev.cidade, ev.uf].filter(Boolean).join(', ');
+          const tbd = /a divulgar/i.test(ev.local || '') && !ev.endereco;
+          const map = !ev.online && !tbd
+            ? ` <a class="os-map" href="https://www.openstreetmap.org/search?query=${encodeURIComponent(where)}" target="_blank" rel="noopener noreferrer">como chegar ↗</a>` : '';
+          addr = `<div class="os-addr">${ev.local ? `<strong>${esc(ev.local)}</strong>` : ''}` +
+            `<span>${ev.endereco ? esc(ev.endereco) + ' · ' : ''}${esc(place)}${map}</span></div>`;
+        }
+
         const pub = new Date(ev.publicadoEm);
-        const pubTxt = isNaN(pub) ? '' : ' · notícia de ' + pub.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
+        const pubTxt = agenda || isNaN(pub) ? '' : ' · notícia de ' + pub.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
         const fontes = [ev.fonte].concat(ev.outrasFontes || []);
         const links = fontes.map((f, i) =>
-          `<a href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener noreferrer">${i === 0 ? 'Ver fonte: ' : ''}${esc(f.nome)} ↗</a>`).join('');
+          `<a href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener noreferrer">${i === 0 ? (agenda ? 'Ver no ' : 'Ver fonte: ') : ''}${esc(f.nome)} ↗</a>`).join('');
         return `<article class="os-card${isToday ? ' is-today' : ''}">
           <div class="os-when">${badges.join('')}</div>
           <div class="os-title">${esc(ev.titulo)}</div>
-          <div class="os-place">📍 ${esc(place)}${pubTxt}</div>
+          ${addr || `<div class="os-place">📍 ${esc(place)}${pubTxt}</div>`}
+          ${ev.notas ? `<div class="os-notes">${esc(ev.notas)}</div>` : ''}
           <div class="os-sources">${links}</div>
         </article>`;
       }
