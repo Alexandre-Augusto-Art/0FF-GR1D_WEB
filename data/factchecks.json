@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T08:04:55.586Z",
+ "updatedAt": "2026-12-04T21:02:10.060Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -33,6 +33,105 @@
   }
  ],
  "items": [
+  {
+   "title": "Mensagem que aponta para gigante chinesa vendendo tablets a R$ 300 é golpe",
+   "link": "https://www.boatos.org/tecnologia/tablet-2-em-1-anunciado-por-menos-de-r-300-e-uma-promocao-legitima-de-fabricante-chinesa.html",
+   "source": "Boatos.org",
+   "date": "2026-12-04T20:35:51.000Z",
+   "rating": "GOLPE",
+   "summary": "Boatos.org Boato – Uma fabricante chinesa está realizando uma liquidação global e vendendo um tablet 2 em 1 com teclado, mouse, capa e caneta por R$ 297 no Brasil. Análise Uma publicação que circula na internet anuncia uma suposta liquidação global de uma fabricante chinesa…"
+  },
+  {
+   "title": "Não há provas de que substâncias químicas tenham sido encontradas no granizo de Tupanciretã",
+   "link": "https://www.boatos.org/ciencia/substancias-como-enxofre-arsenio-e-bario-foram-encontradas-no-granizo-que-caiu-em-tupancireta.html",
+   "source": "Boatos.org",
+   "date": "2026-12-04T20:34:05.000Z",
+   "rating": "ENGANOSO",
+   "summary": "Boatos.org Boato – Pesquisadores independentes encontraram enxofre, arsênio, bário, iodeto de prata, bromo e alumínio em amostras do granizo que caiu em Tupanciretã (RS). As substâncias teriam sido lançadas por aviões em pulverizações atmosféricas para manipular o clima.…"
+  },
+  {
+   "title": "Vídeo não mostra mesária liberando urna para votação no lugar de eleitor ausente",
+   "link": "https://www.estadao.com.br/estadao-verifica/enganoso-video-mesaria-forja-fraude-eleitor-faltar-eleicoes",
+   "source": "Estadão Verifica",
+   "date": "2026-12-04T19:21:44.000Z",
+   "rating": "FORA DE CONTEXTO"
+  },
+  {
+   "title": "Lula não receberá dinheiro de construtora por ser dono de triplex; reembolso é por outro imóvel",
+   "link": "https://www.estadao.com.br/estadao-verifica/lula-nao-recebera-dinheiro-da-venda-de-triplex-que-dizia-nao-ser-dele-reembolso-e-por-outro-imovel",
+   "source": "Estadão Verifica",
+   "date": "2026-12-04T19:09:47.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "Vídeo que circula como se mostrasse imigrantes em São Paulo foi gravado na Cracolândia",
+   "link": "https://www.estadao.com.br/estadao-verifica/imigrantes-a-procura-emprego-sao-paulo-enganoso",
+   "source": "Estadão Verifica",
+   "date": "2026-12-04T18:55:55.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "Posts adulteram áudio do JN para incluir falso plano de substituir carne por insetos",
+   "link": "https://www.aosfatos.org/noticias/jornal-nacional-governo-lula-insetos",
+   "source": "Aos Fatos",
+   "date": "2026-12-04T18:46:53.000Z",
+   "rating": "CHECAGEM",
+   "summary": "<p style=\" margin-bottom:13px\">É falso que o Jornal Nacional tenha noticiado um suposto plano do governo Lula para substituir carne vermelha por insetos, como afirmam postagens nas redes sociais. O áudio da reportagem original foi adulterado e, no lugar, foi inserida uma voz…"
+  },
+  {
+   "title": "É #FAKE mensagem de WhatsApp que imita aparência do Assaí, sugere link e promete cartão de Natal no valor de R$ 1 mil; trata-se de golpe",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/04/e-fake-mensagem-de-whatsapp-que-imita-aparencia-do-assai-sugere-link-e-promete-cartao-de-natal-no-valor-de-r-1-mil-trata-se-de-golpe.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-04T18:19:02.000Z",
+   "rating": "GOLPE",
+   "summary": "É #FAKE mensagem de WhatsApp que imita aparência do Assaí, sugere link e promete cartão de R$ 1 mil; trata-se de golpe Reprodução Circula no WhatsApp uma mensagem que imita a identidade visual do Assaí Atacadista, sugere um link para clicar e promete cartão-presente de Natal…"
+  },
+  {
+   "title": "PL das Big Techs não prevê censura ou regulação de conteúdo nas redes sociais",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/04/pl-das-big-techs-nao-preve-censura-ou-regulacao-de-conteudo-nas-redes-sociais",
+   "source": "Agência Lupa",
+   "date": "2026-12-04T17:49:55.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Projeto 4.675/2025 foi aprovado na Câmara e segue para o senado; proposta quer evitar criação de monopólios das grandes empresas de tecnologia no Brasil"
+  },
+  {
+   "title": "Como o El Niño impacta o preço dos alimentos",
+   "link": "https://www.aosfatos.org/noticias/el-nino-preco-alimentos",
+   "source": "Aos Fatos",
+   "date": "2026-12-04T16:27:01.000Z",
+   "rating": "CHECAGEM",
+   "summary": "<p>O encarecimento dos alimentos virou munição nas redes para a polarização política entre direita e esquerda, deixando de lado o impacto cada vez maior dos eventos climáticos extremos na produção agrícola.</p> <p><a…"
+  },
+  {
+   "title": "Portaria que previa corte de 30% no piso da enfermagem foi cancelada",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/04/portaria-que-previa-corte-de-30-no-piso-da-enfermagem-foi-cancelada",
+   "source": "Agência Lupa",
+   "date": "2026-12-04T15:11:27.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Medida que estabelecia redução gradual nos repasses até 2033 foi cancelada em 27 de novembro; critérios vigentes seguem valendo"
+  },
+  {
+   "title": "Autoatendimento no Atacadão existe desde 2018 e não tem relação com fim da escala 6×1",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/04/autoatendimento-no-atacadao-existe-desde-2018",
+   "source": "Agência Lupa",
+   "date": "2026-12-04T14:23:24.000Z",
+   "rating": "ANTIGO",
+   "summary": "Tecnologia existe no Brasil desde 2012; segundo o Grupo Carrefour Brasil, que administra o supermercado, automatização do atendimento é de antes da aprovação da nova jornada"
+  },
+  {
+   "title": "Teoria conspiratória do ‘grande reset’ volta a ganhar força nas redes após apagões tecnológicos",
+   "link": "https://www.estadao.com.br/estadao-verifica/teoria-conspiratoria-do-grande-reset-volta-a-ganhar-forca-nas-redes-apos-apagoes-tecnologicos",
+   "source": "Estadão Verifica",
+   "date": "2026-12-04T11:18:38.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "Brasil teve melhora, e não piora, no índice de desenvolvimento humano da ONU",
+   "link": "https://www.estadao.com.br/estadao-verifica/nao-e-verdade-que-brasil-teve-piora-no-ranking-de-desenvolvimento-humano-da-onu",
+   "source": "Estadão Verifica",
+   "date": "2026-12-04T11:05:31.000Z",
+   "rating": "CHECAGEM"
+  },
   {
    "title": "A cor da tampa da garrafa indica a origem da água?",
    "link": "https://www.e-farsas.com/a-cor-da-tampa-da-garrafa-indica-a-origem-da-agua.html",
@@ -135,7 +234,7 @@
    "summary": "Boatos.org Boato – O governo Lula considera excessivo o consumo de carne vermelha e propõe que a população substitua a picanha e outros cortes por insetos comestíveis. Análise Publicações que circulam nas redes sociais afirmam que o governo do presidente Luiz Inácio Lula da…"
   },
   {
-   "title": "É #FAKE mensagem de WhatsApp que se passa pela Coca-Cola, exibe link e promete R$ 300 como presente de Natal; trata-se de golpe",
+   "title": "É #FAKE mensagem de WhatsApp que se passa pela Coca-Cola, exibe link e promete R$ 300 de presente de Natal; trata-se de golpe",
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/02/e-fake-mensagem-de-whatsapp-que-se-passa-pela-coca-cola-exibe-link-e-promete-r-300-como-presente-de-natal-trata-se-de-golpe.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-12-02T20:56:47.000Z",
