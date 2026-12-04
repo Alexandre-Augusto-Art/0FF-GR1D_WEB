@@ -1,5 +1,103 @@
 [
   {
+    "id": "2026-12-04",
+    "date": "2026-12-04",
+    "news": {
+      "title": "Muse chega ao Brasil: testamos o agente pessoal de IA da Meta",
+      "link": "https://canaltech.com.br/inteligencia-artificial/muse-chega-ao-brasil-testamos-o-agente-pessoal-de-ia-da-meta/",
+      "summary": "A Meta anunciou, nesta quinta-feira (3), a chegada do Muse ao Brasil. O agente pessoal de intelig&ecirc;ncia artificial (IA) &eacute; capaz de executar tarefas de forma aut&ocirc;",
+      "source": "Canaltech",
+      "publishedDate": "2026-12-03"
+    },
+    "reflection": {
+      "title": "Meta usa máquina virtual para vigiar você",
+      "content": "<p>Olha bem para a sua tela. Você acha que só fechou o aplicativo? A Meta continua olhando.</p>\n<p><strong>A Meta usa uma máquina virtual para vigiar sua rotina inteira.</strong></p>\n<p>Te venderam um assistente pessoal. Entregaram um espião invisível.</p>\n<p>Segundo o Canaltech, o agente usa uma máquina virtual na nuvem para acessar sites e executar atividades mesmo com o aplicativo fechado.</p>\n<p>No Android, uma notificação persistente avisa que o agente está trabalhando enquanto você sai do aplicativo.</p>\n<p><strong>Sejamos claros: quem te oferece conveniência em troca de monitoramento contínuo é o seu novo vigia.</strong></p>\n<p><strong>Você conecta seu Gmail. Eles leem sua vida.</strong></p>\n<p>Hora de acordar. Dá para aceitar o próximo monitoramento constante. Ou dá para abrir o celular e cortar as permissões desse aplicativo hoje.</p>\n<p><strong>Agora você sabe a verdade. Resistir é sua única opção.</strong></p>",
+      "excerpt": "O agente Muse da Meta monitora seus hábitos e acessa dados mesmo com o app fechado.",
+      "beats": [
+        {
+          "lado": "chamado",
+          "fala": "Olha bem para a sua tela. Você acha que só fechou o aplicativo? A Meta continua olhando.",
+          "legenda": "CONTINUA OLHANDO",
+          "cena": "mascara"
+        },
+        {
+          "lado": "acusacao",
+          "fala": "A Meta usa uma máquina virtual para vigiar sua rotina inteira.",
+          "legenda": "MÁQUINA VIRTUAL",
+          "cena": "marca"
+        },
+        {
+          "lado": "promessa",
+          "fala": "Te venderam um assistente pessoal. Entregaram um espião invisível.",
+          "legenda": "te venderam um assistente pessoal. Entregaram um espião invisível",
+          "cena": "comercial"
+        },
+        {
+          "lado": "prova",
+          "fala": "Segundo o Canaltech, o agente usa uma máquina virtual na nuvem para acessar sites e executar atividades mesmo com o aplicativo fechado.",
+          "legenda": "EXECUTAR ATIVIDADES",
+          "cena": "manchete"
+        },
+        {
+          "lado": "rosto",
+          "fala": "No Android, uma notificação persistente avisa que o agente está trabalhando enquanto você sai do aplicativo.",
+          "legenda": "NOTIFICAÇÃO PERSISTENTE",
+          "cena": "leilao"
+        },
+        {
+          "lado": "leitura",
+          "fala": "Sejamos claros: quem te oferece conveniência em troca de monitoramento contínuo é o seu novo vigia.",
+          "legenda": "MONITORAMENTO CONTÍNUO",
+          "cena": "mascara"
+        },
+        {
+          "lado": "faca",
+          "fala": "Você conecta seu Gmail. Eles leem sua vida.",
+          "legenda": "CONECTA SEU GMAIL",
+          "cena": "cartela"
+        },
+        {
+          "lado": "escolha",
+          "fala": "Hora de acordar. Dá para aceitar o próximo monitoramento constante. Ou dá para abrir o celular e cortar as permissões desse aplicativo hoje.",
+          "legenda": "E VOCÊ?",
+          "cena": "portas"
+        },
+        {
+          "lado": "assinatura",
+          "fala": "Agora você sabe a verdade. Resistir é sua única opção.",
+          "legenda": "",
+          "cena": "assinatura"
+        }
+      ],
+      "denuncia": {
+        "alvo": "Meta",
+        "situacao": "fato",
+        "vitima": "usuários de Android e iOS",
+        "jaz": "SUA PRIVACIDADE"
+      }
+    },
+    "sources": [
+      {
+        "title": "Muse chega ao Brasil: testamos o agente pessoal de IA da Meta",
+        "link": "https://canaltech.com.br/inteligencia-artificial/muse-chega-ao-brasil-testamos-o-agente-pessoal-de-ia-da-meta/",
+        "source": "Canaltech",
+        "date": "2026-12-03"
+      }
+    ],
+    "tags": [
+      "reflexão",
+      "notícia",
+      "antisistema",
+      "crítica",
+      "notícia-do-dia",
+      "Meta"
+    ],
+    "video": {
+      "src": "assets/videos/w4k3/2026-12-04.mp4",
+      "poster": "assets/videos/w4k3/2026-12-04.jpg"
+    }
+  },
+  {
     "id": "2026-12-02",
     "date": "2026-12-02",
     "news": {
