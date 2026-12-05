@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T01:23:09.146Z",
+ "updatedAt": "2026-12-05T18:00:25.767Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -16,7 +16,7 @@
    "busca": "Esquerda nas Ruas",
    "ok": true,
    "manchetes": 1507,
-   "atos": 110
+   "atos": 107
   },
   {
    "busca": "AC",
@@ -27,110 +27,110 @@
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 43,
-   "atos": 2
+   "manchetes": 40,
+   "atos": 1
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 39,
-   "atos": 0
+   "manchetes": 35,
+   "atos": 1
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 51,
    "atos": 0
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 49,
    "atos": 2
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 53,
    "atos": 0
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 17,
+   "manchetes": 19,
    "atos": 6
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 62,
    "atos": 4
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 59,
    "atos": 2
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 48,
-   "atos": 1
+   "manchetes": 49,
+   "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 56,
    "atos": 2
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 58,
-   "atos": 1
-  },
-  {
-   "busca": "MG",
-   "ok": true,
-   "manchetes": 68,
-   "atos": 3
-  },
-  {
-   "busca": "PA",
-   "ok": true,
-   "manchetes": 47,
+   "manchetes": 60,
    "atos": 2
   },
   {
-   "busca": "PB",
+   "busca": "MG",
    "ok": true,
    "manchetes": 49,
    "atos": 1
   },
   {
+   "busca": "PA",
+   "ok": true,
+   "manchetes": 46,
+   "atos": 1
+  },
+  {
+   "busca": "PB",
+   "ok": true,
+   "manchetes": 45,
+   "atos": 2
+  },
+  {
    "busca": "PR",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 46,
    "atos": 3
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 55,
-   "atos": 2
+   "manchetes": 54,
+   "atos": 3
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 47,
    "atos": 1
   },
   {
    "busca": "RJ",
    "ok": true,
    "manchetes": 59,
-   "atos": 6
+   "atos": 7
   },
   {
    "busca": "RN",
@@ -141,19 +141,19 @@
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 53,
-   "atos": 5
+   "manchetes": 55,
+   "atos": 3
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 47,
    "atos": 4
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 37,
+   "manchetes": 39,
    "atos": 0
   },
   {
@@ -166,19 +166,19 @@
    "busca": "SP",
    "ok": true,
    "manchetes": 56,
-   "atos": 11
+   "atos": 10
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 49,
    "atos": 3
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 51,
-   "atos": 3
+   "manchetes": 47,
+   "atos": 2
   },
   {
    "busca": "convocações",
@@ -189,98 +189,23 @@
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 55,
    "atos": 10
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 49,
-   "atos": 8
+   "manchetes": 44,
+   "atos": 7
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 56,
-   "atos": 6
+   "manchetes": 57,
+   "atos": 5
   }
  ],
  "eventos": [
-  {
-   "id": "enr-api-ab0983ad-08e4-487f-9123-f27ef1337a03",
-   "titulo": "Visita mediada ao Memorial dos Direitos Humanos + exposição \"Culatra\" (04/12)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "MG",
-   "cidade": "Belo Horizonte",
-   "data": "2026-12-04",
-   "publicadoEm": "2026-12-01T11:05:23.914Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-04-belo-horizonte-mg-memorial-dos-direitos-humanos-ocupado/"
-   },
-   "hora": "10:00",
-   "local": "Memorial dos Direitos Humanos Ocupado",
-   "endereco": "Av. Afonso Pena, 2351",
-   "notas": "Visitas mediadas às 10h e às 15h pela carceragem e pelos espaços do antigo DOPS/MG, hoje Memorial dos Direitos Humanos ocupado, com visita à exposição \"Culatra\". Inscrições gratuitas pelo formulário na bio do @ocupeomemorial.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Ocupe o Memorial",
-     "url": "https://www.instagram.com/p/DgYKnpThAhY/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-a7805c37-c53e-427b-84aa-8c307b338743",
-   "titulo": "1º Encontro Estadual de Mulheres na Roda de Samba (RS)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "RS",
-   "cidade": "Porto Alegre",
-   "data": "2026-12-04",
-   "publicadoEm": "2026-11-19T21:42:53.837Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-04-porto-alegre-rs-hub-atividade/"
-   },
-   "hora": "09:00",
-   "local": "Hub Atividade",
-   "endereco": "Hub Atividade",
-   "notas": "Dia de formação, troca e articulação de mulheres sambistas, das 9h às 16h no Hub Atividade, com Dorina Guimarães, Fabiana Menine, Lila Borges e Luciana Fagundes. Às 19h, roda de samba no Espaço Cultural 512. Gratuito, sujeito à lotação.",
-   "outrasFontes": [
-    {
-     "nome": "Post do @de.roda",
-     "url": "https://www.instagram.com/p/Df5klS-MjEY/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-e246e9f4-f2b9-4ed3-94c8-b7d23ab4dc56",
-   "titulo": "4ª Jornada Antirracista: o futuro é ancestral",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "ES",
-   "cidade": "Vitória",
-   "data": "2026-12-04",
-   "publicadoEm": "2026-11-19T12:17:00.088Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-04-vitoria-es-plenario-dirceu-cardoso-assembleia-legis/"
-   },
-   "hora": "13:00",
-   "local": "Plenário Dirceu Cardoso, Assembleia Legislativa do Espírito Santo",
-   "endereco": "Plenário Dirceu Cardoso, Assembleia Legislativa do Espírito Santo",
-   "notas": "Encontro para refletir, trocar saberes e fortalecer a luta contra o racismo. Realização: Comissão de Defesa dos Direitos Humanos da Ales. Inscrições pelo link na bio de @camilavaladaopsol.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Camila Valadão",
-     "url": "https://www.instagram.com/p/DfrtwM-xQEb/"
-    }
-   ]
-  },
   {
    "id": "8c4263a3b562",
    "titulo": "Associação realiza caminhada pelo fim da violência contra a mulher neste sábado em Palmas",
@@ -858,6 +783,19 @@
      "url": "https://www.instagram.com/p/Df2jid7tmfB/"
     }
    ]
+  },
+  {
+   "id": "87e16d0c1513",
+   "titulo": "4ª Marcha do Orgulho LGBTQIAPN+ será realizada neste domingo em São José dos Campos",
+   "tipo": "convocacao",
+   "uf": "SP",
+   "publicadoEm": "2026-12-05T14:05:17.000Z",
+   "fonte": {
+    "nome": "CBN São José dos Campos e Vale",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb3Z1OVJyRWdmSnFxNVJ1bDV0WjBjMWN3YldWYnEtbGxYZjl6cFVkWVVXUEVvdXVtNTVCUFBHalZWcEljNWtrX2w5VkJTd1d5M29xV05Yb1VBbXFmNDZRVXhmZTA4LUQtVGc5aXNyX1VhUDdwVTQ2WmpWQm9oWU9WTVp0NC10aVF6Q3NRaTFMSXNyNjJJX3ZTaXVfaExBaGJJSHlaU09rUkozV05nd3Fj?oc=5"
+   },
+   "cidade": "São José dos Campos",
+   "data": "2026-12-06"
   },
   {
    "id": "enr-api-01c3e35f-906c-4948-9cc7-261c76b26f7a",
@@ -1517,7 +1455,7 @@
    "titulo": "O Sindicato dos Trabalhadores da Educação de Alagoas (Sinteal) realizará, na próxima quinta-feira (10), um ato público para cobrar a Prefeitura de Maceió sobre a atual situação da rede municipal de ensino. O…",
    "tipo": "convocacao",
    "uf": "AL",
-   "publicadoEm": "2026-12-04T12:31:25.000Z",
+   "publicadoEm": "2026-12-05T00:37:53.000Z",
    "fonte": {
     "nome": "Instagram",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FYlNkXzRIU1B0RnNFQnFJakMzSGtmS3A4cUZJOFFxaDF1Rl95dThtLW94NHFrdVBsbG9iWHZNblE3a2VzMTVsdnZhbHFDUVNreXc?oc=5"
@@ -2687,7 +2625,7 @@
    "uf": "RJ",
    "cidade": "Rio de Janeiro",
    "data": "2026-12-15",
-   "publicadoEm": "2026-12-03T20:50:17.192Z",
+   "publicadoEm": "2026-12-05T09:02:02.567Z",
    "fonte": {
     "nome": "Esquerda nas Ruas · Comitê Popular",
     "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-rio-de-janeiro-rj-concentracao-no-predio-do-relogio-em-alc/"
@@ -3001,6 +2939,18 @@
    "data": "2027-01-12"
   },
   {
+   "id": "4f4c1cf65a0c",
+   "titulo": "#Vídeo: Médicos protestam em Salvador e cobram pagamento de salários atrasados na rede estadual",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-05T04:04:28.000Z",
+   "fonte": {
+    "nome": "Jornal da Chapada",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWlhGS1JWVFZ4bjBzc2ZWNmtXemlrMVdlOU1za3RaNF80QlNxT3NKNXdZdkZIZkgtZGdXZUhYR1pPZWpoMWFPQXR3amo5UVdDSFJnakJqZ29XOXFEV1hmeldETEd5dF9OczFpbjNzMy1Ib2tXSTE1TGxKU083R3hTM0MwWWR2UFloeDlJbXlPLUoxeDMtTjdQNGk2OEZ1N0VfSjVJaU1COC1sU3BYbVNxRjUyY1JzclpfZG5wa3N1NER5dnRyOThBdTc3RVA4N0t6NkHSAdcBQVVfeXFMTUZjUThkeFMwSGRkYVZsSlAwNm1zMzhYVzJ5emc3LUs4dmlZS0pOaWhyNUptMHN3WUV0dmNjckxGSEJrWlRkNjctWnhBUG1pbFZ4Tl9qR3RzVFBKemdWWjZJYUNBRHdqZ0NabzdMVjlIQVlLLUwxdFlOdXhTbHdfTTBUM1BNQk9JS29ic1NodE5QbGNsRnFvOUN2dWtIVk1pekJzZWltZlM3ckNSR2NZVXRhZjNsNlBqeGZueVRveFpIUXRIb3RMSFktdUZaaG9SMVRwamFiSHc?oc=5"
+   },
+   "cidade": "Salvador"
+  },
+  {
    "id": "765eea1ec42d",
    "titulo": "AP: manifestação de trabalhadores na porta de prefeitura acaba em confusão.",
    "tipo": "cobertura",
@@ -3033,7 +2983,13 @@
     "nome": "LeiaJá",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVDRkLTlkRWpLeTlnaDRjdGNQVmtxdUxDNkZJbUdyUm5SZXpzV3VUSlNPb3diSkhqWUJfZ1lBRDlPVGZHT0VRbjh0TWw2OG5sZmVaVFRiNzhwUmhUNjl6TVZXdlVhX0JfU0F0SjJHTEV6Rnl0SThFX1U4aUNxRVExVl80Y1ROQWs4dFhjWV91MXJkTE5vWXJELWMxMURGNkJlZGdWSThBcnVoYlJjSTRGRHMyQThkOGtVMEE?oc=5"
    },
-   "cidade": "Recife"
+   "cidade": "Recife",
+   "outrasFontes": [
+    {
+     "nome": "Diario de Pernambuco",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMzZyTUFWR0hxVndibGVPWFphTEtqSV9ZYmg4SjZ0amFLeWFuVWxGSlpYbWdIS1JnM3FxNVoweE1UQ0FOTTRWMXRMdHluRXFNUkplVDZPRTljZHB6QVVQOXJJVmhBYTNDQnFyc2Y5b2FmM1hRTDg3N3RpLXlPQUo0eVNBeWprQzdRbGNMZnFkbktETy0tclhvWm14RlZhd3NvanJZMk1VdTN6emRiYXlCNUhGMlctVDFhVmZGU0hKVS1VVVh0aXpDS1FQTlVnaVVpQ2x3YmJhd0FOTlpBZFhET1FhUEI0eDVVeDQyT0RB?oc=5"
+    }
+   ]
   },
   {
    "id": "1b361ebe144e",
@@ -3056,13 +3012,7 @@
    "fonte": {
     "nome": "Plantão Brasil",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUmgtazRXLVNhTWZSLUJRRUlha092ZnZ5LU1Bd2Fhb0hpTjItZm05VjVOM1NtSG1hUGNDb01TWTNjTEJfMHpsMzBBSGxLWF9XWmZyRXhuaGt5UTJxN2xPeFhzUUszMlc0b1pVTjhyWnhERmdTVWJoUUpvSUdRUE5hTUcySVk0UWJjX3RaeXgxbHNhYk12dnZNS0FBMlBoNkxjQS1mLTJ0RVF0TDlWU3UzRWVqSnh2Uzd3S1JvcnlDb3BWV20yR1oxcEZMeEw?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "www.plantaobrasil.net",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SVWs4dDZJb2xQTVotN1Y4TDdUa2ZobjNrMUVJTEc1UmtiMGVRVVhCZE1KVmlZSWV5ZE1jX1BxeFhvcW9wckt5ZkxGQ2U0akI4Uml2bktnNXA?oc=5"
-    }
-   ]
+   }
   },
   {
    "id": "afd9ee11150a",
@@ -3077,10 +3027,6 @@
    "cidade": "Brasília",
    "outrasFontes": [
     {
-     "nome": "Rio Verde News",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjJBeHMtaXluTnpuRGctSktLUmxBZVJKSlpHbVdpdFJDRDgtRl9iOS0zcmFjbFZzWkppN3Jqd3R4YURQNGRqazh0bXBQTFktdlUxRkpTVVY1VFF5V3ZhNHAxRzF6MW5IbmpJWkpibElNWWtVNXRjVlhGQjRXVU1qOExqVDZkOXh2TkpRZEZiUnlUdnd5QVpaWGtwUVNzU291QWR5cmJmNGVHZw?oc=5"
-    },
-    {
      "nome": "Agência Brasil",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV01CbjA2VnFGOTdPaUg3MTQ0ZnpFUnktQXhiSW5pTUR0anFzR3hVV0xxOVc5S21nUTBWODY1Z2RteVh2aXdES1N3Rng5U1RWLURWZm1yTW1iWUJSNWdzc0VMbjhOTnBxejdZejdzcC1RWEhfMkJlWU1QODIwc09sT0hYSHZlTHhMX3FlU2FQUXpZcVlvQ3pBTEMwMnNkUUlUX3pKR1JwSUJYbGVCMDdMODYtMzBvOEFKSGs2VGFR?oc=5"
     },
@@ -3089,12 +3035,16 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU3dEa0lOMUZxUGNlLWllMXlINUlVSlJrOGw2SXE0X1dkOHlzSGc4VGpFejA2MW16UkUwRjh5MFdvWnF4YW03cjB5aWFaOGhKUUs5VkR2NVVQcVZVZGt4NnVoVmo2WVZia0Mzb1QwYmtSaGJtNGlQUEpfZWtJSXJCRVpEMWdPQ1RtWXJfZldMejl1b0F2cU5NSHVTejZpUmZDVVhiTUVEcTVGc2tJMG5ZdDRyOWJ0NXRtVVlJ?oc=5"
     },
     {
-     "nome": "Se Liga Alagoinhas",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObDNacTlFbmRDOTJSVnM3c0pxZEVTMkhBYThOY1Q2bUJCdGRQRDRRMUJIRUl4UkhBeXJWeDBUZWZQTjRBUDFWUmZ3SmZacXd0UE1jbUVhSmJQR2ZGMXRwWDlpNUpiU2lrUHB1eTlKLUFQRmc3eHk4WHlMME8zbi1JOFhwNDFscmRMRWM3ZUJ4TmRMSWZYNXZHTmRGR1MzOEZPcHFjeVRURjRxV1lFazZaYnJHWQ?oc=5"
-    },
-    {
      "nome": "Fala Piauí",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc01RVmFQOTFjVnVBU0NfeTVGZi11elBpQkZCV3c2bnJZQkZrV0t2N3hyQ2dVcG43MnJ4eVdRU3FTbER2SHpkaXFHdnRpaF9vZEZRWnRBdFFZbjNORHBTT2daSEh3WnZiTXgwX3NSNVFUZF9KcG1ZT1VHSldqekFJVVFBSFlBcXQteWVCWWc3T1Q1RTZrdXFTT0V6bUtRb3dFRk1hNmZ3?oc=5"
+    },
+    {
+     "nome": "AJ Notícias",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUJoR1lsSGNtdGVNYmtBQWJaNGxJXzFTNFR4dEI1WVN2dVhlSGcwS25BRzRadEh3elNLS09KekU5R1FaTlBjdVF2WG5raTFUUXRzczZJSzhnM1V4WG0ycHMycEs3LWRRR0R1T0ttRDk3c0h2SzB0eUpwZnBySC1fcnBVVUZLaFRNV3VKbzJvdVpadVdRZGcwazlFa2xFTWxPaTVpYl9R?oc=5"
+    },
+    {
+     "nome": "Agora ES",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQclR5dUlWZWV0a29MM3M4TGR4cVl0T0J1OGtvT0d2V2RIZ2xnRjlCWUtRdTdmNnlrME1ueG9jYjZmbS1FcWp6Q2hQVWtuWDEzVTBONE1XekZib2pGRElvemNOT01McEJNd1JEckd2Y3pwSTFsUWhUV1ZGMnhBY1JTV0JOZ0ZVd21GX0dNd2ZJUTAxdEtYTkVTUkRjWVNnalpZalE?oc=5"
     }
    ]
   },
@@ -3145,6 +3095,18 @@
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13Uk10aWVVdUg4dHd2N3ZoeDVrbTVOWV9fdFVPdUFkb2lJOFM5bXRmekdQbkhIR3d1M1JLRURZb1gwYXduMnA4dVZXaEFRVVd4X1Q4bUxfQUh3bExJNlk2eVZlZjNwbzl3OFU3X2VKVGJYU3FEQ1EwSw?oc=5"
     }
    ]
+  },
+  {
+   "id": "347cf22a41c8",
+   "titulo": "POR ATO DE BRAVURA E EMPATIA, SARGENTO DA POLÍCIA MILITAR CONQUISTA PRÊMIO NA CATEGORIA “HERÓIS DO RIO”",
+   "tipo": "cobertura",
+   "uf": "RJ",
+   "publicadoEm": "2026-12-03T19:28:09.000Z",
+   "fonte": {
+    "nome": "PMERJ",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNODJ6aU5TbFF0ekNOb0ZsVzVmcUZwU05HNDYxUjlyNXVVaXJhTW5Wc3NHWlh1WWUzOTYyaVVQSnJKZnBaOEVLRkV3VGU5c2hqWXAxVjV2Z0dKRTV0bW43N3Iwc2hTZ1dzVElac1FDWjJuY2VWZUZxV3h2VVpwdk1hdDhKZTBlU3hNVlUwZ3RLZzRlclBsUkJpdE1lQ3lwV0FJbDN6NVNDSGdQaXRqU3N0cUNCZ0FTSW9GT0Nib3MydUxnLVRhRjMteko3QzQ?oc=5"
+   },
+   "cidade": "Rio de Janeiro"
   },
   {
    "id": "b106feba3670",
@@ -3339,10 +3301,6 @@
     {
      "nome": "Vermelho",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcGp2cWpYLU9VRTVsMmprakRQSEQ4UUVVOTcwODdkMzNRSXBrbEhLNS1KdWZYcXFfQWFjYkZVZExkaFNPWHJISUJTNHdxTkkwQ2hsMzlKSUt5UXo5LTlOMkpfT3ZkbVNTcW54OWRrd0owczlTaTcyck5WMVZQUkFHRVVxQl91RWFSNmN5VGxadjlvVHNaUndQVkFBRmlucC1zdWh5WTdZa1ZFTHZHMGtVMlln?oc=5"
-    },
-    {
-     "nome": "CONTEE",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRmZOdGZBcnF2NzNsYURlV0sxS1VwMm9zVmVlM0dZcmlhRXJUNF9GTUpQX0dJNl9zVk9XUllwVkYxTTZ5V0RJTXh3MDhjMzUtd1pBVm5EVTlZMWxhY1NuOUp1RWl3dzhoV3B0MUI0R1J4cEVaRmdySEpfOWx4MDhISjE3T0FJOVA0bmNzTTZqZ0xmUlVScGdMbkxFQ3ozdjNS?oc=5"
     }
    ]
   },
@@ -3393,7 +3351,7 @@
   },
   {
    "id": "d295de6fa1d6",
-   "titulo": "Sindipetro-BA realiza protesto após acidentes com trabalhadores na Bahia",
+   "titulo": "Morte de dois trabalhadores leva a protesto e estado de greve em unidade da Petrobras na Bahia",
    "tipo": "cobertura",
    "uf": "BA",
    "publicadoEm": "2026-12-02T12:39:16.000Z",
@@ -3414,16 +3372,20 @@
    }
   },
   {
-   "id": "2f1f7722408f",
+   "id": "a87b6e5dac16",
    "titulo": "Passageiros reclamam de falta de ônibus e filas em novo ato do Sindirodoviários-ES",
    "tipo": "cobertura",
    "uf": "ES",
    "publicadoEm": "2026-12-02T12:28:27.000Z",
    "fonte": {
     "nome": "G1",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXczdnUzeUZEUDBhTGs0M25icV8wM2NlQ2FUMDVhblBseXRKT1FTYmVpN1dnLVN2MFRnX1FxNVdRd25XOWYzZ1BTVEFaWXRPU1pYTXJoelRJNGVFalZMdlZFemVMSlE3WGM0d0lLY1VCMl9qbHZyeFlkRktPYzZDMjF2YzgwR01TMXhHZXB3UHFhWnQ4eHAwcmpQZ3VNSE01YkFzUlRnbTlsTmR6VHB0eXBPd21Xb09sdlI1Vkk1WWJ4TGZLMzdJUnFITG9PZjNjSVhIXzI2cXo3S2ZOLUZ3Q09jY1ZXcTZsSlY4WnRSZUFMak9ha1BVdXN1Qk5KZGJW0gGAAkFVX3lxTE5ldzN2dTN5RkRQMGFMazQzbmJxXzAzY2VDYVQwNWFuUGx5dEpPUVNiZWk3V2ctU3YwVGdfUXE1V1F3blc5ZjNnUFNUQVpZdE9TWlhNcmh6VEk0ZUVqVkx2VkV6ZUxKUTdYYzR3SUtjVUIyX2psdnJ4WWRGS09jNkMyMXZjODBHTVMxeEdlcHdQcWFadDh4cDByalBndU1ITTViQXNSVGdtOWxOZHpUcHR5cE93bVdvT2x2UjVWSTVZYnhMZkszN0lScUhMb09mM2NJWEhfMjZxejdLZk4tRndDT2NjVldxNmxKVjhadFJlQUxqT2FrUFV1c3VCTkpkYlY?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLU9VVjlaNV9zd2RnZ214ODAwSXFDS2Vjd2lWd0pyZnhyanNkMTVCYm9pZDhTZU45Q2Q2ZWN0ZUVpc0tJd0dSSWRteHZpRUo3b2FjbnFQODMyR2JfVGpGdU5hbUN2bzZNNjF3YzZBSk1HRXp3OFJoODFPam5BNFFmTVlhdTlVTC1XTXRvZG9VbTg1Qm10SUNfYjE1aC1qVjZVb3JqRGEyalZUM2VoYnd5dDk3Um1zdDZFR1RJcl8xYXg5eWpiSlRySDk3N3Fna3ZFOUlWNWwwelNFanhGYUxCMVp2dDA1V29sVDRDbFFTUTJ4UdIBgAJBVV95cUxOZXczdnUzeUZEUDBhTGs0M25icV8wM2NlQ2FUMDVhblBseXRKT1FTYmVpN1dnLVN2MFRnX1FxNVdRd25XOWYzZ1BTVEFaWXRPU1pYTXJoelRJNGVFalZMdlZFemVMSlE3WGM0d0lLY1VCMl9qbHZyeFlkRktPYzZDMjF2YzgwR01TMXhHZXB3UHFhWnQ4eHAwcmpQZ3VNSE01YkFzUlRnbTlsTmR6VHB0eXBPd21Xb09sdlI1Vkk1WWJ4TGZLMzdJUnFITG9PZjNjSVhIXzI2cXo3S2ZOLUZ3Q09jY1ZXcTZsSlY4WnRSZUFMak9ha1BVdXN1Qk5KZGJW?oc=5"
    },
    "outrasFontes": [
+    {
+     "nome": "G1",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXczdnUzeUZEUDBhTGs0M25icV8wM2NlQ2FUMDVhblBseXRKT1FTYmVpN1dnLVN2MFRnX1FxNVdRd25XOWYzZ1BTVEFaWXRPU1pYTXJoelRJNGVFalZMdlZFemVMSlE3WGM0d0lLY1VCMl9qbHZyeFlkRktPYzZDMjF2YzgwR01TMXhHZXB3UHFhWnQ4eHAwcmpQZ3VNSE01YkFzUlRnbTlsTmR6VHB0eXBPd21Xb09sdlI1Vkk1WWJ4TGZLMzdJUnFITG9PZjNjSVhIXzI2cXo3S2ZOLUZ3Q09jY1ZXcTZsSlY4WnRSZUFMak9ha1BVdXN1Qk5KZGJW0gGAAkFVX3lxTE5ldzN2dTN5RkRQMGFMazQzbmJxXzAzY2VDYVQwNWFuUGx5dEpPUVNiZWk3V2ctU3YwVGdfUXE1V1F3blc5ZjNnUFNUQVpZdE9TWlhNcmh6VEk0ZUVqVkx2VkV6ZUxKUTdYYzR3SUtjVUIyX2psdnJ4WWRGS09jNkMyMXZjODBHTVMxeEdlcHdQcWFadDh4cDByalBndU1ITTViQXNSVGdtOWxOZHpUcHR5cE93bVdvT2x2UjVWSTVZYnhMZkszN0lScUhMb09mM2NJWEhfMjZxejdLZk4tRndDT2NjVldxNmxKVjhadFJlQUxqT2FrUFV1c3VCTkpkYlY?oc=5"
+    },
     {
      "nome": "G1",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGlDTFU4TVZQc2JZSWJCTFozZ2dROXl2NG51bGZVS2tvVFNYMnRiWnN5YklBS29qVWprUU5lR2Q2RmkyVmFOUjRORTgycHN2b0t4NW9qQVdxTUVzbG5sTFRiQVlCVkktak1Ga3pGRDhHVUZEeklhN2IzMkMtYzNuTVZ1d0lJLU5MMWlackoyQUlKTVFvUndKSWVRaEdlczhsMnFZbGJIVmtLRXBKWF9jREVBTmxjV1VNWEUxSlRnXzFqRFlwM1ZHcERrVGFiNW52cl8zeGlNSdIB5gFBVV95cUxNLVU0OElDbjZhZFFxbHlETXFxVVpSaUlRUDY0SVBTOGhDSTRReDdPQlRya0tRUFVHb3ZBQXVPb2hwbjFINWxoUENFUXJCZWRlM1pfM3pHZ3NoR3M3RWF3TjFWYTlGSXZtRUp2MmtBdEg2dFdaMmdQQmp3d19tdUtWekExTzBiQ2ZTSXhrUW1zSVdMQ1VPeDNDd3UybGtWSUJSSFdYVGpnSDVrM2tqbnNMclMxZjZ3NThsdEFSQnRJVTR1SlRVYnZWa0o2WTk1YkFSS3FmWlVjMjZJbkRLNzNIcXR6bXNNZw?oc=5"
@@ -3440,13 +3402,7 @@
     "nome": "Portal SGC",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mcjhzV0pfMndYb1BKeEJXZXBpMVlBTTJEaFpfM3dPRTNWeng1TWtGblJ4RTZxQ3JkZkpDZWJ0bWxwQjdJZmE1ZE5vdw?oc=5"
    },
-   "cidade": "Porto Velho",
-   "outrasFontes": [
-    {
-     "nome": "Diário da Amazônia",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUl4eWk1S3dfcjMzYlpSRkZ2cTlnUnBBWkNVZUpDeDlWUFFyamJZWXhtNS1Rc2JXQTBTTFBUQjZaQ0F5UVhkVEZXMEd2VGVzcXZ6aF9aZXE5WTJwNXhuZ1VaVWRHbkIzNUhuekRNSHRRX1QySFp1b21FYjNrOHE5dXFiYmJDcUotWHBQd2FjdTdNeHR2RE5oVlI0d05GOXQtWjZmampmcFlJRGpkUW9tdTdITGlUVWtvZm5Qb2d3WFk?oc=5"
-    }
-   ]
+   "cidade": "Porto Velho"
   },
   {
    "id": "7be19f00dbc5",
@@ -3459,88 +3415,6 @@
     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUEQwQnpWdzVvMGtfTFZvU28tQnExVXREeXNyVjBqWHR4cmEyeHYyQjE0cEIzaUZlZDIyXzhHSzVoR0NNcXpTYVItOTFITE9pT0lEMHBFVENOd0toRWdVcDM3SUxZS0g0cjEyUlgycTVEcUsxcjJRS3RHcXRlLWRVeWMzb3g3SjVhOGFwaWF4VHpFbnkyNExjTTVpcGpjOFZJZkxwZ0pybmNpZGdkd3RSWVZiUnpaV002Uy1LRVF4UDFPZFFXelF6dFdyXzdGQ01wSjJKWXRfanotLXRMWDRtZ1NlTGp1M1pYMzA4QzZHUUltZW5nV0dyNURxN2lMQlVfd0ZBUEJDY0h1QQ?oc=5"
    },
    "cidade": "Rio de Janeiro"
-  },
-  {
-   "id": "b22eabbfc1e2",
-   "titulo": "Lula entrega títulos a 17 territórios quilombolas e contrata 215 casas em ato pela igualdade racial",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-01T22:33:43.000Z",
-   "fonte": {
-    "nome": "Hora do Povo",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRGU0TGV6bjdTTjV6aTJEbzZUZ0FPSzZkRnJzT3NvSzA3Q3RfMFFDSFh0Nlh0MnVFc2xiNm91dzI2eERpSDdVQkFId01sM3duclNMMDRicjBKRmNHdGNPbUdYbzFacmJjcmFNdU5jTGxCMkY3Z3VaSm12ckdaT29DUkJ6S0tFaXdjQ0pyMFYxTE9SMlJLelh0RE9ISkJua1RhTVp0VUMyTm41U1p0SjhrZG1reV9DZ3lkYWN4Y0FYZVNqOW4t?oc=5"
-   }
-  },
-  {
-   "id": "e500a4d88b6c",
-   "titulo": "Ato solene na Alesp reafirma apoio e solidariedade ao povo palestino",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-01T20:23:00.000Z",
-   "fonte": {
-    "nome": "Assembleia Legislativa do Estado de São Paulo",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQME81NTJ2bTZEWDRIaUs2b2NmMXZjenlDNGF0eFZ6bGE3SkJBYkl4UkpXd3Q0OThValA5bm4zV0VQbUNwR0dFOHItY192VDlrR1hyVk42WENVaS1LS3BEdTdLWUNnQkJvZkxtR3UzLTFFam8wdVF2OFd6NjBqMmxjTVVpdzA3NDJoY3d2a2NLUUVfQmVMRnUxT0hLMFoxWWh0YkVsYjlrUjh6R1NpbnBIMFdGZw?oc=5"
-   },
-   "cidade": "São Paulo"
-  },
-  {
-   "id": "fa0470320ea0",
-   "titulo": "Pela vida das mulheres: Cristo Redentor de Araguaína será cenário de ato contra o feminicídio",
-   "tipo": "cobertura",
-   "uf": "TO",
-   "publicadoEm": "2026-12-01T19:24:00.000Z",
-   "fonte": {
-    "nome": "AF Notícias",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1djLUF2VGVRWW1pWmg0SmlReTl0eHpSZjNyeS02blZZWXRORE1yY1NtRTVBVndkNnpCV2FLVFpLT0xudHgzVlo2S3RNdUNIc2g2UVlkZ0p0c1YtZEJGb2IwS0pyOV82WDk4b0szeGxlN1FXMHhQLXh0YzhTeWJCbk45WFhiYUlvVmhLWGtJNFZ5ZUl4WlVHanU5Q2JVM1oyYkh4TUNaMHV2MFEwYl9LQWZtQVFvTmJWTjBKUl9FYmxhMW9l?oc=5"
-   },
-   "cidade": "Araguaína"
-  },
-  {
-   "id": "2fe9301fecf6",
-   "titulo": "Ato em Florianópolis protesta contra ameaça de despejo à retomada Laklãnõ-Xokleng em Três Barras",
-   "tipo": "cobertura",
-   "uf": "SC",
-   "publicadoEm": "2026-12-01T18:23:48.000Z",
-   "fonte": {
-    "nome": "A Nova Democracia",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdnI3N3ZaMkRsZVJtcVdoYUNBenhzS1VvMFFYWG1IYTFfOFpXNElNSnAyQTR2b1dDY2hza29NV1o2bEdOY3N2cC1YVi1vRVYtME85cTlvZXZCdmsyWHNQZTdNcW95RUxTOUJ0QTlwY0pnUUF3UHowWWlBZjlRM1RpekhmM0xrTmJUc2RjWjJDb1RDeVZSUFZMaE1kakh5Sko3a3A0VXNYc3ZGTmhweHU4ck1JOWxZeG1VM25qRTd6WUFZYXBtQ0Fj?oc=5"
-   },
-   "cidade": "Florianópolis"
-  },
-  {
-   "id": "ba537bfa00d7",
-   "titulo": "Trabalhadores do transporte escolar fazem protesto em Governador Valadares",
-   "tipo": "cobertura",
-   "uf": "MG",
-   "publicadoEm": "2026-12-01T16:04:00.000Z",
-   "fonte": {
-    "nome": "G1",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUTVIb2QwdkNUUUVmeXZRR0ZLLUhKeTVUUHNES3pLMUtHQU1VcnV3cjJVaTNRWDJWb04yZDlYeDlvRTVsejI2T2x1VE9CWU5vSTR5VXc1NlJEc19CRndjMS1xQVJGQ19ObW1yLTJxWThBZVBpXzRpNHpYU1VncF9JS0U2eFFxdnFkcS1VY2twNFllWWs3Z0VuY0FBNHNHYUgzVzhyRGRRa1E2WGg3eU9OdE1aN3hWMDVvYXNZMlpxQW9xSUNQaU1VNk5WMWdlUkx1NHlqblpsZVNxcXh0Y19KUWUxMNIB8gFBVV95cUxQX194TmEtaVhBNXpfRzQ4T2FsUkotRGszU19xT1lZQ19jZktNd0xrOTVZc213bEJaaU5BRElUMmgtZUZTd0hRSHh1d1JaMm0za3JRdkNLUUZ3UmUwSmtQaW5OLTROSk1aZHROcDV0LU9YYzZTajdhV0VtSlBqcS1XdlZaRFRGcWNBbDJnU0FNOEt6TVF2NTVldkxSclgxWll2cWlUVUxtTXUwbFJFZ1phSjNzN2lqa1Utb2wwZGZybjVOLUJ1bWtzTUNJTFhCNlJqTTA3QWRRU0Z2Sm52TFFFeG8xYmJDRXZrMmExZnR1amRPQQ?oc=5"
-   },
-   "cidade": "Governador Valadares"
-  },
-  {
-   "id": "ae2e6044c802",
-   "titulo": "A formalização do protesto foi feito pelo Sindicato Nacional dos Oficiais de Polícia, que diz tratar-se de uma \"violação flagrante do princípio da igualdade consagrado no artigo 13.º da Constituição\".",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-01T14:17:36.000Z",
-   "fonte": {
-    "nome": "Facebook",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOHYyOHpTMGw4RUlGTDFZVUQ3SHY5QTd2dWMwQnl1c2Y0dW9MTWVlNExNRE5WcVptdUYtaWhtcWZpLWpmVzNHMXVfa3N4X2RhVjR3SGczV3h2VGQxZEU1UWpCejFQc3diNHY5bl92QUV3SnY0NDlueDNlMU9qV0p3UWp3ZmhhVkUzX3BMcTNDbGwtUlV3aEs1N3BIeUlrY3dmTXlpbDVZNDlMRjQ3ZE81MllBZ2NGVld6ek5IemVITmYyTmdnRF9CR1RIb3BrakppNnNZaXFJV25VRU43cUpMbmZ4NEZjd3pXamdRdlVB?oc=5"
-   }
-  },
-  {
-   "id": "4ced26815106",
-   "titulo": "Ato Brasil pela Igualdade Racial encerra Mês da Consciência Negra em Brasília",
-   "tipo": "cobertura",
-   "uf": "DF",
-   "publicadoEm": "2026-12-01T13:34:09.000Z",
-   "fonte": {
-    "nome": "G1",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcnZoY0tXN0dqcGRORTdpT1hnNkxiVkJiQ2VMY1V5d25LZjc4RlFzVU1NNHphQlUwRlhQSi1XT25pQlpERzhyZExwUVhNSlhzZXlYdTBibUZmcUlMcUl5QXNDQndFYzdMN1JZN0REUk04d01wNldIUHdPUGpBLUgxamF5MWhubUFVZTVsYXVUc21PYktrSF90SWVhZGlqajRLWmRIaVh1Q2VuVVI3a25qWDFvNzhYWDdvVTRJSGtQMzhBWl9YMzhYRllzckw2bXU5VlF1cW9scGdtZFQ4aW5HbHVtZHp2MTAwLUHSAfgBQVVfeXFMTUFER0wtNTdlbUFKWUFJQjMzTkhvdzdqTWY4UWc3cldMT05iUU5FYVdjWTNDQmdOV3ZoQjVrR2tLX3ZpVks3bnpnZEFpcnBETzk0RG82R0RhQ1pxejVMb2lBRldQc1VTRTV2LXRTTFNDZkF6LWJ5d2xvTkk0T2twcy14STJnd0hPWHU5RXZSRVlKZmtEX3RHeU4ta1BDSGJtU2d5M1BWS0JPMmRWaG5JZFJmdDFyQWtjc0xiRGhMb0ZHZGZfRzNmbl9NTDJkdkQ5VTFsSC1wWm9VeWkwUHVzUW1OdVlZTnVLOFdEQTZXbTNUTWlhYU41cHg?oc=5"
-   },
-   "cidade": "Brasília"
   },
   {
    "id": "5d454ccd5bb9",
@@ -3648,65 +3522,6 @@
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOGtQcU5DWEpOMFZEaUJacEQzQWU3UjJNZUJVRVlWLVM1U1RhWV9GTmI1eVpMbjJZSGNSd3JlNll3N1Z0WjZLbXU0Mzg3VlpNYlhTcnk5dWlEbVdibVM0TUpXV215WmJzRjhvRDBUY1VKVUxVVVRDTkM3cWpNemZmcFRRcW1jMUFRaFZ2N0J5d2JIdFdpU093ckl0dFlKZm5ybzdtYWo1Z1plTVpscmZnSFVkSUFWT3FlN0RYZFpXME9fOHVU?oc=5"
    },
    "cidade": "Campinas"
-  },
-  {
-   "id": "66d4889e8110",
-   "titulo": "Banco Inter dispensa mais de 200 em Minas Gerais e sindicato organiza ato",
-   "tipo": "convocacao",
-   "uf": "MG",
-   "publicadoEm": "2026-11-24T23:43:33.000Z",
-   "fonte": {
-    "nome": "Brasil 247",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNGgtSDZ5VGZaY0NzRU5fRDZWX1N0M2RiRTZxQ2YyNXJCQkxNQVhvSnhvcTFFMV8xM1RIa1RxRHNPRzdhSUxsN0luR1RaR2FKZFI3eTl2ai1lQ1pUU19VaVVQd2doOHgyOVJKMGhudmRWR0owZF9OVkIxakRxbkZaeVVkWnBxbjRGa3B1QTVLemF5NFZUTjRvX2ZZdVBNZ2ZSWHI1alNsRnR2T0Q3RlE?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Lavras24Horas",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQzRXbHJCR3lDU3F4ZXcwUHN5TlNOU19YbHA4NVdPYnNnTmRFMk1QVkZfenlmenN2VnJDRG9WaHp2ZHJ5NmdHVXI2eWZSRHdVQjN0N1M0VDJOUlhvUmxialpsSWs3VkRlYzNsTnBkVWZJN1c5MC0xaG82Vy1yZ3gtLTZlcnpzX1FFZXFxbHVSRGw0R3RSbmRkdDkyNy1Eb1FLX0tGQTM0NzhEbXJmRlZTa2NmSVdzX3ZCNDExOTc4Vi0?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "0f854c33eaf4",
-   "titulo": "Após assassinato de motorista de aplicativo, trabalhadores anunciam protesto e fechamento da Ponte Metálica em Rio Branco",
-   "tipo": "convocacao",
-   "uf": "AC",
-   "publicadoEm": "2026-11-24T21:14:02.000Z",
-   "fonte": {
-    "nome": "A Gazeta do Acre",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOazZhT190bWdtX1lJeTZzMlg1ZGNoWnFJX3JVdmM1ZzdBVVZvaEliVHZVYWhGNGViTmhfRnR5M3VRSUdkMWluSG5HTURVcVhNc3g1MEp5TGpoRllvWlhhNzdBM1VYRmpJLWl4RmdQeWllbmwwdWdOcE1TN0RuLXFILVQxM1VvYXZ0MFJNbW5ZX2hKOVdiNGNnZjhsTHZJNmludVp5SzF0bTJWM3JGTWpYSGFad2VaZHl4Z1ZqWURnVHhiYzJOTTYyWXZXVTZucUZJVjFnVUxsOUJySVF3eE45TUVLdjczRUcyeGlIQng2T3ZoRFl5ZXhRclJVWUUzZFZMOWRsNUJQSQ?oc=5"
-   },
-   "cidade": "Rio Branco",
-   "outrasFontes": [
-    {
-     "nome": "A Gazeta do Acre",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXE2aFZLcjNjbnd3T05nM0lsWklKN0NOcGw5anZTYUdQaC10THB3Y3lpeGJoclJicHJIWWo1bll0UlZtZXFOMjVaMVhXRlNNX1U4ZmNMbEotSE5pczV5QU5nMVBCLTVjZ0pMVnZpVk9WM1o4R093R05aOHpGcHR6NTVhS1d0WmIweEJPMGtPLUFxSVNvelU3eWtQNGhXS3dXMzRkTEF6SDNtLTcydXh3MmlqN1lfeGJIN2FRS2ZlQkIxTjZlVjA4cDZoTFlkTXI5eVZRelN2MmtwZ2tBc2JmYnpmNTVvdVhLQmpFMlM0ZVFPVDBTR0lVX19Zb0ZTM1k?oc=5"
-    },
-    {
-     "nome": "A Gazeta do Acre",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRE82cVFkdG5SN0dIMnV2elFTV1R1M1dFUXRac2lFcXNyNEpfR0tYRkZLZlF0akFpLXliM3AwWEhvTm1SR2luOHlYX0J5MlQ5ZU1SM3N1QTQ1QlFIbGJMc2pkTS04VDE5WE1HWlhybVh6NFdJbDVrdmRDejVVXzZidTJlY1JtcXpvTHlieDdPUmNEMEg2dUJod2h5OWNieUJlcktYZ3BkXy01YVRLUUF0Um0ySmVTNndIOFlBNkhMYm9pMjVJdDZmX1ZmaERsejcyX19OaWtRZEhabFZfdnc?oc=5"
-    },
-    {
-     "nome": "ac24horas",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU21nRlpEbUFBUDdldEpXMi1JbUhsb0kzLTVBUldJdXlQVmw4aTZrVzFETnpEckJmTE11cUJPcGg5VlBLNUhCTk4wd1pHcTRBaEVjOU5qQ241aC1NYkoxZ01pSkFQMmxVRmt5SDdkWEw4ZzZjbkxXNzRUUTVuZXhrRm5vZkdpcmZ2WkFDekx4aDFPTTFISHBuS3kyRDhrcnBa0gGmAUFVX3lxTFBrYVREeDdKcnFoaHpjR0FZdkZyQVFTWjlyLUFtMG5ybTAtRDJYU185VlB2MGNBZWk4cUVkcUhqeWlZY3Q5MlVvSVp4MzBSRHhlU2FVcDM2bHp2VWtDSjFEQWhKR0txcXcwci12eUNDME51Z01QX2RYNGRQS28xRHBJZmpzX180NmRFUDI0bE95aXUwM01EN2VjempPdThIM3RZYlRLRkE?oc=5"
-    },
-    {
-     "nome": "AcreNews",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMXJlc1otWGo4VEFVYWZndXhFUnhMQ3p6ZG5EaFYzZzVqenVNWVJxTjJESGVBVXhFRnZRSmM4SnpueDlneU8xMXhfZ2JyNi1yak85bS1zRTc0SUNsOXpnZUJRZEVBdjlfR0ZSc1hqYzVoTkFyc0JielFZeVhLaFlEZ0NfcWRjQXd4RUdRT2k1bVprX1VXM1NpMHRRSm03QmdMQk95WU9TRjFmdHVOLUZWaUJ6alJiXzNxdE5uOWlRejk?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "64ab8988d01d",
-   "titulo": "PT-AL organiza manifestação em defesa das mulheres em Maceió",
-   "tipo": "convocacao",
-   "uf": "AL",
-   "publicadoEm": "2026-11-24T20:30:23.000Z",
-   "fonte": {
-    "nome": "Folha de Alagoas",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa2FDMTYzOHdzb0ZZVThpbWFBMmVyTzhqSHJrQkdnMU1tZXBFWl9mZ3NDRjZoVGhrS0FWSzVKb2U5TUNKYU5Ea2QzRzZjRFpuRXF5ekNqVG83UXYwa3BSVnFYVmlnT3FNQW5qVzgtQkd2ZzZaN3hDc0VBa1gtQzY5WHRKVDI4Nm1VRkNlSkFxY2R3VXBkdU5NaDZ0Y3JrX0psaEs3ZNIBqgFBVV95cUxNeW9qTnZOM0dSS1pPdjVXRVo4VGVIeFltNkhOYWV0Vl9wWk1jOFpnTXFjckdRR00zOEhnS1BRRUtyTXNnY3NEMWM2UUJfVk1TMkI2TDdLM2RHeFRWV29HeVN4YXU3TkV0UEpPSEc3MGJzSFhIeElUUWlhY1ZVZXFoZEpUZENpRGdzd2hNa1ZRTlItQWxrVlljYm9iX1pPbFRVSG43QzVNZ1FCQQ?oc=5"
-   },
-   "cidade": "Maceió"
   }
  ]
 }
