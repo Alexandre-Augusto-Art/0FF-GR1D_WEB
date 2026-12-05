@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T17:58:48.762Z",
+ "updatedAt": "2026-12-05T01:23:09.146Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,103 +21,103 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 9,
+   "manchetes": 38,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 15,
-   "atos": 1
+   "manchetes": 43,
+   "atos": 2
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 10,
+   "manchetes": 39,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
    "manchetes": 56,
-   "atos": 1
+   "atos": 0
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 56,
-   "atos": 3
+   "manchetes": 53,
+   "atos": 2
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 30,
-   "atos": 1
+   "manchetes": 52,
+   "atos": 0
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 9,
-   "atos": 4
+   "manchetes": 17,
+   "atos": 6
   },
   {
    "busca": "ES",
    "ok": true,
    "manchetes": 61,
-   "atos": 6
+   "atos": 4
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 56,
    "atos": 2
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 41,
-   "atos": 2
+   "manchetes": 48,
+   "atos": 1
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 27,
+   "manchetes": 51,
    "atos": 2
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 26,
+   "manchetes": 58,
    "atos": 1
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 65,
-   "atos": 2
+   "manchetes": 68,
+   "atos": 3
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 47,
    "atos": 2
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 54,
-   "atos": 2
+   "manchetes": 49,
+   "atos": 1
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 48,
    "atos": 3
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 55,
    "atos": 2
   },
   {
@@ -129,80 +129,80 @@
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 56,
-   "atos": 5
+   "manchetes": 59,
+   "atos": 6
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 62,
-   "atos": 0
+   "manchetes": 64,
+   "atos": 1
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 47,
-   "atos": 4
+   "manchetes": 53,
+   "atos": 5
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 12,
+   "manchetes": 45,
    "atos": 4
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 5,
+   "manchetes": 37,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 31,
+   "manchetes": 64,
    "atos": 2
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 29,
+   "manchetes": 56,
    "atos": 11
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 43,
-   "atos": 2
+   "manchetes": 44,
+   "atos": 3
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 51,
    "atos": 3
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 52,
-   "atos": 7
+   "manchetes": 53,
+   "atos": 8
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 53,
-   "atos": 9
+   "manchetes": 54,
+   "atos": 10
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 22,
-   "atos": 7
+   "manchetes": 49,
+   "atos": 8
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 58,
-   "atos": 7
+   "manchetes": 56,
+   "atos": 6
   }
  ],
  "eventos": [
@@ -280,6 +280,19 @@
      "url": "https://www.instagram.com/p/DfrtwM-xQEb/"
     }
    ]
+  },
+  {
+   "id": "8c4263a3b562",
+   "titulo": "Associação realiza caminhada pelo fim da violência contra a mulher neste sábado em Palmas",
+   "tipo": "convocacao",
+   "uf": "TO",
+   "publicadoEm": "2026-12-04T21:02:48.000Z",
+   "fonte": {
+    "nome": "Atitude Tocantins",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQVBZV085ejh5V0pOVEptRk50Z1NjZTVOU2NCdmJCSGZqQWZ3cGlfWWZINkJrZFJsQ1FBT2gzelgzblN4b2tZdkp1ZTFZSUw3RHFvR2NoVUpHZ2J2V0xnS043QS1qZWdubkZMRWlBcDZDSjB6a2xlanBxUkZmbm96aVBIWThEUGJONTVKZ1B6OTlzZXhLWmVCYkJCRlE3RlNxQjZnemlucW5tTV9pZ3BTNVNMbXpKeWJZT21LX2pxNA?oc=5"
+   },
+   "cidade": "Palmas",
+   "data": "2026-12-05"
   },
   {
    "id": "bc86922844d9",
@@ -1017,6 +1030,10 @@
     {
      "nome": "Post da Bella Gonçalves",
      "url": "https://www.instagram.com/p/DgLExIGORX5/"
+    },
+    {
+     "nome": "BHAZ",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN1IwTms1bkdwNXRkYVF2SHBrcV9PcklRbDlUdzdXOTc4N2c4aml3dzFELWNfa0xjYjRTY0pObENDSVZHZERWNGNHeDYzTldxVFppVDhnV3JWc2ppckV5OXlIOGRITjZNRHM5ZUhWb1NndmF2Qms5OElrbnA2VkhEMmIycVlXQ1RyZ1VKRlpVRlFJQ1VpYVFoVjI2TTN5S196ZEd3SmlmLVpFT21v?oc=5"
     }
    ]
   },
@@ -2984,6 +3001,29 @@
    "data": "2027-01-12"
   },
   {
+   "id": "765eea1ec42d",
+   "titulo": "AP: manifestação de trabalhadores na porta de prefeitura acaba em confusão.",
+   "tipo": "cobertura",
+   "uf": "AP",
+   "publicadoEm": "2026-12-04T23:29:00.000Z",
+   "fonte": {
+    "nome": "Metrópoles",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZVBGWldqd2U2RHdCVWlKNkZEVXRYaXJJRy1Bc211dkhpR1R6eXFaYlBBN0pmMHJaWjFsOEVsQjlONjI3dXZDa0RuT0R4eFZUN3M0LWlKMWhaOUVEYm1ybW9XQTJiYldKVkFvNk1vWldoX09FQVIwOWtsblhpTWx3THBNNjJnVzBocWFsRXd5cVF5dTFtWUdmMTNHQnEwZjNOQ3VtaERBa2Roelk?oc=5"
+   }
+  },
+  {
+   "id": "0578b5367a50",
+   "titulo": "Profissionais de enfermagem marcam protesto em Juiz de Fora",
+   "tipo": "convocacao",
+   "uf": "MG",
+   "publicadoEm": "2026-12-04T18:40:00.000Z",
+   "fonte": {
+    "nome": "RCWTV",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQktKUGo5Q1hXTURPNDhBWGpBNHdtN2hMS0p1N2R3YWVPTTNmZFpTbjhqaFhHNzE2QldPMHRpMEVsMDJGcDRXRjZZS2VTV2NoQ0ZIWlV4XzlqdzFQOW5OOXNGbEFTcFNzZUNPQnpPUEtzWi1NbG1DN25YZ1ZwSlh6cS1WV0FFeXVUYzdwOHhreklMbVBnU2lJ?oc=5"
+   },
+   "cidade": "Juiz de Fora"
+  },
+  {
    "id": "6173fb196496",
    "titulo": "Motociclistas por aplicativo organizam protesto no Recife pelo fim do IPVA",
    "tipo": "convocacao",
@@ -3016,7 +3056,13 @@
    "fonte": {
     "nome": "Plantão Brasil",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUmgtazRXLVNhTWZSLUJRRUlha092ZnZ5LU1Bd2Fhb0hpTjItZm05VjVOM1NtSG1hUGNDb01TWTNjTEJfMHpsMzBBSGxLWF9XWmZyRXhuaGt5UTJxN2xPeFhzUUszMlc0b1pVTjhyWnhERmdTVWJoUUpvSUdRUE5hTUcySVk0UWJjX3RaeXgxbHNhYk12dnZNS0FBMlBoNkxjQS1mLTJ0RVF0TDlWU3UzRWVqSnh2Uzd3S1JvcnlDb3BWV20yR1oxcEZMeEw?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "www.plantaobrasil.net",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SVWs4dDZJb2xQTVotN1Y4TDdUa2ZobjNrMUVJTEc1UmtiMGVRVVhCZE1KVmlZSWV5ZE1jX1BxeFhvcW9wckt5ZkxGQ2U0akI4Uml2bktnNXA?oc=5"
+    }
+   ]
   },
   {
    "id": "afd9ee11150a",
@@ -3031,6 +3077,10 @@
    "cidade": "Brasília",
    "outrasFontes": [
     {
+     "nome": "Rio Verde News",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjJBeHMtaXluTnpuRGctSktLUmxBZVJKSlpHbVdpdFJDRDgtRl9iOS0zcmFjbFZzWkppN3Jqd3R4YURQNGRqazh0bXBQTFktdlUxRkpTVVY1VFF5V3ZhNHAxRzF6MW5IbmpJWkpibElNWWtVNXRjVlhGQjRXVU1qOExqVDZkOXh2TkpRZEZiUnlUdnd5QVpaWGtwUVNzU291QWR5cmJmNGVHZw?oc=5"
+    },
+    {
      "nome": "Agência Brasil",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV01CbjA2VnFGOTdPaUg3MTQ0ZnpFUnktQXhiSW5pTUR0anFzR3hVV0xxOVc5S21nUTBWODY1Z2RteVh2aXdES1N3Rng5U1RWLURWZm1yTW1iWUJSNWdzc0VMbjhOTnBxejdZejdzcC1RWEhfMkJlWU1QODIwc09sT0hYSHZlTHhMX3FlU2FQUXpZcVlvQ3pBTEMwMnNkUUlUX3pKR1JwSUJYbGVCMDdMODYtMzBvOEFKSGs2VGFR?oc=5"
     },
@@ -3039,16 +3089,12 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU3dEa0lOMUZxUGNlLWllMXlINUlVSlJrOGw2SXE0X1dkOHlzSGc4VGpFejA2MW16UkUwRjh5MFdvWnF4YW03cjB5aWFaOGhKUUs5VkR2NVVQcVZVZGt4NnVoVmo2WVZia0Mzb1QwYmtSaGJtNGlQUEpfZWtJSXJCRVpEMWdPQ1RtWXJfZldMejl1b0F2cU5NSHVTejZpUmZDVVhiTUVEcTVGc2tJMG5ZdDRyOWJ0NXRtVVlJ?oc=5"
     },
     {
+     "nome": "Se Liga Alagoinhas",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObDNacTlFbmRDOTJSVnM3c0pxZEVTMkhBYThOY1Q2bUJCdGRQRDRRMUJIRUl4UkhBeXJWeDBUZWZQTjRBUDFWUmZ3SmZacXd0UE1jbUVhSmJQR2ZGMXRwWDlpNUpiU2lrUHB1eTlKLUFQRmc3eHk4WHlMME8zbi1JOFhwNDFscmRMRWM3ZUJ4TmRMSWZYNXZHTmRGR1MzOEZPcHFjeVRURjRxV1lFazZaYnJHWQ?oc=5"
+    },
+    {
      "nome": "Fala Piauí",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc01RVmFQOTFjVnVBU0NfeTVGZi11elBpQkZCV3c2bnJZQkZrV0t2N3hyQ2dVcG43MnJ4eVdRU3FTbER2SHpkaXFHdnRpaF9vZEZRWnRBdFFZbjNORHBTT2daSEh3WnZiTXgwX3NSNVFUZF9KcG1ZT1VHSldqekFJVVFBSFlBcXQteWVCWWc3T1Q1RTZrdXFTT0V6bUtRb3dFRk1hNmZ3?oc=5"
-    },
-    {
-     "nome": "BOM DIA SOROCABA",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdGlCN0JEd0lfM29zU1pTaGlXVm1yajdxTlQ2RUJFTTVRLTNHb25teUd0dUtYM3JZMnRPeVd5Wng2VmF4Z01WcTl6TkwwaU01N21wLWJkQUIxY1ZHaGsxOVliRTRoV2tNeV9oZWpSX3VTVGJ5Zk5rZE9hdDhKMzZvUVp5RFRoRURSQmtQS1Zhb2taODlra05vYnhkcXhVekhVd2dEc3BoTTk5alN3?oc=5"
-    },
-    {
-     "nome": "AJ Notícias",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUJoR1lsSGNtdGVNYmtBQWJaNGxJXzFTNFR4dEI1WVN2dVhlSGcwS25BRzRadEh3elNLS09KekU5R1FaTlBjdVF2WG5raTFUUXRzczZJSzhnM1V4WG0ycHMycEs3LWRRR0R1T0ttRDk3c0h2SzB0eUpwZnBySC1fcnBVVUZLaFRNV3VKbzJvdVpadVdRZGcwazlFa2xFTWxPaTVpYl9R?oc=5"
     }
    ]
   },
@@ -3086,6 +3132,10 @@
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzFfQzZ4VkgzMjFmMW5hOUU3cjJ3Y1NjeWM4Sk95dC1lS21Ia1prOTVpeTN3YjRIaVRJYjgwcGpLNDZ1YXZpQXFjWFRnV21UdG9OVEV0akI4OFlDSFRyS3RIU2hGZnBHdnh2WnpyX0dHaS1pSHN6dklSdjA3Z0FUZVU4NUdYLWpMUWdmT1FyTk5zbEtCcUNCc2JIaVZzR0pYN2FDS3ZVYnJDMVpJd3F0VDdaeFdwRVdydmM2RDdFSzI2UQ?oc=5"
    },
    "outrasFontes": [
+    {
+     "nome": "ncnews.com.br",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KTGdjTXpMMWJhQzViQWY0bmQwbnRsUjB5cEZRSlFJQlZwS0huNDVDOHBkRXp3a1N4TGpTYnlET0p3Y2hOeklQaWhnc0VxSlhNdHE5eW5SaE4?oc=5"
+    },
     {
      "nome": "Diário Goianiense",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXZKclFHQTVjaGFmcEItRmdiTkU5MFhRQjljTHRYRE51S3BDNUdhU0JrNGp5bWs5RW9wWkhkOU51TWhHRTdvRlJaaUdzenRIQllsaGxaaWdfZmhzU0ZOMjJ0aU16VUMtQ09uNmJSU2pCZDlTWlVRS2JQSHNlemJKODBaaVBCSm9KNzRnUTBhU29GenZyMGZNQ0JwczRjUl9sZzlYN29Gd1BndWI5VEYzN3RXSlNmaGVSVEFN?oc=5"
@@ -3377,24 +3427,38 @@
     {
      "nome": "G1",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGlDTFU4TVZQc2JZSWJCTFozZ2dROXl2NG51bGZVS2tvVFNYMnRiWnN5YklBS29qVWprUU5lR2Q2RmkyVmFOUjRORTgycHN2b0t4NW9qQVdxTUVzbG5sTFRiQVlCVkktak1Ga3pGRDhHVUZEeklhN2IzMkMtYzNuTVZ1d0lJLU5MMWlackoyQUlKTVFvUndKSWVRaEdlczhsMnFZbGJIVmtLRXBKWF9jREVBTmxjV1VNWEUxSlRnXzFqRFlwM1ZHcERrVGFiNW52cl8zeGlNSdIB5gFBVV95cUxNLVU0OElDbjZhZFFxbHlETXFxVVpSaUlRUDY0SVBTOGhDSTRReDdPQlRya0tRUFVHb3ZBQXVPb2hwbjFINWxoUENFUXJCZWRlM1pfM3pHZ3NoR3M3RWF3TjFWYTlGSXZtRUp2MmtBdEg2dFdaMmdQQmp3d19tdUtWekExTzBiQ2ZTSXhrUW1zSVdMQ1VPeDNDd3UybGtWSUJSSFdYVGpnSDVrM2tqbnNMclMxZjZ3NThsdEFSQnRJVTR1SlRVYnZWa0o2WTk1YkFSS3FmWlVjMjZJbkRLNzNIcXR6bXNNZw?oc=5"
-    },
-    {
-     "nome": "G1",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLVU0OElDbjZhZFFxbHlETXFxVVpSaUlRUDY0SVBTOGhDSTRReDdPQlRya0tRUFVHb3ZBQXVPb2hwbjFINWxoUENFUXJCZWRlM1pfM3pHZ3NoR3M3RWF3TjFWYTlGSXZtRUp2MmtBdEg2dFdaMmdQQmp3d19tdUtWekExTzBiQ2ZTSXhrUW1zSVdMQ1VPeDNDd3UybGtWSUJSSFdYVGpnSDVrM2tqbnNMclMxZjZ3NThsdEFSQnRJVTR1SlRVYnZWa0o2WTk1YkFSS3FmWlVjMjZJbkRLNzNIcXR6bXNNZ9IB5gFBVV95cUxNLVU0OElDbjZhZFFxbHlETXFxVVpSaUlRUDY0SVBTOGhDSTRReDdPQlRya0tRUFVHb3ZBQXVPb2hwbjFINWxoUENFUXJCZWRlM1pfM3pHZ3NoR3M3RWF3TjFWYTlGSXZtRUp2MmtBdEg2dFdaMmdQQmp3d19tdUtWekExTzBiQ2ZTSXhrUW1zSVdMQ1VPeDNDd3UybGtWSUJSSFdYVGpnSDVrM2tqbnNMclMxZjZ3NThsdEFSQnRJVTR1SlRVYnZWa0o2WTk1YkFSS3FmWlVjMjZJbkRLNzNIcXR6bXNNZw?oc=5"
     }
    ]
   },
   {
-   "id": "0846b13744bd",
+   "id": "2964d1de5013",
    "titulo": "VÍDEO: Motoboys protestam e pedem intensificação da Lei Seca em Porto Velho",
    "tipo": "cobertura",
    "uf": "RO",
    "publicadoEm": "2026-12-02T10:42:24.000Z",
    "fonte": {
-    "nome": "Diário da Amazônia",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUl4eWk1S3dfcjMzYlpSRkZ2cTlnUnBBWkNVZUpDeDlWUFFyamJZWXhtNS1Rc2JXQTBTTFBUQjZaQ0F5UVhkVEZXMEd2VGVzcXZ6aF9aZXE5WTJwNXhuZ1VaVWRHbkIzNUhuekRNSHRRX1QySFp1b21FYjNrOHE5dXFiYmJDcUotWHBQd2FjdTdNeHR2RE5oVlI0d05GOXQtWjZmampmcFlJRGpkUW9tdTdITGlUVWtvZm5Qb2d3WFk?oc=5"
+    "nome": "Portal SGC",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mcjhzV0pfMndYb1BKeEJXZXBpMVlBTTJEaFpfM3dPRTNWeng1TWtGblJ4RTZxQ3JkZkpDZWJ0bWxwQjdJZmE1ZE5vdw?oc=5"
    },
-   "cidade": "Porto Velho"
+   "cidade": "Porto Velho",
+   "outrasFontes": [
+    {
+     "nome": "Diário da Amazônia",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUl4eWk1S3dfcjMzYlpSRkZ2cTlnUnBBWkNVZUpDeDlWUFFyamJZWXhtNS1Rc2JXQTBTTFBUQjZaQ0F5UVhkVEZXMEd2VGVzcXZ6aF9aZXE5WTJwNXhuZ1VaVWRHbkIzNUhuekRNSHRRX1QySFp1b21FYjNrOHE5dXFiYmJDcUotWHBQd2FjdTdNeHR2RE5oVlI0d05GOXQtWjZmampmcFlJRGpkUW9tdTdITGlUVWtvZm5Qb2d3WFk?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "7be19f00dbc5",
+   "titulo": "Médicos de UPAs do Rio protestam com restrições em atendimentos após impasse sobre redução de plantões; nova reunião está agendada na próxima semana.",
+   "tipo": "convocacao",
+   "uf": "RJ",
+   "publicadoEm": "2026-12-02T00:27:00.000Z",
+   "fonte": {
+    "nome": "Repórter Maceió",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUEQwQnpWdzVvMGtfTFZvU28tQnExVXREeXNyVjBqWHR4cmEyeHYyQjE0cEIzaUZlZDIyXzhHSzVoR0NNcXpTYVItOTFITE9pT0lEMHBFVENOd0toRWdVcDM3SUxZS0g0cjEyUlgycTVEcUsxcjJRS3RHcXRlLWRVeWMzb3g3SjVhOGFwaWF4VHpFbnkyNExjTTVpcGpjOFZJZkxwZ0pybmNpZGdkd3RSWVZiUnpaV002Uy1LRVF4UDFPZFFXelF6dFdyXzdGQ01wSjJKWXRfanotLXRMWDRtZ1NlTGp1M1pYMzA4QzZHUUltZW5nV0dyNURxN2lMQlVfd0ZBUEJDY0h1QQ?oc=5"
+   },
+   "cidade": "Rio de Janeiro"
   },
   {
    "id": "b22eabbfc1e2",
