@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T21:02:10.060Z",
+ "updatedAt": "2026-12-05T08:07:54.615Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -33,6 +33,30 @@
   }
  ],
  "items": [
+  {
+   "title": "É #FAKE vídeo de Javier Milei com 'chapéu' de papel-alumínio durante entrevista; cena foi manipulada",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/04/e-fake-video-de-javier-milei-com-chapeu-de-papel-aluminio-durante-entrevista-cena-foi-manipulada.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-04T22:40:22.000Z",
+   "rating": "MONTAGEM",
+   "summary": "É #FAKE vídeo em que Milei usa chapéu de papel-alumínio durante entrevista; cena foi manipulada Reprodução Circula nas redes sociais um vídeo do presidente da Argentina, Javier Milei, usando um \"chapéu\" de papel-alumínio durante entrevista. É #FAKE. Selo Fake (Horizontal) g1…"
+  },
+  {
+   "title": "Vídeo gravado no México é usado para sugerir consumo de pombos na Argentina",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/04/video-gravado-no-mexico-e-usado-para-sugerir-consumo-de-pombos-na-argentina",
+   "source": "Agência Lupa",
+   "date": "2026-12-04T21:32:08.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Cena registrada em Guanajuato circula fora de contexto; finalidade da captura das aves é desconhecida"
+  },
+  {
+   "title": "É #FAKE que vídeo de tremor em apartamento na Turquia foi gravado durante terremoto em 2026; cena ocorreu no ano anterior",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/04/e-fake-que-video-de-tremor-em-apartamento-na-turquia-foi-gravado-durante-terremoto-em-2026-cena-ocorreu-no-ano-anterior.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-04T20:57:59.000Z",
+   "rating": "FALSO",
+   "summary": "É #FAKE que vídeo de terremoto em apartamento na Turquia tenha sido registrado em 2026; cenas são de 2025 Reprodução Circula nas redes sociais um vídeo que mostra móveis e luminárias balançando no interior de um apartamento. A legenda alega se trata de um registro feito…"
+  },
   {
    "title": "Mensagem que aponta para gigante chinesa vendendo tablets a R$ 300 é golpe",
    "link": "https://www.boatos.org/tecnologia/tablet-2-em-1-anunciado-por-menos-de-r-300-e-uma-promocao-legitima-de-fabricante-chinesa.html",
