@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T18:00:25.767Z",
+ "updatedAt": "2026-12-06T00:34:41.998Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -27,49 +27,49 @@
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 40,
-   "atos": 1
+   "manchetes": 38,
+   "atos": 0
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 35,
+   "manchetes": 34,
    "atos": 1
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 49,
-   "atos": 2
+   "manchetes": 45,
+   "atos": 3
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 54,
    "atos": 0
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 19,
-   "atos": 6
+   "manchetes": 24,
+   "atos": 5
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 62,
-   "atos": 4
+   "manchetes": 61,
+   "atos": 2
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 54,
    "atos": 2
   },
   {
@@ -81,43 +81,43 @@
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 56,
-   "atos": 2
+   "manchetes": 54,
+   "atos": 1
   },
   {
    "busca": "MS",
    "ok": true,
    "manchetes": 60,
-   "atos": 2
+   "atos": 1
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 49,
-   "atos": 1
+   "manchetes": 47,
+   "atos": 0
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 46,
-   "atos": 1
+   "manchetes": 53,
+   "atos": 0
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 46,
    "atos": 2
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 46,
-   "atos": 3
+   "manchetes": 47,
+   "atos": 2
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 55,
    "atos": 3
   },
   {
@@ -129,80 +129,80 @@
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 59,
-   "atos": 7
+   "manchetes": 58,
+   "atos": 5
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 65,
    "atos": 1
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 53,
    "atos": 3
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 45,
    "atos": 4
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 39,
+   "manchetes": 36,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 62,
    "atos": 2
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 56,
-   "atos": 10
+   "manchetes": 57,
+   "atos": 11
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 51,
    "atos": 3
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 45,
    "atos": 2
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 53,
-   "atos": 8
+   "manchetes": 52,
+   "atos": 9
   },
   {
    "busca": "movimentos",
    "ok": true,
    "manchetes": 55,
-   "atos": 10
+   "atos": 9
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 44,
-   "atos": 7
+   "manchetes": 47,
+   "atos": 8
   },
   {
    "busca": "pautas",
    "ok": true,
    "manchetes": 57,
-   "atos": 5
+   "atos": 6
   }
  ],
  "eventos": [
@@ -2939,6 +2939,17 @@
    "data": "2027-01-12"
   },
   {
+   "id": "4f32c38cde21",
+   "titulo": "Indígenas Pataxó fazem protesto após derrubada de quiosque e agressão contra família na BA",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-05T22:34:58.000Z",
+   "fonte": {
+    "nome": "G1",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPb0ppWHo0cDJSMlBFZlpzRllBMzcyVU5JLS16MjM3VFdNa1JXVXFoMjdDNVR4U1ptNU1Ea2pFRlhHRDNQRWluNW5aU1V2dUwzV3lyYTJtQTZvU1lxa09MWWstVnpxRkRfN2hfXzI2eGJ5eGRVMHpubzJ6aUZoVHFReDVsVkZ6UUdhVVJxbGNlTHhxeFZrX3l6MG5iNHFMeU95QURka1h4NUxPLXFDRzdOOXVKSmZkQ3AwU1dSQVhqLW1NemVYTWs3T2M4NWdkM2M4M2J3TGc2bTM4WXdFLWd4Zm9MdkU0TXQz0gH3AUFVX3lxTE4tdXJySWliajVBTEhkc0FKcXl4Wi1JMG5nTTlOdlNFVzVjNWVGblBlZWtBaGxoX2E4RF9PVHRvbzlsb3lUb3YtZGI2RXA0QnFrQUl5YjBpZ2E5bHNITS01Vk92NmRLRFVfZHlSN3FIQmpRU1RpN0ZtRVQwZF9aMFQ5THhRLTk2eGNKNUFXYVU4LWxVcDNRTUVsQnkzbDFYRHIxcGJNMVYzWE15OC1Xa0FCZUpCYW92alVyM2hoNmdsNkVZUHhLZGJ4Qlpsc2JXc0dRN3NoT0ZxTDd3alkzQkNCeW91dEFaal85SFk0M2ZVemhGWEdMakk?oc=5"
+   }
+  },
+  {
    "id": "4f4c1cf65a0c",
    "titulo": "#Vídeo: Médicos protestam em Salvador e cobram pagamento de salários atrasados na rede estadual",
    "tipo": "cobertura",
@@ -2971,7 +2982,13 @@
     "nome": "RCWTV",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQktKUGo5Q1hXTURPNDhBWGpBNHdtN2hMS0p1N2R3YWVPTTNmZFpTbjhqaFhHNzE2QldPMHRpMEVsMDJGcDRXRjZZS2VTV2NoQ0ZIWlV4XzlqdzFQOW5OOXNGbEFTcFNzZUNPQnpPUEtzWi1NbG1DN25YZ1ZwSlh6cS1WV0FFeXVUYzdwOHhreklMbVBnU2lJ?oc=5"
    },
-   "cidade": "Juiz de Fora"
+   "cidade": "Juiz de Fora",
+   "outrasFontes": [
+    {
+     "nome": "RCWTV - Notícias de Juiz de Fora e Região",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORTNEZm54dkZUY1UxUUp2SEM4OF92N0pCOFZvcnJJNGUydXJOeXA5LWRzNlJucWF5b3pUVFZjY2RoZy1QVjFfRDRlSUxOdTd0dmExSFBMQVZlWDVJd3dPOGJKUC1PQVA3aE9tMWF4c1Q0MmVBRVNwLW1OUElMZFVZQkVfYjdvN1RoU28wV05zOTBSYjlNNG00M3F30gGaAUFVX3lxTE5FM0Rmbnh2RlRjVTFRSnZIQzg4X3Y3SkI4Vm9yckk0ZTJ1ck55cDktZHM2Um5xYXlvelRUVmNjZGhnLVBWMV9ENGVJTE51N3R2YTFIUExBVmVYNUl3d084YkpQLU9BUDdoT20xYXhzVDQyZUFFU3AtbU5QSUxkVVlCRV9iN283VGhTbzBXTnM5MFJiOU00bTQzcXc?oc=5"
+    }
+   ]
   },
   {
    "id": "6173fb196496",
@@ -3035,16 +3052,16 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU3dEa0lOMUZxUGNlLWllMXlINUlVSlJrOGw2SXE0X1dkOHlzSGc4VGpFejA2MW16UkUwRjh5MFdvWnF4YW03cjB5aWFaOGhKUUs5VkR2NVVQcVZVZGt4NnVoVmo2WVZia0Mzb1QwYmtSaGJtNGlQUEpfZWtJSXJCRVpEMWdPQ1RtWXJfZldMejl1b0F2cU5NSHVTejZpUmZDVVhiTUVEcTVGc2tJMG5ZdDRyOWJ0NXRtVVlJ?oc=5"
     },
     {
-     "nome": "Fala Piauí",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc01RVmFQOTFjVnVBU0NfeTVGZi11elBpQkZCV3c2bnJZQkZrV0t2N3hyQ2dVcG43MnJ4eVdRU3FTbER2SHpkaXFHdnRpaF9vZEZRWnRBdFFZbjNORHBTT2daSEh3WnZiTXgwX3NSNVFUZF9KcG1ZT1VHSldqekFJVVFBSFlBcXQteWVCWWc3T1Q1RTZrdXFTT0V6bUtRb3dFRk1hNmZ3?oc=5"
+     "nome": "REDE BRASIL DE TELEVISÃO",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX1dlSnNIRXNLMGp0NXZJQTNzXzRKUTFzallPV0wtTlQzOFhFMzc4MDZRazlFT195MUpOS005cW1ZSVNMV3hQYWZYQjZuVWFqaHJYcFVTWjRoLWdnb3hnUTdxOUlJc183WWE4MERlRThObmN6NzhPWGxYYi1qbmFiLUFHUjV2cGl0OFlwZTNhRHBBdmJpQXZ0YzNKZllIaXpCSWhV?oc=5"
+    },
+    {
+     "nome": "ES 24 Horas",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcjhtQ0FGaVBUdGI3YWMyaGFWTVV1REk5YVdTZjBsZG04clhTd3FqdEd1Y1I4TTYxdjFpbnRXSHhSdjA2RDB0VlFQY2xVYVNlRDgwRlphTTkxZTRrcE8wVDlNNkhhOTlpaTZ4blZxSndIUkNJV3dVSFdia1dRYzZacVdYdWpFUmZUdF9ZQkl1dFl3eVZtYlJRbHJseGdsdXpHU3cySWg1MXJ3Zw?oc=5"
     },
     {
      "nome": "AJ Notícias",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUJoR1lsSGNtdGVNYmtBQWJaNGxJXzFTNFR4dEI1WVN2dVhlSGcwS25BRzRadEh3elNLS09KekU5R1FaTlBjdVF2WG5raTFUUXRzczZJSzhnM1V4WG0ycHMycEs3LWRRR0R1T0ttRDk3c0h2SzB0eUpwZnBySC1fcnBVVUZLaFRNV3VKbzJvdVpadVdRZGcwazlFa2xFTWxPaTVpYl9R?oc=5"
-    },
-    {
-     "nome": "Agora ES",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQclR5dUlWZWV0a29MM3M4TGR4cVl0T0J1OGtvT0d2V2RIZ2xnRjlCWUtRdTdmNnlrME1ueG9jYjZmbS1FcWp6Q2hQVWtuWDEzVTBONE1XekZib2pGRElvemNOT01McEJNd1JEckd2Y3pwSTFsUWhUV1ZGMnhBY1JTV0JOZ0ZVd21GX0dNd2ZJUTAxdEtYTkVTUkRjWVNnalpZalE?oc=5"
     }
    ]
   },
@@ -3135,6 +3152,10 @@
     {
      "nome": "Globo",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVmNhUlhXd3ExSXZZZ1B5QjRtR09KbnhISkNJYWhTZ2xSTHIyVHpKaGpVWEdPOWgzVUtGV0ZGUHFNdnJWeFk2VF9lYm5mQlRYQlNJVE9fdVV4dWVxeVlkSHd1NFhEUDBGN0hRajZidWJJN3FRNVdJMVpRUmd1QThlUElxN1pHb19xMkNiZElUdXZTclE3RjhnQmRNU1BpYk1xUExUNk1ldlVaRXZBOEVjWXp1aWY5MERiaXMtMzBXd0hMdDl4dDB0N1pxS09VTXlvMHptdnctNGd4VXRXQi1EeUFOcUxMeFV20gHoAUFVX3lxTFBWY2FSWFd3cTFJdllnUHlCNG1HT0pueEhKQ0lhaFNnbFJMcjJUekpoalVYR085aDNVS0ZXRkZQcU12clZ4WTZUX2VibmZCVFhCU0lUT191VXh1ZXF5WWRId3U0WERQMEY3SFFqNmJ1Ykk3cVE1V0kxWlFSZ3VBOGVQSXE3WkdvX3EyQ2JkSVR1dlNyUTdGOGdCZE1TUGliTXFQTFQ2TWV2VVpFdkE4RWNZenVpZjkwRGJpcy0zMFd3SEx0OXh0MHQ3WnFLT1VNeW8wem12dy00Z3hVdFdCLUR5QU5xTEx4VXY?oc=5"
+    },
+    {
+     "nome": "Correio Braziliense",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWHBZLVlxNU54WVVxVEZLeTM3Sml5QUlDWFhxYzlPcjdSZFlfZUNNaGZ6TjlINVFXUDl1Yk9BT3l1V3puV19yS3lzSWJmQl9jYXhrLWxXSTFTSHJMc3R2RHJqMTRHOVFubzR0MEI5RGNId01IQi1SMGJEdlc3eV9OdWhCOTZHU1l5aWtFMjY4QXNEWExMZWwxbVRuSkVIUlNIaVJ2NWRhSUpCdDM3azRfSGwxZDdpR2VXcGRVVVFVNnpwbm1Vc0FYa0FBX2RjMFlG0gHWAUFVX3lxTE1UcElqazBBbGRocWlKdENvV3Z6YU1PbElkWnFWTzJKMmhTMWVwX3NOVE9qd1FBbGY4dlU5Q3RISTFtNV9UelcwWmkyUDZ6ZVBlVzk2QjgtXzBJRTYwSmp3WTQ2Tk1QNFYtektKZHFtX2NDRng0NlV4MVBDZWwtUmhTYlVrZENaZlNHZGZZYWp0WTlOSUpMY0FuazJDeUFCTTVuNl9rUWpnN3pkWndQYWl1UEZhMW01YUNOQ1hzQkJwODdPeXFydjVIRDFLRWYtMldSS1cwbWc?oc=5"
     }
    ]
   },
@@ -3382,10 +3403,6 @@
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLU9VVjlaNV9zd2RnZ214ODAwSXFDS2Vjd2lWd0pyZnhyanNkMTVCYm9pZDhTZU45Q2Q2ZWN0ZUVpc0tJd0dSSWRteHZpRUo3b2FjbnFQODMyR2JfVGpGdU5hbUN2bzZNNjF3YzZBSk1HRXp3OFJoODFPam5BNFFmTVlhdTlVTC1XTXRvZG9VbTg1Qm10SUNfYjE1aC1qVjZVb3JqRGEyalZUM2VoYnd5dDk3Um1zdDZFR1RJcl8xYXg5eWpiSlRySDk3N3Fna3ZFOUlWNWwwelNFanhGYUxCMVp2dDA1V29sVDRDbFFTUTJ4UdIBgAJBVV95cUxOZXczdnUzeUZEUDBhTGs0M25icV8wM2NlQ2FUMDVhblBseXRKT1FTYmVpN1dnLVN2MFRnX1FxNVdRd25XOWYzZ1BTVEFaWXRPU1pYTXJoelRJNGVFalZMdlZFemVMSlE3WGM0d0lLY1VCMl9qbHZyeFlkRktPYzZDMjF2YzgwR01TMXhHZXB3UHFhWnQ4eHAwcmpQZ3VNSE01YkFzUlRnbTlsTmR6VHB0eXBPd21Xb09sdlI1Vkk1WWJ4TGZLMzdJUnFITG9PZjNjSVhIXzI2cXo3S2ZOLUZ3Q09jY1ZXcTZsSlY4WnRSZUFMak9ha1BVdXN1Qk5KZGJW?oc=5"
    },
    "outrasFontes": [
-    {
-     "nome": "G1",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXczdnUzeUZEUDBhTGs0M25icV8wM2NlQ2FUMDVhblBseXRKT1FTYmVpN1dnLVN2MFRnX1FxNVdRd25XOWYzZ1BTVEFaWXRPU1pYTXJoelRJNGVFalZMdlZFemVMSlE3WGM0d0lLY1VCMl9qbHZyeFlkRktPYzZDMjF2YzgwR01TMXhHZXB3UHFhWnQ4eHAwcmpQZ3VNSE01YkFzUlRnbTlsTmR6VHB0eXBPd21Xb09sdlI1Vkk1WWJ4TGZLMzdJUnFITG9PZjNjSVhIXzI2cXo3S2ZOLUZ3Q09jY1ZXcTZsSlY4WnRSZUFMak9ha1BVdXN1Qk5KZGJW0gGAAkFVX3lxTE5ldzN2dTN5RkRQMGFMazQzbmJxXzAzY2VDYVQwNWFuUGx5dEpPUVNiZWk3V2ctU3YwVGdfUXE1V1F3blc5ZjNnUFNUQVpZdE9TWlhNcmh6VEk0ZUVqVkx2VkV6ZUxKUTdYYzR3SUtjVUIyX2psdnJ4WWRGS09jNkMyMXZjODBHTVMxeEdlcHdQcWFadDh4cDByalBndU1ITTViQXNSVGdtOWxOZHpUcHR5cE93bVdvT2x2UjVWSTVZYnhMZkszN0lScUhMb09mM2NJWEhfMjZxejdLZk4tRndDT2NjVldxNmxKVjhadFJlQUxqT2FrUFV1c3VCTkpkYlY?oc=5"
-    },
     {
      "nome": "G1",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGlDTFU4TVZQc2JZSWJCTFozZ2dROXl2NG51bGZVS2tvVFNYMnRiWnN5YklBS29qVWprUU5lR2Q2RmkyVmFOUjRORTgycHN2b0t4NW9qQVdxTUVzbG5sTFRiQVlCVkktak1Ga3pGRDhHVUZEeklhN2IzMkMtYzNuTVZ1d0lJLU5MMWlackoyQUlKTVFvUndKSWVRaEdlczhsMnFZbGJIVmtLRXBKWF9jREVBTmxjV1VNWEUxSlRnXzFqRFlwM1ZHcERrVGFiNW52cl8zeGlNSdIB5gFBVV95cUxNLVU0OElDbjZhZFFxbHlETXFxVVpSaUlRUDY0SVBTOGhDSTRReDdPQlRya0tRUFVHb3ZBQXVPb2hwbjFINWxoUENFUXJCZWRlM1pfM3pHZ3NoR3M3RWF3TjFWYTlGSXZtRUp2MmtBdEg2dFdaMmdQQmp3d19tdUtWekExTzBiQ2ZTSXhrUW1zSVdMQ1VPeDNDd3UybGtWSUJSSFdYVGpnSDVrM2tqbnNMclMxZjZ3NThsdEFSQnRJVTR1SlRVYnZWa0o2WTk1YkFSS3FmWlVjMjZJbkRLNzNIcXR6bXNNZw?oc=5"
