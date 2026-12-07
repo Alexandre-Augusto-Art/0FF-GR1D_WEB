@@ -1,10 +1,11 @@
 {
- "updatedAt": "2026-12-05T20:44:08.843Z",
+ "updatedAt": "2026-12-07T08:40:14.624Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 404"
   },
   {
    "name": "Agência Lupa",
@@ -14,7 +15,7 @@
   {
    "name": "Boatos.org",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "name": "E-farsas",
@@ -33,6 +34,30 @@
   }
  ],
  "items": [
+  {
+   "title": "É falso que Ronaldinho Gaúcho tenha comprado a SAF do Fortaleza",
+   "link": "https://www.boatos.org/esporte/ronaldinho-gaucho-comprou-a-saf-do-fortaleza.html",
+   "source": "Boatos.org",
+   "date": "2026-12-06T20:57:19.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Ronaldinho Gaúcho comprou a SAF do Fortaleza, assumiu o controle do clube e pretende investir milhões em contratações para transformar o Tricolor em uma potência do futebol brasileiro. Análise Um vídeo que circula nas redes sociais afirma que Ronaldinho…"
+  },
+  {
+   "title": "É falso que 50 mil presos serão liberados até 18 de dezembro de 2026 na última saidinha",
+   "link": "https://www.boatos.org/brasil/50-mil-presos-serao-liberados-ate-18-de-dezembro-de-2026-na-ultima-saidinha.html",
+   "source": "Boatos.org",
+   "date": "2026-12-06T20:55:26.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – 50 mil presos serão liberados temporariamente até 18 de dezembro de 2026 naquela que seria a última saidinha. As polícias e os delegados teriam recomendado que a população redobrasse os cuidados nas ruas, pois muitos detentos não retornariam às prisões.…"
+  },
+  {
+   "title": "Não é verdade que Mercado Livre tenha tido vazamento massivo de dados de usuários",
+   "link": "https://www.boatos.org/tecnologia/mercado-livre-sofreu-vazamento-massivo-de-dados-de-clientes.html",
+   "source": "Boatos.org",
+   "date": "2026-12-06T20:52:21.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – O Mercado Livre sofreu um vazamento de todas as suas bases de dados, incluindo números de cartões de crédito, códigos de segurança e histórico de compras dos clientes. A empresa estaria tentando esconder o caso para impedir que a informação chegasse à…"
+  },
   {
    "title": "É falso que governo federal tenha decidido incluir insetos na merenda escolar",
    "link": "https://www.boatos.org/politica/governo-federal-vai-colocar-insetos-na-merenda-escolar.html",
