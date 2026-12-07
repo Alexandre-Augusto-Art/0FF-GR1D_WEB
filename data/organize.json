@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T17:53:32.322Z",
+ "updatedAt": "2026-12-07T00:40:04.040Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,19 +21,19 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 36,
-   "atos": 0
+   "manchetes": 38,
+   "atos": 1
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 34,
+   "manchetes": 37,
    "atos": 0
   },
   {
@@ -45,19 +45,19 @@
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 45,
    "atos": 2
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 57,
    "atos": 0
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 27,
+   "manchetes": 28,
    "atos": 5
   },
   {
@@ -69,19 +69,19 @@
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 48,
    "atos": 1
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 46,
    "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 53,
    "atos": 1
   },
   {
@@ -93,43 +93,43 @@
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 54,
    "atos": 0
   },
   {
    "busca": "PB",
    "ok": true,
    "manchetes": 47,
-   "atos": 1
+   "atos": 2
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 53,
    "atos": 1
   },
   {
    "busca": "PE",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 51,
+   "atos": 3
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 45,
    "atos": 1
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 60,
    "atos": 3
   },
   {
@@ -141,13 +141,13 @@
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 57,
    "atos": 1
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 39,
+   "manchetes": 42,
    "atos": 2
   },
   {
@@ -159,8 +159,8 @@
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 58,
-   "atos": 1
+   "manchetes": 59,
+   "atos": 0
   },
   {
    "busca": "SP",
@@ -171,32 +171,32 @@
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 50,
    "atos": 3
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 38,
+   "manchetes": 37,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 57,
-   "atos": 6
+   "manchetes": 55,
+   "atos": 9
   },
   {
    "busca": "movimentos",
    "ok": true,
    "manchetes": 58,
-   "atos": 6
+   "atos": 8
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 45,
-   "atos": 7
+   "manchetes": 46,
+   "atos": 8
   },
   {
    "busca": "pautas",
@@ -247,6 +247,10 @@
     {
      "nome": "CBN São José dos Campos e Vale",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb3Z1OVJyRWdmSnFxNVJ1bDV0WjBjMWN3YldWYnEtbGxYZjl6cFVkWVVXUEVvdXVtNTVCUFBHalZWcEljNWtrX2w5VkJTd1d5M29xV05Yb1VBbXFmNDZRVXhmZTA4LUQtVGc5aXNyX1VhUDdwVTQ2WmpWQm9oWU9WTVp0NC10aVF6Q3NRaTFMSXNyNjJJX3ZTaXVfaExBaGJJSHlaU09rUkozV05nd3Fj?oc=5"
+    },
+    {
+     "nome": "Metrovale Notícias",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQzF4R0tHaXk3YnlfQkNwelo4VW5rTTVXTFp5RUZLT25VaUpxRGdYa2ZNQng2NFN6Z2dQYnVVRGR5dS0xVW9SMGRVRDY4S05NZFlCTFdJdmdIdFNVTUowdmJNV0pIOFQ1MXdmRzVudHZ2Y2lxcTJfckRxdlgyNXdfNEFwci12cFpORFYyNlRwbTZzdTByNUloaDdxNWJFdFBwM1ZvU0pQdHdmN2tiNjFn?oc=5"
     }
    ]
   },
@@ -883,7 +887,7 @@
    "titulo": "O Sindicato dos Trabalhadores da Educação de Alagoas (Sinteal) realizará, na próxima quinta-feira (10), um ato público para cobrar a Prefeitura de Maceió sobre a atual situação da rede municipal de ensino. O…",
    "tipo": "convocacao",
    "uf": "AL",
-   "publicadoEm": "2026-12-05T00:37:53.000Z",
+   "publicadoEm": "2026-12-04T12:31:25.000Z",
    "fonte": {
     "nome": "Instagram",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FYlNkXzRIU1B0RnNFQnFJakMzSGtmS3A4cUZJOFFxaDF1Rl95dThtLW94NHFrdVBsbG9iWHZNblE3a2VzMTVsdnZhbHFDUVNreXc?oc=5"
@@ -1408,6 +1412,19 @@
      "url": "https://www.instagram.com/p/Df5Ktq9nQCY/"
     }
    ]
+  },
+  {
+   "id": "c367ab9a756b",
+   "titulo": "PT promove ato cultural em Curitiba para celebrar vitória de Lula neste sábado",
+   "tipo": "convocacao",
+   "uf": "PR",
+   "publicadoEm": "2026-12-06T23:29:51.000Z",
+   "fonte": {
+    "nome": "Brasil Fora da Caverna",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONF83R1RLdXNlc21hdW9qY2tDQlJyS0dPeVFqcUU0b01WeWcxcEt2T2FmWEJvalJaRzM0Q21xM0d6NVJiVWRKSk5JaWJPYkhuLVpkTFZLR3E1bllhZ1ZoNU5CUnBIN1hQZDJwZjBTRDJyX3lpeGxkb2xPVkdWNHVVY21vV0dIVkJqSjMwbDZqS1ZsOW52R1JyQUZXZUJZOGc5TGlUbnpkWVVFcnVWbk1UTkZEdWg?oc=5"
+   },
+   "cidade": "Curitiba",
+   "data": "2026-12-12"
   },
   {
    "id": "enr-api-2250a0e8-f397-434b-9711-4c3101168321",
@@ -2516,20 +2533,20 @@
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV01CbjA2VnFGOTdPaUg3MTQ0ZnpFUnktQXhiSW5pTUR0anFzR3hVV0xxOVc5S21nUTBWODY1Z2RteVh2aXdES1N3Rng5U1RWLURWZm1yTW1iWUJSNWdzc0VMbjhOTnBxejdZejdzcC1RWEhfMkJlWU1QODIwc09sT0hYSHZlTHhMX3FlU2FQUXpZcVlvQ3pBTEMwMnNkUUlUX3pKR1JwSUJYbGVCMDdMODYtMzBvOEFKSGs2VGFR?oc=5"
     },
     {
+     "nome": "Expresso222",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU00yM0lkR0RTazRXc3lNWU85RmlHQU1JdFFkWDdvWGpHZEowWUpteENmQnJmYkNHT3FoYXhYRFZtR01YR3ZrcWJsZ2x2VnI4dllNMTJwSzBMZVc2eXA4NUZkSVZaVUY5S2tweFRIWHRSdFV0NTktcHVsMFdQdHk4S2g3R0x5VWVQR3VvbkVfcFlidmVoSElTWGpXTldJZVV5ZkE?oc=5"
+    },
+    {
      "nome": "conexaoes.com.br",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU3dEa0lOMUZxUGNlLWllMXlINUlVSlJrOGw2SXE0X1dkOHlzSGc4VGpFejA2MW16UkUwRjh5MFdvWnF4YW03cjB5aWFaOGhKUUs5VkR2NVVQcVZVZGt4NnVoVmo2WVZia0Mzb1QwYmtSaGJtNGlQUEpfZWtJSXJCRVpEMWdPQ1RtWXJfZldMejl1b0F2cU5NSHVTejZpUmZDVVhiTUVEcTVGc2tJMG5ZdDRyOWJ0NXRtVVlJ?oc=5"
     },
     {
+     "nome": "Fala Piauí",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc01RVmFQOTFjVnVBU0NfeTVGZi11elBpQkZCV3c2bnJZQkZrV0t2N3hyQ2dVcG43MnJ4eVdRU3FTbER2SHpkaXFHdnRpaF9vZEZRWnRBdFFZbjNORHBTT2daSEh3WnZiTXgwX3NSNVFUZF9KcG1ZT1VHSldqekFJVVFBSFlBcXQteWVCWWc3T1Q1RTZrdXFTT0V6bUtRb3dFRk1hNmZ3?oc=5"
+    },
+    {
      "nome": "REDE BRASIL DE TELEVISÃO",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX1dlSnNIRXNLMGp0NXZJQTNzXzRKUTFzallPV0wtTlQzOFhFMzc4MDZRazlFT195MUpOS005cW1ZSVNMV3hQYWZYQjZuVWFqaHJYcFVTWjRoLWdnb3hnUTdxOUlJc183WWE4MERlRThObmN6NzhPWGxYYi1qbmFiLUFHUjV2cGl0OFlwZTNhRHBBdmJpQXZ0YzNKZllIaXpCSWhV?oc=5"
-    },
-    {
-     "nome": "Agora ES",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQclR5dUlWZWV0a29MM3M4TGR4cVl0T0J1OGtvT0d2V2RIZ2xnRjlCWUtRdTdmNnlrME1ueG9jYjZmbS1FcWp6Q2hQVWtuWDEzVTBONE1XekZib2pGRElvemNOT01McEJNd1JEckd2Y3pwSTFsUWhUV1ZGMnhBY1JTV0JOZ0ZVd21GX0dNd2ZJUTAxdEtYTkVTUkRjWVNnalpZalE?oc=5"
-    },
-    {
-     "nome": "edestaquebrasilia.com.br",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQS0xcTYwTVZjaHFRZTJBWnhsNFhoSkN3a2M4UUp2VnA0Tzh0Q19yUmpMdEdUUVBQUVBuczluaC1haXFMbnJkN2YwUnBBd2pJaGk3N2pCb0pWUURWakd4TlpYbXlfTTMyc2VOQ1U2a0RZd18tdUFTMzFRWVM3c1poOHhoQ0dmLXl0ODkxTjhOaU9TdXNpTEt3U09XamFYNXIzWnpkR3cyV0tSa1J1ZTZVaw?oc=5"
     }
    ]
   },
