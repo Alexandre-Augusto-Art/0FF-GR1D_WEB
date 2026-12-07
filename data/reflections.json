@@ -1,5 +1,99 @@
 [
   {
+    "id": "2026-12-07",
+    "date": "2026-12-07",
+    "news": {
+      "title": "Chrome libera recurso de navegação autônoma com IA no plano mais barato Google AI Plus",
+      "link": "https://canaltech.com.br/inteligencia-artificial/chrome-libera-recurso-de-navegacao-autonoma-com-ia-no-plano-mais-barato-google-ai-plus/",
+      "summary": "O Google anunciou a chegada do recurso Auto Browse para assinantes do plano AI Plus , o n&iacute;vel mais barato da empresa. A fun&ccedil;&atilde;o usa agentes de IA para navegar de",
+      "source": "Canaltech",
+      "publishedDate": "2026-12-07"
+    },
+    "reflection": {
+      "title": "Google usa seus endereços para navegar sozinho",
+      "content": "<p>Larga o feed um minuto. Você acha que está apenas economizando tempo no Chrome? Repara bem.</p>\n<p><strong>O Google entregou seus dados pessoais e endereços para uma IA navegar.</strong></p>\n<p>Te prometeram facilidade para compras e cadastros. Te entregaram o controle.</p>\n<p>Segundo o Canaltech, o Google liberou o recurso Auto Browse para assinantes do plano AI Plus, o nível mais barato.</p>\n<p>Seus endereços e informações salvas na conta agora são ferramentas de navegação para a IA.</p>\n<p><strong>Sejamos claros: quem fornece os dados para a máquina navegar também é responsável pelo que ela faz.</strong></p>\n<p><strong>Você assina o plano barato. Eles usam sua vida inteira.</strong></p>\n<p>Hora de acordar. Dá para confiar no botão de confirmação. Ou dá para exigir, pela Lei Geral de Proteção de Dados, tudo o que a empresa sabe sobre você.</p>\n<p><strong>Agora você sabe a verdade. Resistir é sua única opção.</strong></p>",
+      "excerpt": "Google libera IA que usa seus dados pessoais para navegar e preencher formulários sozinho.",
+      "beats": [
+        {
+          "lado": "chamado",
+          "fala": "Larga o feed um minuto. Você acha que está apenas economizando tempo no Chrome? Repara bem.",
+          "legenda": "APENAS ECONOMIZANDO",
+          "cena": "mascara"
+        },
+        {
+          "lado": "acusacao",
+          "fala": "O Google entregou seus dados pessoais e endereços para uma IA navegar.",
+          "legenda": "DADOS PESSOAIS",
+          "cena": "marca"
+        },
+        {
+          "lado": "promessa",
+          "fala": "Te prometeram facilidade para compras e cadastros. Te entregaram o controle.",
+          "legenda": "prometeram facilidade",
+          "cena": "comercial"
+        },
+        {
+          "lado": "prova",
+          "fala": "Segundo o Canaltech, o Google liberou o recurso Auto Browse para assinantes do plano AI Plus, o nível mais barato.",
+          "legenda": "LIBEROU O RECURSO",
+          "cena": "manchete"
+        },
+        {
+          "lado": "rosto",
+          "fala": "Seus endereços e informações salvas na conta agora são ferramentas de navegação para a IA.",
+          "legenda": "INFORMAÇÕES SALVAS",
+          "cena": "dinheiro"
+        },
+        {
+          "lado": "leitura",
+          "fala": "Sejamos claros: quem fornece os dados para a máquina navegar também é responsável pelo que ela faz.",
+          "legenda": "MÁQUINA NAVEGAR TAMBÉM",
+          "cena": "mascara"
+        },
+        {
+          "lado": "faca",
+          "fala": "Você assina o plano barato. Eles usam sua vida inteira.",
+          "legenda": "PLANO BARATO",
+          "cena": "cartela"
+        },
+        {
+          "lado": "escolha",
+          "fala": "Hora de acordar. Dá para confiar no botão de confirmação. Ou dá para exigir, pela Lei Geral de Proteção de Dados, tudo o que a empresa sabe sobre você.",
+          "legenda": "E VOCÊ?",
+          "cena": "portas"
+        },
+        {
+          "lado": "assinatura",
+          "fala": "Agora você sabe a verdade. Resistir é sua única opção.",
+          "legenda": "",
+          "cena": "assinatura"
+        }
+      ],
+      "denuncia": {
+        "alvo": "Google",
+        "situacao": "fato",
+        "vitima": "usuários do Chrome",
+        "jaz": "SUA PRIVACIDADE"
+      }
+    },
+    "sources": [
+      {
+        "title": "Chrome libera recurso de navegação autônoma com IA no plano mais barato Google AI Plus",
+        "link": "https://canaltech.com.br/inteligencia-artificial/chrome-libera-recurso-de-navegacao-autonoma-com-ia-no-plano-mais-barato-google-ai-plus/",
+        "source": "Canaltech",
+        "date": "2026-12-07"
+      }
+    ],
+    "tags": [
+      "reflexão",
+      "notícia",
+      "antisistema",
+      "crítica",
+      "notícia-do-dia",
+      "Google"
+    ]
+  },
+  {
     "id": "2026-12-04",
     "date": "2026-12-04",
     "news": {
