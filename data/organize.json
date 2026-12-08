@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T22:52:49.232Z",
+ "updatedAt": "2026-12-08T06:16:48.357Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -16,282 +16,196 @@
    "busca": "Esquerda nas Ruas",
    "ok": true,
    "manchetes": 1526,
-   "atos": 97
+   "atos": 94
   },
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 56,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 46,
    "atos": 1
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 35,
+   "manchetes": 31,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 33,
+   "manchetes": 34,
    "atos": 1
   },
   {
    "busca": "BA",
-   "ok": true,
-   "manchetes": 51,
-   "atos": 3
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 69,
+   "manchetes": 62,
    "atos": 1
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 38,
-   "atos": 6
+   "manchetes": 39,
+   "atos": 1
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 66,
+   "manchetes": 58,
    "atos": 0
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 50,
-   "atos": 1
+   "manchetes": 51,
+   "atos": 0
   },
   {
    "busca": "MA",
-   "ok": true,
-   "manchetes": 46,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
    "manchetes": 49,
-   "atos": 1
+   "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 58,
-   "atos": 1
+   "manchetes": 57,
+   "atos": 0
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 56,
-   "atos": 1
+   "manchetes": 57,
+   "atos": 0
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 59,
    "atos": 1
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 44,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
    "manchetes": 60,
-   "atos": 1
+   "atos": 0
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 53,
-   "atos": 3
+   "manchetes": 54,
+   "atos": 2
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 32,
-   "atos": 1
+   "manchetes": 35,
+   "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 65,
-   "atos": 6
+   "manchetes": 63,
+   "atos": 5
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 68,
+   "manchetes": 66,
    "atos": 1
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 59,
    "atos": 3
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 39,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 31,
+   "manchetes": 27,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 59,
    "atos": 1
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 56,
-   "atos": 9
+   "manchetes": 57,
+   "atos": 7
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 43,
-   "atos": 1
+   "manchetes": 40,
+   "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 39,
+   "manchetes": 40,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 57,
-   "atos": 11
+   "manchetes": 56,
+   "atos": 10
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 46,
-   "atos": 5
+   "manchetes": 42,
+   "atos": 4
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 47,
-   "atos": 6
+   "manchetes": 50,
+   "atos": 3
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 58,
-   "atos": 6
+   "manchetes": 55,
+   "atos": 5
   }
  ],
  "eventos": [
-  {
-   "id": "enr-api-b61bce2d-752c-4939-9413-8d5ad241ff38",
-   "titulo": "Audiência pública na Assembleia Legislativa contra a fábrica da CMPC no Guaíba",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "RS",
-   "cidade": "Porto Alegre",
-   "data": "2026-12-07",
-   "publicadoEm": "2026-12-07T19:02:36.725Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-07-porto-alegre-rs-assembleia-legislativa-do-rs/"
-   },
-   "hora": "17:00",
-   "local": "Assembleia Legislativa do RS",
-   "endereco": "Praça Marechal Deodoro, 101",
-   "notas": "Concentração às 17h para a audiência pública na Assembleia Legislativa contra a nova fábrica de celulose da CMPC no Guaíba: em defesa da água, das praias do Lami, Itapuã e Belém Novo e do Pampa, cobrando deputados e o Governo Federal. Convocada pelo Comitê em Defesa do Guaíba e pela Teia dos Povos RS.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Teia dos Povos RS",
-     "url": "https://www.instagram.com/p/DgpwdTCBMJ0/"
-    }
-   ]
-  },
-  {
-   "id": "855d84a35c4f",
-   "titulo": "Motociclistas por aplicativo vão protestar na manhã desta segunda (7) para cobrar IPVA zero em Pernambuco; veja local",
-   "tipo": "convocacao",
-   "uf": "PE",
-   "publicadoEm": "2026-12-07T00:27:00.000Z",
-   "fonte": {
-    "nome": "Terra",
-    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNM2ZqeHhXbWNYN25UUjdKY3g2Vmx5RXI2U29MSFFZNnJFX0lXdzFob0xfWkRzOG5HRVBrTjhVVzV4R3ZBdzBjcXJPT0hpaEFpcGVDU2RLamloLUFmclNoeDQ1VFpJeU05dXBIc0RSRHdPMVFQY056YlpBaXB1U2E4S0hWUi1BR1VBOVA3blB1VVJZSndYVldWSXlhU3gyeFF0UjVaVjlEei1iQjFIclBEWGZrbUk3Z1lZZ1R4cUVSUzd5SHQybWFvcmxCYk9adnFSdm1Qc0pCZnppYXFYWFZtaW5ETGZLMHJNc3J0Z2ROQnBHWjdJQlNYZnQyMkU4Ui1ETEJZRkliVkdfcGZ6ZUtZVWZzNkwwZ1MyZnhiVUJHaw?oc=5"
-   },
-   "data": "2026-12-07"
-  },
-  {
-   "id": "enr-api-1d4074bb-ceb0-4598-a63f-04d03ab6a106",
-   "titulo": "17ª Feira Estadual da Reforma Agrária Cícero Guedes — 30 anos do MST-RJ (dia 1)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "RJ",
-   "cidade": "Rio de Janeiro",
-   "data": "2026-12-07",
-   "publicadoEm": "2026-12-02T16:15:07.712Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-07-rio-de-janeiro-rj-largo-da-carioca/"
-   },
-   "local": "Largo da Carioca",
-   "endereco": "Largo da Carioca",
-   "notas": "Feira do MST no Largo da Carioca, de 7 a 9 de dezembro, com comercialização de alimentos saudáveis de assentamentos, cultura e celebração da Reforma Agrária Popular, nos 30 anos do MST no Rio de Janeiro. Na noite de segunda (07/12), a partir das 18h30, show do Forró da Taylor.",
-   "outrasFontes": [
-    {
-     "nome": "Post do MST Rio de Janeiro",
-     "url": "https://www.instagram.com/p/DgaUasboDt-/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-d7ada377-e911-4229-8fb5-488b2f23ffcc",
-   "titulo": "Jornada em Defesa das Serras e das Águas: \"Cuidar da criação é louvar o Criador\" – Ecologia Integral",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "BA",
-   "cidade": "Itarantim",
-   "data": "2026-12-07",
-   "publicadoEm": "2026-12-02T12:09:12.406Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-07-itarantim-ba-centro-pastoral-dom-celso-jose/"
-   },
-   "hora": "18:30",
-   "local": "Centro Pastoral Dom Celso José",
-   "endereco": "Centro Pastoral Dom Celso José",
-   "notas": "Momento de formação sobre Ecologia Integral e a defesa das serras e das águas de Itarantim, encerrando a Jornada Popular em Defesa das Serras e das Águas (3 a 7/12) contra o avanço da especulação mineral.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Observatório do Rio Pardo",
-     "url": "https://www.instagram.com/p/DgaXPxrEZj3/"
-    }
-   ]
-  },
   {
    "id": "0a65fe29a080",
    "titulo": "Em greve, médicos da rede estadual fazem protesto em frente à Alerj nesta terça (08) contra atraso em pagamentos e cortes de plantões",
@@ -2824,19 +2738,31 @@
    }
   },
   {
-   "id": "4f32c38cde21",
+   "id": "d8f800166024",
+   "titulo": "Afegãs protestam em São Paulo contra restrições do Talibã às mulheres",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-05T23:10:00.000Z",
+   "fonte": {
+    "nome": "Correio Braziliense",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWHBZLVlxNU54WVVxVEZLeTM3Sml5QUlDWFhxYzlPcjdSZFlfZUNNaGZ6TjlINVFXUDl1Yk9BT3l1V3puV19yS3lzSWJmQl9jYXhrLWxXSTFTSHJMc3R2RHJqMTRHOVFubzR0MEI5RGNId01IQi1SMGJEdlc3eV9OdWhCOTZHU1l5aWtFMjY4QXNEWExMZWwxbVRuSkVIUlNIaVJ2NWRhSUpCdDM3azRfSGwxZDdpR2VXcGRVVVFVNnpwbm1Vc0FYa0FBX2RjMFlG0gHWAUFVX3lxTE1UcElqazBBbGRocWlKdENvV3Z6YU1PbElkWnFWTzJKMmhTMWVwX3NOVE9qd1FBbGY4dlU5Q3RISTFtNV9UelcwWmkyUDZ6ZVBlVzk2QjgtXzBJRTYwSmp3WTQ2Tk1QNFYtektKZHFtX2NDRng0NlV4MVBDZWwtUmhTYlVrZENaZlNHZGZZYWp0WTlOSUpMY0FuazJDeUFCTTVuNl9rUWpnN3pkWndQYWl1UEZhMW01YUNOQ1hzQkJwODdPeXFydjVIRDFLRWYtMldSS1cwbWc?oc=5"
+   },
+   "cidade": "São Paulo"
+  },
+  {
+   "id": "ac7f415eadc1",
    "titulo": "Indígenas Pataxó fazem protesto após derrubada de quiosque e agressão contra família na BA",
    "tipo": "cobertura",
    "uf": "BA",
    "publicadoEm": "2026-12-05T22:34:58.000Z",
    "fonte": {
     "nome": "G1",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPb0ppWHo0cDJSMlBFZlpzRllBMzcyVU5JLS16MjM3VFdNa1JXVXFoMjdDNVR4U1ptNU1Ea2pFRlhHRDNQRWluNW5aU1V2dUwzV3lyYTJtQTZvU1lxa09MWWstVnpxRkRfN2hfXzI2eGJ5eGRVMHpubzJ6aUZoVHFReDVsVkZ6UUdhVVJxbGNlTHhxeFZrX3l6MG5iNHFMeU95QURka1h4NUxPLXFDRzdOOXVKSmZkQ3AwU1dSQVhqLW1NemVYTWs3T2M4NWdkM2M4M2J3TGc2bTM4WXdFLWd4Zm9MdkU0TXQz0gH3AUFVX3lxTE4tdXJySWliajVBTEhkc0FKcXl4Wi1JMG5nTTlOdlNFVzVjNWVGblBlZWtBaGxoX2E4RF9PVHRvbzlsb3lUb3YtZGI2RXA0QnFrQUl5YjBpZ2E5bHNITS01Vk92NmRLRFVfZHlSN3FIQmpRU1RpN0ZtRVQwZF9aMFQ5THhRLTk2eGNKNUFXYVU4LWxVcDNRTUVsQnkzbDFYRHIxcGJNMVYzWE15OC1Xa0FCZUpCYW92alVyM2hoNmdsNkVZUHhLZGJ4Qlpsc2JXc0dRN3NoT0ZxTDd3alkzQkNCeW91dEFaal85SFk0M2ZVemhGWEdMakk?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXVycklpYmo1QUxIZHNBSnF5eFotSTBuZ005TnZTRVc1YzVlRm5QZWVrQWhsaF9hOERfT1R0b285bG95VG92LWRiNkVwNEJxa0FJeWIwaWdhOWxzSE0tNVZPdjZkS0RVX2R5UjdxSEJqUVNUaTdGbUVUMGRfWjBUOUx4US05NnhjSjVBV2FVOC1sVXAzUU1FbEJ5M2wxWERyMXBiTTFWM1hNeTgtV2tBQmVKQmFvdmpVcjNoaDZnbDZFWVB4S2RieEJabHNiV3NHUTdzaE9GcUw3d2pZM0JDQnlvdXRBWmpfOUhZNDNmVXpoRlhHTGpJ0gH3AUFVX3lxTE4tdXJySWliajVBTEhkc0FKcXl4Wi1JMG5nTTlOdlNFVzVjNWVGblBlZWtBaGxoX2E4RF9PVHRvbzlsb3lUb3YtZGI2RXA0QnFrQUl5YjBpZ2E5bHNITS01Vk92NmRLRFVfZHlSN3FIQmpRU1RpN0ZtRVQwZF9aMFQ5THhRLTk2eGNKNUFXYVU4LWxVcDNRTUVsQnkzbDFYRHIxcGJNMVYzWE15OC1Xa0FCZUpCYW92alVyM2hoNmdsNkVZUHhLZGJ4Qlpsc2JXc0dRN3NoT0ZxTDd3alkzQkNCeW91dEFaal85SFk0M2ZVemhGWEdMakk?oc=5"
    },
    "outrasFontes": [
     {
      "nome": "G1",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXVycklpYmo1QUxIZHNBSnF5eFotSTBuZ005TnZTRVc1YzVlRm5QZWVrQWhsaF9hOERfT1R0b285bG95VG92LWRiNkVwNEJxa0FJeWIwaWdhOWxzSE0tNVZPdjZkS0RVX2R5UjdxSEJqUVNUaTdGbUVUMGRfWjBUOUx4US05NnhjSjVBV2FVOC1sVXAzUU1FbEJ5M2wxWERyMXBiTTFWM1hNeTgtV2tBQmVKQmFvdmpVcjNoaDZnbDZFWVB4S2RieEJabHNiV3NHUTdzaE9GcUw3d2pZM0JDQnlvdXRBWmpfOUhZNDNmVXpoRlhHTGpJ0gH3AUFVX3lxTE4tdXJySWliajVBTEhkc0FKcXl4Wi1JMG5nTTlOdlNFVzVjNWVGblBlZWtBaGxoX2E4RF9PVHRvbzlsb3lUb3YtZGI2RXA0QnFrQUl5YjBpZ2E5bHNITS01Vk92NmRLRFVfZHlSN3FIQmpRU1RpN0ZtRVQwZF9aMFQ5THhRLTk2eGNKNUFXYVU4LWxVcDNRTUVsQnkzbDFYRHIxcGJNMVYzWE15OC1Xa0FCZUpCYW92alVyM2hoNmdsNkVZUHhLZGJ4Qlpsc2JXc0dRN3NoT0ZxTDd3alkzQkNCeW91dEFaal85SFk0M2ZVemhGWEdMakk?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPb0ppWHo0cDJSMlBFZlpzRllBMzcyVU5JLS16MjM3VFdNa1JXVXFoMjdDNVR4U1ptNU1Ea2pFRlhHRDNQRWluNW5aU1V2dUwzV3lyYTJtQTZvU1lxa09MWWstVnpxRkRfN2hfXzI2eGJ5eGRVMHpubzJ6aUZoVHFReDVsVkZ6UUdhVVJxbGNlTHhxeFZrX3l6MG5iNHFMeU95QURka1h4NUxPLXFDRzdOOXVKSmZkQ3AwU1dSQVhqLW1NemVYTWs3T2M4NWdkM2M4M2J3TGc2bTM4WXdFLWd4Zm9MdkU0TXQz0gH3AUFVX3lxTE4tdXJySWliajVBTEhkc0FKcXl4Wi1JMG5nTTlOdlNFVzVjNWVGblBlZWtBaGxoX2E4RF9PVHRvbzlsb3lUb3YtZGI2RXA0QnFrQUl5YjBpZ2E5bHNITS01Vk92NmRLRFVfZHlSN3FIQmpRU1RpN0ZtRVQwZF9aMFQ5THhRLTk2eGNKNUFXYVU4LWxVcDNRTUVsQnkzbDFYRHIxcGJNMVYzWE15OC1Xa0FCZUpCYW92alVyM2hoNmdsNkVZUHhLZGJ4Qlpsc2JXc0dRN3NoT0ZxTDd3alkzQkNCeW91dEFaal85SFk0M2ZVemhGWEdMakk?oc=5"
     }
    ]
   },
@@ -2862,17 +2788,6 @@
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWlhGS1JWVFZ4bjBzc2ZWNmtXemlrMVdlOU1za3RaNF80QlNxT3NKNXdZdkZIZkgtZGdXZUhYR1pPZWpoMWFPQXR3amo5UVdDSFJnakJqZ29XOXFEV1hmeldETEd5dF9OczFpbjNzMy1Ib2tXSTE1TGxKU083R3hTM0MwWWR2UFloeDlJbXlPLUoxeDMtTjdQNGk2OEZ1N0VfSjVJaU1COC1sU3BYbVNxRjUyY1JzclpfZG5wa3N1NER5dnRyOThBdTc3RVA4N0t6NkHSAdcBQVVfeXFMTUZjUThkeFMwSGRkYVZsSlAwNm1zMzhYVzJ5emc3LUs4dmlZS0pOaWhyNUptMHN3WUV0dmNjckxGSEJrWlRkNjctWnhBUG1pbFZ4Tl9qR3RzVFBKemdWWjZJYUNBRHdqZ0NabzdMVjlIQVlLLUwxdFlOdXhTbHdfTTBUM1BNQk9JS29ic1NodE5QbGNsRnFvOUN2dWtIVk1pekJzZWltZlM3ckNSR2NZVXRhZjNsNlBqeGZueVRveFpIUXRIb3RMSFktdUZaaG9SMVRwamFiSHc?oc=5"
    },
    "cidade": "Salvador"
-  },
-  {
-   "id": "765eea1ec42d",
-   "titulo": "AP: manifestação de trabalhadores na porta de prefeitura acaba em confusão.",
-   "tipo": "cobertura",
-   "uf": "AP",
-   "publicadoEm": "2026-12-04T23:29:00.000Z",
-   "fonte": {
-    "nome": "Metrópoles",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZVBGWldqd2U2RHdCVWlKNkZEVXRYaXJJRy1Bc211dkhpR1R6eXFaYlBBN0pmMHJaWjFsOEVsQjlONjI3dXZDa0RuT0R4eFZUN3M0LWlKMWhaOUVEYm1ybW9XQTJiYldKVkFvNk1vWldoX09FQVIwOWtsblhpTWx3THBNNjJnVzBocWFsRXd5cVF5dTFtWUdmMTNHQnEwZjNOQ3VtaERBa2Roelk?oc=5"
-   }
   },
   {
    "id": "0578b5367a50",
@@ -2911,58 +2826,6 @@
    ]
   },
   {
-   "id": "76f701016ecf",
-   "titulo": "Comunidades ameaçadas de despejo protestam em São Paulo",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-04T15:35:40.000Z",
-   "fonte": {
-    "nome": "Revista Fórum",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80ckJ6X2VyMXhnWUFEaXdrcWp5LTM3b2t3UnJkbHpzdllvVFNWbS1hTmtTVlJ0MzlfU3RoSXBaSDhURVM1UjJ6ZGZIai1FcEpkT1VKWV9uZVFlYm9yYkI5ZFdTMXUyckJYWUFnSFdQb2RIZGpaUWluaQ?oc=5"
-   },
-   "cidade": "São Paulo",
-   "outrasFontes": [
-    {
-     "nome": "Correio Braziliense",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWHBZLVlxNU54WVVxVEZLeTM3Sml5QUlDWFhxYzlPcjdSZFlfZUNNaGZ6TjlINVFXUDl1Yk9BT3l1V3puV19yS3lzSWJmQl9jYXhrLWxXSTFTSHJMc3R2RHJqMTRHOVFubzR0MEI5RGNId01IQi1SMGJEdlc3eV9OdWhCOTZHU1l5aWtFMjY4QXNEWExMZWwxbVRuSkVIUlNIaVJ2NWRhSUpCdDM3azRfSGwxZDdpR2VXcGRVVVFVNnpwbm1Vc0FYa0FBX2RjMFlG0gHWAUFVX3lxTE1UcElqazBBbGRocWlKdENvV3Z6YU1PbElkWnFWTzJKMmhTMWVwX3NOVE9qd1FBbGY4dlU5Q3RISTFtNV9UelcwWmkyUDZ6ZVBlVzk2QjgtXzBJRTYwSmp3WTQ2Tk1QNFYtektKZHFtX2NDRng0NlV4MVBDZWwtUmhTYlVrZENaZlNHZGZZYWp0WTlOSUpMY0FuazJDeUFCTTVuNl9rUWpnN3pkWndQYWl1UEZhMW01YUNOQ1hzQkJwODdPeXFydjVIRDFLRWYtMldSS1cwbWc?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "9b152e84fca9",
-   "titulo": "Conselho adia decisão sobre cortes de carga horária no DF após protesto de professores",
-   "tipo": "cobertura",
-   "uf": "DF",
-   "publicadoEm": "2026-12-04T14:34:08.000Z",
-   "fonte": {
-    "nome": "WebTV Paracatu",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTJuZzV0QjNZVE1jZHFZS1dpeHJta2NWQnNfZU5jVEQ4R0JqRmwtbkdNQi1CdVc4cERaWm93MkcxbXpiQW1lMWNyd19MU2VEOWZHYXhFY0ltSTdueGVTcmZNc3pucW16QUNvQVh2aURZVVFCOWRsdlNCaFFiZThMbE5CNG1WeGhMQ1BFTEZDT1U0alc0VnAwMWYzYnZDaW1RZ0N4UlFzMzgzbElUWnRlT3NucjhPZlB1OUFRWm9PWU41OGE4Ynpn?oc=5"
-   }
-  },
-  {
-   "id": "9d2151c77120",
-   "titulo": "Professores protestam contra corte de aulas no DF.",
-   "tipo": "cobertura",
-   "uf": "DF",
-   "publicadoEm": "2026-12-04T13:16:14.000Z",
-   "fonte": {
-    "nome": "Portal PaNoRaMa",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13Uk10aWVVdUg4dHd2N3ZoeDVrbTVOWV9fdFVPdUFkb2lJOFM5bXRmekdQbkhIR3d1M1JLRURZb1gwYXduMnA4dVZXaEFRVVd4X1Q4bUxfQUh3bExJNlk2eVZlZjNwbzl3OFU3X2VKVGJYU3FEQ1EwSw?oc=5"
-   }
-  },
-  {
-   "id": "1b361ebe144e",
-   "titulo": "Sob protesto de servidores, Câmara de Piracicaba aprova reforma da Previdência",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-04T10:35:59.000Z",
-   "fonte": {
-    "nome": "TODODIA",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbnp6UGhiZEFfVGtBa3pCeC1PbVk4aFFiM0V6VWlZcW5LbURISU5QUXU1QlRYdlBUTG5IdFJRVk5EdXMwUEk4YmVVZ2w2WDFDbU9ydzdJeHI4N1I1NmtIbHRFUHhjWFllaEtrTXI4d0hJZEJvbjU3S2pXTU5GcWlCWk9lUS1GZ2p6RlEzSlpvQ09iR1NmbEZTYlc2bkF2eGsweHQzbTNBRU9HUGlRenRBWUtGTFNxSFh0dEIzYw?oc=5"
-   },
-   "cidade": "Piracicaba"
-  },
-  {
    "id": "707b1f937ea3",
    "titulo": "Esquerda convoca ato na Paulista contra privatizações e aumento na conta de água em SP",
    "tipo": "convocacao",
@@ -2972,40 +2835,6 @@
     "nome": "Plantão Brasil",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUmgtazRXLVNhTWZSLUJRRUlha092ZnZ5LU1Bd2Fhb0hpTjItZm05VjVOM1NtSG1hUGNDb01TWTNjTEJfMHpsMzBBSGxLWF9XWmZyRXhuaGt5UTJxN2xPeFhzUUszMlc0b1pVTjhyWnhERmdTVWJoUUpvSUdRUE5hTUcySVk0UWJjX3RaeXgxbHNhYk12dnZNS0FBMlBoNkxjQS1mLTJ0RVF0TDlWU3UzRWVqSnh2Uzd3S1JvcnlDb3BWV20yR1oxcEZMeEw?oc=5"
    }
-  },
-  {
-   "id": "afd9ee11150a",
-   "titulo": "Professores fazem ato em Brasília contra redução de disciplinas",
-   "tipo": "cobertura",
-   "uf": "DF",
-   "publicadoEm": "2026-12-04T10:11:04.000Z",
-   "fonte": {
-    "nome": "Portal Guajará",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTE5feG5jU0FVaHdlNkFlT2U4dXhMb2M5dGVKREhsRlFLNzlaRlg4RWhSTFlSYXlaU1hvRWM0UXI5V3luTjZDYzBOYVVWS3pnMlN1VUhkcExubXpYbHF3MllJeG9nR25wRVZMa3EzRG5DYlBmY1U5ZjRXTTRqLUFHSjBJZ05DUzVLdURDakUxLVlHYUMzek1wbk5XdTRkMTRoZU9jNVJB?oc=5"
-   },
-   "cidade": "Brasília",
-   "outrasFontes": [
-    {
-     "nome": "Agência Brasil",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV01CbjA2VnFGOTdPaUg3MTQ0ZnpFUnktQXhiSW5pTUR0anFzR3hVV0xxOVc5S21nUTBWODY1Z2RteVh2aXdES1N3Rng5U1RWLURWZm1yTW1iWUJSNWdzc0VMbjhOTnBxejdZejdzcC1RWEhfMkJlWU1QODIwc09sT0hYSHZlTHhMX3FlU2FQUXpZcVlvQ3pBTEMwMnNkUUlUX3pKR1JwSUJYbGVCMDdMODYtMzBvOEFKSGs2VGFR?oc=5"
-    },
-    {
-     "nome": "Expresso222",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU00yM0lkR0RTazRXc3lNWU85RmlHQU1JdFFkWDdvWGpHZEowWUpteENmQnJmYkNHT3FoYXhYRFZtR01YR3ZrcWJsZ2x2VnI4dllNMTJwSzBMZVc2eXA4NUZkSVZaVUY5S2tweFRIWHRSdFV0NTktcHVsMFdQdHk4S2g3R0x5VWVQR3VvbkVfcFlidmVoSElTWGpXTldJZVV5ZkE?oc=5"
-    },
-    {
-     "nome": "conexaoes.com.br",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU3dEa0lOMUZxUGNlLWllMXlINUlVSlJrOGw2SXE0X1dkOHlzSGc4VGpFejA2MW16UkUwRjh5MFdvWnF4YW03cjB5aWFaOGhKUUs5VkR2NVVQcVZVZGt4NnVoVmo2WVZia0Mzb1QwYmtSaGJtNGlQUEpfZWtJSXJCRVpEMWdPQ1RtWXJfZldMejl1b0F2cU5NSHVTejZpUmZDVVhiTUVEcTVGc2tJMG5ZdDRyOWJ0NXRtVVlJ?oc=5"
-    },
-    {
-     "nome": "Fala Piauí",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc01RVmFQOTFjVnVBU0NfeTVGZi11elBpQkZCV3c2bnJZQkZrV0t2N3hyQ2dVcG43MnJ4eVdRU3FTbER2SHpkaXFHdnRpaF9vZEZRWnRBdFFZbjNORHBTT2daSEh3WnZiTXgwX3NSNVFUZF9KcG1ZT1VHSldqekFJVVFBSFlBcXQteWVCWWc3T1Q1RTZrdXFTT0V6bUtRb3dFRk1hNmZ3?oc=5"
-    },
-    {
-     "nome": "REDE BRASIL DE TELEVISÃO",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX1dlSnNIRXNLMGp0NXZJQTNzXzRKUTFzallPV0wtTlQzOFhFMzc4MDZRazlFT195MUpOS005cW1ZSVNMV3hQYWZYQjZuVWFqaHJYcFVTWjRoLWdnb3hnUTdxOUlJc183WWE4MERlRThObmN6NzhPWGxYYi1qbmFiLUFHUjV2cGl0OFlwZTNhRHBBdmJpQXZ0YzNKZllIaXpCSWhV?oc=5"
-    }
-   ]
   },
   {
    "id": "a0cde7c2773b",
@@ -3062,89 +2891,6 @@
     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOUzRIZ241N01sYkk2S3hWSHlUVHhVU2NZV01nempaRnR4Nld2cW1MSV8zNUFpYlVjVGZBUWh0ZFdNRDhHNnEzN0dYZEV0MmtqdExiUzFUemJLd2VYbVd5UnBpVWFmTlNQQ3kweDREem1SRGx6a2h4RUVoTzExNlZ0eG01OTNuVzdObG5ybVBEeFdDb2tXSlhxaUlWNTU3MnZURXJfUDhaVFUzR2JZZU95b2k0UlRFMlJzemdTeXJidzMzUFdqNVpKMnM4Z0NpaUpnYl9zdms2eVJXQkQ4TElCU0xwLXdsaFNDMi1LQU55N0lMWGdkZ1djeGpUTWlTZ0Q1Rm1MUUZxOTBXYnM?oc=5"
    },
    "cidade": "Rio de Janeiro"
-  },
-  {
-   "id": "838d6c4a711a",
-   "titulo": "Tarcísio ameaça fechar escola centenária e estudantes vão às ruas defender a EE São Paulo",
-   "tipo": "convocacao",
-   "uf": "SP",
-   "publicadoEm": "2026-11-27T23:36:20.000Z",
-   "fonte": {
-    "nome": "Hora do Povo",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQODdUelE2bkJvUnVHNHFtc0hkVE5uaHFMWGZZbkl1YTZjbUxRb01hTE5BSV8yb2QxdS1BMzNyaW9BdlpXZ2FfNm9kVmNrNVF4UVNrckxUbGY0YUJ0TTUwWVR5a2o2OFAySnBQaG9ZeGVhc193WWFRd28zaUtWMHhmSnFDcnNzMEJNSE5BYk9DV0hRU1Q4UWNJY0RpZHN1M0pzU3Rja0pFTjlBWktoRy1hVk1HR2txNkk?oc=5"
-   },
-   "cidade": "São Paulo"
-  },
-  {
-   "id": "775f948b420b",
-   "titulo": "Trabalhadores dos Correios na Paraíba aprovam estado de greve e preparam mobilização nacional",
-   "tipo": "convocacao",
-   "uf": "PB",
-   "publicadoEm": "2026-11-27T19:18:00.000Z",
-   "fonte": {
-    "nome": "Brasil de Fato",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdWFLWV92TGhnbEEyWk1LRG5aZmIyZU4tcWc4QVV4VWxDVW9XVVNROW5JX002TGdUTTh6VEh3eFIzdjYzVmxoWUd6UDJReFEzZ21BSU41UEFSOHBfMFQ0QmozTW5TQ2FiTWczY1ZmNjVqa2xNY29HRmVKNUNuMU1lNko0elh1dHpVYk5vaXgzZWRXNHRoVEhtYXJDQXg2eHZ6LXZHRjJoS3VJNVQ5QzVZSWpQQmdHS0hMSUt2S0FBSEpIaVRNaFJNQm5JeTFKUDJneFU3Zm8tNWx6MjNuM29vaDdOOHVIM2VnVldHaFdQY2h6UzVfQXc?oc=5"
-   }
-  },
-  {
-   "id": "d7f585cf76f2",
-   "titulo": "RJ: ato marca um ano do assassinato de servidoras do Cefet",
-   "tipo": "convocacao",
-   "uf": "RJ",
-   "publicadoEm": "2026-11-27T15:43:00.000Z",
-   "fonte": {
-    "nome": "Agência Brasil",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcHVSTlJGd0p1bGVvbjBNcnQ5VnJhcEotRzhBRG9uOWpOb3NnNzlDblVOQkQ0Yko1N0VNUHJ1Tkp6OFFQQUp0Tk5jTHl1NXg4YVJVQUhwNjBRYll2bmZ0bE5OUm9zRl9JZUEzdTJmVjlwSzNCaEdUZlU4QTI2NnlXcDYwQTJFSmF3LTQ4ZTd4RW5Ma2VEN3F2akxVNUpmU0l2UUFzZDVwQWxLRFNhb3JwNTNsZG1lQk1hcUk4Vkpadnl2Ny1SZ3gxakhaaVg?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "pontaporaemdia",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaEliaV9SZWxZVUt2WkdTSGtoYjAxMzhEbWdjblQtVHB5aXVGWVRZTUZabmhZNFppZjE1UkxBenROSDlnTGI1cDVnaHRkam1lTHNYWi05N3E0Ti0tdEozeFVvclQ0el93cWxVYUp5NXVIa2lRdkhaeXY5blVuMGhTdEo5ZnV0VE93RW1kWVJNNC01S3ZJOHBUR1BZMmdIbjBSZzlENnV2Wjl6YXl6ZktwTQ?oc=5"
-    },
-    {
-     "nome": "Agência Brasil",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSW96SWtqck42NW9FN3F5YVNNaDA3REd4VzJTcmR2cjktN1R6MHFibkFGektFN1N5eF9TRldQcGZqSTRnVG1LZkZrSTI0Q0tFemtIZ3RWNUhHVXRNRVYyX1dOR0FLZDNLWHV0R0QtaDNfNGtISHFaRENCN0xPRXdzTFRVV01FMEFpS1NNNGZmZHF2ekFRQkhxRV82aE51UXBPdFdibVpIMnZfLW1Jd3BjVGw0VGJHTS1fMWZRSm9YSHVRRkotWVJTYQ?oc=5"
-    },
-    {
-     "nome": "BOM DIA SOROCABA",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOGI3YlhfcmdPTVE3alI4RTBvLWk4RHV4ckhWOERDckc5dU15TDYwVGhua195Q2VxeFVuTEFfUTRiQUhYSHBEOElpUWhhU0RmQVZEYVNMSTJtUkhtYjRjTEdmb3FYWlZFRUVKTjJJUFRicVUtWGwwc2owTlloaE1OWHBwdnVtMkI1VTh6MGFVRUhfNjNObVpOQ2ZCOTVzeFBuREZyNkNLeGhCUW13?oc=5"
-    },
-    {
-     "nome": "www.tribunadopovoto.com.br",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcU9uSDd6MmZLNThWd1hGY0lzZFF1QU1vOF9CWDc0OTJlVDdCaks3clNhc2kyTW5rN0ZGdFpPWGJmOEZqS2wwQ2ROeENpbnBpUVdhTVdtUEhwZTZIeFlrM2VSTkItQk1FSnUzdnBxWjhROTlPMUd1bks1Vmpod2ExaTladC1IeWlvVzJyUzFJR0czeGZmUW9QYWdqbHBuNm1aYWRjdWk1VUY4UmRfSGNmY011MnBwdl9j?oc=5"
-    },
-    {
-     "nome": "Tribuna do Povo",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzgzeG53QTBheEVQMmJEbkwxQTlud3ZwdnBwdlZvQmJRSnRFUkE4VmxXLWhERjBNR3hncEZHVzVEN21KbEJ0QnN0OTVDajBPVllmVlhTYkRZMkJJSjlkTkZTdjFaSDIxOWRZR2pXUG0tRzNRRV84WTU4R09LVHJkdVRTa2Q5MFdhVDUzblhHQi1DZ1I5UEcyOUNIT3NObWU2dDYwcTlZREh4d0RDVmZWbno5bw?oc=5"
-    }
-   ],
-   "cidade": "Rio de Janeiro"
-  },
-  {
-   "id": "9eb5afe08754",
-   "titulo": "Protesto de servidores atrasa sessão extraordinária na Câmara de Campinas",
-   "tipo": "convocacao",
-   "uf": "SP",
-   "publicadoEm": "2026-11-27T12:49:50.000Z",
-   "fonte": {
-    "nome": "Portal VV8",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMUNBMGhiaTlrSVAyaW1kVTl5VDloYnpJWTFPSC1uU3pvbWVJTGpPbmI0VzBsUklvTWw2djh5Z01pWmhpbVlNYTNKcGVwU2pPTmpPMEh5WE83TmtCNnNKeXAta1o5dlBmZ3lsUUZaWWJRQ2RmcGtWUnZfS3dnS0FwRldFQjkxZjJoMzREMG5mdTR3SHJDNV9qdnFKZlhRUkNmbUNWcFVBN3Fna181R2ZySWp3?oc=5"
-   },
-   "cidade": "Campinas",
-   "outrasFontes": [
-    {
-     "nome": "Band",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRl9uWFBWYk5ZUFg5LUtNZUtELWg3em5zMm9hRnlWZ1RWdXhDWHo4YXJla1NmM3ZVTHhiRGlucnI5YV9VWEduYTRBUldrV1VQekFKN3FNenZ2Z3dWQmU3djhhdGh0eDZrSWZ3aGRzTXR5TEtQY3M1Smp5V0ZFUkNwUFJlc1F6aVlRZmNlZGs5OGlNWm1wVVN6aWoxMXV6ME5wU0YyQQ?oc=5"
-    },
-    {
-     "nome": "Carta Campinas",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQenVWaUxuUXB1OHk4MVJmVEIyZDdGQ0FLT1JOSTNYNThOUVYyaVUtM0dKY0dpOXZRY3JPVnU0T2NwclNITG9wNkFoZGJ2RlAxaFdoUzZSRG1ZSmJzdS16MU1SUFdPQmxWUl85MVJzUWY3QTdFeHZ0STlaQW5uY25EOGFhSGgtaUNSUS15N2x0ek1ZMkpwenpWMWV0c2dCeWtqcjh3Umlrb0IxWWJLU1JpZllFRWJCTENjc2tPdjJPWmVGSmZy0gHKAUFVX3lxTE9rS0Y3ZUl1WFpXX3ZCcy1HWERFdE9sM2c5X1YyMjNBU2xOdVRjNUFrLUVRTGRvQkhXSUN6QV9uZkVOemNJQ2V2enBZRWFRclBPNmMtYmFVVTFPRXVCQ2JWUVFURmROZUVUZW9Ob0NqOUFZb2hVMTR0b29UMWV0SDh5Q2NSQmp1WFJIZVB2d2RfcWpSdnhId25VOWJNZmFpSFNUU0FsWUdQMXV1ZlItRzBaTGtUZFNwdWxZbFd1X3FkOW1rY25TVnNmRmc?oc=5"
-    },
-    {
-     "nome": "vtvnews.com.br",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNODU4VEtucHJkTDFpcERTdHUycDJHTlZyMXI0ZUhMSVdnbk1sbGFBOGY2RzBfRW93SjRoX29HZ044aVRBQ0duOFdCMElPd1l1SERiQkZaWm1WemxYYkRpdTE1a2VkRWo5cm84VVJGSUUzbGlBRlhXeXk5UW5jeFRveTJISEVzMmxX?oc=5"
-    }
-   ]
   }
  ]
 }
