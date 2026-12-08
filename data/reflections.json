@@ -1,5 +1,103 @@
 [
   {
+    "id": "2026-12-08",
+    "date": "2026-12-08",
+    "news": {
+      "title": "EUA só freariam avanços da IA se China fizer o mesmo, diz CEO da Anthropic",
+      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/eua-podem-frear-avancos-em-ia-se-china-fizer-o-mesmo-diz-ceo-da-anthropic/",
+      "summary": "Para Dario Amodei, acordo global é improvável, mas combinação de esforços deveria ao menos ser tentada",
+      "source": "Estadão",
+      "publishedDate": "2026-12-08"
+    },
+    "reflection": {
+      "title": "Anthropic admite risco para o seu emprego",
+      "content": "<p>Interrompemos a sua programação. Você acha que a IA é só um assistente útil? Repara bem.</p>\n<p><strong>A Anthropic admite que a inteligência artificial pode tirar o seu emprego.</strong></p>\n<p>Te venderam progresso tecnológico. Entregaram incerteza para o seu futuro.</p>\n<p>Segundo o Estadão, o cofundador da Anthropic quer reduzir o ritmo de criação de modelos de IA mais perigosos.</p>\n<p>Seu sustento e a proteção dos sistemas digitais estão na mira dessa tecnologia.</p>\n<p><strong>Sejamos claros: quem desenvolve ferramentas que destroem proteções e empregos é cúmplice do caos que elas criam.</strong></p>\n<p><strong>Você espera o progresso chegar. Eles esperam o seu emprego sumir.</strong></p>\n<p>Hora de acordar. Dá para torcer para a China não travar a corrida. Ou dá para denunciar ao Ministério Público do Trabalho quando fizerem o mesmo com você.</p>\n<p><strong>Agora você sabe a verdade. Resistir é sua única opção.</strong></p>",
+      "excerpt": "Anthropic admite que IA pode quebrar sistemas e destruir empregos.",
+      "beats": [
+        {
+          "lado": "chamado",
+          "fala": "Interrompemos a sua programação. Você acha que a IA é só um assistente útil? Repara bem.",
+          "legenda": "SUA PROGRAMAÇÃO",
+          "cena": "mascara"
+        },
+        {
+          "lado": "acusacao",
+          "fala": "A Anthropic admite que a inteligência artificial pode tirar o seu emprego.",
+          "legenda": "INTELIGÊNCIA ARTIFICIAL",
+          "cena": "marca"
+        },
+        {
+          "lado": "promessa",
+          "fala": "Te venderam progresso tecnológico. Entregaram incerteza para o seu futuro.",
+          "legenda": "venderam progresso tecnológico",
+          "cena": "comercial"
+        },
+        {
+          "lado": "prova",
+          "fala": "Segundo o Estadão, o cofundador da Anthropic quer reduzir o ritmo de criação de modelos de IA mais perigosos.",
+          "legenda": "CRIAÇÃO DE MODELOS",
+          "cena": "manchete"
+        },
+        {
+          "lado": "rosto",
+          "fala": "Seu sustento e a proteção dos sistemas digitais estão na mira dessa tecnologia.",
+          "legenda": "SISTEMAS DIGITAIS",
+          "cena": "janelas"
+        },
+        {
+          "lado": "leitura",
+          "fala": "Sejamos claros: quem desenvolve ferramentas que destroem proteções e empregos é cúmplice do caos que elas criam.",
+          "legenda": "DESENVOLVE FERRAMENTAS",
+          "cena": "mascara"
+        },
+        {
+          "lado": "faca",
+          "fala": "Você espera o progresso chegar. Eles esperam o seu emprego sumir.",
+          "legenda": "PROGRESSO CHEGAR",
+          "cena": "cartela"
+        },
+        {
+          "lado": "escolha",
+          "fala": "Hora de acordar. Dá para torcer para a China não travar a corrida. Ou dá para denunciar ao Ministério Público do Trabalho quando fizerem o mesmo com você.",
+          "legenda": "E VOCÊ?",
+          "cena": "portas"
+        },
+        {
+          "lado": "assinatura",
+          "fala": "Agora você sabe a verdade. Resistir é sua única opção.",
+          "legenda": "",
+          "cena": "assinatura"
+        }
+      ],
+      "denuncia": {
+        "alvo": "Anthropic",
+        "situacao": "fato",
+        "vitima": "trabalhadores e sociedade em geral",
+        "jaz": "SUA SEGURANÇA"
+      }
+    },
+    "sources": [
+      {
+        "title": "EUA só freariam avanços da IA se China fizer o mesmo, diz CEO da Anthropic",
+        "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/eua-podem-frear-avancos-em-ia-se-china-fizer-o-mesmo-diz-ceo-da-anthropic/",
+        "source": "Estadão",
+        "date": "2026-12-08"
+      }
+    ],
+    "tags": [
+      "reflexão",
+      "notícia",
+      "antisistema",
+      "crítica",
+      "notícia-do-dia",
+      "Anthropic"
+    ],
+    "video": {
+      "src": "assets/videos/w4k3/2026-12-08.mp4",
+      "poster": "assets/videos/w4k3/2026-12-08.jpg"
+    }
+  },
+  {
     "id": "2026-12-07",
     "date": "2026-12-07",
     "news": {
