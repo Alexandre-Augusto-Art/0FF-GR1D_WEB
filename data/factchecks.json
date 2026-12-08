@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T02:23:19.396Z",
+ "updatedAt": "2026-12-08T18:52:23.112Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -34,6 +34,53 @@
   }
  ],
  "items": [
+  {
+   "title": "É #FAKE que Jornal Nacional anunciou que governo federal vai substituir carne por inseto; vídeo foi manipulado com IA",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-jornal-nacional-anunciou-que-governo-federal-vai-substituir-carne-por-inseto-video-foi-manipulado-com-ia.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-08T18:44:03.000Z",
+   "rating": "FEITO COM IA",
+   "summary": "É #FAKE que Jornal Nacional anunciou que governo federal tem plano de substituir carne por inseto; vídeo foi manipulado com IA Reprodução Circula nas redes sociais um vídeo da jornalista Renata Vasconcellos, apresentadora do Jornal Nacional, dizendo que um plano do governo…"
+  },
+  {
+   "title": "Vídeo de Bolsonaro deixando hospital em meio a gritos do público não é recente",
+   "link": "https://www.estadao.com.br/estadao-verifica/video-bolsonaro-deixando-hospital-fora-de-contexto",
+   "source": "Estadão Verifica",
+   "date": "2026-12-08T18:39:49.000Z",
+   "rating": "ANTIGO"
+  },
+  {
+   "title": "É falso que polícias emitiram alerta por ‘saidinhas’ de fim de ano",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/08/e-falso-que-policias-emitiram-alerta-por-saidinhas-de-fim-de-ano",
+   "source": "Agência Lupa",
+   "date": "2026-12-08T16:12:21.000Z",
+   "rating": "FALSO",
+   "summary": "Mensagem circula desde 2024 com orientações inexistentes; não há evidências que saídas temporárias aumentem crimes"
+  },
+  {
+   "title": "É falso que governo Lula vai confiscar dinheiro da população",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/08/e-falso-que-governo-lula-vai-confiscar-dinheiro-da-populacao",
+   "source": "Agência Lupa",
+   "date": "2026-12-08T15:44:06.000Z",
+   "rating": "FALSO",
+   "summary": "Peças desinformativas distorcem regras sobre Split Payment, mecanismo previsto na Reforma Tributária que estabelece nova forma de pagar tributos sobre consumo"
+  },
+  {
+   "title": "De olho nas redes, ataques a universidades crescem em 2026 liderados pela direita",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/08/de-olho-nas-redes-ataques-a-universidades-crescem-em-2026-liderados-pela-direita",
+   "source": "Agência Lupa",
+   "date": "2026-12-08T12:41:57.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Relatório do Observatório Lupa identifica 25 atos violentos por motivos políticos em espaços universitários do país este ano; maioria dos alvos são instituições públicas"
+  },
+  {
+   "title": "Relatório mapeia 47 conflitos políticos presenciais em universidades brasileiras",
+   "link": "https://www.agencialupa.org/observatorio/2026/12/08/relatorio-mapeia-47-conflitos-politicos-presenciais-em-universidades-brasileiras",
+   "source": "Agência Lupa",
+   "date": "2026-12-08T11:31:41.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Atores ligados à direita iniciaram 44 dos episódios identificados pelo Observatório Lupa. Em pelo menos 23 casos, houve confronto físico"
+  },
   {
    "title": "É falso que Lula assinou decreto para vender terras de pequenos agricultores à China",
    "link": "https://www.agencialupa.org/verificacao/2026/12/07/e-falso-que-lula-assinou-decreto-para-vender-terras-de-pequenos-agricultores-a-china",
