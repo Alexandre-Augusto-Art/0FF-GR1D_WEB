@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T18:52:23.112Z",
+ "updatedAt": "2026-12-09T11:45:33.899Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -15,7 +15,7 @@
   {
    "name": "Boatos.org",
    "ok": true,
-   "count": 21
+   "count": 19
   },
   {
    "name": "E-farsas",
@@ -34,6 +34,38 @@
   }
  ],
  "items": [
+  {
+   "title": "É falso que velório do apóstolo Valdemiro Santiago ocorreu em dezembro de 2026",
+   "link": "https://www.boatos.org/religiao/valdemiro-santiago-morreu-e-teve-velorio-reservado-em-dezembro-de-2026.html",
+   "source": "Boatos.org",
+   "date": "2026-12-08T20:13:45.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – O apóstolo Valdemiro Santiago morreu em um hospital, após tratamento contra câncer na garganta, e teve um velório reservado para familiares e amigos próximos em dezembro de 2026. Análise Publicações nas redes sociais afirmam que o apóstolo Valdemiro…"
+  },
+  {
+   "title": "Imagens do gato Mochi, de rosto branco e corpo preto, foram criadas por IA",
+   "link": "https://www.boatos.org/ciencia/gato-mochi-de-rosto-branco-e-corpo-preto-e-real.html",
+   "source": "Boatos.org",
+   "date": "2026-12-08T20:12:38.000Z",
+   "rating": "FEITO COM IA",
+   "summary": "Boatos.org Boato – Um gato chamado Mochi, com o rosto branco e o corpo predominantemente preto, seria um animal real que viralizou nas redes sociais por causa de sua pelagem incomum. Análise Publicações nas redes sociais apresentam um gato chamado Mochi, cuja pelagem teria um…"
+  },
+  {
+   "title": "É falso que Sandra Annenberg tenha confessado traição de Ernesto Paglia e se separado",
+   "link": "https://www.boatos.org/entretenimento/sandra-annenberg-confessou-traicao-de-ernesto-paglia-e-se-separou.html",
+   "source": "Boatos.org",
+   "date": "2026-12-08T20:11:27.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Sandra Annenberg teria descoberto um relacionamento secreto do marido, Ernesto Paglia, com outra pessoa, e confessado que o casamento chegou ao fim. Análise Um texto que circula na internet afirma que Sandra Annenberg teria descoberto um relacionamento…"
+  },
+  {
+   "title": "É #FAKE que mudanças nas regras previdenciárias para 2027 tenham a ver com reeleição de Lula",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-mudancas-nas-regras-previdenciarias-para-2027-tenham-a-ver-com-reeleicao-de-lula.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-08T19:59:47.000Z",
+   "rating": "FALSO",
+   "summary": "Mudnaças na idade mínima para aposentadoria estavam previstas desde a reforma da Previdência de 2019 g1 Circula nas redes sociais uma publicação vinculando a reeleição do Lula (PT) à mudança das idades mínimas de aposentadoria a partir de 2026. É #FAKE. Selo Fake (Horizontal)…"
+  },
   {
    "title": "É #FAKE que Jornal Nacional anunciou que governo federal vai substituir carne por inseto; vídeo foi manipulado com IA",
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-jornal-nacional-anunciou-que-governo-federal-vai-substituir-carne-por-inseto-video-foi-manipulado-com-ia.ghtml",
