@@ -1,5 +1,103 @@
 [
   {
+    "id": "2026-12-09",
+    "date": "2026-12-09",
+    "news": {
+      "title": "A data center trade group set new standards for companies",
+      "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "summary": "Data center developers pledged to limit the pressure their energy and water-intensive facilities place on local infrastructure.",
+      "source": "The Verge",
+      "publishedDate": "2026-12-08"
+    },
+    "reflection": {
+      "title": "Amazon pressiona sua luz e sua água",
+      "content": "<p>Atenção, cidadãos conectados. Você acha que o clique é de graça? Repara no que ele custa.</p>\n<p><strong>A Amazon sobrecarrega a rede elétrica e a água de quem vive perto.</strong></p>\n<p>Prometeram novos padrões de responsabilidade. Mas o impacto local continua.</p>\n<p>Segundo o The Verge, as contas de eletricidade subiram porque as concessionárias precisam construir nova infraestrutura para atender essa demanda.</p>\n<p>Picos de demanda por novos centros de dados podem sobrecarregar as redes elétricas. E os sistemas de água locais.</p>\n<p><strong>Sejamos claros: quem consome o que é seu para processar dados também é o responsável pelo aumento da sua conta.</strong></p>\n<p><strong>Você clica no botão. Eles drenam sua cidade.</strong></p>\n<p>Hora de acordar. Dá para rezar para a luz não acabar. Ou dá para se juntar a quem já está lutando contra isso na sua cidade.</p>\n<p><strong>Agora você sabe a verdade. Resistir é sua única opção.</strong></p>",
+      "excerpt": "Amazon e gigantes da tecnologia prometem novos padrões para mitigar o impacto no consumo de energia e água.",
+      "beats": [
+        {
+          "lado": "chamado",
+          "fala": "Atenção, cidadãos conectados. Você acha que o clique é de graça? Repara no que ele custa.",
+          "legenda": "CIDADÃOS CONECTADOS",
+          "cena": "mascara"
+        },
+        {
+          "lado": "acusacao",
+          "fala": "A Amazon sobrecarrega a rede elétrica e a água de quem vive perto.",
+          "legenda": "REDE ELÉTRICA",
+          "cena": "marca"
+        },
+        {
+          "lado": "promessa",
+          "fala": "Prometeram novos padrões de responsabilidade. Mas o impacto local continua.",
+          "legenda": "prometeram novos padrões",
+          "cena": "comercial"
+        },
+        {
+          "lado": "prova",
+          "fala": "Segundo o The Verge, as contas de eletricidade subiram porque as concessionárias precisam construir nova infraestrutura para atender essa demanda.",
+          "legenda": "CONCESSIONÁRIAS PRECISAM CONSTRU",
+          "cena": "manchete"
+        },
+        {
+          "lado": "rosto",
+          "fala": "Picos de demanda por novos centros de dados podem sobrecarregar as redes elétricas. E os sistemas de água locais.",
+          "legenda": "DADOS PODEM SOBRECARREGAR",
+          "cena": "olhocelular"
+        },
+        {
+          "lado": "leitura",
+          "fala": "Sejamos claros: quem consome o que é seu para processar dados também é o responsável pelo aumento da sua conta.",
+          "legenda": "PROCESSAR DADOS TAMBÉM",
+          "cena": "mascara"
+        },
+        {
+          "lado": "faca",
+          "fala": "Você clica no botão. Eles drenam sua cidade.",
+          "legenda": "DRENAM SUA CIDADE",
+          "cena": "cartela"
+        },
+        {
+          "lado": "escolha",
+          "fala": "Hora de acordar. Dá para rezar para a luz não acabar. Ou dá para se juntar a quem já está lutando contra isso na sua cidade.",
+          "legenda": "E VOCÊ?",
+          "cena": "portas"
+        },
+        {
+          "lado": "assinatura",
+          "fala": "Agora você sabe a verdade. Resistir é sua única opção.",
+          "legenda": "",
+          "cena": "assinatura"
+        }
+      ],
+      "denuncia": {
+        "alvo": "Amazon",
+        "situacao": "fato",
+        "vitima": "Comunidades locais e consumidores",
+        "jaz": "SUA ECONOMIA"
+      }
+    },
+    "sources": [
+      {
+        "title": "A data center trade group set new standards for companies",
+        "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+        "source": "The Verge",
+        "date": "2026-12-08"
+      }
+    ],
+    "tags": [
+      "reflexão",
+      "notícia",
+      "antisistema",
+      "crítica",
+      "notícia-do-dia",
+      "Amazon"
+    ],
+    "video": {
+      "src": "assets/videos/w4k3/2026-12-09.mp4",
+      "poster": "assets/videos/w4k3/2026-12-09.jpg"
+    }
+  },
+  {
     "id": "2026-12-08",
     "date": "2026-12-08",
     "news": {
