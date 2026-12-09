@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T21:23:06.582Z",
+ "updatedAt": "2026-12-09T03:57:21.062Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -16,96 +16,96 @@
    "busca": "Esquerda nas Ruas",
    "ok": true,
    "manchetes": 1550,
-   "atos": 118
+   "atos": 112
   },
   {
    "busca": "AC",
-   "ok": true,
-   "manchetes": 47,
-   "atos": 0
-  },
-  {
-   "busca": "AL",
-   "ok": true,
-   "manchetes": 41,
-   "atos": 2
-  },
-  {
-   "busca": "AP",
-   "ok": true,
-   "manchetes": 30,
-   "atos": 0
-  },
-  {
-   "busca": "AM",
-   "ok": true,
-   "manchetes": 37,
-   "atos": 1
-  },
-  {
-   "busca": "BA",
-   "ok": true,
-   "manchetes": 51,
-   "atos": 4
-  },
-  {
-   "busca": "CE",
-   "ok": true,
-   "manchetes": 60,
-   "atos": 3
-  },
-  {
-   "busca": "DF",
-   "ok": true,
-   "manchetes": 38,
-   "atos": 1
-  },
-  {
-   "busca": "ES",
-   "ok": true,
-   "manchetes": 59,
-   "atos": 0
-  },
-  {
-   "busca": "GO",
    "ok": true,
    "manchetes": 53,
    "atos": 0
   },
   {
+   "busca": "AL",
+   "ok": true,
+   "manchetes": 38,
+   "atos": 2
+  },
+  {
+   "busca": "AP",
+   "ok": true,
+   "manchetes": 35,
+   "atos": 0
+  },
+  {
+   "busca": "AM",
+   "ok": true,
+   "manchetes": 41,
+   "atos": 2
+  },
+  {
+   "busca": "BA",
+   "ok": true,
+   "manchetes": 53,
+   "atos": 2
+  },
+  {
+   "busca": "CE",
+   "ok": true,
+   "manchetes": 56,
+   "atos": 1
+  },
+  {
+   "busca": "DF",
+   "ok": true,
+   "manchetes": 36,
+   "atos": 0
+  },
+  {
+   "busca": "ES",
+   "ok": true,
+   "manchetes": 55,
+   "atos": 0
+  },
+  {
+   "busca": "GO",
+   "ok": true,
+   "manchetes": 54,
+   "atos": 0
+  },
+  {
    "busca": "MA",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 50,
    "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 55,
    "atos": 1
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 55,
    "atos": 1
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 52,
    "atos": 1
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 45,
    "atos": 1
   },
   {
@@ -123,274 +123,89 @@
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 37,
+   "manchetes": 38,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 65,
-   "atos": 7
+   "manchetes": 63,
+   "atos": 5
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 65,
-   "atos": 3
+   "manchetes": 67,
+   "atos": 2
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 60,
-   "atos": 6
+   "manchetes": 59,
+   "atos": 7
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 42,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 20,
+   "manchetes": 24,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 53,
-   "atos": 1
+   "manchetes": 55,
+   "atos": 2
   },
   {
    "busca": "SP",
    "ok": true,
    "manchetes": 65,
-   "atos": 11
+   "atos": 7
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 36,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 48,
    "atos": 0
   },
   {
    "busca": "convocações",
-   "ok": true,
-   "manchetes": 58,
-   "atos": 9
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "movimentos",
-   "ok": true,
-   "manchetes": 46,
-   "atos": 9
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 50,
-   "atos": 4
+   "manchetes": 48,
+   "atos": 5
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 55,
-   "atos": 5
+   "manchetes": 54,
+   "atos": 1
   }
  ],
  "eventos": [
-  {
-   "id": "0a65fe29a080",
-   "titulo": "Em greve, médicos da rede estadual fazem protesto em frente à Alerj nesta terça (08) contra atraso em pagamentos e cortes de plantões",
-   "tipo": "convocacao",
-   "uf": "RJ",
-   "publicadoEm": "2026-12-07T16:19:48.000Z",
-   "fonte": {
-    "nome": "Tempo Real",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd3NWMi0tVERRWDVDMXk4MVFWbXpEYW5Hd1RrVHJPNmc5dFNqS2lzd0VQTTFBQXdQZmRILXdxMnBsYi1UeDlKaTZsTmFsakFqeW1xaFZ5WDlXTkxIZ1c0ZTJzRHZBdWVZS3hpa3Q5b3ZhZnpEY1BDbXg2YmdtalQ2Tw?oc=5"
-   },
-   "cidade": "Rio de Janeiro",
-   "data": "2026-12-08"
-  },
-  {
-   "id": "6a75ae59f0e7",
-   "titulo": "CTB e demais centrais convocam mobilização nacional pelo fim dos juros altos nesta terça-feira (8)",
-   "tipo": "convocacao",
-   "uf": "BR",
-   "publicadoEm": "2026-12-07T15:18:00.000Z",
-   "fonte": {
-    "nome": "CTB - Central dos Trabalhadores e Trabalhadoras do Brasil",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQy1YWHpMV3U3S1VZZ3pJZ1NpbGFsb2YyNE1wYWRnRVQxT21HU2FvMFJTSjBDOGZsUU91bHRjcHBvWXZJWkQyazYwTGg3M2dkdmJzRktrX1lpcDRuNTZDNHhSYjVRNzVxZ0ZKb0E0dlkyeGlIWi1KTU5DWURFZzZwNzRodGM4TnU4NDliMzM3UGRWc3RZUGVSYXRNRFN3dy1sT3BEQkJuWE9WMGllT3VLTEUyTHRsUXRTQjYzWGlaYjJaeTFTaTR2Yzk3VQ?oc=5"
-   },
-   "data": "2026-12-08"
-  },
-  {
-   "id": "f9fe9b2fba15",
-   "titulo": "Aposentados cobram melhorias na Saúde Petrobrás e convocam ato para 08/12 -",
-   "tipo": "convocacao",
-   "uf": "RJ",
-   "publicadoEm": "2026-12-03T14:07:54.000Z",
-   "fonte": {
-    "nome": "Sindipetro RJ -",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd0dtYlVSMzl6bWtzRU1ZbzZiMmZJdlJIcWJVdndXNGdldGIzc1dYczNsMjVRdVJoallxdGVjSWtKdkVLR1VVVlFYdUxQaXFBN25ZZllMYkI4UUZ2b2MyZjh1OEF5MDd1d0V1ZXo3eWVWeXRjM2tjY2pyNjB4RklubkJiSHVBcXI4RVZUZkxDeHl2SFRobkZuMkE4NWlXZE9QaVE?oc=5"
-   },
-   "data": "2026-12-08"
-  },
-  {
-   "id": "enr-api-05d30b1c-d55d-45af-87ff-96ce34ad09b9",
-   "titulo": "17ª Feira Estadual da Reforma Agrária Cícero Guedes — 30 anos do MST-RJ (dia 2)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "RJ",
-   "cidade": "Rio de Janeiro",
-   "data": "2026-12-08",
-   "publicadoEm": "2026-12-02T16:15:24.817Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-08-rio-de-janeiro-rj-largo-da-carioca/"
-   },
-   "local": "Largo da Carioca",
-   "endereco": "Largo da Carioca",
-   "notas": "Feira do MST no Largo da Carioca, de 7 a 9 de dezembro, com comercialização de alimentos saudáveis de assentamentos, cultura e celebração da Reforma Agrária Popular, nos 30 anos do MST no Rio de Janeiro. Horário ainda não divulgado.",
-   "outrasFontes": [
-    {
-     "nome": "Post do MST Rio de Janeiro",
-     "url": "https://www.instagram.com/p/DgaUasboDt-/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-581a4f58-db27-4a1f-8872-cb28d9c2ccb7",
-   "titulo": "Fé no Futuro: Desafios para a esquerda brasileira",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "RJ",
-   "cidade": "Rio de Janeiro",
-   "data": "2026-12-08",
-   "publicadoEm": "2026-12-02T12:04:59.409Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-08-rio-de-janeiro-rj-lapa/"
-   },
-   "hora": "18:30",
-   "local": "Lapa",
-   "endereco": "Rua da Lapa, 107 - Lapa",
-   "notas": "Nova edição do Fé no Futuro, encontro de diálogo e reflexão sobre os desafios e caminhos da esquerda brasileira, com o Pastor Henrique Vieira e Ana Elisa. Entrada gratuita, com ingresso pedido comentando \"EU VOU\" no post; sujeito à lotação.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Pastor Henrique Vieira",
-     "url": "https://www.instagram.com/p/DgbCB6ghoPS/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-429a30d9-0bb1-4e2e-947e-f124519502c8",
-   "titulo": "Audiência Popular: Orçamento da Cultura — em defesa da Política de Estado da Cultura",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "ES",
-   "cidade": "Vitória",
-   "data": "2026-12-08",
-   "publicadoEm": "2026-12-01T10:56:48.321Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-08-vitoria-es-online-google-meet/"
-   },
-   "hora": "19:30",
-   "local": "Online (Google Meet)",
-   "endereco": "Online (Google Meet)",
-   "online": true,
-   "notas": "O Grito da Cultura ES convoca trabalhadoras e trabalhadores da cultura para uma audiência popular online sobre o orçamento estadual da cultura, em defesa de investimento estável, reestruturação da Secretaria de Estado da Cultura e do Sistema Estadual de Cultura. Inscrição pelo link na bio; o link da sala chega por e-mail.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Grito da Cultura ES",
-     "url": "https://www.instagram.com/p/DgYGh-SJ0Eg/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-98cc7544-3218-4b35-86f2-a4d399c26220",
-   "titulo": "Encontro Nacional Pop Rua 2026 (dia 1)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "DF",
-   "cidade": "Brasília",
-   "data": "2026-12-08",
-   "publicadoEm": "2026-11-30T18:15:46.098Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-08-brasilia-df-local-a-divulgar/"
-   },
-   "local": "Local a divulgar",
-   "endereco": "Local a divulgar",
-   "notas": "Primeiro dia do Encontro Nacional de Políticas para a População em Situação de Rua, espaço de escuta e construção coletiva do novo Plano de Ação da Política Nacional para a População em Situação de Rua (habitação, assistência, saúde, trabalho e renda, educação, cultura e combate à violência). Inscrição pelo link na bio do MDHC; transmissão no YouTube do MDHC. Horário ainda não divulgado.",
-   "outrasFontes": [
-    {
-     "nome": "Post do MDHC",
-     "url": "https://www.instagram.com/p/DgUxWGSjGKj/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-6d44c030-0202-42dd-aed6-1e1ccaedbf62",
-   "titulo": "III Seminário Internacional de Comunicação para a Integração",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "SP",
-   "cidade": "São Paulo",
-   "data": "2026-12-08",
-   "publicadoEm": "2026-11-19T11:59:03.583Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-08-sao-paulo-sp-online/"
-   },
-   "local": "Online",
-   "endereco": "Online",
-   "online": true,
-   "notas": "Evento virtual nos dias 8, 10, 15 e 17 de dezembro, promovido pelo Centro de Estudos da Mídia Alternativa Barão de Itararé, com jornalistas, comunicadores populares e organizações de mais de 13 países: comunicação popular frente à extrema-direita e às Big Techs. Inscrições até 4 de dezembro (link nos stories do MST).",
-   "outrasFontes": [
-    {
-     "nome": "Post do MST",
-     "url": "https://www.instagram.com/p/Df5KaO3PwiV/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-2fcd8e56-9bc9-414d-b55e-87667a91221b",
-   "titulo": "Governo do Povo: Seminário de Participação Social",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "DF",
-   "cidade": "Brasília",
-   "data": "2026-12-08",
-   "publicadoEm": "2026-11-19T11:58:59.797Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-08-brasilia-df-local-a-confirmar/"
-   },
-   "local": "Local a confirmar",
-   "endereco": "Local a confirmar",
-   "notas": "Seminário de Participação Social do Governo Federal nos dias 8 e 9 de dezembro, em Brasília, para trocar experiências e construir os próximos passos da participação popular nas decisões do governo. Inscrição pelo link na bio e nos stories de @sgpresidencia. Local e horário ainda não divulgados.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Secretaria-Geral da Presidência",
-     "url": "https://www.instagram.com/reels/Df5lDTHqVWC/"
-    }
-   ]
-  },
   {
    "id": "enr-api-95d5d475-51bf-4c85-b058-5173b6877069",
    "titulo": "Plenária de Boas-Vindas da Setorial Nacional de Negritude do PSOL",
@@ -2730,6 +2545,18 @@
    ]
   },
   {
+   "id": "f0330030def9",
+   "titulo": "PEC da Data-Base no RS: manobra barra votação na Assembleia e servidores convocam ato para 15 de dezembro",
+   "tipo": "convocacao",
+   "uf": "RS",
+   "publicadoEm": "2026-12-08T23:15:03.000Z",
+   "fonte": {
+    "nome": "Luíz Müller Blog",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX1dzMFRSRU5SeVU5MkJyU2ZSRUx6MEFUNW9PcDVlSlVSYXMyc1N4Z2xab01wUXBxUXR5RVVmSFpfYmtqZm9BRm5DeE1RVkVaUnpsYlVRMWpXUWNUTHJDYXk1UWVtRHBnZVFUdU9La3NBd1JlenczRGdlSnFvUGxrRlZ3aG5oaFhqY2tnYnhPYV9Dc3ZWckg5Ni1SSjdMZzgyY3FrX29TR3RkekpwMEcxT25rcml3WkNIM3ZCd0tzb3pPeU1WaldLclVaRkRyNl90a015VGtn?oc=5"
+   },
+   "data": "2026-12-15"
+  },
+  {
    "id": "enr-67119",
    "titulo": "Caminhada em Rio de Janeiro · Concentração no Prédio do Relógio, em Alcântara, e destino na Praça de Nova Cidade",
    "tipo": "convocacao",
@@ -2989,13 +2816,7 @@
     "nome": "Folha de S.Paulo",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY1NYOE9reVQwUFhKeERDX290Z3VlTE10bm90bUQxaDg3a1VpNzBXZFYwVHN4SmN4QVlrcmxEYUxHclp6dlBsbHYwVE50U0RIV2N2RmFmS3JkWWZRbXg3SHlCa0p3cFZFVWtvNGlPUDZzcDZHZ2dnNVkyclNyaHBGZE4zQUhMODRLWXVHYXpEbU41cTNmbXBrdWJPejFfcU9ub0dJYWdaT1lWSnVSMFpYU2tMU2VPN0cz?oc=5"
    },
-   "data": "2026-12-18",
-   "outrasFontes": [
-    {
-     "nome": "Repórter PB",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTWlCNFpGT2lpVTNUTDJtRkZ6VG9mQnVRdkwtLXhNcjFwVU02dHREdl96dzBheER0RGg3UElac25rcDVycWlHeVFFU2s1ejd4MnpsaElLRzJfZW92Sm52czV2WFJxc3dkS3htUjNpc21MaVFrN1J1RFlyQ2Z4Rk9LX010QVFaa05jUXRuUk9hWDlWTVlIV0hzZk1BZTB3aEROUzhmR29Qd1p3Q0J6NFoxdnVRZTlrXzg4NUFlV3pIc25hY1k?oc=5"
-    }
-   ]
+   "data": "2026-12-18"
   },
   {
    "id": "enr-api-c05ad3a3-3f25-414e-b00f-7da8b286efc0",
@@ -3229,6 +3050,18 @@
    "data": "2027-01-12"
   },
   {
+   "id": "dbe83ac90192",
+   "titulo": "Militantes fazem manifestação em Florianópolis por “companheiras feministas” atacadas em “ocupação”",
+   "tipo": "cobertura",
+   "uf": "SC",
+   "publicadoEm": "2026-12-08T21:28:28.000Z",
+   "fonte": {
+    "nome": "Jornal Razão",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaFN2Qm9rQXBFcDhjOFBuWTNObnRvLS1GT1VSd2RsOUJDZld0MmZvQ19xbFNGaThObHVTc0lqMlUyZU1nODRoLWExZldTMmpNQThwVzhBZ2ZJSXhzRjZ0U2xQWXRYSVE0eHFuM1oxbFM0ZVpVaElqN2FOaHZOamNleWRDamdHbE5rVXFrVEREOWhzNUhnRDVN?oc=5"
+   },
+   "cidade": "Florianópolis"
+  },
+  {
    "id": "1314467c3f7d",
    "titulo": "Unidade Popular repudia indicação de Paulo Dantas ao TCE-AL e pede anulação do ato ao STF",
    "tipo": "cobertura",
@@ -3241,7 +3074,7 @@
   },
   {
    "id": "1523a2c7e564",
-   "titulo": "Sindicato e centrais protestam em São Paulo pela redução da Selic",
+   "titulo": "Sindicato e CUT cobram redução da Selic em ato em São Paulo",
    "tipo": "cobertura",
    "uf": "SP",
    "publicadoEm": "2026-12-08T18:54:27.000Z",
@@ -3266,10 +3099,6 @@
     {
      "nome": "Brasil de Fato",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOGs4S2xrTUl6Q2d6ZmQzanhXdTRkMDJfcWVJdHQyZTVnXzBkSUVmeXBMUm9VM3pvV0ZiWXJtUk9oZG82c1l5a01yRVZadVlxTEJYT1RVY3VLbThMRWxNN0tidUNQNnVLM21Ua0pUUXBXR2VncnhIWFlnM29tYXFlZGF2R3B6QUNYZTUxNzRGN2tNdXZQNFlycGdNLXJZTHc2ZzdVQXBHWVNQT1JnRE9EcG5CTTRJT0g5WXJxdU5lTWJoNHUzWlgxVlBKaVVBc2pCX0tv?oc=5"
-    },
-    {
-     "nome": "Rádio Peão Brasil",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV1BmWDl4SFRnd3hidWxJSXdacXU5YWpTQ0lYMERKZjIzclZ1VV9tVzJBR0ljVDUzTU5VeFdTX29RQXpYZ05ucFZNaUJrX192ODhfVUVoRkJwTE5uTWh0cHdGOGZFdFh4WkxLd05iYm1jSE9uZFd6T3VJcTdHUEk0SnVIUnhwblRYLVRaVHl2SEFzZw?oc=5"
     }
    ]
   },
@@ -3364,13 +3193,7 @@
    "fonte": {
     "nome": "Alô Juca",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQTNMc1ViTFgzZVJoR3NHNDBCelByQk1DbXVGblIxLXVuT194QzJLYTJVOUhlWXlFTi1nM2toRy1XWEhLRHJNeU1MbGhKR0F4ZFo3emtkSEN2VVB3Q2M0bmhSaTY2dVBPSzlRaWh6RWdXa3Y0VkhrLUdJbHRvMFlLSWh0YVJFZlJSSVF4SXNCUWVhSmJsTko1WkJ4TXhsNDR6UGZacFlESWp0ZlQ2bkRSZGVxbWFTU1RQb1h5djhXT3lOZDVuVkE?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Alô Juca",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORmVERjdvVy0yRjJIUU80YnZDRnpNbnZWQmtFWWI1YzdvS1FmMDRFUWVtc0ZQUFZXNTk4aTVhNks1bjlpWjFEOU5xMDFnNlZtVHB6SmE2MW50Zk9ZV3JZNWZ1WEdfbHRVdEhBemZVcDVuZjBoa2RnU3Q5UHVwMnFHSnRBaXRMeGVpY1VnOFoxM2FpQmNjMGJ0UTY2WDh0TEk3MUVPRjRFXzd2ZEYyNnhEUDlKbXc4eF9XLUJxM3l4ajdacTdMNkltd3JVVQ?oc=5"
-    }
-   ]
+   }
   },
   {
    "id": "720fe0405290",
@@ -3406,93 +3229,6 @@
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM29jOV9QRmtwYkxmRDFPdFUzSjdQbnlPNDdiQVpfWTdSb0VvQW5JQzJoeGdwejgtbUhFWHVXR1lKV3pnVnp1NEEyQkxYcG9IMVpNbWNBRm9OOHpUQkZuUXNLU3VqRXpvVkJxNXAzS1NTeGRCOHA5eG9ZU1l0MGRGTFZxOWtBcTRYTk4xbHdQdXNwdENKNGpMMWMtN1NWSlkyZEdHckM1X2M4OU0?oc=5"
    },
    "cidade": "Macapá"
-  },
-  {
-   "id": "83dc83b26cfe",
-   "titulo": "Ed Sheeran faz show em São Paulo após crise na turnê com ato pró-Palestina",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-06T02:10:00.000Z",
-   "fonte": {
-    "nome": "Folha de S.Paulo",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRURxdklKZFgxeDd2R0F2MFhIVnZFS0o3TFZlNXBhckQyQml5SkkwRmFxZ2tQOFYtZXJ5alJmU1dmaXZiaVFTT3EzUlhUSUlGOGRLMnBONUo1OVhqdllGeVhXNkVPWkRqQ0JiQ25fd1R2MDNhaDczVFJTVnVNNU5rZndQVmUwQWtyOC16VXdrSDQzQ0JJZGhhZEdwdElNVTJ0RXN1SnNQNElMNTRWcUJUT0VvYVRsc2VpcmNrT08zV3YtOEE0WXZv?oc=5"
-   },
-   "cidade": "São Paulo",
-   "outrasFontes": [
-    {
-     "nome": "Portal Revista Kdea 360",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTWFid0hWNDlaNklFX2hwaWt3dW9JbUMzWnRtY29UZFdWNjFLcHpTQ0hxQVVOSGg3QVFvZEg4aWVic2huRS03Q1BzZDAyYzkwZ09PRmQyaG9LT0U5Rm1QdG5NOUdNMEYzaDlTWDVUYjQ3QkwzMU9XSkpSMWxQeFdTQVgwNmx0RURhd21HVGo5T1FFQWl2YmZQWlM0aTF4WFZUeG51eXlIejAxUGJweVo2bUZncmVIY1RhcVNz?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "aaf825ad2f12",
-   "titulo": "SP: Ato pela Palestina percorre a Paulista e denuncia repressão policial",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-06T00:38:46.000Z",
-   "fonte": {
-    "nome": "A Nova Democracia",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZEl0YzlXcUdncWhCSVctdUU2ZDNNTm1kem9MUVEzbTZVd29fSWFLd21lU2hLX1FwYTE3UWRROW5nVS1LTmM0NGZWMVg4M2FRQ0F1X0F4MzNXc0c5ek1OUm53WVI1WUdWTVlKREhldXhaSVV4Tm1KcC1pWEx5MWVBTXduMmFZOFlUQ3BadjhLSzRxdmlhMndjNkswdmZDRU9Xc1ZBSFFR?oc=5"
-   }
-  },
-  {
-   "id": "7e6803fdd496",
-   "titulo": "Afegãs protestam em São Paulo contra restrições do Talibã às mulheres",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-05T23:10:00.000Z",
-   "fonte": {
-    "nome": "Correio Braziliense",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWHBZLVlxNU54WVVxVEZLeTM3Sml5QUlDWFhxYzlPcjdSZFlfZUNNaGZ6TjlINVFXUDl1Yk9BT3l1V3puV19yS3lzSWJmQl9jYXhrLWxXSTFTSHJMc3R2RHJqMTRHOVFubzR0MEI5RGNId01IQi1SMGJEdlc3eV9OdWhCOTZHU1l5aWtFMjY4QXNEWExMZWwxbVRuSkVIUlNIaVJ2NWRhSUpCdDM3azRfSGwxZDdpR2VXcGRVVVFVNnpwbm1Vc0FYa0FBX2RjMFlG?oc=5"
-   },
-   "cidade": "São Paulo",
-   "outrasFontes": [
-    {
-     "nome": "Correio Braziliense",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWHBZLVlxNU54WVVxVEZLeTM3Sml5QUlDWFhxYzlPcjdSZFlfZUNNaGZ6TjlINVFXUDl1Yk9BT3l1V3puV19yS3lzSWJmQl9jYXhrLWxXSTFTSHJMc3R2RHJqMTRHOVFubzR0MEI5RGNId01IQi1SMGJEdlc3eV9OdWhCOTZHU1l5aWtFMjY4QXNEWExMZWwxbVRuSkVIUlNIaVJ2NWRhSUpCdDM3azRfSGwxZDdpR2VXcGRVVVFVNnpwbm1Vc0FYa0FBX2RjMFlG0gHWAUFVX3lxTE1UcElqazBBbGRocWlKdENvV3Z6YU1PbElkWnFWTzJKMmhTMWVwX3NOVE9qd1FBbGY4dlU5Q3RISTFtNV9UelcwWmkyUDZ6ZVBlVzk2QjgtXzBJRTYwSmp3WTQ2Tk1QNFYtektKZHFtX2NDRng0NlV4MVBDZWwtUmhTYlVrZENaZlNHZGZZYWp0WTlOSUpMY0FuazJDeUFCTTVuNl9rUWpnN3pkWndQYWl1UEZhMW01YUNOQ1hzQkJwODdPeXFydjVIRDFLRWYtMldSS1cwbWc?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "4f32c38cde21",
-   "titulo": "Indígenas Pataxó fazem protesto após derrubada de quiosque e agressão contra família na BA",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-12-05T22:34:58.000Z",
-   "fonte": {
-    "nome": "G1",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPb0ppWHo0cDJSMlBFZlpzRllBMzcyVU5JLS16MjM3VFdNa1JXVXFoMjdDNVR4U1ptNU1Ea2pFRlhHRDNQRWluNW5aU1V2dUwzV3lyYTJtQTZvU1lxa09MWWstVnpxRkRfN2hfXzI2eGJ5eGRVMHpubzJ6aUZoVHFReDVsVkZ6UUdhVVJxbGNlTHhxeFZrX3l6MG5iNHFMeU95QURka1h4NUxPLXFDRzdOOXVKSmZkQ3AwU1dSQVhqLW1NemVYTWs3T2M4NWdkM2M4M2J3TGc2bTM4WXdFLWd4Zm9MdkU0TXQz0gH3AUFVX3lxTE4tdXJySWliajVBTEhkc0FKcXl4Wi1JMG5nTTlOdlNFVzVjNWVGblBlZWtBaGxoX2E4RF9PVHRvbzlsb3lUb3YtZGI2RXA0QnFrQUl5YjBpZ2E5bHNITS01Vk92NmRLRFVfZHlSN3FIQmpRU1RpN0ZtRVQwZF9aMFQ5THhRLTk2eGNKNUFXYVU4LWxVcDNRTUVsQnkzbDFYRHIxcGJNMVYzWE15OC1Xa0FCZUpCYW92alVyM2hoNmdsNkVZUHhLZGJ4Qlpsc2JXc0dRN3NoT0ZxTDd3alkzQkNCeW91dEFaal85SFk0M2ZVemhGWEdMakk?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "G1",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXVycklpYmo1QUxIZHNBSnF5eFotSTBuZ005TnZTRVc1YzVlRm5QZWVrQWhsaF9hOERfT1R0b285bG95VG92LWRiNkVwNEJxa0FJeWIwaWdhOWxzSE0tNVZPdjZkS0RVX2R5UjdxSEJqUVNUaTdGbUVUMGRfWjBUOUx4US05NnhjSjVBV2FVOC1sVXAzUU1FbEJ5M2wxWERyMXBiTTFWM1hNeTgtV2tBQmVKQmFvdmpVcjNoaDZnbDZFWVB4S2RieEJabHNiV3NHUTdzaE9GcUw3d2pZM0JDQnlvdXRBWmpfOUhZNDNmVXpoRlhHTGpJ0gH3AUFVX3lxTE4tdXJySWliajVBTEhkc0FKcXl4Wi1JMG5nTTlOdlNFVzVjNWVGblBlZWtBaGxoX2E4RF9PVHRvbzlsb3lUb3YtZGI2RXA0QnFrQUl5YjBpZ2E5bHNITS01Vk92NmRLRFVfZHlSN3FIQmpRU1RpN0ZtRVQwZF9aMFQ5THhRLTk2eGNKNUFXYVU4LWxVcDNRTUVsQnkzbDFYRHIxcGJNMVYzWE15OC1Xa0FCZUpCYW92alVyM2hoNmdsNkVZUHhLZGJ4Qlpsc2JXc0dRN3NoT0ZxTDd3alkzQkNCeW91dEFaal85SFk0M2ZVemhGWEdMakk?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "6debb3d0d764",
-   "titulo": "Movimentos fazem mobilização nacional por Tarifa Zero e cobram do Congresso votação de PECs",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-05T10:54:50.000Z",
-   "fonte": {
-    "nome": "gazeta hora1",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaVZKeVQzRkxwMkQ2VVhNVnpZcWhVREtwOFZ6VHgtWGlzZUN5MmNJWENIeDFfMnV3Q19XVmlMMnRPeUZ4VlY1QUU1TnpLYU9nN1cxenZsbHNHMzI0TkFJbDRJaUNESmdhMjh1MXhiYkJFUG0za2o2eFRxUUx5ZmFoWVJjN1ZnQlozdFZLVFVYUGRUQkhRS1F1bENCNm41LWpvZXRvbG9IcmJ5T0F5eTc4LUJVMW4zVzEtczlTRC1kN1hyUUw3eFIydQ?oc=5"
-   }
-  },
-  {
-   "id": "4f4c1cf65a0c",
-   "titulo": "#Vídeo: Médicos protestam em Salvador e cobram pagamento de salários atrasados na rede estadual",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-12-05T04:04:28.000Z",
-   "fonte": {
-    "nome": "Jornal da Chapada",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWlhGS1JWVFZ4bjBzc2ZWNmtXemlrMVdlOU1za3RaNF80QlNxT3NKNXdZdkZIZkgtZGdXZUhYR1pPZWpoMWFPQXR3amo5UVdDSFJnakJqZ29XOXFEV1hmeldETEd5dF9OczFpbjNzMy1Ib2tXSTE1TGxKU083R3hTM0MwWWR2UFloeDlJbXlPLUoxeDMtTjdQNGk2OEZ1N0VfSjVJaU1COC1sU3BYbVNxRjUyY1JzclpfZG5wa3N1NER5dnRyOThBdTc3RVA4N0t6NkHSAdcBQVVfeXFMTUZjUThkeFMwSGRkYVZsSlAwNm1zMzhYVzJ5emc3LUs4dmlZS0pOaWhyNUptMHN3WUV0dmNjckxGSEJrWlRkNjctWnhBUG1pbFZ4Tl9qR3RzVFBKemdWWjZJYUNBRHdqZ0NabzdMVjlIQVlLLUwxdFlOdXhTbHdfTTBUM1BNQk9JS29ic1NodE5QbGNsRnFvOUN2dWtIVk1pekJzZWltZlM3ckNSR2NZVXRhZjNsNlBqeGZueVRveFpIUXRIb3RMSFktdUZaaG9SMVRwamFiSHc?oc=5"
-   },
-   "cidade": "Salvador"
   },
   {
    "id": "0578b5367a50",
