@@ -2,14 +2,16 @@
  * Busca semântica no navegador com Transformers.js. Nada é enviado a servidores:
  * o modelo é baixado uma vez (fica em cache) e as perguntas são processadas no aparelho.
  * Enquanto o modelo carrega (ou se falhar), usa busca por palavras-chave.
- * Uso: <script src="js/chatbot.js" defer></script>
+ * Uso: <script src="js/chatbot.js?v=N" defer></script> (suba o N quando mudar o chat)
  */
 (function () {
   'use strict';
 
   const SCRIPT_URL = document.currentScript ? document.currentScript.src : location.href;
-  const KB_URL = new URL('../data/chatbot.json', SCRIPT_URL).href;
-  const CSS_URL = new URL('../css/chatbot.css', SCRIPT_URL).href;
+  // O CSS e a base herdam o ?v= do script: subir a versão na página atualiza os três.
+  const VERSION = new URL(SCRIPT_URL).search;
+  const KB_URL = new URL('../data/chatbot.json' + VERSION, SCRIPT_URL).href;
+  const CSS_URL = new URL('../css/chatbot.css' + VERSION, SCRIPT_URL).href;
   const TRANSFORMERS_URL = 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.0.2/dist/transformers.min.js';
   const MODEL_ID = 'Xenova/paraphrase-multilingual-MiniLM-L12-v2';
   const SEMANTIC_THRESHOLD = 0.5;
