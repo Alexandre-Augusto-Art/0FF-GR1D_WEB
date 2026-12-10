@@ -1,11 +1,10 @@
 {
- "updatedAt": "2026-12-10T03:24:07.142Z",
+ "updatedAt": "2026-12-10T23:13:51.023Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 404"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "Agência Lupa",
@@ -15,7 +14,7 @@
   {
    "name": "Boatos.org",
    "ok": true,
-   "count": 21
+   "count": 19
   },
   {
    "name": "E-farsas",
@@ -34,6 +33,117 @@
   }
  ],
  "items": [
+  {
+   "title": "É falso que Lula vendeu a maior empresa de gás do Brasil para a China",
+   "link": "https://www.aosfatos.org/noticias/lula-maior-empresa-gas-brasileira-china",
+   "source": "Aos Fatos",
+   "date": "2026-12-10T22:17:35.000Z",
+   "rating": "FALSO",
+   "summary": "<p>Não é verdade que o governo Lula (PT) vendeu a maior companhia de gás do Brasil para a China, como alegam posts nas redes. Além de não ser a maior do setor, a Bahiagás é uma empresa que pertence ao estado baiano. Em outubro, a gestão estadual vendeu parte das ações a uma…"
+  },
+  {
+   "title": "É falso que banho de 15 minutos a 35°C durante a gravidez equivale a fumar um cigarro",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/10/e-falso-que-banho-de-15-minutos-a-35c-durante-a-gravidez-equivale-a-fumar-um-cigarro",
+   "source": "Agência Lupa",
+   "date": "2026-12-10T20:57:52.000Z",
+   "rating": "FALSO",
+   "summary": "Especialistas afirmam que não há evidências científicas que sustentem a comparação"
+  },
+  {
+   "title": "Posts tiram de contexto fala de Lula sobre foto com homem negro sem dentes",
+   "link": "https://www.aosfatos.org/noticias/lula-foto-homem-negro-sem-dentes",
+   "source": "Aos Fatos",
+   "date": "2026-12-10T20:53:33.000Z",
+   "rating": "CHECAGEM",
+   "summary": "<p style=\" margin-bottom:13px\">Posts disseminam uma declaração de Lula (PT) editada e fora de contexto para alegar que o presidente foi racista ao criticar a presença de um homem negro sem dentes em uma revista para promoção do Brasil no exterior. Na verdade, o petista…"
+  },
+  {
+   "title": "Previsões que os videntes erraram em 2026!",
+   "link": "https://www.e-farsas.com/previsoes-que-os-videntes-erraram-em-2026.html",
+   "source": "E-farsas",
+   "date": "2026-12-10T20:51:43.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Relembre algumas das previsões feitas por videntes para o ano de 2026 e que falharam miseravelmente! Não é de hoje que o mundo do entretenimento ganha audiência dando espaço para pessoas que alegam ter o poder de prever o futuro. A maioria das previsões é feita de forma…"
+  },
+  {
+   "title": "É falso que vídeo mostre retorno de Flávio Bolsonaro ao Brasil",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/10/e-falso-que-video-mostre-retorno-de-flavio-bolsonaro-ao-brasil",
+   "source": "Agência Lupa",
+   "date": "2026-12-10T20:02:31.000Z",
+   "rating": "FALSO",
+   "summary": "Gravação original foi publicada por Carlos Bolsonaro em 24 de outubro, nos bastidores do debate da TV Globo"
+  },
+  {
+   "title": "É falso que William Waack tenha anunciado que Trump virá ao Brasil para buscar Bolsonaro e intervir no STF",
+   "link": "https://www.boatos.org/politica/william-waack-afirmou-que-trump-vira-ao-brasil-buscar-bolsonaro-e-intervir-no-stf.html",
+   "source": "Boatos.org",
+   "date": "2026-12-10T20:02:15.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – William Waack afirmou que Donald Trump agendou uma viagem ao Brasil para buscar Jair Bolsonaro, intervir diretamente no julgamento do ex-presidente e confrontar o Supremo Tribunal Federal. Análise Uma publicação nas redes sociais atribui ao jornalista…"
+  },
+  {
+   "title": "É falso que o código *#0080#*1011# desbloqueie o padrão de celulares",
+   "link": "https://www.boatos.org/tecnologia/codigo-00801011-desbloqueia-o-padrao-de-telefones-celulares.html",
+   "source": "Boatos.org",
+   "date": "2026-12-10T20:00:19.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Digitar o código *#0080#*1011# no celular permite desbloquear o padrão de acesso do aparelho sem conhecer a senha. Análise Vídeos nas redes sociais apresentam a sequência *#0080#*1011# como um suposto método para desbloquear celulares sem conhecer o padrão…"
+  },
+  {
+   "title": "Foto que mostra Milei rindo de Lula em cúpula do Mercosul foi criada com inteligência artificial",
+   "link": "https://www.estadao.com.br/estadao-verifica/foto-lula-milei-cupula-mercosul-gerada-ia",
+   "source": "Estadão Verifica",
+   "date": "2026-12-10T19:14:03.000Z",
+   "rating": "FEITO COM IA"
+  },
+  {
+   "title": "Golpe usa imagem de IA de Drauzio Varella para vender cápsulas sem registro na Anvisa",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/10/golpe-usa-imagem-de-ia-de-drauzio-varella-para-vender-capsulas-sem-registro-na-anvisa",
+   "source": "Agência Lupa",
+   "date": "2026-12-10T18:11:52.000Z",
+   "rating": "GOLPE",
+   "summary": "Criminosos se passam por profissionais da saúde e prometem cura do diabetes como isca para vender suplementos irregulares"
+  },
+  {
+   "title": "Moraes não concedeu liberdade a Bolsonaro e outros presos pelo 8 de Janeiro",
+   "link": "https://www.aosfatos.org/noticias/moraes-liberdade-bolsonaro-presos-8-janeiro",
+   "source": "Aos Fatos",
+   "date": "2026-12-10T16:57:04.000Z",
+   "rating": "FALSO",
+   "summary": "<p style=\" margin-bottom:13px\">É falso que o ministro Alexandre de Moraes, do STF (Supremo Tribunal Federal) tenha libertado o ex-presidente Jair Bolsonaro (PL) e os demais condenados pelos atos golpistas de 8 de Janeiro, como afirmam posts nas redes sociais. Não há decisão…"
+  },
+  {
+   "title": "É #FAKE que Atacadão adotou caixas de autoatendimento após aprovação da escala 5x2; sistema existe desde 2018",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/10/e-fake-que-atacadao-adotou-caixas-de-autoatendimento-apos-aprovacao-da-escala-5x2-sistema-existe-desde-2018.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-10T13:52:59.000Z",
+   "rating": "FALSO",
+   "summary": "É #FAKE que Atacadão adotou caixas de autoatendimento após aprovação da escala 5x2; sistema existe desde 2018 Reprodução Circula nas redes sociais um vídeo alegando que a rede de supermercados Atacadão teria começado a utilizar o sistema de autoatendimento após o fim da…"
+  },
+  {
+   "title": "Lula não disse que quebrou o Brasil nem que cortará programas sociais",
+   "link": "https://www.aosfatos.org/noticias/lula-quebrou-brasil-programas-sociais",
+   "source": "Aos Fatos",
+   "date": "2026-12-09T21:02:15.000Z",
+   "rating": "FALSO",
+   "summary": "<p style=\" margin-bottom:13px\">É falso que Lula teria dito em um vídeo vazado que o seu governo quebrou o Brasil e que a solução agora seria cortar programas sociais, como alegam posts. A gravação é parte de uma live realizada em 2016, quando o petista fazia uma análise sobre…"
+  },
+  {
+   "title": "Ameaças da embaixada dos EUA a Moraes são de 2025, não recentes",
+   "link": "https://www.aosfatos.org/noticias/ameacas-embaixada-eua-moraes-2025",
+   "source": "Aos Fatos",
+   "date": "2026-12-09T19:44:49.000Z",
+   "rating": "ANTIGO",
+   "summary": "<p style=\" margin-bottom:13px\">Não são recentes as ameaças publicadas pela embaixada dos Estados Unidos contra o ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes, diferentemente do que afirmam postagens nas redes sociais. As manifestações foram feitas entre…"
+  },
+  {
+   "title": "É falso alerta sobre ‘saidinha de Natal’ de 50 mil presos",
+   "link": "https://www.aosfatos.org/noticias/alerta-saidinha-natal-50-mil-presos",
+   "source": "Aos Fatos",
+   "date": "2026-12-09T19:06:25.000Z",
+   "rating": "FALSO",
+   "summary": "<p style=\" margin-bottom:13px\">Não é verdadeiro nem atual um comunicado que circula nas redes com um alerta sobre uma suposta saída de 50 mil detentos dos presídios no Natal. A mesma mensagem é compartilhada na internet ao menos desde 2024, de forma idêntica. <strong>Aos…"
+  },
   {
    "title": "Show de Gilberto Gil em Niterói foi adiado por causa da chuva, não por falta de público",
    "link": "https://www.boatos.org/entretenimento/show-de-gilberto-gil-em-niteroi-foi-adiado-por-falta-de-publico.html",
@@ -65,6 +175,14 @@
    "date": "2026-12-09T17:27:13.000Z",
    "rating": "FALSO",
    "summary": "Boatos.org Boato – Nise Yamaguchi divulgou um alerta sobre uma nova onda da variante Ômicron da Covid-19 em 2026 e recomendou que idosos, gestantes e crianças não fossem vacinados. A médica teria indicado ivermectina, vitaminas C e D e zinco como medidas preventivas. Análise…"
+  },
+  {
+   "title": "Vídeo em que César Tralli noticia salário mínimo de R$ 2.200 é ‘deepfake’",
+   "link": "https://www.aosfatos.org/noticias/cesar-tralli-salario-minimo-deepfake",
+   "source": "Aos Fatos",
+   "date": "2026-12-09T17:10:21.000Z",
+   "rating": "FEITO COM IA",
+   "summary": "<p style=\" margin-bottom:13px\">Não é verdade que o jornalista César Tralli, âncora do Jornal Nacional, noticiou que o salário mínimo será de R$ 2.200 em 2027. O vídeo que circula nas redes com esse teor é uma <em>deepfake</em> gerada por IA. O valor do piso nacional no ano…"
   },
   {
    "title": "É falso que escala 5×2 aumenta jornada diária, corta horas extras e obriga folga às quartas",
@@ -176,6 +294,22 @@
    "rating": "ANTIGO"
   },
   {
+   "title": "Vídeo mostra protesto por pagamento de auxílio estadual, não federal",
+   "link": "https://www.aosfatos.org/noticias/video-protesto-pagamento-auxilio-estadual-federal",
+   "source": "Aos Fatos",
+   "date": "2026-12-08T16:26:38.000Z",
+   "rating": "FORA DE CONTEXTO",
+   "summary": "<p style=\" margin-bottom:13px\">É falso que um vídeo mostra um protesto contra cortes em benefícios sociais do governo federal no Nordeste, como alegam posts nas redes. A manifestação exibida foi realizada em julho deste ano, em Recife (PE), para cobrar da gestão estadual de…"
+  },
+  {
+   "title": "Vídeo de captura de pombos na rua foi gravado no México, não na Argentina",
+   "link": "https://www.aosfatos.org/noticias/video-captura-pombos-mexico-argentina",
+   "source": "Aos Fatos",
+   "date": "2026-12-08T16:17:10.000Z",
+   "rating": "CHECAGEM",
+   "summary": "<p style=\" margin-bottom:13px\">É falso que tenha sido gravado na Argentina um vídeo que mostra dois homens capturando pombos na rua, como afirmam posts nas redes. As imagens foram feitas em Guanajuato, no México, e estão disponíveis na internet desde o fim de novembro.…"
+  },
+  {
    "title": "É falso que polícias emitiram alerta por ‘saidinhas’ de fim de ano",
    "link": "https://www.agencialupa.org/verificacao/2026/12/08/e-falso-que-policias-emitiram-alerta-por-saidinhas-de-fim-de-ano",
    "source": "Agência Lupa",
@@ -238,6 +372,22 @@
    "date": "2026-12-07T19:27:22.000Z",
    "rating": "CHECAGEM",
    "summary": "Termos de 2026 refletem a busca por otimização, o avanço da IA e os dilemas sobre o que é ser humano"
+  },
+  {
+   "title": "Vídeo de Flávio no Brasil foi gravado no dia do debate da Globo, não recentemente",
+   "link": "https://www.aosfatos.org/noticias/video-flavio-brasil-debate-globo",
+   "source": "Aos Fatos",
+   "date": "2026-12-07T19:12:03.000Z",
+   "rating": "CHECAGEM",
+   "summary": "<p style=\" margin-bottom:13px\">Não é verdade que um vídeo prove que o senador Flávio Bolsonaro (PL-RJ) retornou ao Brasil, como afirmam publicações nas redes sociais. A gravação foi feita nos bastidores do debate presidencial da TV Globo, em 23 de outubro. Flávio permanece…"
+  },
+  {
+   "title": "É falso que Lula pode ser preso pelos EUA em janeiro de 2027",
+   "link": "https://www.aosfatos.org/noticias/lula-preso-eua-janeiro-2027",
+   "source": "Aos Fatos",
+   "date": "2026-12-07T19:08:55.000Z",
+   "rating": "FALSO",
+   "summary": "<p style=\" margin-bottom:13px\">Não é verdade que um dossiê elaborado pelo Congresso americano possa levar à prisão do presidente Lula (PT) em janeiro de 2027, como alegam posts nas redes. Além de não haver registros públicos do suposto documento, o governo dos EUA não tem…"
   },
   {
    "title": "É de setembro vídeo que mostra expulsão de imigrantes em praia da Espanha",
