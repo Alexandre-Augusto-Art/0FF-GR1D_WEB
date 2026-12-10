@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T11:45:33.899Z",
+ "updatedAt": "2026-12-10T03:24:07.142Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -15,7 +15,7 @@
   {
    "name": "Boatos.org",
    "ok": true,
-   "count": 19
+   "count": 21
   },
   {
    "name": "E-farsas",
@@ -34,6 +34,100 @@
   }
  ],
  "items": [
+  {
+   "title": "Show de Gilberto Gil em Niterói foi adiado por causa da chuva, não por falta de público",
+   "link": "https://www.boatos.org/entretenimento/show-de-gilberto-gil-em-niteroi-foi-adiado-por-falta-de-publico.html",
+   "source": "Boatos.org",
+   "date": "2026-12-09T17:31:30.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Boatos.org Boato – O show de Gilberto Gil em Niterói foi adiado porque não havia público suficiente para acompanhar a apresentação. Análise Uma publicação nas redes sociais afirma que um show de Gilberto Gil teria sido adiado por falta de público. O conteúdo também é…"
+  },
+  {
+   "title": "Imagem da “Igreja Evangélica Nossa Senhora de Fátima” é uma montagem",
+   "link": "https://www.boatos.org/religiao/imagem-da-igreja-evangelica-nossa-senhora-de-fatima-e-real.html",
+   "source": "Boatos.org",
+   "date": "2026-12-09T17:30:25.000Z",
+   "rating": "MONTAGEM",
+   "summary": "Boatos.org Boato – Uma imagem mostra uma placa de uma suposta “Igreja Evangélica Nossa Senhora de Fátima”, apresentada nas redes sociais como uma novidade para 2027. Análise Uma publicação nas redes sociais utiliza uma fotografia de uma placa com o nome “Igreja Evangélica…"
+  },
+  {
+   "title": "Cassino que utiliza o nome do Nubank para prometer dinheiro não é um serviço oficial do banco e é ilegal",
+   "link": "https://www.boatos.org/tecnologia/nubank-oferece-um-cassino-para-os-clientes-ganharem-dinheiro-no-fim-do-ano.html",
+   "source": "Boatos.org",
+   "date": "2026-12-09T17:28:29.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Boatos.org Boato – O Nubank oferece um cassino para que clientes ganhem dinheiro e tenham um fim de ano mais feliz com a família. Análise Uma publicação em um grupo de redes sociais anuncia um suposto “Cassino da Nubank” e convida os usuários a ganhar dinheiro para as festas…"
+  },
+  {
+   "title": "Não é verdade que Nise Yamaguchi falou sobre variante Ômicron da Covid-19 em 2026",
+   "link": "https://www.boatos.org/saude/nise-yamaguchi-falou-sobre-variante-omicron-da-covid-19-e-recomendou-nao-vacinar-em-2026.html",
+   "source": "Boatos.org",
+   "date": "2026-12-09T17:27:13.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Nise Yamaguchi divulgou um alerta sobre uma nova onda da variante Ômicron da Covid-19 em 2026 e recomendou que idosos, gestantes e crianças não fossem vacinados. A médica teria indicado ivermectina, vitaminas C e D e zinco como medidas preventivas. Análise…"
+  },
+  {
+   "title": "É falso que escala 5×2 aumenta jornada diária, corta horas extras e obriga folga às quartas",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/09/e-falso-que-escala-5x2-aumenta-jornada-diaria-corta-horas-extras-e-obriga-folga-as-quartas",
+   "source": "Agência Lupa",
+   "date": "2026-12-09T17:05:30.000Z",
+   "rating": "FALSO",
+   "summary": "Nova regra mantém limite de expediente diário, preserva o pagamento de horas extras e define folgas conforme o contrato de trabalho"
+  },
+  {
+   "title": "Página simula site da Serasa para aplicar golpe",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/09/pagina-simula-site-da-serasa-para-aplicar-golpe",
+   "source": "Agência Lupa",
+   "date": "2026-12-09T16:41:44.000Z",
+   "rating": "GOLPE",
+   "summary": "Site falso promete desconto de até 96% em dívidas para atrair usuários e coletar dados pessoais"
+  },
+  {
+   "title": "Vídeo da CNN sobre crise no Paraguai foi manipulado por IA",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/09/video-da-cnn-sobre-crise-no-paraguai-foi-manipulado-por-ia",
+   "source": "Agência Lupa",
+   "date": "2026-12-09T16:36:59.000Z",
+   "rating": "MONTAGEM",
+   "summary": "Gravação original é de 2023 e mostra apresentador noticiando viagem de Lula à China; análise do áudio identificou indícios de conteúdo sintético."
+  },
+  {
+   "title": "Falsas consultas médicas viram estratégia de venda de suplementos",
+   "link": "https://www.agencialupa.org/noticias/2026/12/09/falsas-consultas-medicas-viram-estrategia-de-venda-de-suplementos",
+   "source": "Agência Lupa",
+   "date": "2026-12-09T15:47:31.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Vendedores recorrem a imagens geradas por inteligência artificial, áudios pré-gravados e promessas de cura para comercializar suplementos pelo WhatsApp"
+  },
+  {
+   "title": "É falso que shows de Sandy & Junior foram cancelados por falta de público",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/09/e-falso-que-shows-de-sandy-junior-foram-cancelados-por-falta-de-publico",
+   "source": "Agência Lupa",
+   "date": "2026-12-09T15:34:24.000Z",
+   "rating": "FALSO",
+   "summary": "Ao contrário do que diz post enganoso, apresentações da dupla em 2027 tiveram ingressos esgotados e ganharam seis datas extras"
+  },
+  {
+   "title": "Postagem enganosa busca associar ao governo federal racionamento provocado por estiagem em Sergipe",
+   "link": "https://www.estadao.com.br/estadao-verifica/post-enganono-racionamento-estiagem-sergipe-governo-federal",
+   "source": "Estadão Verifica",
+   "date": "2026-12-09T13:23:04.000Z",
+   "rating": "ENGANOSO"
+  },
+  {
+   "title": "Vídeo de Jair Bolsonaro ovacionado após deixar hospital é antigo",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/09/video-de-jair-bolsonaro-ovacionado-apos-deixar-hospital-e-antigo",
+   "source": "Agência Lupa",
+   "date": "2026-12-09T12:24:41.000Z",
+   "rating": "ANTIGO",
+   "summary": "Gravação é de 2025 e foi registrada em Natal; entre novembro e dezembro, ex-presidente ficou hospitalizado em Brasília para tratar uma pneumonia e voltou para a prisão domiciliar"
+  },
+  {
+   "title": "Split payment não vai ‘confiscar’ 20,95% automaticamente de cada compra",
+   "link": "https://www.estadao.com.br/estadao-verifica/enganoso-lula-split-payment-confiscar-compra",
+   "source": "Estadão Verifica",
+   "date": "2026-12-09T11:49:18.000Z",
+   "rating": "CHECAGEM"
+  },
   {
    "title": "É falso que velório do apóstolo Valdemiro Santiago ocorreu em dezembro de 2026",
    "link": "https://www.boatos.org/religiao/valdemiro-santiago-morreu-e-teve-velorio-reservado-em-dezembro-de-2026.html",
@@ -175,7 +269,7 @@
    "rating": "CHECAGEM"
   },
   {
-   "title": "Maioria dos locatários de imóveis não será afetada por imposto criado pela reforma tributária",
+   "title": "Maioria dos locadores de imóveis não será afetada por imposto criado pela reforma tributária",
    "link": "https://www.estadao.com.br/estadao-verifica/maioria-dos-locatarios-de-imoveis-nao-sera-afetada-por-imposto-criado-pela-reforma-tributaria",
    "source": "Estadão Verifica",
    "date": "2026-12-07T11:41:38.000Z",
