@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T03:57:21.062Z",
+ "updatedAt": "2026-12-10T00:06:12.617Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -15,85 +15,85 @@
   {
    "busca": "Esquerda nas Ruas",
    "ok": true,
-   "manchetes": 1550,
-   "atos": 112
+   "manchetes": 1567,
+   "atos": 129
   },
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 51,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 38,
-   "atos": 2
+   "manchetes": 25,
+   "atos": 3
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 35,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 51,
    "atos": 2
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 50,
    "atos": 2
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 56,
-   "atos": 1
+   "manchetes": 53,
+   "atos": 2
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 36,
-   "atos": 0
+   "manchetes": 40,
+   "atos": 2
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 61,
    "atos": 0
   },
   {
    "busca": "GO",
-   "ok": true,
-   "manchetes": 54,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 52,
    "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 45,
    "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 55,
-   "atos": 1
+   "manchetes": 43,
+   "atos": 0
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 43,
    "atos": 1
   },
   {
@@ -105,104 +105,104 @@
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 45,
-   "atos": 1
+   "manchetes": 50,
+   "atos": 2
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 62,
-   "atos": 0
+   "manchetes": 55,
+   "atos": 1
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 56,
-   "atos": 2
+   "manchetes": 49,
+   "atos": 1
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 38,
+   "manchetes": 40,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
    "manchetes": 63,
-   "atos": 5
+   "atos": 4
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 67,
+   "manchetes": 61,
    "atos": 2
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 59,
-   "atos": 7
+   "manchetes": 61,
+   "atos": 6
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 42,
+   "manchetes": 45,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 24,
+   "manchetes": 38,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 55,
-   "atos": 2
+   "manchetes": 54,
+   "atos": 3
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 65,
-   "atos": 7
+   "manchetes": 62,
+   "atos": 5
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 22,
    "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 52,
    "atos": 0
   },
   {
    "busca": "convocações",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 59,
+   "atos": 6
   },
   {
    "busca": "movimentos",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 47,
+   "atos": 8
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 48,
-   "atos": 5
+   "manchetes": 44,
+   "atos": 8
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 54,
-   "atos": 1
+   "manchetes": 56,
+   "atos": 2
   }
  ],
  "eventos": [
@@ -857,6 +857,56 @@
    ]
   },
   {
+   "id": "enr-api-7634f366-96f2-4999-b512-9ac313001ed8",
+   "titulo": "Mulheres nas ruas contra o feminicídio",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "RN",
+   "cidade": "Natal",
+   "data": "2026-12-10",
+   "publicadoEm": "2026-12-09T17:21:08.055Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-natal-rn-midway-mall-em-frente/"
+   },
+   "hora": "16:00",
+   "local": "Midway Mall (em frente)",
+   "endereco": "Av. Bernardo Vieira, 3775, Tirol",
+   "notas": "Agitação de rua do Movimento de Mulheres Olga Benario para denunciar os ataques recentes contra militantes do movimento em São Paulo e os feminicídios no RN, e cobrar do governo estadual uma delegacia da mulher (DEAM) funcionando 24h em Natal.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Movimento Olga RN",
+     "url": "https://www.instagram.com/p/DgunbO2PnsA/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-732dea6f-f5b7-4685-965d-88e081d6f603",
+   "titulo": "Manifestação contra a fome e os feminicídios",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "Santos",
+   "data": "2026-12-10",
+   "publicadoEm": "2026-12-09T16:56:46.179Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-santos-sp-ocupacao-menino-ryan-vive-concentracao/"
+   },
+   "hora": "18:00",
+   "local": "Ocupação Menino Ryan Vive! (concentração)",
+   "endereco": "Rua João Pessoa, 497",
+   "notas": "Manifestação convocada pelo MLB e pelo Movimento de Mulheres Olga Benario contra a fome, a carestia e o aumento dos feminicídios, e contra a repressão às lutas dos movimentos. Concentração na Ocupação Menino Ryan Vive!.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MLB SP",
+     "url": "https://www.instagram.com/p/DgsqcLoi23i/"
+    }
+   ]
+  },
+  {
    "id": "enr-api-07f453cf-9932-4202-bb6e-d04473d350d4",
    "titulo": "Plenária de apresentação da Maré Negra – Regional PR e RS",
    "tipo": "convocacao",
@@ -1240,6 +1290,31 @@
     {
      "nome": "Post do PPGEAFIN/UNEB",
      "url": "https://www.instagram.com/p/DfsbysruNsY/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-ef3ece39-1cae-44d2-9659-0beb4a340d96",
+   "titulo": "Jornada de Solidariedade e Promoção de Direitos Humanos",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MA",
+   "cidade": "São Luís",
+   "data": "2026-12-11",
+   "publicadoEm": "2026-12-09T17:25:18.426Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-11-sao-luis-ma-praca-deodoro/"
+   },
+   "hora": "16:00",
+   "local": "Praça Deodoro",
+   "endereco": "Praça Deodoro, Centro",
+   "notas": "Jornada organizada pelo Mãos Solidárias com movimentos e organizações parceiras do Maranhão, para mostrar na praça o trabalho de solidariedade e defesa dos direitos humanos feito no chão da luta. Aberta a quem quiser conhecer as organizações realizadoras.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Mãos Solidárias MA",
+     "url": "https://www.instagram.com/p/DgsS0N7EYnb/"
     }
    ]
   },
@@ -1664,6 +1739,69 @@
    ]
   },
   {
+   "id": "enr-api-83248567-9e91-4516-abea-88dd2af34f09",
+   "titulo": "Abertura do Movimento de Aquisição de Obras para Museus Brasileiros, com bate-papo",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "MG",
+   "cidade": "Ouro Preto",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-12-09T17:21:02.789Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-ouro-preto-mg-museu-da-inconfidencia/"
+   },
+   "hora": "10:00",
+   "local": "Museu da Inconfidência",
+   "endereco": "Praça Tiradentes, 139, Centro Histórico",
+   "notas": "Abertura da nova edição do projeto do IPAC que apresenta obras de Mestre Valentim, Francisco Servas, Marco Tulio Resende e Vik Muniz incorporadas a acervos públicos. Bate-papo com Marília Panitz, André Severo e Mateus Rosada sobre políticas de aquisição e a preservação do patrimônio artístico brasileiro.",
+   "outrasFontes": [
+    {
+     "nome": "Post do IPAC",
+     "url": "https://www.instagram.com/p/DgphpozzZFG/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-076cc855-7bd0-47b2-bd5b-904f3d8d9bfc",
+   "titulo": "Festa do João do Mato – Quilombo dos Arturos",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Contagem",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-12-09T16:56:40.793Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-contagem-mg-comunidade-quilombola-dos-arturos/"
+   },
+   "hora": "07:30",
+   "local": "Comunidade Quilombola dos Arturos",
+   "endereco": "Rua Capelinha, 50, Jardim Vera Cruz",
+   "notas": "Celebração tradicional da Comunidade Quilombola dos Arturos, aberta a famílias, em agradecimento à terra e em defesa dos saberes ancestrais, do meio ambiente e da agricultura tradicional. A partir das 7h30.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Quilombo dos Arturos",
+     "url": "https://www.instagram.com/p/DgurjjEBmKA/"
+    }
+   ]
+  },
+  {
+   "id": "c367ab9a756b",
+   "titulo": "PT promove ato cultural em Curitiba para celebrar vitória de Lula neste sábado",
+   "tipo": "convocacao",
+   "uf": "PR",
+   "publicadoEm": "2026-12-09T10:43:48.000Z",
+   "fonte": {
+    "nome": "Brasil Fora da Caverna",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONF83R1RLdXNlc21hdW9qY2tDQlJyS0dPeVFqcUU0b01WeWcxcEt2T2FmWEJvalJaRzM0Q21xM0d6NVJiVWRKSk5JaWJPYkhuLVpkTFZLR3E1bllhZ1ZoNU5CUnBIN1hQZDJwZjBTRDJyX3lpeGxkb2xPVkdWNHVVY21vV0dIVkJqSjMwbDZqS1ZsOW52R1JyQUZXZUJZOGc5TGlUbnpkWVVFcnVWbk1UTkZEdWg?oc=5"
+   },
+   "cidade": "Curitiba",
+   "data": "2026-12-12"
+  },
+  {
    "id": "enr-api-fe166082-8b8a-4c51-9127-7b096a5238dd",
    "titulo": "Palhaceata em homenagem a Julieta Hernández",
    "tipo": "convocacao",
@@ -1687,19 +1825,6 @@
      "url": "https://www.instagram.com/p/Dgr8gakB69t/"
     }
    ]
-  },
-  {
-   "id": "c367ab9a756b",
-   "titulo": "PT promove ato cultural em Curitiba para celebrar vitória de Lula neste sábado",
-   "tipo": "convocacao",
-   "uf": "PR",
-   "publicadoEm": "2026-12-08T14:41:48.000Z",
-   "fonte": {
-    "nome": "Brasil Fora da Caverna",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONF83R1RLdXNlc21hdW9qY2tDQlJyS0dPeVFqcUU0b01WeWcxcEt2T2FmWEJvalJaRzM0Q21xM0d6NVJiVWRKSk5JaWJPYkhuLVpkTFZLR3E1bllhZ1ZoNU5CUnBIN1hQZDJwZjBTRDJyX3lpeGxkb2xPVkdWNHVVY21vV0dIVkJqSjMwbDZqS1ZsOW52R1JyQUZXZUJZOGc5TGlUbnpkWVVFcnVWbk1UTkZEdWg?oc=5"
-   },
-   "cidade": "Curitiba",
-   "data": "2026-12-12"
   },
   {
    "id": "enr-api-24ce4a1b-b633-4998-805f-3a72269b8d42",
@@ -2545,18 +2670,6 @@
    ]
   },
   {
-   "id": "f0330030def9",
-   "titulo": "PEC da Data-Base no RS: manobra barra votação na Assembleia e servidores convocam ato para 15 de dezembro",
-   "tipo": "convocacao",
-   "uf": "RS",
-   "publicadoEm": "2026-12-08T23:15:03.000Z",
-   "fonte": {
-    "nome": "Luíz Müller Blog",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX1dzMFRSRU5SeVU5MkJyU2ZSRUx6MEFUNW9PcDVlSlVSYXMyc1N4Z2xab01wUXBxUXR5RVVmSFpfYmtqZm9BRm5DeE1RVkVaUnpsYlVRMWpXUWNUTHJDYXk1UWVtRHBnZVFUdU9La3NBd1JlenczRGdlSnFvUGxrRlZ3aG5oaFhqY2tnYnhPYV9Dc3ZWckg5Ni1SSjdMZzgyY3FrX29TR3RkekpwMEcxT25rcml3WkNIM3ZCd0tzb3pPeU1WaldLclVaRkRyNl90a015VGtn?oc=5"
-   },
-   "data": "2026-12-15"
-  },
-  {
    "id": "enr-67119",
    "titulo": "Caminhada em Rio de Janeiro · Concentração no Prédio do Relógio, em Alcântara, e destino na Praça de Nova Cidade",
    "tipo": "convocacao",
@@ -2565,7 +2678,7 @@
    "uf": "RJ",
    "cidade": "Rio de Janeiro",
    "data": "2026-12-15",
-   "publicadoEm": "2026-12-08T17:42:18.036Z",
+   "publicadoEm": "2026-12-09T17:30:47.367Z",
    "fonte": {
     "nome": "Esquerda nas Ruas · Comitê Popular",
     "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-rio-de-janeiro-rj-concentracao-no-predio-do-relogio-em-alc/"
@@ -2584,6 +2697,67 @@
      "url": "https://comitepopular.org.br/"
     }
    ]
+  },
+  {
+   "id": "enr-api-f20d0140-be07-4f92-b1f5-5e8f9bc8dee6",
+   "titulo": "3ª Copa Estadual da Reforma Agrária do MST Bahia",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "BA",
+   "cidade": "Salvador",
+   "data": "2026-12-15",
+   "publicadoEm": "2026-12-09T17:23:56.606Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-salvador-ba-campo-do-ctn-ebda/"
+   },
+   "local": "Campo do CTN – EBDA",
+   "endereco": "Campo do CTN – EBDA",
+   "notas": "Torneio de futebol com times masculinos e femininos das regionais do MST na Bahia, como momento de confraternização e fortalecimento das famílias Sem Terra na luta pela Reforma Agrária Popular. Aberto à torcida. O post não informa horário nem endereço completo.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Voz do Movimento",
+     "url": "https://www.instagram.com/p/DguZc-rReQ_/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-704d0c3e-8362-4709-acb6-a50a86805b14",
+   "titulo": "Ciclo de palestras: Educação patrimonial antirracista (dia 1)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "RJ",
+   "cidade": "Rio de Janeiro",
+   "data": "2026-12-15",
+   "publicadoEm": "2026-12-09T17:07:22.613Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-rio-de-janeiro-rj-cdhs-campus-fiocruz-manguinhos/"
+   },
+   "hora": "09:00",
+   "local": "CDHS – Campus Fiocruz Manguinhos",
+   "endereco": "Av. Brasil, 4365, Manguinhos",
+   "notas": "Ciclo de palestras de extensão do PPGPAT (Fiocruz) sobre educação patrimonial antirracista, com saberes tradicionais e cultura afro-brasileira: hortas comunitárias, plantas medicinais, territórios de resistência e jogos como ferramenta de aprendizagem. No CDHS, com transmissão online pelo YouTube da Casa de Oswaldo Cruz. Programação completa em coc.fiocruz.br.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Casa de Oswaldo Cruz",
+     "url": "https://www.instagram.com/p/DgsUKNVRlfp/"
+    }
+   ]
+  },
+  {
+   "id": "f0330030def9",
+   "titulo": "PEC da Data-Base no RS: manobra barra votação na Assembleia e servidores convocam ato para 15 de dezembro",
+   "tipo": "convocacao",
+   "uf": "RS",
+   "publicadoEm": "2026-12-09T08:08:52.000Z",
+   "fonte": {
+    "nome": "Luíz Müller Blog",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX1dzMFRSRU5SeVU5MkJyU2ZSRUx6MEFUNW9PcDVlSlVSYXMyc1N4Z2xab01wUXBxUXR5RVVmSFpfYmtqZm9BRm5DeE1RVkVaUnpsYlVRMWpXUWNUTHJDYXk1UWVtRHBnZVFUdU9La3NBd1JlenczRGdlSnFvUGxrRlZ3aG5oaFhqY2tnYnhPYV9Dc3ZWckg5Ni1SSjdMZzgyY3FrX29TR3RkekpwMEcxT25rcml3WkNIM3ZCd0tzb3pPeU1WaldLclVaRkRyNl90a015VGtn?oc=5"
+   },
+   "data": "2026-12-15"
   },
   {
    "id": "enr-api-134c8883-dd29-4307-9f9e-5f83c40b93e0",
@@ -2631,6 +2805,93 @@
     {
      "nome": "Post da ANTRA",
      "url": "https://www.instagram.com/p/DgXokxjRbx7/"
+    }
+   ]
+  },
+  {
+   "id": "2087a6d87626",
+   "titulo": "Baixe o panfleto do Dia Nacional de Luta em 16/12: redução da jornada já, abaixo o ajuste fiscal e por direitos",
+   "tipo": "convocacao",
+   "uf": "BR",
+   "publicadoEm": "2026-12-09T17:58:39.000Z",
+   "fonte": {
+    "nome": "CSP-Conlutas",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNXh0Ukw0LXNCRzlQbzlNMEpEM0s5b1VURjYwYW5pTTVhcFh1TlJzcGhmZkdPSC1hOUZfeTllTXdnblB0WXdibWIwLW9RYmdGSGRlRm04MjdBNUlTM0kza09FckotV3RkU2ZXdW84cUpZRXJFTU9VdVNBY0FHb2dKR1Bvd0Q2NlVtcUJmbFFTNDZLWUt1OTY3TnRxTE1ZQ1AyWXRXNEhDOFB2ZXgwMXFaVkw5dFY4a0MxZ3dXQU81MEJLdDk3TFNLdUZfcjhndjVqY0NEWUNIZWJCcUE?oc=5"
+   },
+   "data": "2026-12-16"
+  },
+  {
+   "id": "enr-api-a6e60430-28ac-4830-8996-8af2800a3695",
+   "titulo": "Ciclo de palestras: Educação patrimonial antirracista (dia 2)",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "RJ",
+   "cidade": "Rio de Janeiro",
+   "data": "2026-12-16",
+   "publicadoEm": "2026-12-09T17:07:27.985Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-16-rio-de-janeiro-rj-cdhs-campus-fiocruz-manguinhos/"
+   },
+   "hora": "09:00",
+   "local": "CDHS – Campus Fiocruz Manguinhos",
+   "endereco": "Av. Brasil, 4365, Manguinhos",
+   "notas": "Ciclo de palestras de extensão do PPGPAT (Fiocruz) sobre educação patrimonial antirracista, com saberes tradicionais e cultura afro-brasileira: hortas comunitárias, plantas medicinais, territórios de resistência e jogos como ferramenta de aprendizagem. No CDHS, com transmissão online pelo YouTube da Casa de Oswaldo Cruz. Programação completa em coc.fiocruz.br.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Casa de Oswaldo Cruz",
+     "url": "https://www.instagram.com/p/DgsUKNVRlfp/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-4c580807-8af6-481c-a55d-0de16f917bc3",
+   "titulo": "Natal Solidário: marmitaço na Cozinha Popular Nossa Casa",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São José dos Campos",
+   "data": "2026-12-16",
+   "publicadoEm": "2026-12-09T16:55:58.765Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-16-sao-jose-dos-campos-sp-cozinha-popular-nossa-casa/"
+   },
+   "hora": "18:30",
+   "local": "Cozinha Popular Nossa Casa",
+   "endereco": "Rua Manoel Bosco Ribeiro, 116, Jd. das Indústrias",
+   "notas": "Marmitaço da campanha Natal Solidário 2026 (\"Menos bets, mais comida no prato\"), do Movimento Brasil Popular com as Cozinhas Populares. Venha ajudar a preparar e distribuir refeições.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Movimento Brasil Popular SP",
+     "url": "https://www.instagram.com/p/DgslyFphkv2/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-517e598e-3c47-4098-8e94-0ca6130533e0",
+   "titulo": "Natal Solidário: marmitaço na Cozinha Popular São Marcos",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "Campinas",
+   "data": "2026-12-16",
+   "publicadoEm": "2026-12-09T16:55:46.430Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-16-campinas-sp-cozinha-popular-sao-marcos/"
+   },
+   "hora": "09:00",
+   "local": "Cozinha Popular São Marcos",
+   "endereco": "Rua Felinto de Abreu, 95, Jd. São Marcos",
+   "notas": "Marmitaço da campanha Natal Solidário 2026 (\"Menos bets, mais comida no prato\"), do Movimento Brasil Popular com as Cozinhas Populares. Venha ajudar a preparar e distribuir refeições.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Movimento Brasil Popular SP",
+     "url": "https://www.instagram.com/p/DgslyFphkv2/"
     }
    ]
   },
@@ -2710,6 +2971,31 @@
    ]
   },
   {
+   "id": "enr-api-316fef03-71ae-4924-b1a2-2b3028df2ae2",
+   "titulo": "Natal Solidário: marmitaço na Cozinha Popular Savoy",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-17",
+   "publicadoEm": "2026-12-09T16:56:04.429Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-17-sao-paulo-sp-cozinha-popular-savoy/"
+   },
+   "hora": "09:00",
+   "local": "Cozinha Popular Savoy",
+   "endereco": "Rua Joaquim Meira de Siqueira, 916, Itaquera",
+   "notas": "Marmitaço da campanha Natal Solidário 2026 (\"Menos bets, mais comida no prato\"), do Movimento Brasil Popular com as Cozinhas Populares. Venha ajudar a preparar e distribuir refeições.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Movimento Brasil Popular SP",
+     "url": "https://www.instagram.com/p/DgslyFphkv2/"
+    }
+   ]
+  },
+  {
    "id": "enr-api-4967d387-2f79-49c5-b44b-9174ee14ad31",
    "titulo": "28º Encontro Estadual do MST Tocantins (dia 1)",
    "tipo": "convocacao",
@@ -2756,6 +3042,31 @@
      "url": "https://www.instagram.com/p/DgZw6F5BVul/"
     }
    ]
+  },
+  {
+   "id": "c53f53cf178a",
+   "titulo": "Erika Hilton e Guilherme Boulos se filiam ao PT no dia 18 de dezembro durante ato em São Paulo com presença esperada de Lula",
+   "tipo": "convocacao",
+   "uf": "SP",
+   "publicadoEm": "2026-12-09T20:55:07.000Z",
+   "fonte": {
+    "nome": "Polêmica Paraíba",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVnJudmQ3T2hoYUZISWVrWmU2cTZZLW50TTFqaHJZRG5jOFp5VDhfdDZuVGtManJTRmd2M1V0U1RBQmVuRzZ6MkYzRmZ4Qm05ejlySThsSkstNTl0Z1NhM2hJejFpUGE1RTBRN0RyVi16REdkNFdaV1M5am1LZzVWWGRhWEg2V1FrWXByb2lzRU1TdXM2R3ZFYjdVeWJsR1Fib0YwUXBBR2tYcUx1MU5uVTRkY0JfZDJtUFQtWkFtWHNIeEsyTlZVM0E0MjNxc2RXVGNRYXlZSFVNelo5SFU3aVFIaDREeVViVWd5ZDROQjRmakwtOWVkYmFSdmxBSms?oc=5"
+   },
+   "cidade": "São Paulo",
+   "data": "2026-12-18"
+  },
+  {
+   "id": "c200e6d26cf6",
+   "titulo": "Erika Hilton se filia ao PT no dia 18 em ato com Boulos, e Lula é esperado",
+   "tipo": "convocacao",
+   "uf": "BR",
+   "publicadoEm": "2026-12-09T20:21:00.000Z",
+   "fonte": {
+    "nome": "Metrópoles",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFVDc21UQWxlamVxdFlfcFlmcEI2TDg2cUpHQ3hkdFJ0Qm9YUTZQZm02UGI5ZHdaN0FFQzFVM2xaVG5rUlZxaWo2bVJlaGp5bzEwMGNXdnNQdjYtWU5XY1hpaEJ4ZGJLYVdKOWxvaWlJMW1HNlRXM3lidUVPR2hCdDVqTHN3RlB6YVNWem9PaDVBbmZFVFdjVkFvSEtEMVdBWkVkVnRPak1RRGxYS01SWUF0OVp1WlNjcG1R?oc=5"
+   },
+   "data": "2026-12-18"
   },
   {
    "id": "enr-api-e05a1c38-d571-40e9-869c-12d81ecf4d22",
@@ -2839,6 +3150,106 @@
     {
      "nome": "Post do MST Bahia",
      "url": "https://www.instagram.com/p/DgZw6F5BVul/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-51da4c13-a7d9-485d-ae2b-d912efd78ed3",
+   "titulo": "Piquenique para Adiar o Fim do Mundo – Zona Norte auto-organizada",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-19",
+   "publicadoEm": "2026-12-09T17:07:17.859Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-19-sao-paulo-sp-parque-da-juventude-ao-lado-do-sino-em-f/"
+   },
+   "hora": "10:30",
+   "local": "Parque da Juventude (ao lado do sino, em frente ao parquinho)",
+   "endereco": "Parque da Juventude, próximo à estação Carandiru do metrô",
+   "notas": "Encontro autogerido dos grupos de estudos Lucy Parsons e GATO, inspirado nas ideias de Ailton Krenak. 10h30 piquenique compartilhado (traga comes, bebes e zines para trocar); 11h oficina de bomba de sementes e conversa sobre crise ecológica; 12h roda de conversa-assembleia sobre ideias e práticas para adiar o fim do mundo na Zona Norte. Aberto a crianças, jovens, idosos e animais.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Biblioteca Terra Livre",
+     "url": "https://www.instagram.com/p/DgC2cPEEYEF/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-7d3b2f4a-f1b9-4b27-8a82-8e36e69e767a",
+   "titulo": "Natal Solidário: marmitaço na Cozinha Popular PRODICA",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "Campinas",
+   "data": "2026-12-19",
+   "publicadoEm": "2026-12-09T16:56:24.718Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-19-campinas-sp-cozinha-popular-prodica/"
+   },
+   "hora": "09:00",
+   "local": "Cozinha Popular PRODICA",
+   "endereco": "Rua Três, 246, Cidade Singer",
+   "notas": "Marmitaço da campanha Natal Solidário 2026 (\"Menos bets, mais comida no prato\"), do Movimento Brasil Popular com as Cozinhas Populares. Venha ajudar a preparar e distribuir refeições.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Movimento Brasil Popular SP",
+     "url": "https://www.instagram.com/p/DgslyFphkv2/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-f455104b-5427-44d0-8363-0b5573d58bc5",
+   "titulo": "Natal Solidário: marmitaços nas cozinhas populares de São Bernardo",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São Bernardo do Campo",
+   "data": "2026-12-19",
+   "publicadoEm": "2026-12-09T16:56:15.731Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-19-sao-bernardo-do-campo-sp-varias-cozinhas-populares/"
+   },
+   "hora": "09:00",
+   "local": "Várias cozinhas populares",
+   "endereco": "Ver lista nas observações",
+   "notas": "Marmitaço da campanha Natal Solidário 2026 (\"Menos bets, mais comida no prato\"), do Movimento Brasil Popular com as Cozinhas Populares. Venha ajudar a preparar e distribuir refeições. Locais: Cozinha Popular Palmares (R. Vasco da Gama, 12, Vila São José); Projeto Meninos e Meninas de Rua (R. Jurubatuba, 1610, Centro); Cozinha Popular Rita Galdino (R. Paraguaçu Paulista, 79, Bairro Cooperativa).",
+   "outrasFontes": [
+    {
+     "nome": "Post do Movimento Brasil Popular SP",
+     "url": "https://www.instagram.com/p/DgslyFphkv2/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-aad68aac-ed14-4680-b00c-61e90a71fa80",
+   "titulo": "Natal Solidário: marmitaços nas cozinhas populares de São Paulo",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-19",
+   "publicadoEm": "2026-12-09T16:56:10.100Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-19-sao-paulo-sp-varias-cozinhas-populares/"
+   },
+   "hora": "09:00",
+   "local": "Várias cozinhas populares",
+   "endereco": "Ver lista nas observações",
+   "notas": "Marmitaço da campanha Natal Solidário 2026 (\"Menos bets, mais comida no prato\"), do Movimento Brasil Popular com as Cozinhas Populares. Venha ajudar a preparar e distribuir refeições. Locais: Escola Nacional Paulo Freire (R. São Daniel, 119, Vila Brasilio Machado); Cozinha Jardim Pantanal (R. Beira Rio, 59 A, Cidade de Deus/Jd. Helena); Cozinha Jardim Pery (R. Antônia Martins, 463); Cozinha…",
+   "outrasFontes": [
+    {
+     "nome": "Post do Movimento Brasil Popular SP",
+     "url": "https://www.instagram.com/p/DgslyFphkv2/"
     }
    ]
   },
@@ -2937,6 +3348,56 @@
     {
      "nome": "Post da Teia dos Povos RS",
      "url": "https://www.instagram.com/p/DgVGkgixEbX/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-4400df63-7b31-4aaa-a051-b9417404cde5",
+   "titulo": "Natal Solidário: marmitaço na Cozinha Popular Amor na Rua",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São José dos Campos",
+   "data": "2026-12-20",
+   "publicadoEm": "2026-12-09T16:56:35.422Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-20-sao-jose-dos-campos-sp-cozinha-popular-amor-na-rua/"
+   },
+   "hora": "18:30",
+   "local": "Cozinha Popular Amor na Rua",
+   "endereco": "Rua Manoel Bosco Ribeiro, 116, Jd. das Indústrias",
+   "notas": "Marmitaço da campanha Natal Solidário 2026 (\"Menos bets, mais comida no prato\"), do Movimento Brasil Popular com as Cozinhas Populares. Venha ajudar a preparar e distribuir refeições.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Movimento Brasil Popular SP",
+     "url": "https://www.instagram.com/p/DgslyFphkv2/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-539662c6-67e9-47c3-8890-cbe3c9fd4d54",
+   "titulo": "Natal Solidário: marmitaço na Cozinha Popular Oca Porã",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "data": "2026-12-20",
+   "publicadoEm": "2026-12-09T16:56:30.077Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-20-sao-paulo-sp-cozinha-popular-oca-pora/"
+   },
+   "hora": "09:00",
+   "local": "Cozinha Popular Oca Porã",
+   "endereco": "Travessa Jasmin Laranja, 76, COHAB Adventista",
+   "notas": "Marmitaço da campanha Natal Solidário 2026 (\"Menos bets, mais comida no prato\"), do Movimento Brasil Popular com as Cozinhas Populares. Venha ajudar a preparar e distribuir refeições.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Movimento Brasil Popular SP",
+     "url": "https://www.instagram.com/p/DgslyFphkv2/"
     }
    ]
   },
@@ -3050,6 +3511,86 @@
    "data": "2027-01-12"
   },
   {
+   "id": "49450c0df7ac",
+   "titulo": "Estudantes vão às ruas de Copacabana em defesa de Lula e da educação",
+   "tipo": "convocacao",
+   "uf": "BR",
+   "publicadoEm": "2026-12-09T21:29:44.000Z",
+   "fonte": {
+    "nome": "Canal MyNews",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2I1MkhjSHBSdV9lc2VLTm1oczFPVDFmN2NSaFhaMGJ2SDhBZDlrRi1zZWVpOVNfRHR0cFBSbzU1UFZCbXplcWR0S3BydFpTTWNaWm1uV1RfWmRpVEJtSElRVG5paHpvLUcwbzZYMHhaUjNBdHdrcTBXZ21lZmE0bTRNa3hGa2VkbTJwVndrTGpxV2pyMUdsUjFUcnZLbFRyS0VOM0hHZF8?oc=5"
+   }
+  },
+  {
+   "id": "c4c7a568f59d",
+   "titulo": "Negociação sobre nova jornada de trabalho é marcada por protesto de trabalhadores da saúde em Porto Alegre",
+   "tipo": "convocacao",
+   "uf": "RS",
+   "publicadoEm": "2026-12-09T19:00:00.000Z",
+   "fonte": {
+    "nome": "Sul 21",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc2cxQkFpTk5CX19Sd1NxVHhmNnVBaFFHejEwZXVhSVYzd3Y4MzlCUXJvNkhadlFwVGtfMEl6dlZWbHI5Mkx4ekMzOXBIWTVtQkxWWlktWXBUN2xFZllkNEJPUEtReHhsOUlZc1h4andpOE1GZ1lrNEktTF90TDI1S040aVFmNVNHWjFBcGZoSGhSaDcyaS00Vklza2ZseUxaZHFkWFVocDRMUUtucEVxRnJMM0tfM24xUTIzTnpsdGFCV0luQ2V4ZmRhQmxKU21fZ2JLRVhYN0t4UDBpTEVEbWFWbUJOZw?oc=5"
+   },
+   "cidade": "Porto Alegre"
+  },
+  {
+   "id": "f66cd76b0e6a",
+   "titulo": "'Ato criminoso': João Rodrigues critica ocupação de prédio em Chapecó e questiona Pix divulgado por movimento de mulheres",
+   "tipo": "cobertura",
+   "uf": "SC",
+   "publicadoEm": "2026-12-09T18:13:28.000Z",
+   "fonte": {
+    "nome": "ND Mais",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcXRob0hpY3paMHlSOEdxWHliWFRlQzY2b0xFQXBuSkp5QjRrRnMwT3haZXJmaF96MWJYNVE3V2c3bi1lcF9wWnVRdHA5eTJCUXhFODJDMGFRcVNYS0M5b053Mmd6dHkwNkRINkhoM0xReEo2dExNaWJFV2ZQeW02Zl9sOVRZZmVDbTd4ZUdNckhlSVNoa2lZR1k0dUw0eklqNk9EdDQweGZublpHbUh1cElab0Z0b3c2UVIxZ3dBd0xSZC1vRmVMN3V6YUFWWFcyV2ROSmlCd2JaSk9STm0tTWx0bHA?oc=5"
+   },
+   "cidade": "Chapecó"
+  },
+  {
+   "id": "6d1301fd233e",
+   "titulo": "Trabalhadores do BRB protestam na Câmara Legislativa do DF contra privatização e cobram garantia de empregos",
+   "tipo": "cobertura",
+   "uf": "DF",
+   "publicadoEm": "2026-12-09T18:11:00.000Z",
+   "fonte": {
+    "nome": "Brasil de Fato",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdmJqMkh5UFVlVUlfRmFIdUpyU0VxalE2MDZGeUtWMU8xVmJraEV6cjdRUUljNVVrczQ1LWt1Wk4zOUQzcWtEd1JrbTFzVUhWTTZRNWk1eDJma3otV1pUXzhxM29CQTJOaUpDX05mM2xZdUhDVDAybVhGTnE0UFhJZ25kUXZwVWZtbEUwZmpGc3IxN3Vxc2J4YW5yNmt1RHBLUGFqTVB1cnBpLWRBS2FFY1FBcEVLLWJaRmNsSmpkVG80Y0EtZkFlZU9Ec2dYbThGajhuN2oxWlVJaWdZR044VG55UjdhRzQ?oc=5"
+   }
+  },
+  {
+   "id": "ddb7bfca6890",
+   "titulo": "Trabalhadores da Prefeitura convocam ato na Câmara de Campinas contra votação final da Reforma da Previdência",
+   "tipo": "convocacao",
+   "uf": "SP",
+   "publicadoEm": "2026-12-09T17:35:53.000Z",
+   "fonte": {
+    "nome": "portalporque.com.br",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdERlaUgteUVOb1NnZENybUlTNllQZ0Zoc0dNWGxsWjRLazJOZmNIMjJrc3BfSVJ1VDdTeGNWRGZnNC1ZY1R6LTc4S1BJV2o5NndXMWN5ZGlQQlpHSjQ1cmk0cW9xU1lybG1mVjlNX0g3WHpKYUh3d3ZjTXNqV0M2SkU1RzdpbnYwQlg3MDRFbFZoUVVrbTNIRXZOWk9FMHhHZGtyTWJGdlNpeHNfUzh3eE9lT28tdXp6TkhVMFlIb0VrSnBRejVWSC1RUWRJZXBpaWdrOWVCMGVXWnd0RXg3NjIyQlVkdw?oc=5"
+   },
+   "cidade": "Campinas"
+  },
+  {
+   "id": "dbe3a0ff96a3",
+   "titulo": "Jornalistas de Santa Catarina protestam por reajuste salarial na Alesc",
+   "tipo": "cobertura",
+   "uf": "SC",
+   "publicadoEm": "2026-12-09T13:26:04.000Z",
+   "fonte": {
+    "nome": "Acontecendo Aqui",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdWFZckxQN1NZYmdvbUxaM081bHg2blhGX1dzUW9OUnA4aHFIbEFocFJnTmZCaUZRUTJVdldUZjRMTHVkWFA4cVN2bk42YWVtOXoxUldCSC1GVTdwa3d0Y0pacldoV3l6TEFyNWd4dU8tbHE0STFDcjlRTTZjdnRXOGtMOXdhTUswVk0xbmZxVDdhLXpYWGRmdkZMTUVScGZRX1hPbkQxY2VzZTdiVFBLZGpvT2k?oc=5"
+   }
+  },
+  {
+   "id": "f6f076119896",
+   "titulo": "Servidores do MTE em Alagoas aderem à mobilização nacional por carreira específica",
+   "tipo": "cobertura",
+   "uf": "AL",
+   "publicadoEm": "2026-12-09T13:15:33.000Z",
+   "fonte": {
+    "nome": "SINDPREV-AL",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc1pHWVRzVk1hMUxvajVRSHFfWFJNVTFPYWl6MDZNbFVNaHBPQmx5Uk1LSjU2aDJKaFdwOEZpUmdsUUJhVVJycDA3TUVxS0JGSkEtckc5Q2NjMExoZFByVWdsRTA1UXJZVEFuVnBSZEVXVjRGLUs0a1JOSUhwYVlnQ3drSDhQT1JNaEZMRGJDb2RiQnRFWmJ1Z0Q3dWRvYlNBSlVjSmx5dU9PRmtkd01DVnB5U0hGZTB1d2hnOQ?oc=5"
+   }
+  },
+  {
    "id": "dbe83ac90192",
    "titulo": "Militantes fazem manifestação em Florianópolis por “companheiras feministas” atacadas em “ocupação”",
    "tipo": "cobertura",
@@ -3083,6 +3624,18 @@
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNzZNNmsyMkZhRk1aM3NnT01KQ2FLY3dqMGhFbXVnbHA1NUxzUTdvSHFwU013OS1vdVd0dDg1Y2JlRzExMEFTQldkTVRTaVpPSGFSWlR4N1h0RmZsbHBieHcwVFNkNkZNWVJiT0N2eDhUb2tBWFpTOUpuTlJuVnJNdEwzd1JBblhv?oc=5"
    },
    "cidade": "São Paulo"
+  },
+  {
+   "id": "75a15b3748af",
+   "titulo": "Moro reage a declarações de Lula durante ato do PT em Curitiba - aRede",
+   "tipo": "cobertura",
+   "uf": "PR",
+   "publicadoEm": "2026-12-08T18:45:51.000Z",
+   "fonte": {
+    "nome": "aRede",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaVE3YjBxbzFrUEY0Sk9iT2FNU3p5S291QTNmSVhuWkhETlhZOE9yNDV5dDNQcEttY2w2NThfRkFORlBld0lyc2lpSG16Q1dhVzdOR3FCVEZpc2ZGNDZtZS1EMlJVRlU1R3RydVRXQU8yaGsyXy1wOHg1ckw4VzNxRTFCbGdCYlFTZmR3UldjSHh2cXpiM2hoLXByVUZZd9IBpgFBVV95cUxPemFjSFM5SlZ1Nk1WVUFKVUhWMHdZcUk1QkpFTGppN21hY1lKVDZWUVpoTmtzVHpKWm80U1BHalVWcUk0MjlEYzJ6dkQxX2pBQ2NaWFNCZGVMcXI3cXVUdnpYQWxOcjJvWHFfYkZlYnQzaEVNbF9Hak5vU2ZFQlpqZWMzWmhjc0RuVXpQbmxZczhPZlcyUzVFV0ZmSTMxMjZTMjlCZVBn?oc=5"
+   },
+   "cidade": "Curitiba"
   },
   {
    "id": "c52e67ba58df",
@@ -3185,15 +3738,21 @@
    "cidade": "Manaus"
   },
   {
-   "id": "991b6ac11afb",
+   "id": "118a4fa29c18",
    "titulo": "TRÂNSITO TRAVADO: protesto de trabalhadores fecha pista e congestiona região do Shopping da Bahia",
    "tipo": "cobertura",
    "uf": "BA",
    "publicadoEm": "2026-12-07T12:25:00.000Z",
    "fonte": {
     "nome": "Alô Juca",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQTNMc1ViTFgzZVJoR3NHNDBCelByQk1DbXVGblIxLXVuT194QzJLYTJVOUhlWXlFTi1nM2toRy1XWEhLRHJNeU1MbGhKR0F4ZFo3emtkSEN2VVB3Q2M0bmhSaTY2dVBPSzlRaWh6RWdXa3Y0VkhrLUdJbHRvMFlLSWh0YVJFZlJSSVF4SXNCUWVhSmJsTko1WkJ4TXhsNDR6UGZacFlESWp0ZlQ2bkRSZGVxbWFTU1RQb1h5djhXT3lOZDVuVkE?oc=5"
-   }
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORmVERjdvVy0yRjJIUU80YnZDRnpNbnZWQmtFWWI1YzdvS1FmMDRFUWVtc0ZQUFZXNTk4aTVhNks1bjlpWjFEOU5xMDFnNlZtVHB6SmE2MW50Zk9ZV3JZNWZ1WEdfbHRVdEhBemZVcDVuZjBoa2RnU3Q5UHVwMnFHSnRBaXRMeGVpY1VnOFoxM2FpQmNjMGJ0UTY2WDh0TEk3MUVPRjRFXzd2ZEYyNnhEUDlKbXc4eF9XLUJxM3l4ajdacTdMNkltd3JVVQ?oc=5"
+   },
+   "outrasFontes": [
+    {
+     "nome": "Alô Juca",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQTNMc1ViTFgzZVJoR3NHNDBCelByQk1DbXVGblIxLXVuT194QzJLYTJVOUhlWXlFTi1nM2toRy1XWEhLRHJNeU1MbGhKR0F4ZFo3emtkSEN2VVB3Q2M0bmhSaTY2dVBPSzlRaWh6RWdXa3Y0VkhrLUdJbHRvMFlLSWh0YVJFZlJSSVF4SXNCUWVhSmJsTko1WkJ4TXhsNDR6UGZacFlESWp0ZlQ2bkRSZGVxbWFTU1RQb1h5djhXT3lOZDVuVkE?oc=5"
+    }
+   ]
   },
   {
    "id": "720fe0405290",
@@ -3310,6 +3869,10 @@
     {
      "nome": "CSB Central dos Sindicatos Brasileiros",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeG1qSUtYY01TeHJTa3p6RTVlZktBNHVmeTNEcVpFNjU2Y2dWb2VWWWV0Uk5jRWRrLW9vOVpXeF8zZW5XdkdhN19TU0FyVUx6a2Q2Q3hZUl83UzRrcGRVajN0alpER2lSNWhTUFFxVVdxUjZYSU9PM3daSFVvcEw5ZEJMSlJNd2FZ?oc=5"
+    },
+    {
+     "nome": "CONTEE",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRmZOdGZBcnF2NzNsYURlV0sxS1VwMm9zVmVlM0dZcmlhRXJUNF9GTUpQX0dJNl9zVk9XUllwVkYxTTZ5V0RJTXh3MDhjMzUtd1pBVm5EVTlZMWxhY1NuOUp1RWl3dzhoV3B0MUI0R1J4cEVaRmdySEpfOWx4MDhISjE3T0FJOVA0bmNzTTZqZ0xmUlVScGdMbkxFQ3ozdjNS?oc=5"
     }
    ]
   },
