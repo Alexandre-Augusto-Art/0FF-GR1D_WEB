@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T07:55:41.310Z",
+ "updatedAt": "2026-12-11T02:39:07.580Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -15,197 +15,222 @@
   {
    "busca": "Esquerda nas Ruas",
    "ok": true,
-   "manchetes": 1567,
-   "atos": 103
+   "manchetes": 1571,
+   "atos": 107
   },
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 50,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 24,
-   "atos": 4
+   "manchetes": 22,
+   "atos": 2
   },
   {
    "busca": "AP",
    "ok": true,
    "manchetes": 42,
-   "atos": 0
+   "atos": 2
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 52,
-   "atos": 1
+   "manchetes": 51,
+   "atos": 3
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 48,
-   "atos": 2
+   "manchetes": 47,
+   "atos": 3
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 58,
+   "manchetes": 59,
    "atos": 1
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 45,
-   "atos": 2
+   "manchetes": 21,
+   "atos": 3
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 63,
-   "atos": 0
+   "manchetes": 57,
+   "atos": 1
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 55,
    "atos": 1
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 52,
-   "atos": 0
+   "manchetes": 55,
+   "atos": 2
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 44,
-   "atos": 0
+   "manchetes": 42,
+   "atos": 2
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 45,
-   "atos": 0
+   "manchetes": 51,
+   "atos": 2
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 52,
-   "atos": 1
+   "manchetes": 53,
+   "atos": 2
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 57,
-   "atos": 2
+   "manchetes": 55,
+   "atos": 3
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 44,
    "atos": 2
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 56,
    "atos": 1
   },
   {
    "busca": "PE",
    "ok": true,
    "manchetes": 47,
-   "atos": 1
+   "atos": 4
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 36,
-   "atos": 0
+   "manchetes": 45,
+   "atos": 2
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 61,
-   "atos": 3
+   "manchetes": 62,
+   "atos": 4
   },
   {
    "busca": "RN",
    "ok": true,
    "manchetes": 61,
-   "atos": 1
+   "atos": 4
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 59,
-   "atos": 5
+   "manchetes": 62,
+   "atos": 7
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 37,
-   "atos": 0
+   "manchetes": 33,
+   "atos": 1
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 51,
-   "atos": 4
+   "manchetes": 41,
+   "atos": 7
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 63,
-   "atos": 4
+   "manchetes": 61,
+   "atos": 6
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 16,
-   "atos": 0
+   "manchetes": 24,
+   "atos": 2
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 50,
-   "atos": 0
+   "manchetes": 52,
+   "atos": 1
   },
   {
    "busca": "convocações",
    "ok": true,
    "manchetes": 57,
-   "atos": 6
+   "atos": 5
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 46,
-   "atos": 9
+   "manchetes": 50,
+   "atos": 13
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 46,
-   "atos": 7
+   "manchetes": 45,
+   "atos": 8
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 55,
-   "atos": 2
+   "manchetes": 27,
+   "atos": 9
   }
  ],
  "eventos": [
+  {
+   "id": "enr-api-25385ccc-8023-4ae2-81ab-c278dfbacf60",
+   "titulo": "Reunião aberta da Frente Despejo Zero BH",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "ato",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-10",
+   "publicadoEm": "2026-12-10T12:44:46.692Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-belo-horizonte-mg-espaco-comum-luiz-estrela/"
+   },
+   "hora": "19:00",
+   "local": "Espaço Comum Luiz Estrela",
+   "endereco": "Rua Manaus, 348, Santa Efigênia",
+   "notas": "Reunião aberta da Frente de Luta Despejo Zero para dar sequência à organização e definir os próximos passos da luta por moradia. Comunidades, grupos e coletivos são convidados.",
+   "outrasFontes": [
+    {
+     "nome": "Post da Frente Despejo Zero BH",
+     "url": "https://www.instagram.com/p/DgvgtDuhBF9/"
+    }
+   ]
+  },
   {
    "id": "enr-api-7634f366-96f2-4999-b512-9ac313001ed8",
    "titulo": "Mulheres nas ruas contra o feminicídio",
@@ -640,6 +665,40 @@
     {
      "nome": "Post do PPGEAFIN/UNEB",
      "url": "https://www.instagram.com/p/DfsbysruNsY/"
+    }
+   ]
+  },
+  {
+   "id": "0751badf507c",
+   "titulo": "Indígenas marcam ato na sexta contra o marco temporal em frente ao STF",
+   "tipo": "convocacao",
+   "uf": "BR",
+   "publicadoEm": "2026-12-10T22:08:00.000Z",
+   "fonte": {
+    "nome": "Agência Brasil",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUm9aZ1ZUaHV1bWVYcnptWkJ6R3JIeVBxd3hxdWxwcU50MkEtbkU0bFNDVEVZVlZpckFjelZjYV9MU1JvMzNEMndCNFZ0NEQ3TzF5NFA1QXN3Ml82TEIwSFRZTEFaR3JWWjhtOTNWWDczcG85bUN3SW0yWk5sRGlLWGpOdUs3TzVGMDZlMXhsYW9JQWloV19uSG1oSW9RcHl3MGs0YXlaSTJzOWJQcGJWTmUzSWdpME5mVG9mQXpVd01HNWN0NlQySlJlWDh5aU1tRkE?oc=5"
+   },
+   "data": "2026-12-11",
+   "outrasFontes": [
+    {
+     "nome": "Agenda do Poder",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04V25KQ3U2VDVqTVdiY2tvZkc4N2tDUHp3ZUkyMnRzWlJCbTRiQkNjOU01cDRPWkgxM3dpb2ppelJEeFdnWHBEeDBmbjRxMmtxeHc0cEwwZThoMzdLbVFVWGZBSUU5eFNUZmZOaWhjcw?oc=5"
+    },
+    {
+     "nome": "folhadesabara.com.br",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFZqQnVJSklueFIyS0tfYVdxa3NRRFJsbFdpcGRjVXlrVHhlRElyQnRzLVBtQm9MT2FTWWZGcVhmQzBwb25kRkVsRFA0R2s5cUEwNDhPMk5MVVVGeHd6WmRnSzFFb0VyTlpkZ1NUdVROMGs4QjlxLXlVXzhWZ3pRSHJkb2FFWUU2a2lfMGpGcFNDMWtmemU1RF9zSFpGV0E4QnQ5WHc3UW9RRTYtb2tscDJNZw?oc=5"
+    },
+    {
+     "nome": "BOM DIA SOROCABA",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbC04ZE9RS2Itd2ZaNGtJNTNqclg0VUdBMzlFUDFnMDlRUG42UWxPTHNpNFB1V2gyaWRnNFhMNjUwVE9VZTFNMS1Bd2xnTXNKWFlLRkRQdWdZdGtNTHBEWnFENUFOdTM5MkpNY0NCRmdwejlPSWpTZi12emF0TDhSMEpNSDFQQkk4Z19HM0dISE1OUmVlUFUzOUdMcFExVTV0WmhuTEtyeVI0b01YeGtWYXkyNk1KZw?oc=5"
+    },
+    {
+     "nome": "Roraima em Tempo",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEF2Q1phd0s4SFdSal83WXlaZG9YaGlGSVVndTVabUlBU1U5VkN4dnVlLWJtdFUyUEFHLXFldE4xZmctVXU0Qy0tNG9LY2diNUxYR3g3NzlyNjdfR0JQYkdpbzBDM0FmN1JyUDdzSHZpNlFjTFRxQ09QQWpTWUltYUc5VUNWV044ZWtMc1Q5aGVaLTY4VVZtYV93SjlwWENJN29LdFFoRjJCTEJpY2hF0gG0AUFVX3lxTE41WHdNbWFidjZTNG11OC15UEl1UU1fUkFLN0R4X0k2X3N6dHI0cVBlbkNHaG1fVFlLWnpqT1kzQWtxVXF1VU5UZ3lBWjlxc3hIdzViSXRfWEVocTk1OTFMb0NQM2xBcU5ZbGNsR0VfU1Q5a3pjaGc2OTFYZnhxRExSZVVlUjNQaWtDYWdac2x3cnN5SDFvSUNvODlvVUNqbmNodDF6ZDdyVkVtMUNZYUhBY29MRg?oc=5"
+    },
+    {
+     "nome": "reconcavobahia.com.br",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOelhYak43aW5wVUxsRXFDTHphdFB6dzhJaUVtbFUzYkkwdTN0NjE4WjQyYWg0QVU3S0RYbmk2NjNkSnNGdXA1TjJuM2Q5VVBOUWYxTDlaMzVBOTJwSzZaRWpQN0hwSVBWNW9qcTNxR2FkNEszUVZra1pCVV94UWxBcHlSS2FjdnZhOUwxX2ZzNnBNNngzOThVNVRrVXBhRENuT3VRQ04wTng1cjNBc1NwclJkNjQ?oc=5"
     }
    ]
   },
@@ -1085,6 +1144,56 @@
     {
      "nome": "Post do MST Potiguar",
      "url": "https://www.instagram.com/p/Df5Ktq9nQCY/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-1b1f8417-0206-49d7-8c5e-a9901e15467f",
+   "titulo": "Oficina de Cânticos Sagrados – Arte e Cultura nos Terreiros",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "MG",
+   "cidade": "Betim",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-12-10T14:43:53.417Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-betim-mg-terreiro-parceiro-do-projeto-jardim-casa/"
+   },
+   "hora": "14:00",
+   "local": "Terreiro parceiro do projeto (Jardim Casa Branca)",
+   "endereco": "Rua da Noruega, 13, Jardim Casa Branca",
+   "notas": "Oficina gratuita de cânticos sagrados do projeto Arte e Cultura nos Terreiros, do Viaduto das Artes, com apoio do Ministério da Igualdade Racial. Vagas mediante inscrição pelo link na bio do perfil do Viaduto das Artes.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Viaduto das Artes",
+     "url": "https://www.instagram.com/p/Dgvp2RIBvID/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-65a3919a-b54a-4d34-af67-6cf7d6962b9d",
+   "titulo": "Cinema Sem-Teto em Niterói: \"Vem Comer Com a Gente\"",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "RJ",
+   "cidade": "Niterói",
+   "data": "2026-12-12",
+   "publicadoEm": "2026-12-10T12:44:51.947Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-12-niteroi-rj-condominio-jardim-das-paineiras-area-ext/"
+   },
+   "hora": "18:00",
+   "local": "Condomínio Jardim das Paineiras (área externa da churrasqueira)",
+   "endereco": "Estrada Guilhermina Bastos, 804, Badu",
+   "notas": "Sessão gratuita de cinema ao ar livre do MTST, com pipoca liberada, exibindo o documentário \"Vem Comer Com a Gente\", de Thomaz Pedro, sobre as Cozinhas Solidárias. Debate após a sessão; liberado para crianças.",
+   "outrasFontes": [
+    {
+     "nome": "Post do MTST RJ",
+     "url": "https://www.instagram.com/p/DgvJ_yHBSm6/"
     }
    ]
   },
@@ -2033,6 +2142,19 @@
    ]
   },
   {
+   "id": "6e6cbe007ee7",
+   "titulo": "14/12: Ato no MPF marca reparação pela Chacina da Candelária",
+   "tipo": "convocacao",
+   "uf": "RJ",
+   "publicadoEm": "2026-12-10T16:58:00.000Z",
+   "fonte": {
+    "nome": "Ministério Público Federal",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0pTc3c4cXNqN05zNDM4aWVHZno0WjV3Vlk1Z3RCUnM3bGVnTEZub2RBOHJmenRHZ0h3VURHUy02U0NDUFM1MnFoTUdaSG9vRmMyTlpQb0FoelBiYS1YcnJhQXpmaTlwbDZ0LWFkemlIbW84ZmstSnpheTF3b2dodEtLX1FYQ1YyRmZSR3B3UGFlVHVkOHhtLUc3MlBsWktGbklwOEZBQlp4WmN2OFVN?oc=5"
+   },
+   "cidade": "Rio de Janeiro",
+   "data": "2026-12-14"
+  },
+  {
    "id": "enr-67119",
    "titulo": "Caminhada em Rio de Janeiro · Concentração no Prédio do Relógio, em Alcântara, e destino na Praça de Nova Cidade",
    "tipo": "convocacao",
@@ -2041,7 +2163,7 @@
    "uf": "RJ",
    "cidade": "Rio de Janeiro",
    "data": "2026-12-15",
-   "publicadoEm": "2026-12-09T17:30:47.367Z",
+   "publicadoEm": "2026-12-10T14:49:24.032Z",
    "fonte": {
     "nome": "Esquerda nas Ruas · Comitê Popular",
     "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-rio-de-janeiro-rj-concentracao-no-predio-do-relogio-em-alc/"
@@ -2168,6 +2290,31 @@
     {
      "nome": "Post da ANTRA",
      "url": "https://www.instagram.com/p/DgXokxjRbx7/"
+    }
+   ]
+  },
+  {
+   "id": "enr-api-a4236815-9e9f-4cce-ba55-5b867b9b8e6b",
+   "titulo": "Identidades que Constroem – encontro de Consciência Negra",
+   "tipo": "convocacao",
+   "origem": "esquerda-nas-ruas",
+   "categoria": "aula-magna",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "data": "2026-12-16",
+   "publicadoEm": "2026-12-10T12:44:57.301Z",
+   "fonte": {
+    "nome": "Esquerda nas Ruas",
+    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-16-belo-horizonte-mg-itaka-escolapios-bh/"
+   },
+   "hora": "19:00",
+   "local": "Itaka-Escolápios BH",
+   "endereco": "Rua dos Coqueiros, 205, Maria Goretti",
+   "notas": "Encontro de reflexão e celebração da identidade, da história e da cultura negra e de suas contribuições para a sociedade, promovido pelo Itaka-Escolápios, que mantém oficinas de capoeira e muay thai no bairro.",
+   "outrasFontes": [
+    {
+     "nome": "Post do Itaka-Escolápios BH",
+     "url": "https://www.instagram.com/p/DgutgECTHNT/"
     }
    ]
   },
@@ -2874,6 +3021,173 @@
    "data": "2027-01-12"
   },
   {
+   "id": "230e1271af8d",
+   "titulo": "Ex-presidente da CBF reage à manifestação de mulheres contra candidatura no São Paulo",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-11T01:30:37.000Z",
+   "fonte": {
+    "nome": "Rádio Itatiaia",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeW9oclVKMzlIMnl0RkQ5ajlYN09mQl93bFh1ekVuM2hreGpFNDRmOHVjeWpyUGprSXljbVR3ZlpXSFM5UWlBeUlzVEFUSlpDSVhBLW9qbUlSNU42dlZoLW8wdF9IQmdKSzFfQWhLM3RieWtKNUg2SDYyc2ZZTDJLV2FCZ01tSDV1SENRbnBCVmNrYlZ1U1AzTmtST25NaXMyOFoyQm1NMUpMd2k0Q21jcDdzMUV5cUl0bGlFM3lDT1VHaTNCcTYtWk5ZTVZ3SF9OLUVkQnlRTVQwSHJYQXdpR01rNmlkZnlETjQ3YzhOUlVJS2JxaGN3cVVGcWNPdFFwY3hDbjNJenc0UQ?oc=5"
+   },
+   "cidade": "São Paulo"
+  },
+  {
+   "id": "8892d2a10690",
+   "titulo": "Indígenas protestam no STF em meio a julgamento decisivo sobre o marco temporal",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-10T22:04:00.000Z",
+   "fonte": {
+    "nome": "pagina1news.com.br",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZkxXZjF5ak1CRXBXTDBRR0JacGVMdWlORjF3ekx5U0lZVkEtSEJWekl2RWpkbENhOEtKX29GREJ0c2VoWDJTWjlfeW5MTUFzYzcxUXRPRVJKVnQtOUdLeXJOaXVVMFZRcnROTUVZczNSYTVoZU1tN3Nra29fU0VQa2xiRXREWjk1RVd4aUlxbkxOMGoxUWZ4cDA0ODVReWtadEQzVG1ITEd4TEk?oc=5"
+   },
+   "outrasFontes": [
+    {
+     "nome": "TV Guararapes",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdGVGVXNGWHkzTmJYd1RnVnppbFdYRFFfbnhVa0R1dW9kTEIyR0wwUjczUFlOaE84Ty1pZURCNWVmNmwtSFRiVUJFRjZfaUlqODRXZWdfN0ZhNW9Oa1V0MGppMW53TlYtVkRDZF90MEE5by15UHdvbWdrX3ZJbDlLa05EeGlvZ3lVYXR6N2x0a25xakNTMVhnMTNpSkI0bFZ4XzRtRmNMVFlqWDFNaU5CRVBfR2FVb3pJa2dsQW42bUoxZmxw?oc=5"
+    },
+    {
+     "nome": "YacoNews",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMV25OQXBRVG5OcEM2WTUwZ2RLLUhUaWJ3SlZrOEowVHFRdnpmaTJsM2RPOFdrc1RSNF93Zzh2OXpURDFYcFg1U2dtVjZEbk1aNGlXM010LThCR2JNRzJOQ3ZpVVdxQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "74bdbd67295e",
+   "titulo": "Ato em Aracaju reúne movimentos sociais em defesa do meio ambiente",
+   "tipo": "cobertura",
+   "uf": "SE",
+   "publicadoEm": "2026-12-10T17:30:00.000Z",
+   "fonte": {
+    "nome": "A8SE",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3Jib3Eya2tveUwxcUdaTVZKaUZqQWJkdXMxS08yOV81cjAtY3BKZ0JMMXBYMjM1RnRTeTdHTWJPUVFuSlJCWnp1MDRBR2tCbjdBQ2VBNHFZZjcxMHlwS1Q2NXVqUk9QcEtlVnZiT0pBcDR6akl1M3ZORTVmTHhWSDZhSEdfYm9Gd1c5STAta1Nha1VfbGdzMUJXcW1FNlhCWFBtYkRjb25QMzliQ3dpQXo2WGhZZnFSUDd0MFNGUXEyU2F4Wkg2LXZneGNuaUE?oc=5"
+   },
+   "cidade": "Aracaju"
+  },
+  {
+   "id": "57426c8d994c",
+   "titulo": "‘Sistema cala, floresta grita’: ato em Brasília denuncia violência contra povos indígenas",
+   "tipo": "cobertura",
+   "uf": "DF",
+   "publicadoEm": "2026-12-10T17:15:00.000Z",
+   "fonte": {
+    "nome": "Brasil de Fato",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT2VEdXM1OWtYT2ZDU2hIOExDWlNhTXYwT25hMzBKeXRhdHpkdVFhYzlnc3Z0OTd6UGFYRW5TNy1ibmlHYThtZUJfTGhJcXBwajVfRE9wVFZZRzhqSHdIamtuOGRoQmdJSFB1Znk4MWZMRHloU2pzY1VlbkVLeFlHTS1STWxwWjY2R0MxWnNucUo0dlcwUXV5TGVhTnd3N3dTWTBRQkNDMEZ2YVMtU3BJVjBzVGVlcHItQm1hcmFoLUFWSEpuZEFUeg?oc=5"
+   },
+   "cidade": "Brasília"
+  },
+  {
+   "id": "3f90c92b9003",
+   "titulo": "Apesar de protesto de professores, deputados aprovam projeto que altera piso salarial em MS",
+   "tipo": "cobertura",
+   "uf": "MS",
+   "publicadoEm": "2026-12-10T16:09:45.000Z",
+   "fonte": {
+    "nome": "Primeira Página",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVEY1b1VmUDAxYlN0REZBVDExSEdQTWxTZ0dremY0b3ZSR3AxYTItWkJCWTFtRE1WLUk4U3F3N3RnTWxQZmxOeEgzYzQyRDk4RlZETWRZOUdvcXR5WUFwREFuUmRFLUFlUGYzUHFVY2lKX01DY1NnS2psQm0tcWtBSGFUZXUtUTNLTkhXeko4QkJkTWx5RV9EVGx1V2F2bm5mSjM2SFl4ZEh4SnNMR1Z3ZFp0SHZzNjJCdEZrbmFfWnV5RkJyTHVNaVhB?oc=5"
+   }
+  },
+  {
+   "id": "d312765f3db4",
+   "titulo": "Motoristas de aplicativo protestam contra taxas e cobram mudanças em São Luís",
+   "tipo": "cobertura",
+   "uf": "MA",
+   "publicadoEm": "2026-12-10T15:41:00.000Z",
+   "fonte": {
+    "nome": "O Imparcial",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3U0akVoMmttVXhKM0hrWmhvcy1JMXdGdGlzczUwQzZoOS0zeXlfLWtkejhDbU5yd1hJNGgxUzJQdV8wQkp2MnVsVkNDUFk0R19LZUlYWXRqUks3YlMydGVNT2VBUUlLZnZicFZMd0Frb2RiNnJrLTl5LXJCSWxzODhQbVFiZVZTMXBFbjQtVjVjdnFwZVc5QWsxOXlhZlZsdDU1NVdhVXdGMGFzNGRUOVEwdFNlSFhMc2VlejBB?oc=5"
+   },
+   "cidade": "São Luís"
+  },
+  {
+   "id": "49450c0df7ac",
+   "titulo": "Estudantes vão às ruas de Copacabana em defesa de Lula e da educação",
+   "tipo": "convocacao",
+   "uf": "BR",
+   "publicadoEm": "2026-12-10T15:07:15.000Z",
+   "fonte": {
+    "nome": "Canal MyNews",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2I1MkhjSHBSdV9lc2VLTm1oczFPVDFmN2NSaFhaMGJ2SDhBZDlrRi1zZWVpOVNfRHR0cFBSbzU1UFZCbXplcWR0S3BydFpTTWNaWm1uV1RfWmRpVEJtSElRVG5paHpvLUcwbzZYMHhaUjNBdHdrcTBXZ21lZmE0bTRNa3hGa2VkbTJwVndrTGpxV2pyMUdsUjFUcnZLbFRyS0VOM0hHZF8?oc=5"
+   }
+  },
+  {
+   "id": "a8dff27517dc",
+   "titulo": "Sindicatos cobram direitos dos servidores em manifestação em frente à Prefeitura de Teresina",
+   "tipo": "cobertura",
+   "uf": "PI",
+   "publicadoEm": "2026-12-10T14:26:42.000Z",
+   "fonte": {
+    "nome": "Portal R10",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZUtJdWM3OTJzTzViS3o0V0htblpkMFFlUXIxRmZLdG9hZ21ZdEMwWW41WnFTblBNWmRhNUQtT1hHRmwxbS1VaWd2cHFBWDAyOVp5eVV0dGRkUXJNUE9HLTBFMEhianFlN0dlbzlBVUlFNm1lc09OTFJwc0tLTWxDZmNONmRXMWVScUpQbGZFNnp3eW1YNXhKWmZ2OGNHV1BlUGpuclZsaVdyLVZlN3FpUkJwaUZ4bmhfZ0lnRmJHNk9oTEdEZ0ZqcVBYYmJyT0VRRE5aaHhrRUpEQdIB3wFBVV95cUxOb0xWaXFvU0dKX2p4Sm83aVdsa1Z4QjNjWk9DZ21PNy1RemQ2Wmw0eHlVZEVwcXZGMWRYT01SamdNc3EyQmJTLW10NmlrZ3AtNTdkMXQ3UEdzQXI1c2hmc1FVT1EyczloY29XUHFCOUVDS1VZY1dvN2xrRk8tQWw4QllKQS0wNTk5WE5GeExfVXdLZ3psUy1vaVlYQno1aDBLV1JCMjFHQlBrcDhESWtCc2N1MTZqNW5CYVpJNFRIU0sxeWE4R0x4TFdoYWpPQ21tLVpHRTRhMWFaNGI4UHRr?oc=5"
+   },
+   "cidade": "Teresina",
+   "outrasFontes": [
+    {
+     "nome": "Viagora",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTTVnQ2NNcnk3QVVrUjVCQlFSR3N5UWF2VmlRRGU4TTBLSnhqX2traHpuUkdlUGVTbXdVQ0h4M0ZhOVI4SVA5bkVGelctdktsTDE4cFpjakVLVHJkaDhhSWZyaHJFYnpRQ29weUFzQlVRR2JrRGZSZlVvaHBtV01rdVBSa1dzSEVsM05NWHlEMWlUZFNfY3JjMXBrNFdxVTJOM0s0cWN4V3d2X21mcUM0ZDdjekgwNHpCT3ZqaXRWZ0lEblJXdElQb1dDY3B3dHREREJmTHRpUndEcEpxOFFSWXh5cEpCQzY0RXFJMTJNY2tXd0RsLXdMLTRrMk1iTmtObnVr0gGIAkFVX3lxTE9tWHpNRWpqN0lzQld3MmlENTNIV1RGVm5vVzhZRHBSb1Z0QXJobDJBNmFYeER1Tm11UkVjRGN3RngzcGdlTjZHUFdaVW5aN3hrSTJCQW0yNmo4aXl0SHQ4Ul9VUGlyTTFFVzJtVXZtV2I3TUNicE9PU1dCMUpnMTI5RGk5YWJRZXZFajBnSl9FemczWVh4dTJmdHJjcWNWaXZfaDZfUk1iTERvekZlRkR4bWxkQkEzT29Pa28yekRyVElXQjNqR0ZlMnNVU2ttR0JrWmdjRGRXdHhqbS1WYkFCalJQeEpjRHRySTQxUFd6eHJVd0JhdUtLZUVvYkVBM0NyRDZkMzhGSw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "83d4ab4653a6",
+   "titulo": "Ato em Manaus pede que morte de Julieta Hernández seja reconhecida como feminicídio",
+   "tipo": "cobertura",
+   "uf": "AM",
+   "publicadoEm": "2026-12-10T13:46:35.000Z",
+   "fonte": {
+    "nome": "R7",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY05DQzVEdlQtXzAwNkRHeW5BbUZjU3Y4RUw3ZndSNUJ1Q2JqMmhyRTQ4c2VmSHhoQ00wZHBneS1CeDB6dUhmd3BLdkwtcUZ2Skh2cDNIVVMzZG5KWTQ2Y19wZDFUdnlsVjdMTnZ0MjkyeXdOWENQTlNESVdtT0pSX3dtc21zTnNxTjd2amZNM1Awd1AtSmVzcTlLVnlyRC1FWFJxTmFDN0loZWlJVk1nX01za1pKeWNudGtSdXd4S09yZWlr?oc=5"
+   },
+   "cidade": "Manaus"
+  },
+  {
+   "id": "f4af59ab3396",
+   "titulo": "Povos indígenas cobram demarcação de terras em ato em Natal",
+   "tipo": "cobertura",
+   "uf": "RN",
+   "publicadoEm": "2026-12-10T12:28:44.000Z",
+   "fonte": {
+    "nome": "Saiba Mais",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa29saGE3bmhkRWo3SlJsa2h6bGY2eUNJVnlKUUtYZ3J0TG9wSzNZZ203ZFRCbndKSHpGSmVlaFFZeVBDdWVIVHd1d0VER3gtYkdXNV9RbWh0dC1ueUpvSkFYSnl2YVNKT05ZSGo5TzNBa3B6dFJfU0dTazZZSVY2TnBMMHFPZVNSeUJDSTN1YU45UmZZMFl0dA?oc=5"
+   },
+   "cidade": "Natal"
+  },
+  {
+   "id": "1f52fa11a565",
+   "titulo": "Indígenas protestam contra queimadas na Amazônia em 15 estados do Brasil",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-10T10:00:12.000Z",
+   "fonte": {
+    "nome": "bra1.com.br",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRnZsTU9tOHJscDlrRTNtNkZENi1WSE1KWWxCeTRKUW9UNEt5WnZmUGdSa25HTU1NT3ZzLVZ5WVVBbWo0MS04WkVuVWJBR2o4OHdPUEtaanZCU2lMNFBtaFlBZ0QzYzYzVjA4R05sSkEydjdhcXlJY2Z0d2l3VnpEd0REdVNETi11ejZLOG1rNHd5YlhIMVhFRy0xS2hUbDZ2TXVwY3JmR29HRmxIMXZKSzR3?oc=5"
+   },
+   "outrasFontes": [
+    {
+     "nome": "Ilhéus Eventos",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSl9mWi03LWdUUjlQT3FSS21oUVU0cXVXdGJHbzBxYjFqUFlPUG1NUnNfcTNQNjlubmlwOFdHX0hNN3VIa2JteVc4UnFLUWNKX2gwRzRock41MzdqSXRscGFkUGt3ckt1SnZNd3l4QzNxVTNadkFfSXA0UDZjOUhoQlBUTThtMGpUd2NBRFdxVUk2ME5BY1hCZUJBc2podlVIakd4T1pRY2ZSMXVXOUJ5eVIzQks?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "7362412a1f95",
+   "titulo": "Janja defende mais mulheres no STF em ato contra o feminicídio",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-10T08:00:00.000Z",
+   "fonte": {
+    "nome": "Correio Braziliense",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVkhsclByX2lWUUt5Y1JJcjlMcV9kN1pOOTZyM21fWXdkdFpNajFxSE9Ya25kajVhc1lSMVNFWV9OLVlITklPYnVqdXRHejduc2dNNi1JRTNGQTZXSW1hUWZGZzF3Y1lfaHk2ejg5VDJ6MTI2RVJKaXFRekxqR0toczNjN3RhU3R5TzRGM3JiM2xEelRKM1BIc01sNGZwTWpKMGR3NGYzMmYyWWZTVGJ4SUZCZWRVU1N3TzRXUlQ0eEFCTkJwOUdF0gHMAUFVX3lxTE5jNmJiVXFSY0w2bFlJbTc5TmNqa1ZLbE1BeTdDOEkzQ3pVUE9vUUxJNEV5bTNLaTBtMllLVWZJcHN2YnVjT2Vrd2FIZVZEaDRCVVlFUmNrWFRLc0JnbTllYV9uOTYtRXlKVEVjVEdPai1PT0k3OVAyMFFpRkJvbllPMk5JY0VFb0ZGbVBHU1dNRVMzMXduSi1aWG96aEZUUE84c3RiVUZjc3VVSm9mWUQ1cjV4LW56Q2o1X09iM2ptWnhsSGFfMEhSaG1PMw?oc=5"
+   },
+   "outrasFontes": [
+    {
+     "nome": "Blog do Alberes Xavier",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUVM1VUZYTVZrdE1ETkhQVUtTazJLdlAwcHc3TVQwUkFCTU5rNV9nSzdQbU9PWXFwcVpHcTVJVHRNTUt6UjFKcWp5OWtQdW5LNW42R082aGhvc0FnTEZOOEwxaFEyT3p2eE5Da2tYdmwxX1A5ZkpPRnZGUk1XaDRRblJqNUgxcWx5eC1YQ1hIc0Z1WDNhcVg3azUxZS0wcWlJcFdxbUZyVVJvQmpZZFZORFJEWQ?oc=5"
+    }
+   ]
+  },
+  {
    "id": "e63f4a484341",
    "titulo": "Indígenas e comunidades tradicionais protestam em frente ao Palácio do Governo, em Belém",
    "tipo": "cobertura",
@@ -2896,17 +3210,6 @@
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ0w5c3JvdmFPd19tWWFGM0NkYkdKd1B2RVdXazdBZ2hTcjRIdDhWbE9iakJWM0o4bWVjcWkyU1VMbUNnaHhMVk9qV01IbGYyc2xwQzFUeHhRSjR5U0lsMGNHcXVlbWRYNlc1WTdNeFZMZHJ4cUNkNlpRZS1kNFpVN1pqZWo0UElub3FFdFA3QXh6TWpHZGVaTENoVENiX2JNdjdrTTJBSFdXWENZWkJMNEdWSEo3ckpuUXo4eHh6V24yZ9IBxwFBVV95cUxPR2JWcnNwUUNJSkdNRlc3VFpkcXh3UnBCenlFbGNkVTVaYXFwTEpub1E3U25nTEZ5S2ItWHliUkdCc01OclM2VGNrS0FncDQ3Z2VxTGVHR3k1VGNkSk5Ebkp6dGJWRjVxYk5wRzVWd2thVmtPdTF6cXp6ZEZlSmcyOVVYRF9lR0pKMmdISDdwZk1CRUxkRlY0OVljWmxLWmItczV4c1JvRjVGbkVDNDVQdUt6OWk3ZUxFUS04VU1lQ09ZZ29Ndml3?oc=5"
    },
    "cidade": "Campinas"
-  },
-  {
-   "id": "49450c0df7ac",
-   "titulo": "Estudantes vão às ruas de Copacabana em defesa de Lula e da educação",
-   "tipo": "convocacao",
-   "uf": "BR",
-   "publicadoEm": "2026-12-09T21:29:44.000Z",
-   "fonte": {
-    "nome": "Canal MyNews",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2I1MkhjSHBSdV9lc2VLTm1oczFPVDFmN2NSaFhaMGJ2SDhBZDlrRi1zZWVpOVNfRHR0cFBSbzU1UFZCbXplcWR0S3BydFpTTWNaWm1uV1RfWmRpVEJtSElRVG5paHpvLUcwbzZYMHhaUjNBdHdrcTBXZ21lZmE0bTRNa3hGa2VkbTJwVndrTGpxV2pyMUdsUjFUcnZLbFRyS0VOM0hHZF8?oc=5"
-   }
   },
   {
    "id": "c4c7a568f59d",
@@ -3180,7 +3483,13 @@
    "fonte": {
     "nome": "Diário do Comércio",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNVR4aHJKSlpSUk9XcXlDa3JVcUdhQUZwSkc2SE1ka1lINFJVeWNhdXI4bG5Nc0xkdXhNYkJqNDR3X0NuVFJlNlNPQ2FkVk9XUE9ya3FTcGhQZjI5emZHY01kRUdSdTNJTW1XanBmR0tINElfUDdKWmZpVHhFYTJ0cTFHSGxuTS1WX3BJS09XdHpGTENmbDVzU0FYT21wM053TTZMZmotQzA?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "Francês News",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYklQSmtsOEdwV3FhNm04bFB2REJxQk1KbVpXTmo2TU5Ebkgxc0p6U2Ywc0tGUnJXanF0b0t1VlE5cnZrUVdvLVM0N0x3eWEweHlTVHctam1tbVJQQ2tHUnotcy10VlVITVpkV1BSTG9USndLV24tbXRqdzh6Z0YwQ1VRRV9ib2FHaUd4LVB0NGxnTnJMQ19zREtscXpHRUR0cngyS3A2aDdtRFlTUE4tejU0YVdQeUlMV1VfcG9rX2ZpdUVzNjZLQmtINUc3SWp6S3BuUXRtODlqQlV4SXc?oc=5"
+    }
+   ]
   },
   {
    "id": "0578b5367a50",
