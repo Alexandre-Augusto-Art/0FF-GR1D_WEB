@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T02:39:07.580Z",
+ "updatedAt": "2026-12-11T09:27:10.303Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -16,42 +16,42 @@
    "busca": "Esquerda nas Ruas",
    "ok": true,
    "manchetes": 1571,
-   "atos": 107
+   "atos": 89
   },
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 49,
    "atos": 0
   },
   {
    "busca": "AL",
-   "ok": true,
-   "manchetes": 22,
-   "atos": 2
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "AP",
-   "ok": true,
-   "manchetes": 42,
-   "atos": 2
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 51,
-   "atos": 3
+   "manchetes": 52,
+   "atos": 2
   },
   {
    "busca": "BA",
    "ok": true,
    "manchetes": 47,
-   "atos": 3
+   "atos": 1
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 60,
    "atos": 1
   },
   {
@@ -63,61 +63,61 @@
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 64,
    "atos": 1
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 54,
    "atos": 1
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 54,
    "atos": 2
   },
   {
    "busca": "MT",
    "ok": true,
    "manchetes": 42,
-   "atos": 2
+   "atos": 3
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 51,
-   "atos": 2
+   "manchetes": 49,
+   "atos": 3
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 53,
-   "atos": 2
+   "manchetes": 58,
+   "atos": 1
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 55,
-   "atos": 3
+   "manchetes": 54,
+   "atos": 2
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 45,
    "atos": 2
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 53,
    "atos": 1
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 48,
    "atos": 4
   },
   {
@@ -130,19 +130,19 @@
    "busca": "RJ",
    "ok": true,
    "manchetes": 62,
-   "atos": 4
+   "atos": 3
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 61,
-   "atos": 4
+   "manchetes": 63,
+   "atos": 3
   },
   {
    "busca": "RS",
    "ok": true,
    "manchetes": 62,
-   "atos": 7
+   "atos": 5
   },
   {
    "busca": "RO",
@@ -153,25 +153,25 @@
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 33,
+   "manchetes": 37,
    "atos": 1
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 40,
    "atos": 7
   },
   {
    "busca": "SP",
    "ok": true,
    "manchetes": 61,
-   "atos": 6
+   "atos": 5
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 24,
+   "manchetes": 25,
    "atos": 2
   },
   {
@@ -183,503 +183,45 @@
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 56,
    "atos": 5
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 50,
-   "atos": 13
+   "manchetes": 48,
+   "atos": 12
   },
   {
    "busca": "sindicatos",
    "ok": true,
    "manchetes": 45,
-   "atos": 8
+   "atos": 7
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 27,
+   "manchetes": 28,
    "atos": 9
   }
  ],
  "eventos": [
   {
-   "id": "enr-api-25385ccc-8023-4ae2-81ab-c278dfbacf60",
-   "titulo": "Reunião aberta da Frente Despejo Zero BH",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "MG",
-   "cidade": "Belo Horizonte",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-12-10T12:44:46.692Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-belo-horizonte-mg-espaco-comum-luiz-estrela/"
-   },
-   "hora": "19:00",
-   "local": "Espaço Comum Luiz Estrela",
-   "endereco": "Rua Manaus, 348, Santa Efigênia",
-   "notas": "Reunião aberta da Frente de Luta Despejo Zero para dar sequência à organização e definir os próximos passos da luta por moradia. Comunidades, grupos e coletivos são convidados.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Frente Despejo Zero BH",
-     "url": "https://www.instagram.com/p/DgvgtDuhBF9/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-7634f366-96f2-4999-b512-9ac313001ed8",
-   "titulo": "Mulheres nas ruas contra o feminicídio",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "RN",
-   "cidade": "Natal",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-12-09T17:21:08.055Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-natal-rn-midway-mall-em-frente/"
-   },
-   "hora": "16:00",
-   "local": "Midway Mall (em frente)",
-   "endereco": "Av. Bernardo Vieira, 3775, Tirol",
-   "notas": "Agitação de rua do Movimento de Mulheres Olga Benario para denunciar os ataques recentes contra militantes do movimento em São Paulo e os feminicídios no RN, e cobrar do governo estadual uma delegacia da mulher (DEAM) funcionando 24h em Natal.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Movimento Olga RN",
-     "url": "https://www.instagram.com/p/DgunbO2PnsA/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-732dea6f-f5b7-4685-965d-88e081d6f603",
-   "titulo": "Manifestação contra a fome e os feminicídios",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "SP",
-   "cidade": "Santos",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-12-09T16:56:46.179Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-santos-sp-ocupacao-menino-ryan-vive-concentracao/"
-   },
-   "hora": "18:00",
-   "local": "Ocupação Menino Ryan Vive! (concentração)",
-   "endereco": "Rua João Pessoa, 497",
-   "notas": "Manifestação convocada pelo MLB e pelo Movimento de Mulheres Olga Benario contra a fome, a carestia e o aumento dos feminicídios, e contra a repressão às lutas dos movimentos. Concentração na Ocupação Menino Ryan Vive!.",
-   "outrasFontes": [
-    {
-     "nome": "Post do MLB SP",
-     "url": "https://www.instagram.com/p/DgsqcLoi23i/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-07f453cf-9932-4202-bb6e-d04473d350d4",
-   "titulo": "Plenária de apresentação da Maré Negra – Regional PR e RS",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "PR",
-   "cidade": "Curitiba",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-12-08T17:38:13.995Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-curitiba-pr-online/"
-   },
-   "hora": "19:00",
-   "local": "Online",
-   "endereco": "Google Meet — link enviado por direct ao perfil @movimentomarenegra",
-   "online": true,
-   "notas": "Plenária aberta e online para apresentar a Maré Negra, movimento antirracista e anticapitalista, a quem vive no Rio Grande do Sul e no Paraná. Para receber o link, mande mensagem ao perfil do movimento.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Maré Negra",
-     "url": "https://www.instagram.com/p/DgqKi34hxK6/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-a863d226-ace0-4193-93ae-65f577154bc9",
-   "titulo": "Plenária de apresentação da Maré Negra – Regional PR e RS",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "RS",
-   "cidade": "Porto Alegre",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-12-08T17:30:21.110Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-porto-alegre-rs-online/"
-   },
-   "hora": "19:00",
-   "local": "Online",
-   "endereco": "Google Meet — link enviado por direct ao perfil @movimentomarenegra",
-   "online": true,
-   "notas": "Plenária aberta e online para apresentar a Maré Negra, movimento antirracista e anticapitalista, a quem vive no Rio Grande do Sul e no Paraná. Para receber o link, mande mensagem ao perfil do movimento.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Maré Negra",
-     "url": "https://www.instagram.com/p/DgqKi34hxK6/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-9f38473a-1884-4cb6-baaf-4a93566076ef",
-   "titulo": "Festival Cria das Artes – 2ª edição (dia 2)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "MG",
-   "cidade": "Viçosa",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-12-08T13:39:20.248Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-vicosa-mg-local-a-divulgar/"
-   },
-   "local": "Local a divulgar",
-   "endereco": "Local a divulgar",
-   "notas": "Segunda edição do Festival Cria das Artes, de 9 a 12 de dezembro: encontros entre gerações, saberes e linguagens, com oficinas formativas, atividades para as infâncias, discotecagem e atrações artísticas. Evento gratuito do Comitê de Cultura MG (Programa Nacional dos Comitês de Cultura). Local e horário ainda não divulgados.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Comitê de Cultura MG",
-     "url": "https://www.instagram.com/p/DgqqLr-jjRz/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-e70f5e68-db30-4a32-883d-36ebf9279098",
-   "titulo": "Fora Damião! A cidade é do povo — ato no Dia dos Direitos Humanos",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "MG",
-   "cidade": "Belo Horizonte",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-12-08T13:34:48.191Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-belo-horizonte-mg-em-frente-a-prefeitura-de-belo-horizonte/"
-   },
-   "hora": "15:30",
-   "local": "Em frente à Prefeitura de Belo Horizonte",
-   "endereco": "Av. Afonso Pena, 1212 - Centro",
-   "notas": "Ato no Dia Internacional dos Direitos Humanos contra os despejos, o recolhimento de pertences e a violência contra a população em situação de rua na gestão Álvaro Damião. Convocado pela Frente Pop Rua MG e diversas organizações.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Frente Pop Rua MG",
-     "url": "https://www.instagram.com/p/Dgqvg8NBzrI/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-0e028289-9621-407c-9a3d-7a456aff1d69",
-   "titulo": "Passe-Livre Já! Ato pela tarifa zero metropolitana na ALMG",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "MG",
-   "cidade": "Belo Horizonte",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-12-08T13:34:43.309Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-belo-horizonte-mg-assembleia-legislativa-de-minas-gerais-a/"
-   },
-   "hora": "13:00",
-   "local": "Assembleia Legislativa de Minas Gerais (ALMG)",
-   "endereco": "Rua Rodrigues Caldas, 30 - Santo Agostinho",
-   "notas": "Ato do movimento estudantil na ALMG durante a votação do passe-livre estudantil na região metropolitana de BH (9 e 10/12), em defesa da tarifa zero e contra a máfia do transporte.",
-   "outrasFontes": [
-    {
-     "nome": "Post do DA EBA UFMG",
-     "url": "https://www.instagram.com/p/DgqM3ZmBuTd/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-d188b6b3-ab5a-4ca6-8bf2-1f20abb15cb0",
-   "titulo": "Lançamento da Movimenta, com Iza Lourença e Áurea Carolina",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "MG",
-   "cidade": "Belo Horizonte",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-12-07T18:26:46.039Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-belo-horizonte-mg-casa-coragem/"
-   },
-   "hora": "18:00",
-   "local": "Casa Coragem",
-   "endereco": "Casa Coragem",
-   "notas": "Lançamento da Movimenta, iniciativa impulsionada por Iza Lourença, Áurea Carolina e o Semear para construir um movimento político e o PSOL em Minas Gerais. Encontro, festa e política, com música, comida e bebida. Evento aberto e gratuito.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Iza Lourença",
-     "url": "https://www.instagram.com/p/DgpbeGYBVCw/"
-    }
-   ]
-  },
-  {
-   "id": "787725e5f3c8",
-   "titulo": "O Sindicato dos Trabalhadores da Educação de Alagoas (Sinteal) realizará, na próxima quinta-feira (10), um ato público para cobrar a Prefeitura de Maceió sobre a atual situação da rede municipal de ensino. O…",
-   "tipo": "convocacao",
-   "uf": "AL",
-   "publicadoEm": "2026-12-04T12:31:25.000Z",
-   "fonte": {
-    "nome": "Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FYlNkXzRIU1B0RnNFQnFJakMzSGtmS3A4cUZJOFFxaDF1Rl95dThtLW94NHFrdVBsbG9iWHZNblE3a2VzMTVsdnZhbHFDUVNreXc?oc=5"
-   },
-   "cidade": "Maceió",
-   "data": "2026-12-10"
-  },
-  {
-   "id": "enr-api-e804e15c-e669-4749-93d1-9234d6ec6d3a",
-   "titulo": "Grupo de Estudos Marxistas do PCdoB RJ (1º encontro)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "RJ",
-   "cidade": "Rio de Janeiro",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-12-03T20:36:37.956Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-rio-de-janeiro-rj-online/"
-   },
-   "hora": "19:00",
-   "local": "Online",
-   "endereco": "Online",
-   "online": true,
-   "notas": "Grupo de estudos da Secretaria Estadual de Formação do PCdoB RJ sobre marxismo e socialismo; primeira leitura: As três fontes e as três partes constitutivas do marxismo. Encontros online; inscrição pelo formulário no Linktree da bio.",
-   "outrasFontes": [
-    {
-     "nome": "Post do PCdoB RJ",
-     "url": "https://www.instagram.com/p/DgfY6FtxUnK/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-e04d9784-73e3-41f1-be05-1a4ed2dc94b2",
-   "titulo": "2ª Semana dos Direitos Humanos: painel \"Memória, Corpo e Resistência: a luta das mulheres contra a ditadura\"",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "MG",
-   "cidade": "Belo Horizonte",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-12-03T20:35:18.974Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-belo-horizonte-mg-memorial-dos-direitos-humanos-ocupado/"
-   },
-   "hora": "19:00",
-   "local": "Memorial dos Direitos Humanos (ocupado)",
-   "endereco": "Av. Afonso Pena, 2351",
-   "notas": "Painel de debate da 2ª Semana dos Direitos Humanos no Memorial ocupado, sobre as mulheres que enfrentaram o autoritarismo, a repressão e a violência de Estado na ditadura. Às 20h30, inauguração da exposição de Zuzu Angel.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Ocupe o Memorial",
-     "url": "https://www.instagram.com/p/Dgfn7DqR0Sa/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-55bbec8b-ccde-432e-8638-a815287e3c6d",
-   "titulo": "Oficina Corporeidades Literárias + lançamento do livro \"Entre Gerais\"",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "PA",
-   "cidade": "Belém",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-12-03T20:35:04.159Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-belem-pa-casa-arari/"
-   },
-   "hora": "18:30",
-   "local": "Casa Arari",
-   "endereco": "Travessa 14 de Março, 1154 - Umarizal",
-   "notas": "O coletivo Narrativas e Poéticas Negras traz a Belém a oficina Corporeidades Literárias, conduzida por Ygor Gohan, sobre palavra, memória e corpo a partir de escritoras e escritores negros, seguida do lançamento do livro Entre Gerais, feito por mãos negras e indígenas de Minas Gerais.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Narrativas e Poéticas Negras",
-     "url": "https://www.instagram.com/p/DgfZcw-zkKf/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-c8298cdd-62f9-4abf-99ab-1b4b08d8fb62",
-   "titulo": "Para além da mineração: cultura, CFEM e caminhos para a diversificação econômica",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "MG",
-   "cidade": "Itabira",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-12-02T12:17:04.215Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-itabira-mg-sede-da-interassociacao-dos-amigos-dos-b/"
-   },
-   "hora": "17:00",
-   "local": "Sede da Interassociação dos Amigos dos Bairros de Itabira",
-   "endereco": "Av. Duque de Caxias, 980 - Esplanada da Estação",
-   "notas": "Lançamento da pesquisa do De Olho na CFEM e do IBASE sobre a compensação paga pelas mineradoras, com duas mesas: (1) apresentação e debate dos resultados, com vídeo sobre a CFEM; (2) movimentos populares, setor cultural e poder público debatem prioridades para cultura e diversificação econômica em Itabira. Com MAM e Comitê Nacional em Defesa dos Territórios frente à Mineração.",
-   "outrasFontes": [
-    {
-     "nome": "Post do MAM",
-     "url": "https://www.instagram.com/p/DgaiCj3mGkD/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-b409e952-639a-431c-b35c-53163f1e51f9",
-   "titulo": "10D – Ato pelo Dia Internacional dos Direitos Humanos: pela vida das mulheres",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "RJ",
-   "cidade": "Rio de Janeiro",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-12-02T12:04:41.073Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-rio-de-janeiro-rj-escadaria-da-camara-municipal-do-rio-de/"
-   },
-   "hora": "18:00",
-   "local": "Escadaria da Câmara Municipal do Rio de Janeiro",
-   "endereco": "Escadaria da Câmara Municipal do Rio de Janeiro",
-   "notas": "Os movimentos feministas convocam ato no Dia Internacional dos Direitos Humanos pela vida de todas as mulheres, contra o feminicídio e as violências de gênero, por memória e justiça às vítimas e pela proteção das crianças.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Marcha Mundial das Mulheres RJ",
-     "url": "https://www.instagram.com/p/Dga55lWokjI/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-8d765765-adea-4304-8703-f0f724e910f1",
-   "titulo": "Encontro Nacional Pop Rua 2026 (dia 3)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "DF",
-   "cidade": "Brasília",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-11-30T18:16:22.100Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-brasilia-df-local-a-divulgar/"
-   },
-   "local": "Local a divulgar",
-   "endereco": "Local a divulgar",
-   "notas": "Último dia do Encontro Nacional de Políticas para a População em Situação de Rua, espaço de escuta e construção coletiva do novo Plano de Ação da Política Nacional para a População em Situação de Rua. Inscrição pelo link na bio do MDHC; transmissão no YouTube do MDHC. Horário ainda não divulgado.",
-   "outrasFontes": [
-    {
-     "nome": "Post do MDHC",
-     "url": "https://www.instagram.com/p/DgUxWGSjGKj/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-8f1d30d6-cecf-4c1f-a0c9-c9c403aaea06",
-   "titulo": "Lançamento do relatório \"Cozinhas Solidárias: combate à fome e territorialização da política\"",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "RJ",
-   "cidade": "Rio de Janeiro",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-11-30T17:50:40.069Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-rio-de-janeiro-rj-cozinha-solidaria-da-lapa/"
-   },
-   "hora": "18:00",
-   "local": "Cozinha Solidária da Lapa",
-   "endereco": "Av. Mem de Sá, 25 - Lapa",
-   "notas": "Lançamento do relatório de Denise De Sordi (ENSP/Fiocruz e Instituto Alameda) sobre as cozinhas solidárias como resposta coletiva à fome, seguido de debate com o deputado Pastor Henrique Vieira, Ana Paula Perles (MTST) e Humberto Palmeira (MPA), mediação de Juliano Fiori. Realização do Instituto Alameda e do MTST.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Instituto Alameda",
-     "url": "https://www.instagram.com/p/DgQAj9uEVml/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-5b4cff3b-d680-4750-b8c1-8ac31fe5bb7a",
-   "titulo": "Capoeira Angola na Preservação Ancestral Afrodiaspórica (dia 1)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "PR",
-   "cidade": "Curitiba",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-11-26T20:58:35.098Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-curitiba-pr-local-a-divulgar/"
-   },
-   "local": "Local a divulgar",
-   "endereco": "Local a divulgar",
-   "notas": "Primeiro de quatro dias de encontro com mestres, mestras, contramestres e lideranças tradicionais da capoeira angola de diferentes territórios, entre eles Mestre Boca do Rio, Mestra Brisa, Mestre Wilson, Mestre Célio e Mestre Grafiti, para a transmissão dos saberes afrodiaspóricos. Realização do Ponto de Cultura Zimba Curitiba.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Grupo Zimba Curitiba",
-     "url": "https://www.instagram.com/p/Df0XuImpWQU/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-80866b17-13ea-4bf1-a451-d5e3bbfb0f8e",
-   "titulo": "Curso \"A Fabricação do Gangsta: Masculinidades Negras na Cultura Hip-Hop\" (dia 2)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "BA",
-   "cidade": "Irecê",
-   "data": "2026-12-10",
-   "publicadoEm": "2026-11-19T22:16:09.132Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-10-irece-ba-uneb-campus-irece/"
-   },
-   "local": "UNEB – Campus Irecê",
-   "endereco": "UNEB – Campus Irecê",
-   "notas": "Curso de extensão do PPGEAFIN/UNEB com o Prof. Dr. Daniel dos Santos (DanDan) sobre cultura hip-hop, identidade e masculinidades negras. 30 vagas, carga horária de 20h, inscrição pelo site da UNEB (sge.uneb.br). Segundo de dois dias (09 e 10/12).",
-   "outrasFontes": [
-    {
-     "nome": "Post do PPGEAFIN/UNEB",
-     "url": "https://www.instagram.com/p/DfsbysruNsY/"
-    }
-   ]
-  },
-  {
-   "id": "0751badf507c",
+   "id": "b3aa6d6d2349",
    "titulo": "Indígenas marcam ato na sexta contra o marco temporal em frente ao STF",
    "tipo": "convocacao",
    "uf": "BR",
-   "publicadoEm": "2026-12-10T22:08:00.000Z",
+   "publicadoEm": "2026-12-10T21:08:00.000Z",
    "fonte": {
-    "nome": "Agência Brasil",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUm9aZ1ZUaHV1bWVYcnptWkJ6R3JIeVBxd3hxdWxwcU50MkEtbkU0bFNDVEVZVlZpckFjelZjYV9MU1JvMzNEMndCNFZ0NEQ3TzF5NFA1QXN3Ml82TEIwSFRZTEFaR3JWWjhtOTNWWDczcG85bUN3SW0yWk5sRGlLWGpOdUs3TzVGMDZlMXhsYW9JQWloV19uSG1oSW9RcHl3MGs0YXlaSTJzOWJQcGJWTmUzSWdpME5mVG9mQXpVd01HNWN0NlQySlJlWDh5aU1tRkE?oc=5"
+    "nome": "Roraima na Rede",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX1B2NlpvM3h2Wi0zVUZtVkszRkFkdUU3MmRtWEF5ZmZNVXVEeVRRdHN3a0ZhNjhYOVEwQ3ZQd2RybHA3dFhBZjlOdWxuQTN1WTFzcTBJc3FzdzhKNXBoRWJCYk1waXU3V0NaRVc1YW1GZTNLdkNEZHB6YmstWjVGVHFzSW1GN3gzRkQzQVZsM25xSThDNWFZTjU1SEtvTnJ3LWczeDBOM2tYRFlON3JXWi11c0lUSklNSk8zR3dvVUdEV0IwQjFyMjRDSDA?oc=5"
    },
    "data": "2026-12-11",
    "outrasFontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUm9aZ1ZUaHV1bWVYcnptWkJ6R3JIeVBxd3hxdWxwcU50MkEtbkU0bFNDVEVZVlZpckFjelZjYV9MU1JvMzNEMndCNFZ0NEQ3TzF5NFA1QXN3Ml82TEIwSFRZTEFaR3JWWjhtOTNWWDczcG85bUN3SW0yWk5sRGlLWGpOdUs3TzVGMDZlMXhsYW9JQWloV19uSG1oSW9RcHl3MGs0YXlaSTJzOWJQcGJWTmUzSWdpME5mVG9mQXpVd01HNWN0NlQySlJlWDh5aU1tRkE?oc=5"
+    },
     {
      "nome": "Agenda do Poder",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04V25KQ3U2VDVqTVdiY2tvZkc4N2tDUHp3ZUkyMnRzWlJCbTRiQkNjOU01cDRPWkgxM3dpb2ppelJEeFdnWHBEeDBmbjRxMmtxeHc0cEwwZThoMzdLbVFVWGZBSUU5eFNUZmZOaWhjcw?oc=5"
@@ -689,16 +231,12 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFZqQnVJSklueFIyS0tfYVdxa3NRRFJsbFdpcGRjVXlrVHhlRElyQnRzLVBtQm9MT2FTWWZGcVhmQzBwb25kRkVsRFA0R2s5cUEwNDhPMk5MVVVGeHd6WmRnSzFFb0VyTlpkZ1NUdVROMGs4QjlxLXlVXzhWZ3pRSHJkb2FFWUU2a2lfMGpGcFNDMWtmemU1RF9zSFpGV0E4QnQ5WHc3UW9RRTYtb2tscDJNZw?oc=5"
     },
     {
-     "nome": "BOM DIA SOROCABA",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbC04ZE9RS2Itd2ZaNGtJNTNqclg0VUdBMzlFUDFnMDlRUG42UWxPTHNpNFB1V2gyaWRnNFhMNjUwVE9VZTFNMS1Bd2xnTXNKWFlLRkRQdWdZdGtNTHBEWnFENUFOdTM5MkpNY0NCRmdwejlPSWpTZi12emF0TDhSMEpNSDFQQkk4Z19HM0dISE1OUmVlUFUzOUdMcFExVTV0WmhuTEtyeVI0b01YeGtWYXkyNk1KZw?oc=5"
-    },
-    {
-     "nome": "Roraima em Tempo",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEF2Q1phd0s4SFdSal83WXlaZG9YaGlGSVVndTVabUlBU1U5VkN4dnVlLWJtdFUyUEFHLXFldE4xZmctVXU0Qy0tNG9LY2diNUxYR3g3NzlyNjdfR0JQYkdpbzBDM0FmN1JyUDdzSHZpNlFjTFRxQ09QQWpTWUltYUc5VUNWV044ZWtMc1Q5aGVaLTY4VVZtYV93SjlwWENJN29LdFFoRjJCTEJpY2hF0gG0AUFVX3lxTE41WHdNbWFidjZTNG11OC15UEl1UU1fUkFLN0R4X0k2X3N6dHI0cVBlbkNHaG1fVFlLWnpqT1kzQWtxVXF1VU5UZ3lBWjlxc3hIdzViSXRfWEVocTk1OTFMb0NQM2xBcU5ZbGNsR0VfU1Q5a3pjaGc2OTFYZnhxRExSZVVlUjNQaWtDYWdac2x3cnN5SDFvSUNvODlvVUNqbmNodDF6ZDdyVkVtMUNZYUhBY29MRg?oc=5"
-    },
-    {
      "nome": "reconcavobahia.com.br",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOelhYak43aW5wVUxsRXFDTHphdFB6dzhJaUVtbFUzYkkwdTN0NjE4WjQyYWg0QVU3S0RYbmk2NjNkSnNGdXA1TjJuM2Q5VVBOUWYxTDlaMzVBOTJwSzZaRWpQN0hwSVBWNW9qcTNxR2FkNEszUVZra1pCVV94UWxBcHlSS2FjdnZhOUwxX2ZzNnBNNngzOThVNVRrVXBhRENuT3VRQ04wTng1cjNBc1NwclJkNjQ?oc=5"
+    },
+    {
+     "nome": "pontaporaemdia",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX3hGbzkxb2lOLXFxUlhBNHJvWmFQQ2Jka2VsZUtEWGJUMjhGTVpVODdIdmFxMDZtRDBnVGRRbGdrTFZsM3lMcl9ZVDhZQ05FRkxkRWRiNXU5ckpmZG9qM2lvWlNoWnJUdk9QNjZBS2V3S2FDODNqWTFqNEVPa1BGUWJBdzhYMmpvQTZ0RVFud2gwRVFmMjJ2amlQejE0Z2Q4M1U3bUo1ZldJb0Z5VlBQdjRWSHpBdk9pQ3c?oc=5"
     }
    ]
   },
@@ -2163,7 +1701,7 @@
    "uf": "RJ",
    "cidade": "Rio de Janeiro",
    "data": "2026-12-15",
-   "publicadoEm": "2026-12-10T14:49:24.032Z",
+   "publicadoEm": "2026-12-11T09:02:04.793Z",
    "fonte": {
     "nome": "Esquerda nas Ruas · Comitê Popular",
     "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-rio-de-janeiro-rj-concentracao-no-predio-do-relogio-em-alc/"
@@ -3039,7 +2577,7 @@
    "uf": "BR",
    "publicadoEm": "2026-12-10T22:04:00.000Z",
    "fonte": {
-    "nome": "pagina1news.com.br",
+    "nome": "Página1News",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZkxXZjF5ak1CRXBXTDBRR0JacGVMdWlORjF3ekx5U0lZVkEtSEJWekl2RWpkbENhOEtKX29GREJ0c2VoWDJTWjlfeW5MTUFzYzcxUXRPRVJKVnQtOUdLeXJOaXVVMFZRcnROTUVZczNSYTVoZU1tN3Nra29fU0VQa2xiRXREWjk1RVd4aUlxbkxOMGoxUWZ4cDA0ODVReWtadEQzVG1ITEd4TEk?oc=5"
    },
    "outrasFontes": [
@@ -3052,6 +2590,17 @@
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMV25OQXBRVG5OcEM2WTUwZ2RLLUhUaWJ3SlZrOEowVHFRdnpmaTJsM2RPOFdrc1RSNF93Zzh2OXpURDFYcFg1U2dtVjZEbk1aNGlXM010LThCR2JNRzJOQ3ZpVVdxQQ?oc=5"
     }
    ]
+  },
+  {
+   "id": "e041202a1872",
+   "titulo": "Nova lei cria mobilização nacional de 21 dias pelo fim da violência e do racismo contra mulheres",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-10T19:00:00.000Z",
+   "fonte": {
+    "nome": "Francês News",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYklQSmtsOEdwV3FhNm04bFB2REJxQk1KbVpXTmo2TU5Ebkgxc0p6U2Ywc0tGUnJXanF0b0t1VlE5cnZrUVdvLVM0N0x3eWEweHlTVHctam1tbVJQQ2tHUnotcy10VlVITVpkV1BSTG9USndLV24tbXRqdzh6Z0YwQ1VRRV9ib2FHaUd4LVB0NGxnTnJMQ19zREtscXpHRUR0cngyS3A2aDdtRFlTUE4tejU0YVdQeUlMV1VfcG9rX2ZpdUVzNjZLQmtINUc3SWp6S3BuUXRtODlqQlV4SXc?oc=5"
+   }
   },
   {
    "id": "74bdbd67295e",
@@ -3162,13 +2711,7 @@
    "fonte": {
     "nome": "bra1.com.br",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRnZsTU9tOHJscDlrRTNtNkZENi1WSE1KWWxCeTRKUW9UNEt5WnZmUGdSa25HTU1NT3ZzLVZ5WVVBbWo0MS04WkVuVWJBR2o4OHdPUEtaanZCU2lMNFBtaFlBZ0QzYzYzVjA4R05sSkEydjdhcXlJY2Z0d2l3VnpEd0REdVNETi11ejZLOG1rNHd5YlhIMVhFRy0xS2hUbDZ2TXVwY3JmR29HRmxIMXZKSzR3?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Ilhéus Eventos",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSl9mWi03LWdUUjlQT3FSS21oUVU0cXVXdGJHbzBxYjFqUFlPUG1NUnNfcTNQNjlubmlwOFdHX0hNN3VIa2JteVc4UnFLUWNKX2gwRzRock41MzdqSXRscGFkUGt3ckt1SnZNd3l4QzNxVTNadkFfSXA0UDZjOUhoQlBUTThtMGpUd2NBRFdxVUk2ME5BY1hCZUJBc2podlVIakd4T1pRY2ZSMXVXOUJ5eVIzQks?oc=5"
-    }
-   ]
+   }
   },
   {
    "id": "7362412a1f95",
@@ -3186,6 +2729,17 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUVM1VUZYTVZrdE1ETkhQVUtTazJLdlAwcHc3TVQwUkFCTU5rNV9nSzdQbU9PWXFwcVpHcTVJVHRNTUt6UjFKcWp5OWtQdW5LNW42R082aGhvc0FnTEZOOEwxaFEyT3p2eE5Da2tYdmwxX1A5ZkpPRnZGUk1XaDRRblJqNUgxcWx5eC1YQ1hIc0Z1WDNhcVg3azUxZS0wcWlJcFdxbUZyVVJvQmpZZFZORFJEWQ?oc=5"
     }
    ]
+  },
+  {
+   "id": "558a69e841ef",
+   "titulo": "NOTA PÚBLICA DE ESCLARECIMENTO E MANIFESTAÇÃO DE CACIQUES E OUTRAS LIDERANÇAS DO POVO TERENA E DE OUTROS POVOS INDÍGENAS DE MATO GROSSO DO SUL",
+   "tipo": "cobertura",
+   "uf": "MS",
+   "publicadoEm": "2026-12-10T00:15:49.000Z",
+   "fonte": {
+    "nome": "Buriti News",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNclRBY0dhd3I1dHE4V1VjWlBSaklsTkJBbU5McTBwN01abFNzOUZYUi1ySzRILUJjUV84NXFZVDJoWXMwdFItYUI5TGFHX09MaER2dlAyUjJmWUNubzl3MXlTejlfVkNndUs3d3dxU0FZQjBDU0hqY3pZbkpMOHNCZVVnRENRVkR0YUVfRi1naVNoOWpXa0NxV2txWHhCdW9XOWdvTk5HMmF6RzhNY0tKaVFfOThyZDNsNGJCbjhnMXZCM2FtRlBYMjhn?oc=5"
+   }
   },
   {
    "id": "e63f4a484341",
@@ -3393,105 +2947,6 @@
    }
   },
   {
-   "id": "7217f2d6b9c8",
-   "titulo": "Professores protestam contra minutagem que amplia aulas sem pagamento extra na rede municipal do Rio",
-   "tipo": "cobertura",
-   "uf": "RJ",
-   "publicadoEm": "2026-12-07T19:34:53.000Z",
-   "fonte": {
-    "nome": "A Nova Democracia",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdFFtQm9XRDNITmpsa04wVUhjWVVxTWJpTVhtbFM0WDNQQ2hUTkw3Qjc2MzBJQnF5M25aeXpVWHBnb0R3VHU4WFkzejBjYzNlOGowblM5aHMxTnJsY21qRTdfRXBmcHhtZXVmUG8wdm9QUWdvMFl3X05ldXZJcWFjYTRKblIyWkVhZ0oxenpJNS1tenpYTmlZM1YyRk1kcXhXUHVwQWJqaWNJZ05QTEhIU282VkJnMW1ZOU43MVloWTU2ZlVkRTVSaFk3Q2E?oc=5"
-   },
-   "cidade": "Rio de Janeiro"
-  },
-  {
-   "id": "f24935cadd9f",
-   "titulo": "Médicos do RJ fazem ato na Alerj contra cortes e atrasos salariais",
-   "tipo": "cobertura",
-   "uf": "RJ",
-   "publicadoEm": "2026-12-07T18:21:27.000Z",
-   "fonte": {
-    "nome": "Diário Carioca",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTEJfaFR4ZXlBRGh3UTY5TjJfdThBLTMwdTNKMldMWUZ0cWZYaUFhT0RmY1lrTlllVDV4ZDdSZk54SnRfQ1FIMmwycElNTmRfV3g0ajJCZGRSODV2X3dWbGFva2twYk5SbWZzbU5SSG1SdGVBTjY4eklOdGtvMzRmdkRpdnFKQWNlS01UUFBTd3gyMnNIcGI1aTF4MFAya0pL?oc=5"
-   },
-   "cidade": "Rio de Janeiro"
-  },
-  {
-   "id": "b98d79e25c8c",
-   "titulo": "Entregadores por aplicativo protestam contra novas regras do Boulevard Shopping Camaçari",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-12-07T18:16:20.000Z",
-   "fonte": {
-    "nome": "bahia no ar",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY1ZtWHRZa1R2OUEtclhRdWxPRWxaZGtKYmtJWXVWYzROWDJBQ2Y3MzRHandiN0lEdk9zTkcwSTJ4YTVOaERWNDNjancyc2hVdnNLS05jRnBmU0ZIaGN4dEwzd0V5Sm05bWxweUV0YklGUGVVdlpTVHRDSzhNY2F4dHQxSlFMcEw0TWZNMENHNDhyUGpucEdEcDF2U0dnSkJEb1JCR1liR1p5V3pYUjlCQQ?oc=5"
-   },
-   "cidade": "Camaçari"
-  },
-  {
-   "id": "e2d3e0ed7f04",
-   "titulo": "CUT-RS promove ato contra os juros altos no Brasil",
-   "tipo": "cobertura",
-   "uf": "RS",
-   "publicadoEm": "2026-12-07T16:53:00.000Z",
-   "fonte": {
-    "nome": "CUT-RS",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSGNKTC1QSDFMZVl0V0lub3I3b0RYNmk5UUxqT0huQW5DMlhsd2tqdXZrNEc4R3NaX3pxZzM4T3lwdWdxbG1SWWRMb25JUGZUbjhPSUtkQktSQ2g5dVlEdG0zbkJ1WVc2MHhVLUU1aTNGNDR3SXUzUTMtREpqTDN1QlV0Q3FLN1dKQmYxcmQ4QQ?oc=5"
-   }
-  },
-  {
-   "id": "1528ac90c563",
-   "titulo": "Greve geral de professores em Manaus conquista vitória e recebe o apoio de estudantes",
-   "tipo": "cobertura",
-   "uf": "AM",
-   "publicadoEm": "2026-12-07T13:37:31.000Z",
-   "fonte": {
-    "nome": "A Nova Democracia",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWhDTkNYd1BMeVM5YTVRMWJyTXY1UnJ1YnNFWFJydUpuNUhfektKVU9ROEVHVDQzYmFWOEFYRWoxMUk5aC1KZWtSSWF1aE1aU3FXVWhjZWRDMXVLVEZxZlpVdlNvcEZpVUFqMUEtSGdJa1RPb2N5c2dNRU03MVFQODdtUnI3RlR5TXJyY3A1anJYb2xiSEVpM2VMZjhzclV4eVZfX0VQVUl2R3ZKNlYyUTVGbnJ1ZGxm?oc=5"
-   },
-   "cidade": "Manaus"
-  },
-  {
-   "id": "118a4fa29c18",
-   "titulo": "TRÂNSITO TRAVADO: protesto de trabalhadores fecha pista e congestiona região do Shopping da Bahia",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-12-07T12:25:00.000Z",
-   "fonte": {
-    "nome": "Alô Juca",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORmVERjdvVy0yRjJIUU80YnZDRnpNbnZWQmtFWWI1YzdvS1FmMDRFUWVtc0ZQUFZXNTk4aTVhNks1bjlpWjFEOU5xMDFnNlZtVHB6SmE2MW50Zk9ZV3JZNWZ1WEdfbHRVdEhBemZVcDVuZjBoa2RnU3Q5UHVwMnFHSnRBaXRMeGVpY1VnOFoxM2FpQmNjMGJ0UTY2WDh0TEk3MUVPRjRFXzd2ZEYyNnhEUDlKbXc4eF9XLUJxM3l4ajdacTdMNkltd3JVVQ?oc=5"
-   }
-  },
-  {
-   "id": "720fe0405290",
-   "titulo": "Demolição de prédio que acolheria mulheres vítimas de violência gera protesto em Porto Alegre; entenda situação da Casa Mirabal",
-   "tipo": "cobertura",
-   "uf": "RS",
-   "publicadoEm": "2026-12-07T12:23:12.000Z",
-   "fonte": {
-    "nome": "G1",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb2lMQzBaWTJlb0FObjVieEdDWmtfblBXcnZiYUJIdkdmQnNxMDhMWlRqcV8yTG1yRVk3RjZRRlFWLXp1bk1KRW5XOC1qSEVndVhXaXdmNnMwRkJ4SjBRRnhFbmx6MlNaazk2bENuQy0taTFvNUd0MXJLemhZSXNoZnJHM2RzWWhDVkdxeVZjcWVacXZfR3Fqd2tiNUNCLVl4ajdKMTE1R1BfWFBnLVhjU2VKUjRld0pIOWt4MHFBR3RjSC04bVNmWXVtNNIB2gFBVV95cUxQUmk1bGg4QzFteDlBSWlYaWZPR1JIa213S0JtUmFkdDk3WllKRDlEVmdLdnJPTTJtN2k4SVZFbXNVMFgyM3hOYVBXb2Uya2Z2YllLN1pKTkI0Q044X21WWEZYbVpTeHlUcWttR05Cc0p3aTI2LWhNNnZWMGJod3F1bU9tSnF6dzVza1BHc0drSVhLRUJtTHVmWVFrOUp6S1lLM0ZvbkMyUTRiVXYwbks1TEdWVHZFRElrMWZRSVZxaGJGbjAwZ2VFdmlacTE0UnZZWUttSFotcjVqdw?oc=5"
-   },
-   "cidade": "Porto Alegre"
-  },
-  {
-   "id": "584530a1f980",
-   "titulo": "Dia Nacional de Mobilização dos Homens pelo Fim da Violência contra as Mulheres: por que as empresas precisam falar sobre isso?",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-07T09:05:00.000Z",
-   "fonte": {
-    "nome": "Diário do Comércio",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNVR4aHJKSlpSUk9XcXlDa3JVcUdhQUZwSkc2SE1ka1lINFJVeWNhdXI4bG5Nc0xkdXhNYkJqNDR3X0NuVFJlNlNPQ2FkVk9XUE9ya3FTcGhQZjI5emZHY01kRUdSdTNJTW1XanBmR0tINElfUDdKWmZpVHhFYTJ0cTFHSGxuTS1WX3BJS09XdHpGTENmbDVzU0FYT21wM053TTZMZmotQzA?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Francês News",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYklQSmtsOEdwV3FhNm04bFB2REJxQk1KbVpXTmo2TU5Ebkgxc0p6U2Ywc0tGUnJXanF0b0t1VlE5cnZrUVdvLVM0N0x3eWEweHlTVHctam1tbVJQQ2tHUnotcy10VlVITVpkV1BSTG9USndLV24tbXRqdzh6Z0YwQ1VRRV9ib2FHaUd4LVB0NGxnTnJMQ19zREtscXpHRUR0cngyS3A2aDdtRFlTUE4tejU0YVdQeUlMV1VfcG9rX2ZpdUVzNjZLQmtINUc3SWp6S3BuUXRtODlqQlV4SXc?oc=5"
-    }
-   ]
-  },
-  {
    "id": "0578b5367a50",
    "titulo": "Profissionais de enfermagem marcam protesto em Juiz de Fora",
    "tipo": "convocacao",
@@ -3587,18 +3042,6 @@
    "fonte": {
     "nome": "Repórter Maceió",
     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUEQwQnpWdzVvMGtfTFZvU28tQnExVXREeXNyVjBqWHR4cmEyeHYyQjE0cEIzaUZlZDIyXzhHSzVoR0NNcXpTYVItOTFITE9pT0lEMHBFVENOd0toRWdVcDM3SUxZS0g0cjEyUlgycTVEcUsxcjJRS3RHcXRlLWRVeWMzb3g3SjVhOGFwaWF4VHpFbnkyNExjTTVpcGpjOFZJZkxwZ0pybmNpZGdkd3RSWVZiUnpaV002Uy1LRVF4UDFPZFFXelF6dFdyXzdGQ01wSjJKWXRfanotLXRMWDRtZ1NlTGp1M1pYMzA4QzZHUUltZW5nV0dyNURxN2lMQlVfd0ZBUEJDY0h1QQ?oc=5"
-   },
-   "cidade": "Rio de Janeiro"
-  },
-  {
-   "id": "5d454ccd5bb9",
-   "titulo": "Médicos de UPAs do Rio paralisam atendimentos por redução salarial e reivindicam melhores condições de trabalho em protesto neste início de dezembro.",
-   "tipo": "convocacao",
-   "uf": "RJ",
-   "publicadoEm": "2026-11-30T21:50:00.000Z",
-   "fonte": {
-    "nome": "Repórter Maceió",
-    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOUzRIZ241N01sYkk2S3hWSHlUVHhVU2NZV01nempaRnR4Nld2cW1MSV8zNUFpYlVjVGZBUWh0ZFdNRDhHNnEzN0dYZEV0MmtqdExiUzFUemJLd2VYbVd5UnBpVWFmTlNQQ3kweDREem1SRGx6a2h4RUVoTzExNlZ0eG01OTNuVzdObG5ybVBEeFdDb2tXSlhxaUlWNTU3MnZURXJfUDhaVFUzR2JZZU95b2k0UlRFMlJzemdTeXJidzMzUFdqNVpKMnM4Z0NpaUpnYl9zdms2eVJXQkQ4TElCU0xwLXdsaFNDMi1LQU55N0lMWGdkZ1djeGpUTWlTZ0Q1Rm1MUUZxOTBXYnM?oc=5"
    },
    "cidade": "Rio de Janeiro"
   }
