@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T09:27:10.303Z",
+ "updatedAt": "2026-12-12T02:29:39.533Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,116 +21,116 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 46,
    "atos": 0
   },
   {
    "busca": "AL",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 28,
+   "atos": 3
   },
   {
    "busca": "AP",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 42,
+   "atos": 2
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 46,
    "atos": 2
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 47,
-   "atos": 1
+   "manchetes": 50,
+   "atos": 3
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 60,
-   "atos": 1
+   "manchetes": 63,
+   "atos": 2
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 21,
+   "manchetes": 39,
    "atos": 3
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 62,
    "atos": 1
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 48,
    "atos": 1
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 54,
-   "atos": 2
+   "manchetes": 46,
+   "atos": 3
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 42,
-   "atos": 3
+   "manchetes": 46,
+   "atos": 4
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 49,
-   "atos": 3
+   "manchetes": 55,
+   "atos": 4
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 58,
-   "atos": 1
+   "manchetes": 57,
+   "atos": 3
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 54,
-   "atos": 2
+   "manchetes": 61,
+   "atos": 3
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 45,
-   "atos": 2
+   "manchetes": 62,
+   "atos": 1
   },
   {
    "busca": "PR",
    "ok": true,
    "manchetes": 53,
-   "atos": 1
+   "atos": 2
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 48,
-   "atos": 4
+   "manchetes": 47,
+   "atos": 2
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 46,
    "atos": 2
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 62,
-   "atos": 3
+   "manchetes": 56,
+   "atos": 2
   },
   {
    "busca": "RN",
@@ -141,13 +141,13 @@
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 60,
    "atos": 5
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 44,
    "atos": 0
   },
   {
@@ -160,49 +160,49 @@
    "busca": "SC",
    "ok": true,
    "manchetes": 40,
-   "atos": 7
+   "atos": 6
   },
   {
    "busca": "SP",
    "ok": true,
    "manchetes": 61,
-   "atos": 5
+   "atos": 7
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 25,
+   "manchetes": 27,
    "atos": 2
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 46,
    "atos": 1
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 63,
    "atos": 5
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 48,
-   "atos": 12
+   "manchetes": 51,
+   "atos": 10
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 45,
-   "atos": 7
+   "manchetes": 55,
+   "atos": 10
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 28,
-   "atos": 9
+   "manchetes": 35,
+   "atos": 12
   }
  ],
  "eventos": [
@@ -227,16 +227,16 @@
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04V25KQ3U2VDVqTVdiY2tvZkc4N2tDUHp3ZUkyMnRzWlJCbTRiQkNjOU01cDRPWkgxM3dpb2ppelJEeFdnWHBEeDBmbjRxMmtxeHc0cEwwZThoMzdLbVFVWGZBSUU5eFNUZmZOaWhjcw?oc=5"
     },
     {
-     "nome": "folhadesabara.com.br",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFZqQnVJSklueFIyS0tfYVdxa3NRRFJsbFdpcGRjVXlrVHhlRElyQnRzLVBtQm9MT2FTWWZGcVhmQzBwb25kRkVsRFA0R2s5cUEwNDhPMk5MVVVGeHd6WmRnSzFFb0VyTlpkZ1NUdVROMGs4QjlxLXlVXzhWZ3pRSHJkb2FFWUU2a2lfMGpGcFNDMWtmemU1RF9zSFpGV0E4QnQ5WHc3UW9RRTYtb2tscDJNZw?oc=5"
-    },
-    {
      "nome": "reconcavobahia.com.br",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOelhYak43aW5wVUxsRXFDTHphdFB6dzhJaUVtbFUzYkkwdTN0NjE4WjQyYWg0QVU3S0RYbmk2NjNkSnNGdXA1TjJuM2Q5VVBOUWYxTDlaMzVBOTJwSzZaRWpQN0hwSVBWNW9qcTNxR2FkNEszUVZra1pCVV94UWxBcHlSS2FjdnZhOUwxX2ZzNnBNNngzOThVNVRrVXBhRENuT3VRQ04wTng1cjNBc1NwclJkNjQ?oc=5"
     },
     {
      "nome": "pontaporaemdia",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX3hGbzkxb2lOLXFxUlhBNHJvWmFQQ2Jka2VsZUtEWGJUMjhGTVpVODdIdmFxMDZtRDBnVGRRbGdrTFZsM3lMcl9ZVDhZQ05FRkxkRWRiNXU5ckpmZG9qM2lvWlNoWnJUdk9QNjZBS2V3S2FDODNqWTFqNEVPa1BGUWJBdzhYMmpvQTZ0RVFud2gwRVFmMjJ2amlQejE0Z2Q4M1U3bUo1ZldJb0Z5VlBQdjRWSHpBdk9pQ3c?oc=5"
+    },
+    {
+     "nome": "vamos adiante",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ1oyaU9VNWJtOUFTdlFlTDljRXBvUUVBZU5JLTV1TnNKSkdscTQ4UllIbWU0TVRaSVJZR01RdE4yaTh2b1BuNnVQbzFqMmR0SjdQMWxsWFNud3lVQnZsc0tSV19UZF92M2FOMHdQZnY4Vl9IUk45WEdLRGluNklncW9YSmNzR2RKUEpmOFVjdTZQQTdtcWVGTnFBUEd6bDVWUU5aNkdCcDRBMHRsS1NSSHdmQQ?oc=5"
     }
    ]
   },
@@ -1363,6 +1363,30 @@
    ]
   },
   {
+   "id": "9b8107970655",
+   "titulo": "Privatizações de Nunes e Tarcísio estão acabando com SP, denuncia Luna Zarattini ao convocar ato para o próximo domingo",
+   "tipo": "convocacao",
+   "uf": "SP",
+   "publicadoEm": "2026-12-11T22:15:00.000Z",
+   "fonte": {
+    "nome": "Brasil de Fato",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQUNWamg3dDZsMlZDdzlMYUtiaFRwQ19ORldWOFJiVV9NLVdjWUZ3SkJRVU85NnlSWmU3NVljWWxfX1o3eFptNHI4QkRnN0MyWnU4RHFlQWtaTFRXNjlOb3FDX0dqdXJxOG9KZFA4ZzdhZ3NQSWNIRGljSWh0TWluOWVfUm1lWlZrV2tNY1ducFpxZ05IQXJBak9IZE13Rm1uZWhrNlBDS0NuU3BLSEZmWU1QWmN2SmRHb1hnQXFuRk1LRHhTNkFYY3ZVTFFyUkVYOWtiSEY1dTRWRXBMS0RGajJHWDB0R0N3RXZPZVFBOG5SeHJ2?oc=5"
+   },
+   "data": "2026-12-13"
+  },
+  {
+   "id": "cdae1a8467fa",
+   "titulo": "APP-Sindicato homenageia Odara Victor Moreira e convoca ato por justiça no domingo (13)",
+   "tipo": "convocacao",
+   "uf": "PR",
+   "publicadoEm": "2026-12-11T20:07:23.000Z",
+   "fonte": {
+    "nome": "APP-Sindicato",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSDdwbmF6VDlZZnkwRHBoejMya2UwTXV6bEROd1U0R0p2QUFyN1h6RHY1UWQ0Wmtta09LWjZDdS1VYndZWHY4TnFXeWgyRHBLZm1URnZub0pJZVhKMzZveXBCSXFLaWhVS2huUW9nYVV2clpuQWF5b0Y0Qzk2TGNod0lNTC1kWDVIYkhFcnZCbHlfc0tvRnRsV0RpVUE2UHRSQkpGaFdhZjl1ajZiYXZoQWw4OA?oc=5"
+   },
+   "data": "2026-12-13"
+  },
+  {
    "id": "93bd0be31654",
    "titulo": "Parada de Taguatinga confirma edição neste domingo como “ato de resistência” após impasse com o GDF",
    "tipo": "convocacao",
@@ -2092,6 +2116,18 @@
    ]
   },
   {
+   "id": "50dc6ceb8f4f",
+   "titulo": "Médicos do Maranhão anunciam paralisação para 18 de dezembro em protesto contra calotes, atrasos salariais e agressões",
+   "tipo": "convocacao",
+   "uf": "MA",
+   "publicadoEm": "2026-12-11T22:16:23.000Z",
+   "fonte": {
+    "nome": "Diego Emir",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd2ZkYzFvdTRkcHY3UUMyblJ3aEJZVlBfRTg2M1R5cXFKdFVtNlJRZ3dveDIwYTI1OFJmRzlMSlJfcDFCblFUZnRnZ3hiX000bWlzcUlqcFdXeDNDUjZMRi1BdmZKV1dZTE5VSmY0VHU4RkJIN2ktSHhiUjlaaERPX1BhaEh6UGZkeGhqajg5Mkpkc3V3SnVuYlhrZjc3MXZ6c2ZqWHNyYzdvUnpUam9VMm5IYnl5eVB5QlYxX2hFSWhIVURPejdPSFZ0UEROY0ozLUU5MjNNalBxNTU5TDFCTTBB?oc=5"
+   },
+   "data": "2026-12-18"
+  },
+  {
    "id": "c53f53cf178a",
    "titulo": "Erika Hilton e Guilherme Boulos se filiam ao PT no dia 18 de dezembro durante ato em São Paulo com presença esperada de Lula",
    "tipo": "convocacao",
@@ -2559,6 +2595,84 @@
    "data": "2027-01-12"
   },
   {
+   "id": "9f810ec54912",
+   "titulo": "Após protesto de garis demitidos, empresa terceirizada propõe bônus por tempo de serviço em Cuiabá",
+   "tipo": "cobertura",
+   "uf": "MT",
+   "publicadoEm": "2026-12-11T20:49:35.000Z",
+   "fonte": {
+    "nome": "Primeira Página",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbU5OS3dndGtha0JiZ3c5UHBQVXRlWGhIaGNPQnVnUkZ5anNkNGw3V1Z1YTBDQkpPcjFFVk9BSVgxcjhHd0RURThILVlwWkhYZEFnWVBEdDBPcGEtMkpsbDBUWFVPZzhMZENOV1Y2MEEzX3EwRTBUdWs2dS1BNzBZUVdqMHBqM2s2cVEtMUFlM0FoYWZHZGhoeVdRSXJXODRDZGs0bUw1c2paS0E4VnNCSVQ0UG15dTNaUXNjUDJyN3h5TVBvWnVfbmpndUpCSE1kbm55NQ?oc=5"
+   },
+   "cidade": "Cuiabá"
+  },
+  {
+   "id": "8491c5e10728",
+   "titulo": "Juiz de Fora terá protesto contra aumento da passagem e pelo impeachment de Margarida Salomão",
+   "tipo": "cobertura",
+   "uf": "MG",
+   "publicadoEm": "2026-12-11T19:50:04.000Z",
+   "fonte": {
+    "nome": "JF Informa",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUU8yZEdKd0hha04yc3lRYThPaDR5aEpmR2RKN090dVZwWHdhWmM3cWZPRlZIeDZNVG9kaDAwWlh2YU4xUDNnQTNEWHhxTGhCY3ZVR1Y0aVktdFdLR1ZqUnU0MGw1Y2I1aDJQZVNlNnJWZE0zRlhUTTI2eVVqZFJ4OVVsbGxIam9pdDF4bDJfOGdxWWpkY3c?oc=5"
+   },
+   "cidade": "Juiz de Fora"
+  },
+  {
+   "id": "48cd49c0dfb0",
+   "titulo": "Trabalhadores chineses fazem manifestação na BYD em Camaçari",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-11T16:58:50.000Z",
+   "fonte": {
+    "nome": "Portal N1N",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTjVVVEJMSlN4UDJYa2wtTVY2Q2pieXFUU09sZDNtOWNDUDQzb0FwUGE1YU83WUo0Q0Z2UG1wOWhJckJKaFhWUHIyMllzM1JJRFpSbDRJSVhHN214U20tTFlhejdLWGlDQVh3Wl9MdENaWjNmMVY1d3ZTc2FSVFhwVWlwSTU2eTBvZTFyeTY3anBYZHM1eXROTg?oc=5"
+   },
+   "cidade": "Camaçari"
+  },
+  {
+   "id": "fed4da57eb52",
+   "titulo": "STF retoma julgamento sobre Lei do Marco Temporal e indígenas fazem ato em Brasília",
+   "tipo": "cobertura",
+   "uf": "DF",
+   "publicadoEm": "2026-12-11T14:15:11.000Z",
+   "fonte": {
+    "nome": "Se Ligue Bahia",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN0x4NHR3eldtNF94U1phY1VvU0VQWkx5SWtYQ09ERkM1ZW9pQ19SVElPckpJT284alJTV2FVdWs1YnJPbXFiSllZQ0ZVT2RHdlVLU21sOFFRLWFsdUp5LUFVT2R2OWsxdFJNaGpaWndoNk1Ha0xJWDBoaUNFLU02SzAtWVc3amczN0tYSEg2YXA2a1BrM2VfclNOdmFQV2NYV3JFVmdOUDdYT2xKTGtXemVrcEV2bXIzX1JR?oc=5"
+   },
+   "cidade": "Brasília",
+   "outrasFontes": [
+    {
+     "nome": "Paraná Urgente",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSXBsY2VfLWl2Sno3Q0s5OTdmcDlra1NXWFpqNjVXcEQ3UXA3dXp1R013Z1V6OHJBTzBVLVNJbzVEOGU3eHo4bXNNY19xR1I0ZG02MGVUS3dMUjZ2M0EyYXpRNnNaOGgwVTZLLURORWVzTUE2dzRua1QzU1B0Q1paMEkyQldsV2tRaVp6LS0wU2l4OGM0ZXg3ZDZQZ1pGU0lDemZJWUpkMy1Vbll1VHlxR21KcHJhT0JXNm1md1Jn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "70b83ec11e37",
+   "titulo": "VÍDEO: veja situação dos terminais de ônibus durante protesto de rodoviários em Salvador",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-11T10:20:00.000Z",
+   "fonte": {
+    "nome": "Aratu On",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdC0yWWMxN08zd19uNTE2WEltYXZ6eERZUko1YWJsSUQtRzNDT3FwVndLTWxZQzFWR0I1d2tGc29SNnZVQ0p3UkZYQTh2MTJxS2dTTWh5LXRXUUkwZVJuMEV3bVVLaWgwUW01eTZha1luY29lbnJCR0UtY1JMdFljejctak9NU3JFOE01eDd4TWRqNktKV1NMSFBUYnFMNFlHY0VPNlZHaFB0Mm54ZGVTcEVBa21TWmlCT0VqOXBPSWNhY3BxQkFpMHJqR283UQ?oc=5"
+   },
+   "cidade": "Salvador"
+  },
+  {
+   "id": "560f70bd99e7",
+   "titulo": "Caos no transporte público: Salvador amanhece sem ônibus em meio a protesto de rodoviários",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-11T09:08:06.000Z",
+   "fonte": {
+    "nome": "Bnews",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWVJtQkhCT204RlozSVRjWlV2cW54UWVzdGFUeE9PZ01mN3I1ZW1YRmMxcjJhMGU1ZlZUU1UxdUhjNXcxU1pzaHFlX3RtMDB2RW0yRlhMcHZfR2VjNmE4Z0NLQnotTGpBeWJydzVvUlB6SGk4a29OaW9xVllGUWt1aldSSVlxTHZ1X01CcmxlMFdial9iSWE3YkF0LTkyU3NmNm55REQ2ZjZDRGtFamNXVlRVUFRzYkFSSTlCODRPWjFIeWpFXzNLSGZmMWhfN2lqY0HSAdcBQVVfeXFMTjJ2clI1UDg2TjQzMHI1YTZ5YmdGeUYtZTVJZmExOThpUjBDc1BaUGtSMGxrblh6R1hyZ21tZFdBYUxpVzZVdkQ1dU5kZGUtNXpqWjhaanRpQlpicXpXMllkQ1NOWVAzRVVzNXpVS1N0U013cHpyN2E2MVZURUtuNkV1NkRhWmdUTmp3TFJoaFExaXdNZE92MlhNWmhteG4yd2FxNzRUaGlubWlRdHAxY0d4WVZLRVkzSXc2dkU0WU9sV1FZTGFBT3FMamM2V1JQUExFbU56WG8?oc=5"
+   },
+   "cidade": "Salvador"
+  },
+  {
    "id": "230e1271af8d",
    "titulo": "Ex-presidente da CBF reage à manifestação de mulheres contra candidatura no São Paulo",
    "tipo": "cobertura",
@@ -2568,7 +2682,13 @@
     "nome": "Rádio Itatiaia",
     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeW9oclVKMzlIMnl0RkQ5ajlYN09mQl93bFh1ekVuM2hreGpFNDRmOHVjeWpyUGprSXljbVR3ZlpXSFM5UWlBeUlzVEFUSlpDSVhBLW9qbUlSNU42dlZoLW8wdF9IQmdKSzFfQWhLM3RieWtKNUg2SDYyc2ZZTDJLV2FCZ01tSDV1SENRbnBCVmNrYlZ1U1AzTmtST25NaXMyOFoyQm1NMUpMd2k0Q21jcDdzMUV5cUl0bGlFM3lDT1VHaTNCcTYtWk5ZTVZ3SF9OLUVkQnlRTVQwSHJYQXdpR01rNmlkZnlETjQ3YzhOUlVJS2JxaGN3cVVGcWNPdFFwY3hDbjNJenc0UQ?oc=5"
    },
-   "cidade": "São Paulo"
+   "cidade": "São Paulo",
+   "outrasFontes": [
+    {
+     "nome": "Gazeta Esportiva",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTmJhRHhyZ1BST3NScXZKZDBpLVNDdU1MWjFBVFNZWjNoeGZOU0hJek56NWdja3VIa2dPdF9ZQlJKcmI5TVV3Q19LNjM1M3BQTjB2NmtGajFfRDU4ekxDak1pOXdaOW5Ib1QwanJCTnItVVF5bFlaV3hFU1NrWDJfdUNmX25ydTJZSkZSMUFEYnhtMC1ZQlBvTzR4LW9oNWZmTHZQUjZ30gGrAUFVX3lxTE1rZG5tdGw2U2JtRUp5QXIwUlpQLTdaaHR1Q1dNc0NaTTlyT2g1QU9SbElGbmJnd1R5NnBSeW12azJmc1hoVVdJUTFrTGJiWG1VTnNfYndKMXYwUWxscGpJZWRkQ0lCM1VMZ1V1SExveVFRRmlyekpRLTRmaFMzMWdfQkNYLW5YOWJRMzFaYzBvTmZLSzlQN054VThCN0RCTmMtb3NacGNld3V1dw?oc=5"
+    }
+   ]
   },
   {
    "id": "8892d2a10690",
@@ -2588,6 +2708,10 @@
     {
      "nome": "YacoNews",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMV25OQXBRVG5OcEM2WTUwZ2RLLUhUaWJ3SlZrOEowVHFRdnpmaTJsM2RPOFdrc1RSNF93Zzh2OXpURDFYcFg1U2dtVjZEbk1aNGlXM010LThCR2JNRzJOQ3ZpVVdxQQ?oc=5"
+    },
+    {
+     "nome": "Poder360",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXN4NXY1TlNnOUk5Rk4xb1hPZGNvTW9MR3ZITTVCbFpjQk13aWNvM3J6M1pla3FoRDM5NmNjNDVrNk5FdTZDTnptY1NVS0xxaDY0MURsTERmdjR5eE40dTVjeFNOMFZrTU5jRm9hdThqR0ZUbE5QaEtqMVZBMHNEMW5PcEt0Umg5bFZPbmFaYno2dDgwOUtNVlF4SzgzXzVP?oc=5"
     }
    ]
   },
@@ -2711,7 +2835,13 @@
    "fonte": {
     "nome": "bra1.com.br",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRnZsTU9tOHJscDlrRTNtNkZENi1WSE1KWWxCeTRKUW9UNEt5WnZmUGdSa25HTU1NT3ZzLVZ5WVVBbWo0MS04WkVuVWJBR2o4OHdPUEtaanZCU2lMNFBtaFlBZ0QzYzYzVjA4R05sSkEydjdhcXlJY2Z0d2l3VnpEd0REdVNETi11ejZLOG1rNHd5YlhIMVhFRy0xS2hUbDZ2TXVwY3JmR29HRmxIMXZKSzR3?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "Ilhéus Eventos",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSl9mWi03LWdUUjlQT3FSS21oUVU0cXVXdGJHbzBxYjFqUFlPUG1NUnNfcTNQNjlubmlwOFdHX0hNN3VIa2JteVc4UnFLUWNKX2gwRzRock41MzdqSXRscGFkUGt3ckt1SnZNd3l4QzNxVTNadkFfSXA0UDZjOUhoQlBUTThtMGpUd2NBRFdxVUk2ME5BY1hCZUJBc2podlVIakd4T1pRY2ZSMXVXOUJ5eVIzQks?oc=5"
+    }
+   ]
   },
   {
    "id": "7362412a1f95",
@@ -2722,13 +2852,7 @@
    "fonte": {
     "nome": "Correio Braziliense",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVkhsclByX2lWUUt5Y1JJcjlMcV9kN1pOOTZyM21fWXdkdFpNajFxSE9Ya25kajVhc1lSMVNFWV9OLVlITklPYnVqdXRHejduc2dNNi1JRTNGQTZXSW1hUWZGZzF3Y1lfaHk2ejg5VDJ6MTI2RVJKaXFRekxqR0toczNjN3RhU3R5TzRGM3JiM2xEelRKM1BIc01sNGZwTWpKMGR3NGYzMmYyWWZTVGJ4SUZCZWRVU1N3TzRXUlQ0eEFCTkJwOUdF0gHMAUFVX3lxTE5jNmJiVXFSY0w2bFlJbTc5TmNqa1ZLbE1BeTdDOEkzQ3pVUE9vUUxJNEV5bTNLaTBtMllLVWZJcHN2YnVjT2Vrd2FIZVZEaDRCVVlFUmNrWFRLc0JnbTllYV9uOTYtRXlKVEVjVEdPai1PT0k3OVAyMFFpRkJvbllPMk5JY0VFb0ZGbVBHU1dNRVMzMXduSi1aWG96aEZUUE84c3RiVUZjc3VVSm9mWUQ1cjV4LW56Q2o1X09iM2ptWnhsSGFfMEhSaG1PMw?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Blog do Alberes Xavier",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUVM1VUZYTVZrdE1ETkhQVUtTazJLdlAwcHc3TVQwUkFCTU5rNV9nSzdQbU9PWXFwcVpHcTVJVHRNTUt6UjFKcWp5OWtQdW5LNW42R082aGhvc0FnTEZOOEwxaFEyT3p2eE5Da2tYdmwxX1A5ZkpPRnZGUk1XaDRRblJqNUgxcWx5eC1YQ1hIc0Z1WDNhcVg3azUxZS0wcWlJcFdxbUZyVVJvQmpZZFZORFJEWQ?oc=5"
-    }
-   ]
+   }
   },
   {
    "id": "558a69e841ef",
