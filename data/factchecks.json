@@ -1,10 +1,11 @@
 {
- "updatedAt": "2026-12-10T23:13:51.023Z",
+ "updatedAt": "2026-12-12T09:48:52.737Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 404"
   },
   {
    "name": "Agência Lupa",
@@ -33,6 +34,70 @@
   }
  ],
  "items": [
+  {
+   "title": "FATO OU FAKE: o que sabemos sobre os alertas de golpes envolvendo figurinhas com áudio no WhatsApp",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/fato-ou-fake-o-que-sabemos-sobre-os-alertas-de-golpes-envolvendo-figurinhas-com-audio-no-whatsapp.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-11T20:59:27.000Z",
+   "rating": "GOLPE",
+   "summary": "FATO OU FAKE: o que sabemos sobre alegação de que figurinhas com áudio no WhatsApp podem invadir celular Reprodução Circulam nas redes sociais publicações que alertam para riscos de segurança relacionados às novas figurinhas com áudio do WhatsApp. Os conteúdos apontam tanto…"
+  },
+  {
+   "title": "É #FAKE foto de Javier Milei rindo de Lula durante Mercosul; imagem foi feita com IA",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/e-fake-foto-de-javier-milei-rindo-de-lula-durante-mercosul-imagem-foi-feita-com-ia.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-11T20:37:56.000Z",
+   "rating": "FEITO COM IA",
+   "summary": "Imagem de Milei rindo de Lula em cúpula do Mercosul foi feita com IA g1 Circulam nas redes sociais publicações exibindo uma foto do presidente argentino Javier Milei rindo de Lula, durante a fala do presidente brasileiro durante a reunião do Mercosul. É #FAKE. Selo Fake…"
+  },
+  {
+   "title": "É falsa imagem de Milei rindo de Lula durante reunião do Mercosul",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/11/e-falsa-imagem-de-milei-rindo-de-lula-durante-reuniao-do-mercosul",
+   "source": "Agência Lupa",
+   "date": "2026-12-11T20:22:11.000Z",
+   "rating": "FALSO",
+   "summary": "Foto foi gerada por inteligência artificial da Google; presidentes estavam sentados em lados opostos da mesa durante o encontro"
+  },
+  {
+   "title": "É de 2023 vídeo que mostra fila e relatos de bloqueio do Bolsa Família",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/11/e-de-2023-video-que-mostra-fila-e-relatos-de-bloqueio-do-bolsa-familia",
+   "source": "Agência Lupa",
+   "date": "2026-12-11T18:30:37.000Z",
+   "rating": "ANTIGO",
+   "summary": "Reportagem da TV Jornal mostra caos em filas por fichas do Cadastro Único em Jaboatão dos Guararapes (PE)"
+  },
+  {
+   "title": "É #FAKE vídeo de captura de pombos na Argentina; cena ocorreu no México",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/e-fake-video-de-captura-de-pombos-na-argentina-cena-ocorreu-no-mexico.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-11T18:07:09.000Z",
+   "rating": "FALSO",
+   "summary": "É #FAKE que vídeo de captura de pombos seja na Argentina; cena ocorreu no México Reprodução Circula nas redes sociais o vídeo de um homem capturando pombos com uma rede na rua. As legendas alegam que a cena teria ocorrido na Argentina. É #FAKE. Selo Fake (Horizontal) g1 🔴…"
+  },
+  {
+   "title": "É falso que uma nova fórmula do café aprovada pela Anvisa cause calvície",
+   "link": "https://www.boatos.org/saude/cafe-causa-perda-de-cabelo-por-causa-de-nova-formula-aprovada-pela-anvisa.html",
+   "source": "Boatos.org",
+   "date": "2026-12-11T17:30:23.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Uma nova fórmula do café introduzida pela indústria em 2026, com autorização da Anvisa, provocaria queda de cabelo e calvície. A mudança teria sido descoberta em uma investigação secreta envolvendo a ABIN e o FBI. Análise Duas versões de uma mensagem que…"
+  },
+  {
+   "title": "É falso que população esteja sendo coagida a tomar vacina contra Covid-19",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/11/e-falso-que-populacao-esteja-sendo-coagida-a-tomar-vacinar-contra-covid-19",
+   "source": "Agência Lupa",
+   "date": "2026-12-11T16:55:33.000Z",
+   "rating": "FALSO",
+   "summary": "Vídeo resgata teorias falsas sobre os imunizantes em meio à alta de casos da doença no Brasil"
+  },
+  {
+   "title": "‘CNPJ técnico’ não será obrigatório para todos os autônomos",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/11/cnpj-tecnico-nao-sera-obrigatorio-para-todos-os-autonomos",
+   "source": "Agência Lupa",
+   "date": "2026-12-11T16:07:02.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Medida que entra em vigor em janeiro de 2027 prevê exceções conforme atividade e faturamento dos profissionais; cadastro não implica, por si só, aumento de impostos"
+  },
   {
    "title": "É falso que Lula vendeu a maior empresa de gás do Brasil para a China",
    "link": "https://www.aosfatos.org/noticias/lula-maior-empresa-gas-brasileira-china",
