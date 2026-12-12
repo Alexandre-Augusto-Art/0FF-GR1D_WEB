@@ -1,5 +1,103 @@
 [
   {
+    "id": "2026-12-12",
+    "date": "2026-12-12",
+    "news": {
+      "title": "Extrema direita e big techs ressuscitam mentira sobre censura para barrar regulação das redes",
+      "link": "https://www.intercept.com.br/2026/12/10/extrema-direita-big-techs-mentira-censura/",
+      "summary": "Desde 2023, lobby associa falsamente projetos contrários a interesses das plataformas a suposta tentativa de controle das redes pelo governo; estratégia voltou a ser usada na discussão de mercados digitais O post Extrema direita e big techs ressuscitam mentira sobre censura para barrar regulação das redes apareceu primeiro em Intercept Brasil.",
+      "source": "Intercept Brasil",
+      "publishedDate": "2026-12-10"
+    },
+    "reflection": {
+      "title": "Big Techs usam mentira para barrar direitos autorais",
+      "content": "<p>Atenção, cidadãos conectados. Você acha que é só um post bobo? Repara no que está por trás.</p>\n<p><strong>As Big Techs espalham mentiras para evitar o pagamento de direitos autorais.</strong></p>\n<p>Te venderam liberdade de expressão. Entregaram um campo de batalha sem regras.</p>\n<p>Segundo o Intercept Brasil, o PL 2.370/2019 obrigava as plataformas a pagarem direitos autorais para artistas e jornalistas.</p>\n<p>Um deputado bolsonarista apresentou emenda feita por lobista da Meta para afrouxar a lei que protege crianças.</p>\n<p><strong>Sejamos claros: quem lucra com o caos das redes é o maior interessado em manter a bagunça.</strong></p>\n<p><strong>Você acredita na mentira. Eles garantem o lucro.</strong></p>\n<p>Hora de acordar. Dá para aceitar a censura que eles dizem que não existe. Ou dá para guardar esses nomes e cobrar na urna.</p>\n<p><strong>Agora você sabe a verdade. Resistir é sua única opção.</strong></p>",
+      "excerpt": "Big Techs e extrema direita usam a mentira da censura para barrar regulação e proteção de direitos.",
+      "beats": [
+        {
+          "lado": "chamado",
+          "fala": "Atenção, cidadãos conectados. Você acha que é só um post bobo? Repara no que está por trás.",
+          "legenda": "CIDADÃOS CONECTADOS",
+          "cena": "mascara"
+        },
+        {
+          "lado": "acusacao",
+          "fala": "As Big Techs espalham mentiras para evitar o pagamento de direitos autorais.",
+          "legenda": "ESPALHAM MENTIRAS",
+          "cena": "marca"
+        },
+        {
+          "lado": "promessa",
+          "fala": "Te venderam liberdade de expressão. Entregaram um campo de batalha sem regras.",
+          "legenda": "venderam liberdade",
+          "cena": "comercial"
+        },
+        {
+          "lado": "prova",
+          "fala": "Segundo o Intercept Brasil, o PL 2.370/2019 obrigava as plataformas a pagarem direitos autorais para artistas e jornalistas.",
+          "legenda": "370/2019 OBRIGAVA",
+          "cena": "manchete"
+        },
+        {
+          "lado": "rosto",
+          "fala": "Um deputado bolsonarista apresentou emenda feita por lobista da Meta para afrouxar a lei que protege crianças.",
+          "legenda": "DEPUTADO BOLSONARISTA APRESENTOU",
+          "cena": "fantoche"
+        },
+        {
+          "lado": "leitura",
+          "fala": "Sejamos claros: quem lucra com o caos das redes é o maior interessado em manter a bagunça.",
+          "legenda": "SEJAMOS CLAROS",
+          "cena": "mascara"
+        },
+        {
+          "lado": "faca",
+          "fala": "Você acredita na mentira. Eles garantem o lucro.",
+          "legenda": "ACREDITA NA MENTIRA",
+          "cena": "cartela"
+        },
+        {
+          "lado": "escolha",
+          "fala": "Hora de acordar. Dá para aceitar a censura que eles dizem que não existe. Ou dá para guardar esses nomes e cobrar na urna.",
+          "legenda": "E VOCÊ?",
+          "cena": "portas"
+        },
+        {
+          "lado": "assinatura",
+          "fala": "Agora você sabe a verdade. Resistir é sua única opção.",
+          "legenda": "",
+          "cena": "assinatura"
+        }
+      ],
+      "denuncia": {
+        "alvo": "Big Techs",
+        "situacao": "fato",
+        "vitima": "Crianças, adolescentes, artistas e jornalistas",
+        "jaz": "SUA PROTEÇÃO"
+      }
+    },
+    "sources": [
+      {
+        "title": "Extrema direita e big techs ressuscitam mentira sobre censura para barrar regulação das redes",
+        "link": "https://www.intercept.com.br/2026/12/10/extrema-direita-big-techs-mentira-censura/",
+        "source": "Intercept Brasil",
+        "date": "2026-12-10"
+      }
+    ],
+    "tags": [
+      "reflexão",
+      "notícia",
+      "antisistema",
+      "crítica",
+      "notícia-do-dia",
+      "Big Techs"
+    ],
+    "video": {
+      "src": "assets/videos/w4k3/2026-12-12.mp4",
+      "poster": "assets/videos/w4k3/2026-12-12.jpg"
+    }
+  },
+  {
     "id": "2026-12-09",
     "date": "2026-12-09",
     "news": {
