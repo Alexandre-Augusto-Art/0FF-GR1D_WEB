@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T09:56:35.433Z",
+ "updatedAt": "2026-12-13T01:11:41.415Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,31 +21,31 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 50,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 29,
+   "manchetes": 38,
    "atos": 2
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 37,
+   "manchetes": 42,
    "atos": 2
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 51,
    "atos": 1
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 60,
    "atos": 2
   },
   {
@@ -57,68 +57,68 @@
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 43,
-   "atos": 3
+   "manchetes": 45,
+   "atos": 1
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 58,
+   "manchetes": 59,
    "atos": 2
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 53,
    "atos": 1
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 44,
-   "atos": 2
+   "manchetes": 46,
+   "atos": 3
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 50,
-   "atos": 5
+   "manchetes": 47,
+   "atos": 4
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 60,
    "atos": 5
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 64,
    "atos": 2
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 59,
    "atos": 3
   },
   {
    "busca": "PB",
    "ok": true,
    "manchetes": 45,
-   "atos": 0
+   "atos": 1
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 56,
-   "atos": 1
+   "manchetes": 54,
+   "atos": 0
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 48,
-   "atos": 2
+   "manchetes": 54,
+   "atos": 1
   },
   {
    "busca": "PI",
@@ -129,25 +129,25 @@
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 55,
-   "atos": 2
+   "manchetes": 56,
+   "atos": 4
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 63,
-   "atos": 4
+   "manchetes": 65,
+   "atos": 3
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 62,
-   "atos": 4
+   "manchetes": 63,
+   "atos": 3
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 42,
+   "manchetes": 46,
    "atos": 0
   },
   {
@@ -159,50 +159,50 @@
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 38,
-   "atos": 4
+   "manchetes": 41,
+   "atos": 5
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 62,
    "atos": 6
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 25,
-   "atos": 1
+   "manchetes": 41,
+   "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 67,
-   "atos": 6
+   "manchetes": 63,
+   "atos": 5
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 49,
-   "atos": 6
+   "manchetes": 51,
+   "atos": 5
   },
   {
    "busca": "sindicatos",
    "ok": true,
    "manchetes": 54,
-   "atos": 8
+   "atos": 9
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 37,
-   "atos": 9
+   "manchetes": 32,
+   "atos": 6
   }
  ],
  "eventos": [
@@ -2116,6 +2116,30 @@
    "data": "2027-01-12"
   },
   {
+   "id": "94643efc5a5f",
+   "titulo": "Chacina da Candelária: Rio recebe ato de reparação e pedido de desculpas",
+   "tipo": "cobertura",
+   "uf": "RJ",
+   "publicadoEm": "2026-12-13T00:24:19.000Z",
+   "fonte": {
+    "nome": "Diário da Guanabara",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tMnFCTlFXQjlWU2luVlVsYlViYVJqSFlTa01WeUd4LUV0dm55SDBDUmNjUFlNNmt4WEdpS1V3WlIxRTlsN3NqekUwNzY1WUwxV0ROaHVFa09peExzeGVLU1oxQXNVQjFha1hGN1F4UkpLdUVmOE93T0p1YWRWY0k?oc=5"
+   },
+   "cidade": "Rio de Janeiro"
+  },
+  {
+   "id": "198ccb471bf9",
+   "titulo": "Manifestação em Juiz de Fora cobra justiça pela morte do cão Pablo",
+   "tipo": "cobertura",
+   "uf": "MG",
+   "publicadoEm": "2026-12-12T19:52:35.000Z",
+   "fonte": {
+    "nome": "Conexão 424",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTNCRTNacTRMRHV3ZGpkSXc5Sm1SUHg1YVctbmdQTkFDZHdMTjRITzZwTzNnaENTbmIwSUpDMkEyLXFBeFZEWFhuQUkwUE9nZFNIQzA4Y2lwUDlpUFdadExic2R6dkNvYm9sQm5INVF5N1ZyTzU0ZzNwbDlra2QxblBnQXM3bXN0QlFETkRZUTVkeXhkSWh3ai1jYWlhbXdTSE4yZkN6VnpSS01DdTB2aXdUNXFUY2pJM3RNaWt3?oc=5"
+   },
+   "cidade": "Juiz de Fora"
+  },
+  {
    "id": "593fd9dfc8b9",
    "titulo": "Vereadora convoca ato contra privatizações de Nunes e Tarcísio em SP",
    "tipo": "convocacao",
@@ -2136,13 +2160,7 @@
     "nome": "Primeira Página",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbU5OS3dndGtha0JiZ3c5UHBQVXRlWGhIaGNPQnVnUkZ5anNkNGw3V1Z1YTBDQkpPcjFFVk9BSVgxcjhHd0RURThILVlwWkhYZEFnWVBEdDBPcGEtMkpsbDBUWFVPZzhMZENOV1Y2MEEzX3EwRTBUdWs2dS1BNzBZUVdqMHBqM2s2cVEtMUFlM0FoYWZHZGhoeVdRSXJXODRDZGs0bUw1c2paS0E4VnNCSVQ0UG15dTNaUXNjUDJyN3h5TVBvWnVfbmpndUpCSE1kbm55NQ?oc=5"
    },
-   "cidade": "Cuiabá",
-   "outrasFontes": [
-    {
-     "nome": "Infoverus",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRGhQdnExTkcwWWJxVnN5WUNJNDlveXphRlp2c2lUZDhKcTl3Mk1LWHZaM250R3VzeFVmZjU5eUJ6SmNZYzNiMzA0MmNTamhfcHJvaVJnWTFxamdWc0NuTzhxUU9ERkZUSTFPcFBUUkx5SGtHYXctTm5vMzdpUElqa21aV3IxbVhJUm5EcTY3eDdqNHdtc0RQWVRhQ0RkY0gzaVpBeVRqcFlPVVRrTXAtSHpBRjZYbUQyR0h0ZjRUYTFjek9HSjl4aHhIWWg4dXBoRzFMWFNLdHpJTnZNUlVEUy1ZTkx2MzQ?oc=5"
-    }
-   ]
+   "cidade": "Cuiabá"
   },
   {
    "id": "8491c5e10728",
@@ -2178,13 +2196,18 @@
     "nome": "Se Ligue Bahia",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN0x4NHR3eldtNF94U1phY1VvU0VQWkx5SWtYQ09ERkM1ZW9pQ19SVElPckpJT284alJTV2FVdWs1YnJPbXFiSllZQ0ZVT2RHdlVLU21sOFFRLWFsdUp5LUFVT2R2OWsxdFJNaGpaWndoNk1Ha0xJWDBoaUNFLU02SzAtWVc3amczN0tYSEg2YXA2a1BrM2VfclNOdmFQV2NYV3JFVmdOUDdYT2xKTGtXemVrcEV2bXIzX1JR?oc=5"
    },
-   "cidade": "Brasília",
-   "outrasFontes": [
-    {
-     "nome": "Paraná Urgente",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSXBsY2VfLWl2Sno3Q0s5OTdmcDlra1NXWFpqNjVXcEQ3UXA3dXp1R013Z1V6OHJBTzBVLVNJbzVEOGU3eHo4bXNNY19xR1I0ZG02MGVUS3dMUjZ2M0EyYXpRNnNaOGgwVTZLLURORWVzTUE2dzRua1QzU1B0Q1paMEkyQldsV2tRaVp6LS0wU2l4OGM0ZXg3ZDZQZ1pGU0lDemZJWUpkMy1Vbll1VHlxR21KcHJhT0JXNm1md1Jn?oc=5"
-    }
-   ]
+   "cidade": "Brasília"
+  },
+  {
+   "id": "89fc746d144f",
+   "titulo": "Trabalhadores demitidos de gigante da moda protestam em cidade de SC após denúncias de salários atrasados; veja fotos",
+   "tipo": "cobertura",
+   "uf": "SC",
+   "publicadoEm": "2026-12-11T13:35:11.000Z",
+   "fonte": {
+    "nome": "ND Mais",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOG5ETC1DR2NrNUo4NVpzcm15U0lQU2tHeUlrdFU0ZWxKakdvWGRHYkRDOTJxTXRXazVqNUZsN3FLVUllTjkzZDE4N29FY0ZRZkNxWmJEaXRUaUc1R3lSUUFnXzJfTXFOa2F1YURvenlYdVBJbkNNQUdpNjVEYk12S0dIc0t5SGdHTTR2by15ZXQyMS0wcXFVcHhKR25YMnpwN3FLZ0R1NERhaXJzZFMwVVptaWtLb3FlS3IyVGtjdkdPa2ZHcUh3c1Z1YmFzcGpHN2ROX0gwNFRJQVdmYXZzS3hKTVV6ZzZ4amc?oc=5"
+   }
   },
   {
    "id": "3b189aa25853",
@@ -2413,6 +2436,17 @@
    "fonte": {
     "nome": "Correio Braziliense",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVkhsclByX2lWUUt5Y1JJcjlMcV9kN1pOOTZyM21fWXdkdFpNajFxSE9Ya25kajVhc1lSMVNFWV9OLVlITklPYnVqdXRHejduc2dNNi1JRTNGQTZXSW1hUWZGZzF3Y1lfaHk2ejg5VDJ6MTI2RVJKaXFRekxqR0toczNjN3RhU3R5TzRGM3JiM2xEelRKM1BIc01sNGZwTWpKMGR3NGYzMmYyWWZTVGJ4SUZCZWRVU1N3TzRXUlQ0eEFCTkJwOUdF0gHMAUFVX3lxTE5jNmJiVXFSY0w2bFlJbTc5TmNqa1ZLbE1BeTdDOEkzQ3pVUE9vUUxJNEV5bTNLaTBtMllLVWZJcHN2YnVjT2Vrd2FIZVZEaDRCVVlFUmNrWFRLc0JnbTllYV9uOTYtRXlKVEVjVEdPai1PT0k3OVAyMFFpRkJvbllPMk5JY0VFb0ZGbVBHU1dNRVMzMXduSi1aWG96aEZUUE84c3RiVUZjc3VVSm9mWUQ1cjV4LW56Q2o1X09iM2ptWnhsSGFfMEhSaG1PMw?oc=5"
+   }
+  },
+  {
+   "id": "810d2d1c05b4",
+   "titulo": "Milhares ocupam Copacabana em ato pela democracia e em apoio a Lula",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-10T08:00:00.000Z",
+   "fonte": {
+    "nome": "Coluna do Meio",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYnVIYTg3b0tlTDk4b2xHa0NXdEhfUWZkR3RKeXpvc3MyUmNnUV8yVVp4ZmN1UlFoUTRyWGNLOTVnMjdPeDJSTnNyOWtYb1FsM3dpSnhHeXQxUjZrT05DZUU4cWtoc2hfaHh0dlE1TEliZWYyYVZBb1dKQlZkYlZEX21qQzNPbXhBUlN6Ymx5bWVfQkQ2MDBsQmFhdFBRYjVmbzdWTUVld3o3MHM?oc=5"
    }
   },
   {
