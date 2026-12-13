@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T09:48:52.737Z",
+ "updatedAt": "2026-12-13T04:44:48.414Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -15,7 +15,7 @@
   {
    "name": "Boatos.org",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "name": "E-farsas",
@@ -34,6 +34,38 @@
   }
  ],
  "items": [
+  {
+   "title": "É falso que um megafuracão de categoria 5 vá atingir São Paulo, Rio de Janeiro e Espírito Santo",
+   "link": "https://www.boatos.org/ciencia/megafuracao-f5-com-ventos-de-450-km-h-vai-atingir-sudeste-do-brasil.html",
+   "source": "Boatos.org",
+   "date": "2026-12-12T18:28:29.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Um megafuracão de categoria 5, com ventos de 450 km/h, atingirá São Paulo, Rio de Janeiro e Espírito Santo nos próximos dias e semanas, provocando destruição e milhares de mortes. Análise Duas mensagens que circulam nas redes sociais anunciam a chegada de…"
+  },
+  {
+   "title": "Project Abigail is a fake internet legend, not a real Area 51 project",
+   "link": "https://www.boatos.org/english/did-project-abigail-exist-and-involve-experiments-on-a-student-at-area-51.html",
+   "source": "Boatos.org",
+   "date": "2026-12-12T18:28:22.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Rumor – Project Abigail was allegedly a secret program at Area 51, in the United States, that conducted experiments on a college student named Abigail Wester, the daughter of an employee at the military facility. Analysis A story published online claims that a…"
+  },
+  {
+   "title": "Projeto Abigail é uma lenda fake da internet, não um projeto real da Área 51",
+   "link": "https://www.boatos.org/ciencia/projeto-abigail-existiu-e-envolveu-experimentos-com-uma-estudante-na-area-51.html",
+   "source": "Boatos.org",
+   "date": "2026-12-12T18:27:35.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – O Projeto Abigail teria sido um programa secreto da Área 51, nos Estados Unidos, que realizou experimentos em uma estudante universitária chamada Abigail Wester, filha de um funcionário da instalação militar. Análise Uma história publicada na internet…"
+  },
+  {
+   "title": "Golpe usa falso atropelamento de Malu Gaspar para divulgar plataforma de investimentos",
+   "link": "https://www.boatos.org/politica/malu-gaspar-foi-atropelada-apos-confronto-com-galipolo-e-divulgou-uma-plataforma-de-investimentos-chamada-snap-avage-400.html",
+   "source": "Boatos.org",
+   "date": "2026-12-12T18:05:56.000Z",
+   "rating": "GOLPE",
+   "summary": "Boatos.org Boato – A jornalista Malu Gaspar teria sido atropelada após um confronto com o presidente do Banco Central, Gabriel Galípolo, e divulgado a plataforma de investimentos Snap Avage 400, supostamente ligada ao Mercado Pago. Análise Uma página que imita o formato de…"
+  },
   {
    "title": "FATO OU FAKE: o que sabemos sobre os alertas de golpes envolvendo figurinhas com áudio no WhatsApp",
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/fato-ou-fake-o-que-sabemos-sobre-os-alertas-de-golpes-envolvendo-figurinhas-com-audio-no-whatsapp.ghtml",
