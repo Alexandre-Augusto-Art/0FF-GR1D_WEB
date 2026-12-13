@@ -1,11 +1,10 @@
 {
- "updatedAt": "2026-12-13T04:44:48.414Z",
+ "updatedAt": "2026-12-13T21:59:39.482Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 404"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "Agência Lupa",
@@ -14,8 +13,9 @@
   },
   {
    "name": "Boatos.org",
-   "ok": true,
-   "count": 18
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 429"
   },
   {
    "name": "E-farsas",
@@ -67,12 +67,28 @@
    "summary": "Boatos.org Boato – A jornalista Malu Gaspar teria sido atropelada após um confronto com o presidente do Banco Central, Gabriel Galípolo, e divulgado a plataforma de investimentos Snap Avage 400, supostamente ligada ao Mercado Pago. Análise Uma página que imita o formato de…"
   },
   {
+   "title": "Boicote bolsonarista não impacta venda de ingressos de shows de Sandy e Junior",
+   "link": "https://www.aosfatos.org/noticias/boicote-bolsonarista-venda-ingressos-sandy-junior",
+   "source": "Aos Fatos",
+   "date": "2026-12-11T21:51:58.000Z",
+   "rating": "CHECAGEM",
+   "summary": "<p style=\" margin-bottom:13px\">Não é verdade que um boicote bolsonarista tenha afetado a venda de ingressos para os shows de Sandy e Junior, ao contrário do que afirmam postagens nas redes sociais. A dupla anunciou inicialmente seis shows, e as entradas se esgotaram em cerca…"
+  },
+  {
    "title": "FATO OU FAKE: o que sabemos sobre os alertas de golpes envolvendo figurinhas com áudio no WhatsApp",
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/fato-ou-fake-o-que-sabemos-sobre-os-alertas-de-golpes-envolvendo-figurinhas-com-audio-no-whatsapp.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-12-11T20:59:27.000Z",
    "rating": "GOLPE",
    "summary": "FATO OU FAKE: o que sabemos sobre alegação de que figurinhas com áudio no WhatsApp podem invadir celular Reprodução Circulam nas redes sociais publicações que alertam para riscos de segurança relacionados às novas figurinhas com áudio do WhatsApp. Os conteúdos apontam tanto…"
+  },
+  {
+   "title": "É falso que Lula anunciou salário mínimo de R$ 2.500 para 2027",
+   "link": "https://www.aosfatos.org/noticias/lula-salario-minimo-2027",
+   "source": "Aos Fatos",
+   "date": "2026-12-11T20:39:39.000Z",
+   "rating": "FALSO",
+   "summary": "<p style=\" margin-bottom:13px\">O vídeo em que o presidente Lula (PT) aparece anunciando o valor de R$ 2.500 para o salário mínimo em 2027 é uma deepfake criada com IA, diferentemente do que fazem crer posts nas redes. O conteúdo foi produzido a partir de imagens de outubro…"
   },
   {
    "title": "É #FAKE foto de Javier Milei rindo de Lula durante Mercosul; imagem foi feita com IA",
