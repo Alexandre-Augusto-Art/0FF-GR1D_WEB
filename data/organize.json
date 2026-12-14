@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T07:46:03.726Z",
+ "updatedAt": "2026-12-14T00:55:37.140Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,116 +21,116 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 52,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 36,
+   "manchetes": 39,
    "atos": 0
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 42,
+   "manchetes": 43,
    "atos": 2
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 50,
    "atos": 1
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 59,
-   "atos": 2
+   "manchetes": 62,
+   "atos": 11
   },
   {
    "busca": "CE",
-   "ok": true,
-   "manchetes": 62,
-   "atos": 1
-  },
-  {
-   "busca": "DF",
-   "ok": true,
-   "manchetes": 38,
-   "atos": 0
-  },
-  {
-   "busca": "ES",
    "ok": true,
    "manchetes": 65,
    "atos": 2
   },
   {
+   "busca": "DF",
+   "ok": true,
+   "manchetes": 51,
+   "atos": 2
+  },
+  {
+   "busca": "ES",
+   "ok": true,
+   "manchetes": 56,
+   "atos": 2
+  },
+  {
    "busca": "GO",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 46,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 42,
    "atos": 3
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 43,
-   "atos": 3
+   "manchetes": 41,
+   "atos": 2
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 61,
-   "atos": 5
+   "manchetes": 64,
+   "atos": 6
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 67,
    "atos": 3
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 60,
-   "atos": 2
+   "manchetes": 57,
+   "atos": 3
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 44,
    "atos": 1
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 61,
    "atos": 0
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 59,
    "atos": 1
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 43,
-   "atos": 1
+   "manchetes": 46,
+   "atos": 2
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 57,
-   "atos": 4
+   "manchetes": 60,
+   "atos": 5
   },
   {
    "busca": "RN",
@@ -141,8 +141,8 @@
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 62,
-   "atos": 2
+   "manchetes": 56,
+   "atos": 4
   },
   {
    "busca": "RO",
@@ -153,20 +153,20 @@
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 35,
+   "manchetes": 32,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 42,
-   "atos": 3
+   "manchetes": 49,
+   "atos": 2
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 60,
-   "atos": 6
+   "manchetes": 56,
+   "atos": 10
   },
   {
    "busca": "SE",
@@ -177,32 +177,32 @@
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 38,
+   "manchetes": 36,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 63,
-   "atos": 5
+   "manchetes": 57,
+   "atos": 4
   },
   {
    "busca": "movimentos",
    "ok": true,
    "manchetes": 51,
-   "atos": 3
+   "atos": 5
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 54,
-   "atos": 8
+   "manchetes": 59,
+   "atos": 10
   },
   {
    "busca": "pautas",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 40,
+   "atos": 6
   }
  ],
  "eventos": [
@@ -575,7 +575,7 @@
    "uf": "RJ",
    "cidade": "Rio de Janeiro",
    "data": "2026-12-15",
-   "publicadoEm": "2026-12-12T09:02:06.916Z",
+   "publicadoEm": "2026-12-13T09:02:28.384Z",
    "fonte": {
     "nome": "Esquerda nas Ruas · Comitê Popular",
     "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-rio-de-janeiro-rj-concentracao-no-predio-do-relogio-em-alc/"
@@ -1445,6 +1445,64 @@
    "data": "2027-01-12"
   },
   {
+   "id": "41059d193d54",
+   "titulo": "Operários protestam no telhado da fábrica da BYD em Camaçari por salários atrasados",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-13T23:40:00.000Z",
+   "fonte": {
+    "nome": "Bahia Notícias",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRUhWazNieEw0TVhMeXYxa0xoaWRWdzBpREJUMHpReTV5TFRHZ1RqdXl0bWFmVkR2bllER3gtMk92d1dXajlSVkQyR2RaXzdhLUN0eGpPRVVMb0dualNQRWlFM0JQYUstN2U1NUx1OXJQWU1VQXdyTzBUdlBPdlltN3RBX0hTR3ZBMHB4aHJLM05OSEFNNDdFMTNEdEVjQnRpRDQtRnhRTGlQaC1MZ3dqcEZ6WktFclJ1ZTdYOWV2UXlka2xpVlA1SDltQnFYX3JZWDQ0cVZRMTIyaW0zR3pUci1xY0liNjc5bDZwUDNDSzlpRHRiLU82Ym9PNjc2ekZGY3RVYQ?oc=5"
+   },
+   "cidade": "Camaçari"
+  },
+  {
+   "id": "560ee4f2aa76",
+   "titulo": "Protesto em fábrica da BYD na Bahia mobiliza terceirizados",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-13T22:00:15.000Z",
+   "fonte": {
+    "nome": "Diário do Estado",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcDluMnFaQkM2dHk4VDhZTFFkcW5kOVVXaEsydFRwbU1OaURjNVNXNWVqNm91US16Ym5ELVNSQjFLQjF5T3dJY2Y3S2JrSGlRaGxXcC1HWkZJQUdpY3BGUnNZMXZGZWg3UG5Kb1BXME9URmIyX0FKLUZsajU5b0ZuWjNOVlJYRVJ4MF9HVXNyVmNscDhYNXc?oc=5"
+   }
+  },
+  {
+   "id": "fa23f2a10b05",
+   "titulo": "Protestos em São Paulo: Alunos e artistas se mobilizam contra privatizações e criticam qualidade de água e transporte público em meio a polêmicas da prefeitura.",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-13T21:21:00.000Z",
+   "fonte": {
+    "nome": "Repórter Maceió",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPaS1Hdm5sa2k4c21jVFdBbUNoVEpCT3ZxRHRKRUlGSGx1NGF1anlGaUNnUmk0ZHpqZV9ZZ0IyeWNvZmNCLXdyVVd6R3AxQnFPMDYwSVNLVloySXBNb2tQc2VEbTFyVGdETUlJaGJXWXZkTjEwVU1OZ3laV3c3YWlPT21hSWdPQXJqNnFFeThjWEJtbktFeVFXNF9memg4Yk1uZmhzdUJ3NXdYZWw3aDFTQjMxOFlBbmh4bDNlaUx5NU5oN19FdmVLSG1FY0tLN3RBRHBvS1I1MzJHSE5IRDU3a0JlTktLSUtlVF9KTEFjOGxrUG1lZnhiTXpUQzdudUFQdFp6RHY4RlFuYTQ4Z01NMEZMS2JkbWxz?oc=5"
+   },
+   "cidade": "São Paulo"
+  },
+  {
+   "id": "006d8b440620",
+   "titulo": "BYD diz que vai apurar denúncias após protesto de terceirizados em Camaçari",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-13T19:31:00.000Z",
+   "fonte": {
+    "nome": "Relata Bahia",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUnJxc09qTTlGd2VaUXRnS2hHTVFxeHViVkFma1hvakJER1RzRV9VODFseWtBWi1oYWU5UWpsLWVoX2RGQ0dvWi1lLVN0akFldjFLMVM3Q3FveEJkZ1pkQWpOeUZJQ21xVnUwTFFlODNZQ0VGQWt2S2JkUmNEOHFvMGZFN250Q2NDT0xfUF84XzJ4SFhDYzljdkFtLWUzUHRVNjlHME1B?oc=5"
+   },
+   "cidade": "Camaçari"
+  },
+  {
+   "id": "7bf8a5a480cd",
+   "titulo": "Em clima de celebração, XX Marcha para Cristo reúne fiéis em Floresta do Piauí",
+   "tipo": "cobertura",
+   "uf": "PI",
+   "publicadoEm": "2026-12-13T18:21:10.000Z",
+   "fonte": {
+    "nome": "Cidades em Foco",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMGtCd3liSHFQVkFtb25GLTZYbmxFbHpBWllCSENwR3BBWnhVSjFJaXRKZjNaanotTU9rVUtydENpR0NvSUpsSE1XTWNrLUlwUlhyeWNOR2dxSFNDaUg4ZkZWMFZuYm5SdXpSbWVhZFYxbWZVZFNWREhLcTF3ZUJxaWhDbGY0UUlCUjI3clBjZGs3SElkU2c5QlhLQ2lEZno2T2Z4U0RTWQ?oc=5"
+   }
+  },
+  {
    "id": "198ccb471bf9",
    "titulo": "Manifestação em Juiz de Fora cobra justiça pela morte do cão Pablo",
    "tipo": "cobertura",
@@ -1457,6 +1515,17 @@
    "cidade": "Juiz de Fora"
   },
   {
+   "id": "02b295da1ecb",
+   "titulo": "PGR defende adiar primeira etapa do fim da escala 6x1 em manifestação ao STF",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-12T13:06:46.000Z",
+   "fonte": {
+    "nome": "Portal Debate",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFd5X1lsY0RLdzNOangzcVFxaVJ5MERfcXJKaGJKR2QxeEJoNjR4UlB4VmY4Q0txeDVXTjFpVENEdlRXclEyWUNFazA4X0tkaGJZMGJOYWFCaldWYWJSMV83bzM4SHhhUUI4NTZPSTEzSUd2S3MyR0FLTFdXWHY3YnFjSFVoN1MxRGhGMzcteFdpUkcxb1N3T1hFMU5kX1l0Q3Q1VHE1dkF4UQ?oc=5"
+   }
+  },
+  {
    "id": "593fd9dfc8b9",
    "titulo": "Vereadora convoca ato contra privatizações de Nunes e Tarcísio em SP",
    "tipo": "convocacao",
@@ -1465,7 +1534,30 @@
    "fonte": {
     "nome": "bra1.com.br",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzhzNnZNTmhCdmJrNkNySmtLY0RYSXpwazgtQ0d5RWJJbGxRaFNHQkh3MTRQdHpVSWd0VXRPNFp4Uk5tbkRseU1WMURqTXdmaTNUaEw1Y0ZkMjBYdG9VU3ZJNTJSbzdab1ZxVm9UaklvaFZmQ1B1cUNSV09LNVVWb0tHT0tLZVkya2NhNlM3SjdsSk1tWVhmU0RrWE1ydVhGN0N1VGRyd1BIWTlUdXpWcA?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "Poder360",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVZVYmNYeWZQUjB6UzhKNjRPSFJudkJEZmZaa1p0cFVidXZNQ3pYNXBlbnZqeXFhWldJSnczQ2pZc2d1V2ZhU2MyTDh0eEZzZ09kTVRHRWlPLWdRNGg5bjRiSC1TNXN6SUhOTjF0V243V1NZdmltZVZrZzZTb3FjaG5DcWJ0TU5ZLWxzTmF5bmdvOWxQR1BTSWJZR3RnNXRx?oc=5"
+    },
+    {
+     "nome": "Brasil de Fato",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZFJDQmc5b1RHS3FMTm9iV1BucEkwRnhNdlhOU2sycEU4VDY5c0QtQmJCQ3lGNUZ1aTN1akRqXzFfSG45dDMxc0ZDUC1DeHRDMHJ2RzNnQWdiOU9BdFB2YTMzaFVhaDdIMUoxU0RtUzU1TFZLSmZ0dlRETUdEZ3lCNFgyTnBfS2JyMFRvNUNBc1VKRHZDeVl0MWJBRkxKb0VycDJVRkNoWUxJVVBFYjBPN3lTVjRoQThXQ2lyaUdaaW5CRk0?oc=5"
+    },
+    {
+     "nome": "www.bra1.com.br",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMVFZNUlnZjZzZk9QYmVXSllrcXJiUkxPNTZhbE5SeDRRM0h1N1o1YzJ4NEtMV2dzSTBTQjZoMVB4bzZqM3VuaXVmV0FJZVVIYUx4LWhobkxNZmNWT2JFUEFXaWVUQmhrcElsdVg0M09lX1hCYUR6ZFQtN1N2cXZaZHpXM2lnWVBjZ1BLdmpUbzQwR2xNeE9PMTkycEd6QVhsYVFWcHVpdHpEOVhUVWtubTJEZEs2d3A2bU5GczkzMkJCQQ?oc=5"
+    },
+    {
+     "nome": "Tribuna do Sertão",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWjNNOFRkTWNaR1JYM1VvdlQ1MXdqSmpNZ2NDN3Qwb0FMU3hROVlaczNoY0YwZnBGeXJHdE9hSWdYTmgxQlI1Z0hKTWVRWUpta24xMkVGbzZ2elV6Y0dlT1hMZE82c0p0N1poM051aC1WV3ZRZE41RnI1X182MHRYWU5oNHY5Zzg5ZER2ZlplYVVDRXpUdmVXdjkzVGVhekVGWlJnYUVTU3VHQ2tyMlNpMEh5U2NTVlZmYkxmTWFkWVlYQmVZZlZUVlZldF9hdFBfVUZibU5WUUtGNklHaUlzejFqU3l5NDBt?oc=5"
+    },
+    {
+     "nome": "Repórter Maceió",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMzFkRlM0ZFVyZzhvdk5mYlk4RU1jcTJkbnlTZ0RkS1c0ZTk2S2ZTbVNLVENWOUNjZEoySkNEcGJYT1UxbkFlcDlPUUVnVlVLX2F3T0JjaWtBUEJWcEY3ekxGY1lBTGQ0OE0taFd4RkZ6Z3Jrd1M0bzVkRjdtM082MEgzalJndHpCS3A3aHhqTXdMYy15RWYyZVdwNlBnQ1p4LTh1OVRubGhwTVUxcDZqaTRCemZvd2xrZUt5aENIUDdORVVZMlpfNVpJZFFUcmVJYkhn?oc=5"
+    }
+   ],
+   "cidade": "São Paulo"
   },
   {
    "id": "9f810ec54912",
@@ -1478,6 +1570,17 @@
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbU5OS3dndGtha0JiZ3c5UHBQVXRlWGhIaGNPQnVnUkZ5anNkNGw3V1Z1YTBDQkpPcjFFVk9BSVgxcjhHd0RURThILVlwWkhYZEFnWVBEdDBPcGEtMkpsbDBUWFVPZzhMZENOV1Y2MEEzX3EwRTBUdWs2dS1BNzBZUVdqMHBqM2s2cVEtMUFlM0FoYWZHZGhoeVdRSXJXODRDZGs0bUw1c2paS0E4VnNCSVQ0UG15dTNaUXNjUDJyN3h5TVBvWnVfbmpndUpCSE1kbm55NQ?oc=5"
    },
    "cidade": "Cuiabá"
+  },
+  {
+   "id": "0285f15019b2",
+   "titulo": "Povos indígenas protestam em frente ao STF e alertam sobre ameaças às suas terras",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-11T20:16:23.000Z",
+   "fonte": {
+    "nome": "bra1.com.br",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSnVUWEFFckZ6V3hKU3FFcHRaemdmQjFGd080ZW9JS2g1VDVLbHN4YXV0TDFPR3pWQ0Rfa2tQd0ljb2V1cGtGRVVqdWxORDNxakU3RW05dHpYUVJYZDB4cEVlWUVBMEROc0x2amRFZ1RVNS1lSkJKRGgwYmpfV1NjQk1tM2VzSTUtU1RtTlVxUmRPUW1IUUJfblVNd2VmZjZ2S1JUOUZFV1dhN2ozNDRLV0FVNUpzLWxWaEhwbWhvLTJqQQ?oc=5"
+   }
   },
   {
    "id": "8491c5e10728",
@@ -1501,7 +1604,29 @@
     "nome": "Portal N1N",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTjVVVEJMSlN4UDJYa2wtTVY2Q2pieXFUU09sZDNtOWNDUDQzb0FwUGE1YU83WUo0Q0Z2UG1wOWhJckJKaFhWUHIyMllzM1JJRFpSbDRJSVhHN214U20tTFlhejdLWGlDQVh3Wl9MdENaWjNmMVY1d3ZTc2FSVFhwVWlwSTU2eTBvZTFyeTY3anBYZHM1eXROTg?oc=5"
    },
-   "cidade": "Camaçari"
+   "cidade": "Camaçari",
+   "outrasFontes": [
+    {
+     "nome": "Diário do Estado",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVXhKX2RmTmJnLS1zaUlvdDJvZ0V6SEg5VTVkUmdwUVhhUi15WEZpdkRFeFBMQW1IdFpfWTZXRnc3UGhPOTEzSV9OLVp0TllDdXNhMUVHNGlESEJ3RGZsN1NYYUF3THdZVTNqODNSaUlkb3U0Q3FRcDJXMGpjUnZXMGc1cEEyOF9IREVaVDdBT0V2MmMwMEJsdmNB?oc=5"
+    },
+    {
+     "nome": "Terra",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaUN3R0tSN1llTldxUTA4dzdWenJLa2V0dXRBOWlGVE5KSjJqaFR3cW1kcW9md2VYa0NmajRxS0M5NGtJajNjVjFBcS1HRklkLXVaWjhfaWZNS3lqZHFDajVWamM0MHhZbUpSV1VySERVZDBlUHgtYkNFVVhGeTlmdlozdTBhaFFqTGkzaGxvcDlKMFV1VW1mam9PQ3l5bUpwVmZKY002dXctNERMbTlXdHhrX2tOREY4bmZNSE13cktJTzZYbDdzcWpzblYzMFN1WXViOVBxaUJKLVZMWGl6XzhXUUxZUmVyTzhTY2txU21Xek8xVFdjdUdFRHVvYjVrVFpXZC1KWnpCZTlNc2xYNnJVbUl2Nmc?oc=5"
+    },
+    {
+     "nome": "Jornal Metropolitan",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTkzZDVjSEN4X2hrV2diMThNcVdkNTM3RVYwMVN2UnUwRjUtMkIxcW9sWkFCZGF3UDQ4UDZuTzBFeXUyN0JWSVc4R0g3eGFkQXV2R0ZVMC1rUHF2LVBDcHhsdW5ZcEkzRWI2TUdYMXFVR0dMMzhpbXo0RnJDSXExSEhZcGZEVjdBLXlvV3hQM0hOTkEzYmlaMQ?oc=5"
+    },
+    {
+     "nome": "Rádio Itatiaia",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT1pPVHBBMkUxeExyTmtsQndSZHNpdFE5Tnh0aHZseUpWVXB3RFZvQmZuUWlvam1Vb1Q0eWlpcFNpTXU4N2ZCVkFKMWxuZEdOeVBVamFMaW1aLU5wUWdxTFFWYnVVU3BHX1VUV3N6RjRNeFpENVJiUDdlUjlDN1VfV1JaODZqTzA3bXh2Ukp1RFgtbDA3NjgtSXRyVlh2cVZVZ1QwVzg2Qy1OdVR6WFFSb2NFaVE3Vm0wcFNSNUVGdExVZlBoNGRiXzVQYTRlOTN5?oc=5"
+    },
+    {
+     "nome": "Diário do Pará",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT1hWbG5IZnppQnhYMFE5Y083bTNLQ0FtUHFJRUVDc1BzT2xDYjhUSHFaTE50ZWRFYWt4Z0NjSVhjTnlNQzktNzFSUm94ejBfMmRLcGNvX2RheWd0cllSMncwWkRQZWZFT2J6MnBxSXRiY0J4bVlVdDF0SEVGVUV4cm9zMm15QlVWd05aUS1PdURVdDdYZUJDYkVEZTM2THFLYVRRSGhIWi1HdENWWllBTzJzYTVfR3VaRXc?oc=5"
+    }
+   ]
   },
   {
    "id": "fed4da57eb52",
@@ -1745,17 +1870,6 @@
    ]
   },
   {
-   "id": "7362412a1f95",
-   "titulo": "Janja defende mais mulheres no STF em ato contra o feminicídio",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-10T08:00:00.000Z",
-   "fonte": {
-    "nome": "Correio Braziliense",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVkhsclByX2lWUUt5Y1JJcjlMcV9kN1pOOTZyM21fWXdkdFpNajFxSE9Ya25kajVhc1lSMVNFWV9OLVlITklPYnVqdXRHejduc2dNNi1JRTNGQTZXSW1hUWZGZzF3Y1lfaHk2ejg5VDJ6MTI2RVJKaXFRekxqR0toczNjN3RhU3R5TzRGM3JiM2xEelRKM1BIc01sNGZwTWpKMGR3NGYzMmYyWWZTVGJ4SUZCZWRVU1N3TzRXUlQ0eEFCTkJwOUdF0gHMAUFVX3lxTE5jNmJiVXFSY0w2bFlJbTc5TmNqa1ZLbE1BeTdDOEkzQ3pVUE9vUUxJNEV5bTNLaTBtMllLVWZJcHN2YnVjT2Vrd2FIZVZEaDRCVVlFUmNrWFRLc0JnbTllYV9uOTYtRXlKVEVjVEdPai1PT0k3OVAyMFFpRkJvbllPMk5JY0VFb0ZGbVBHU1dNRVMzMXduSi1aWG96aEZUUE84c3RiVUZjc3VVSm9mWUQ1cjV4LW56Q2o1X09iM2ptWnhsSGFfMEhSaG1PMw?oc=5"
-   }
-  },
-  {
    "id": "5e6355bdcf5a",
    "titulo": "Bancários realizam ato em Natal contra privatização de bancos públicos",
    "tipo": "cobertura",
@@ -1766,6 +1880,17 @@
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWVE4V0ZNRTNwMDl1a1VmMmY3Y0I1SDRNWTRfcGRnRk5wTDNQMG5ZZEQwRXdRcGxyb3lwSHM4YkQwbVQ2ZDBfbXpKb3Y2ZEh4TTJVdzBRVW01ejFORWpFZ3lpZVpJMFp2UFNWZExVWXdROUQ1NWdCaGlvUHoyVkxhRVVCZjlZdnhocEZHVGp1bnlOWHc3UUprVVVGcG5VZw?oc=5"
    },
    "cidade": "Natal"
+  },
+  {
+   "id": "7362412a1f95",
+   "titulo": "Janja defende mais mulheres no STF em ato contra o feminicídio",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-10T08:00:00.000Z",
+   "fonte": {
+    "nome": "Correio Braziliense",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVkhsclByX2lWUUt5Y1JJcjlMcV9kN1pOOTZyM21fWXdkdFpNajFxSE9Ya25kajVhc1lSMVNFWV9OLVlITklPYnVqdXRHejduc2dNNi1JRTNGQTZXSW1hUWZGZzF3Y1lfaHk2ejg5VDJ6MTI2RVJKaXFRekxqR0toczNjN3RhU3R5TzRGM3JiM2xEelRKM1BIc01sNGZwTWpKMGR3NGYzMmYyWWZTVGJ4SUZCZWRVU1N3TzRXUlQ0eEFCTkJwOUdF0gHMAUFVX3lxTE5jNmJiVXFSY0w2bFlJbTc5TmNqa1ZLbE1BeTdDOEkzQ3pVUE9vUUxJNEV5bTNLaTBtMllLVWZJcHN2YnVjT2Vrd2FIZVZEaDRCVVlFUmNrWFRLc0JnbTllYV9uOTYtRXlKVEVjVEdPai1PT0k3OVAyMFFpRkJvbllPMk5JY0VFb0ZGbVBHU1dNRVMzMXduSi1aWG96aEZUUE84c3RiVUZjc3VVSm9mWUQ1cjV4LW56Q2o1X09iM2ptWnhsSGFfMEhSaG1PMw?oc=5"
+   }
   },
   {
    "id": "810d2d1c05b4",
