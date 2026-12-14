@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T21:59:39.482Z",
+ "updatedAt": "2026-12-14T14:36:23.508Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -13,9 +13,8 @@
   },
   {
    "name": "Boatos.org",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 18
   },
   {
    "name": "E-farsas",
@@ -34,6 +33,37 @@
   }
  ],
  "items": [
+  {
+   "title": "Nikolas Ferreira não fez postagem contra ‘clã Bolsonaro’; vídeo antigo foi manipulado",
+   "link": "https://www.estadao.com.br/estadao-verifica/nikolas-ferreira-nao-fez-postagem-contra-cla-bolsonarista-publicacao-antiga-foi-editada-com-ia",
+   "source": "Estadão Verifica",
+   "date": "2026-12-14T13:03:02.000Z",
+   "rating": "MONTAGEM"
+  },
+  {
+   "title": "É falso que Paulo Vieira tenha sido demitido da Globo por posições políticas em 2026",
+   "link": "https://www.boatos.org/entretenimento/paulo-vieira-foi-demitido-da-globo-por-posicoes-politicas-em-2026.html",
+   "source": "Boatos.org",
+   "date": "2026-12-13T17:38:33.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Paulo Vieira foi demitido da Globo em 2026 por posições políticas. O humorista teria recebido uma ligação de apenas oito segundos e sido “descartado com sucesso” pela emissora. Análise Uma publicação nas redes sociais afirma que o humorista Paulo Vieira foi…"
+  },
+  {
+   "title": "É falso que Roberto Carlos tenha anunciado que vai ajudar financeiramente seus fãs",
+   "link": "https://www.boatos.org/entretenimento/roberto-carlos-anunciou-que-vai-ajudar-financeiramente-seus-fas.html",
+   "source": "Boatos.org",
+   "date": "2026-12-13T17:35:07.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Roberto Carlos anunciou que pretende escolher alguns fãs para ajudá-los financeiramente e realizar seus sonhos. O cantor teria feito declarações sobre generosidade, fé e dificuldades enfrentadas pelos brasileiros. Análise Uma publicação nas redes sociais…"
+  },
+  {
+   "title": "Vídeo de Lula com cesta de ovos foi espelhado para simular cinco dedos na mão esquerda",
+   "link": "https://www.boatos.org/politica/lula-apareceu-com-cinco-dedos-na-mao-esquerda-em-video-com-ovos.html",
+   "source": "Boatos.org",
+   "date": "2026-12-13T17:33:50.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Boatos.org Boato – Um vídeo de Lula com uma cesta de ovos mostraria que o presidente tem cinco dedos na mão esquerda, embora tenha perdido o dedo mínimo em um acidente de trabalho. Análise Uma publicação nas redes sociais utiliza um trecho de vídeo em que Lula aparece com uma…"
+  },
   {
    "title": "É falso que um megafuracão de categoria 5 vá atingir São Paulo, Rio de Janeiro e Espírito Santo",
    "link": "https://www.boatos.org/ciencia/megafuracao-f5-com-ventos-de-450-km-h-vai-atingir-sudeste-do-brasil.html",
