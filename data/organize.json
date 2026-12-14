@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T00:55:37.140Z",
+ "updatedAt": "2026-12-14T08:17:57.042Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -16,91 +16,91 @@
    "busca": "Esquerda nas Ruas",
    "ok": true,
    "manchetes": 1571,
-   "atos": 44
+   "atos": 32
   },
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 48,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 39,
+   "manchetes": 38,
    "atos": 0
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 43,
-   "atos": 2
+   "manchetes": 38,
+   "atos": 0
   },
   {
    "busca": "AM",
-   "ok": true,
-   "manchetes": 50,
-   "atos": 1
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "BA",
    "ok": true,
    "manchetes": 62,
-   "atos": 11
+   "atos": 12
   },
   {
    "busca": "CE",
    "ok": true,
    "manchetes": 65,
-   "atos": 2
+   "atos": 1
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 51,
-   "atos": 2
+   "manchetes": 54,
+   "atos": 1
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 58,
    "atos": 2
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 42,
-   "atos": 3
+   "manchetes": 41,
+   "atos": 1
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 41,
-   "atos": 2
+   "manchetes": 42,
+   "atos": 3
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 64,
-   "atos": 6
+   "manchetes": 66,
+   "atos": 4
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 67,
+   "manchetes": 65,
    "atos": 3
   },
   {
    "busca": "PA",
    "ok": true,
    "manchetes": 57,
-   "atos": 3
+   "atos": 2
   },
   {
    "busca": "PB",
@@ -111,442 +111,101 @@
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 59,
    "atos": 0
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 59,
-   "atos": 1
+   "manchetes": 60,
+   "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 46,
-   "atos": 2
+   "manchetes": 42,
+   "atos": 1
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 60,
-   "atos": 5
+   "manchetes": 61,
+   "atos": 3
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 66,
-   "atos": 3
+   "manchetes": 67,
+   "atos": 2
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 56,
-   "atos": 4
+   "manchetes": 55,
+   "atos": 3
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 43,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 32,
+   "manchetes": 29,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 49,
-   "atos": 2
+   "manchetes": 48,
+   "atos": 1
   },
   {
    "busca": "SP",
    "ok": true,
    "manchetes": 56,
-   "atos": 10
+   "atos": 8
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 39,
+   "manchetes": 40,
    "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 36,
+   "manchetes": 35,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 57,
-   "atos": 4
+   "manchetes": 56,
+   "atos": 2
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 51,
-   "atos": 5
+   "manchetes": 52,
+   "atos": 3
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 59,
-   "atos": 10
+   "manchetes": 62,
+   "atos": 5
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 40,
-   "atos": 6
+   "manchetes": 42,
+   "atos": 4
   }
  ],
  "eventos": [
-  {
-   "id": "9b8107970655",
-   "titulo": "Privatizações de Nunes e Tarcísio estão acabando com SP, denuncia Luna Zarattini ao convocar ato para o próximo domingo",
-   "tipo": "convocacao",
-   "uf": "SP",
-   "publicadoEm": "2026-12-11T22:15:00.000Z",
-   "fonte": {
-    "nome": "Brasil de Fato",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQUNWamg3dDZsMlZDdzlMYUtiaFRwQ19ORldWOFJiVV9NLVdjWUZ3SkJRVU85NnlSWmU3NVljWWxfX1o3eFptNHI4QkRnN0MyWnU4RHFlQWtaTFRXNjlOb3FDX0dqdXJxOG9KZFA4ZzdhZ3NQSWNIRGljSWh0TWluOWVfUm1lWlZrV2tNY1ducFpxZ05IQXJBak9IZE13Rm1uZWhrNlBDS0NuU3BLSEZmWU1QWmN2SmRHb1hnQXFuRk1LRHhTNkFYY3ZVTFFyUkVYOWtiSEY1dTRWRXBMS0RGajJHWDB0R0N3RXZPZVFBOG5SeHJ2?oc=5"
-   },
-   "data": "2026-12-13"
-  },
-  {
-   "id": "cdae1a8467fa",
-   "titulo": "APP-Sindicato homenageia Odara Victor Moreira e convoca ato por justiça no domingo (13)",
-   "tipo": "convocacao",
-   "uf": "PR",
-   "publicadoEm": "2026-12-11T20:07:23.000Z",
-   "fonte": {
-    "nome": "APP-Sindicato",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSDdwbmF6VDlZZnkwRHBoejMya2UwTXV6bEROd1U0R0p2QUFyN1h6RHY1UWQ0Wmtta09LWjZDdS1VYndZWHY4TnFXeWgyRHBLZm1URnZub0pJZVhKMzZveXBCSXFLaWhVS2huUW9nYVV2clpuQWF5b0Y0Qzk2TGNod0lNTC1kWDVIYkhFcnZCbHlfc0tvRnRsV0RpVUE2UHRSQkpGaFdhZjl1ajZiYXZoQWw4OA?oc=5"
-   },
-   "data": "2026-12-13"
-  },
-  {
-   "id": "93bd0be31654",
-   "titulo": "Parada de Taguatinga confirma edição neste domingo como “ato de resistência” após impasse com o GDF",
-   "tipo": "convocacao",
-   "uf": "DF",
-   "publicadoEm": "2026-12-08T22:51:42.000Z",
-   "fonte": {
-    "nome": "Gay1",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS1BQQjUzZEpIbXdWWktSeDNyWXlsVjZ1Mm8zZ0w4cmp2eDd6aVZmLVlnOURjclY2S0NnS21KSV9fTVJMMVBaSUtZbWhuQ2o3eThqdWRxY1FDbW5HQTJZQldvNi1DSjRiaUVyT19RbzBvczY2X0NzcW1US05RWUtvMjRlZEwxeFhDTWZZcHJiMTloTi11YkI1c3lMNm5IWktVaVFWdnhtNFNtVXFLY1E4d0xuVW92WnFuWHMzbi1pS3hOX3dqQkpuWVNB0gHPAUFVX3lxTE9SbDY3VC1TMWY4LXoyZkt5UlBHSm92c1RsOWgtOS1XOURPQXdYZXlQdWtkTHQtN3ZGWlY4bHRCekdwa0RjbUI3QWloWFNwZFBHUTZIVHFhSW5EVG9sR1VpaVdtbW9McDVtc3Y3SFdWZEljczRtaVlGSC1JYlBvM3pYYXM3akRtNGNXeVR4ZXc5MGY1WkFObGhuNms3eUxpaTZ0Z0xBSU52c2tMalFxMWlaY0h5TG5mcEJuV2w2UmZxZGZoQzRqN1R6cjRfem1yTQ?oc=5"
-   },
-   "cidade": "Taguatinga",
-   "data": "2026-12-13"
-  },
-  {
-   "id": "enr-api-ffc7f191-f62c-4d57-a63a-89bc3c31d5e9",
-   "titulo": "Fora Tarcísio! Ato contra o desgoverno em São Paulo",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "SP",
-   "cidade": "São Paulo",
-   "data": "2026-12-13",
-   "publicadoEm": "2026-12-07T19:02:52.955Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-sao-paulo-sp-em-frente-ao-masp/"
-   },
-   "hora": "12:00",
-   "local": "Em frente ao MASP",
-   "endereco": "Avenida Paulista, 1578",
-   "notas": "Ato contra o governo Tarcísio de Freitas: trens pegando fogo, caos no transporte público, água cara e suja, ameaças à ciência e privatização de serviços essenciais. Convocado por Sâmia Bomfim, MES/PSOL e Juntos!.",
-   "outrasFontes": [
-    {
-     "nome": "Post de Sâmia Bomfim",
-     "url": "https://www.instagram.com/p/DgnPGGvxALE/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-43419f63-7ee8-45e2-b7aa-3b6faf3d79de",
-   "titulo": "II Encontro Metropolitano de Agentes Populares em Belo Horizonte (dia 2)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "MG",
-   "cidade": "Contagem",
-   "data": "2026-12-13",
-   "publicadoEm": "2026-12-07T18:30:58.834Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-contagem-mg-sitio-greenpeace/"
-   },
-   "local": "Sítio Greenpeace",
-   "endereco": "Sítio Greenpeace",
-   "notas": "Encontro do Movimento Brasil Popular para fazer o balanço de 2026 (Cozinhas Populares, Centros Populares de Solidariedade, I Encontro Nacional de Agentes Populares) e definir os desafios do próximo ciclo na região metropolitana de BH. Inscrições abertas e gratuitas. Horário ainda não divulgado.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Movimento Brasil Popular MG",
-     "url": "https://www.instagram.com/p/DgkjsmnBoa6/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-03c4e939-a3cb-43b5-a9c2-e573bdf2a97b",
-   "titulo": "Festa de inauguração do MAMU Serrão 2026",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "MG",
-   "cidade": "Belo Horizonte",
-   "data": "2026-12-13",
-   "publicadoEm": "2026-12-07T18:27:00.619Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-belo-horizonte-mg-quadra-do-canao-aglomerado-da-serra/"
-   },
-   "hora": "14:00",
-   "local": "Quadra do Canão – Aglomerado da Serra",
-   "endereco": "Quadra do Canão – Aglomerado da Serra",
-   "notas": "Inauguração do novo macromural do artista Ed-Mun e da reforma das quadras do Canão, no Aglomerado da Serra, das 14h às 20h: esporte, teatro, batalha de rap, DJs, pagode, samba e piseiro, com curadoria do Instituto Click Favela. Gratuito e aberto ao público.",
-   "outrasFontes": [
-    {
-     "nome": "Post do MAMU Morro Arte Mural",
-     "url": "https://www.instagram.com/p/DgnB6nkljNj/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-023f14dd-3e7d-4de6-aa5c-adcc529ae2c6",
-   "titulo": "Mutirão Agroflorestal no MST (dia 2)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "SP",
-   "cidade": "Ribeirão Preto",
-   "data": "2026-12-13",
-   "publicadoEm": "2026-12-07T18:26:55.744Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-ribeirao-preto-sp-sitio-agroflorestal-terra-viva/"
-   },
-   "local": "Sítio Agroflorestal Terra Viva",
-   "endereco": "Sítio Agroflorestal Terra Viva",
-   "notas": "Segundo dia do mutirão de reflorestamento e roçado num Sistema Agroflorestal do MST, com oficinas e feira agroecológica. 40 vagas para a comunidade externa, com contribuição mínima de R$ 50 (aberto a doações); inscrição pelo link na bio.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Sítio Agroflorestal Terra Viva",
-     "url": "https://www.instagram.com/p/DgFzHG4EVq7/"
-    }
-   ]
-  },
-  {
-   "id": "3fdf09ee2be2",
-   "titulo": "Movimentos sociais convocam ato contra Tarcísio e Nunes na avenida Paulista neste domingo",
-   "tipo": "convocacao",
-   "uf": "SP",
-   "publicadoEm": "2026-12-07T16:43:25.000Z",
-   "fonte": {
-    "nome": "Brasil 247",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMTJEME9mNk9pNEloVWxnanVvMVZwSDBEbVBNc1N2U2NlS29LSTlzR3NncUMzYkRjZnZieGpBQ2p3a1RXRTdTbTFJdmxwX1ZuTmx3OEhMc3hPN2NmbUowN3VNVHpOX3RVQktsYUdoOTVraXRVQ1JHWEYtcUcwSHkwWVg1Ukl5Q0hVa0tjdFRNRkpuNjdNTGthM0EyMl9PQ3hLQ1VVSVlrdWNuUU5SSWxNakpvVjlEQjFLb2lpZWtINmlqUQ?oc=5"
-   },
-   "cidade": "São Paulo",
-   "data": "2026-12-13"
-  },
-  {
-   "id": "enr-api-288e6814-bc05-427d-b962-f1f407525d24",
-   "titulo": "Festival dos Estudantes do Maranhão – Pré-Bienal da UNE (dia 3)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "MA",
-   "cidade": "São Luís",
-   "data": "2026-12-13",
-   "publicadoEm": "2026-12-03T20:37:40.187Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-sao-luis-ma-ufma/"
-   },
-   "local": "Ufma",
-   "endereco": "Ufma",
-   "notas": "Pré-bienal dos estudantes no Maranhão, de 11 a 13 de dezembro, preparando a Bienal da UNE com debates, apresentações artísticas, música e poesia. Inscrições pelo link nos stories da UNE. Horário ainda não divulgado.",
-   "outrasFontes": [
-    {
-     "nome": "Post da UNE",
-     "url": "https://www.instagram.com/p/DgfTAV8I88-/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-2b7eab70-352d-4602-9b04-5cdbea6641bf",
-   "titulo": "Feira Estadual da Reforma Agrária do Pará – Joaquim Ribeiro (dia 3)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "PA",
-   "cidade": "Parauapebas",
-   "data": "2026-12-13",
-   "publicadoEm": "2026-12-02T16:16:51.792Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-parauapebas-pa-local-a-divulgar/"
-   },
-   "local": "Local a divulgar",
-   "endereco": "Local a divulgar",
-   "notas": "Feira do MST Pará, de 11 a 13 de dezembro, com produção da agricultura familiar e agroecologia, música, debates, atividades culturais e espaços pedagógicos, num encontro entre campo e cidade. Local exato e horário ainda não divulgados.",
-   "outrasFontes": [
-    {
-     "nome": "Post do MST Pará",
-     "url": "https://www.instagram.com/p/Dga9rlwFagm/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-5337754d-9fab-4982-b6d7-4efcaf10c7e9",
-   "titulo": "Feira de Saberes e Sabores da Reforma Agrária (dia 3)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "PB",
-   "cidade": "João Pessoa",
-   "data": "2026-12-13",
-   "publicadoEm": "2026-12-01T11:21:59.561Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-joao-pessoa-pb-armazem-do-campo/"
-   },
-   "local": "Armazém do Campo",
-   "endereco": "Rua José Batista de Melo, 89 - Castelo Branco III",
-   "notas": "Feira de Saberes e Sabores da Reforma Agrária do MST Paraíba (11 a 13/12): produtos de assentamentos, acampamentos e cooperativas, artesanato, culinária, seminários, rodas de conversa, música, coco de roda e maracatu. Programação cultural do dia ainda a divulgar.",
-   "outrasFontes": [
-    {
-     "nome": "Post do MST Paraíba",
-     "url": "https://www.instagram.com/p/DgPkl00xKHg/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-fb7fc5bf-5f5f-4a0e-87bd-aba985e18b95",
-   "titulo": "Capoeira Angola na Preservação Ancestral Afrodiaspórica (dia 4)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "PR",
-   "cidade": "Curitiba",
-   "data": "2026-12-13",
-   "publicadoEm": "2026-11-26T20:59:30.333Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-curitiba-pr-local-a-divulgar/"
-   },
-   "local": "Local a divulgar",
-   "endereco": "Local a divulgar",
-   "notas": "Último dos quatro dias de encontro com mestres, mestras e lideranças tradicionais da capoeira angola de diferentes territórios do Brasil, para a transmissão dos saberes afrodiaspóricos. Realização do Ponto de Cultura Zimba Curitiba, com apoio de emenda da vereadora Giorgia Prates.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Grupo Zimba Curitiba",
-     "url": "https://www.instagram.com/p/Df0XuImpWQU/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-12779237-4883-4a45-82ad-6680f35c0264",
-   "titulo": "Encontro da Juventude Revolucionária (dia 2)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "SP",
-   "cidade": "São Paulo",
-   "data": "2026-12-13",
-   "publicadoEm": "2026-11-26T20:45:48.737Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-sao-paulo-sp-local-a-divulgar/"
-   },
-   "local": "Local a divulgar",
-   "endereco": "Local a divulgar",
-   "notas": "Segundo dia do encontro da juventude trabalhadora, estudantil e das periferias, com plenárias, oficinas e estudo dos clássicos marxistas. Local e horário informados a quem se inscreve pelo formulário na bio. Organizado pela Rebeldia e o PSTU.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Rebeldia SP",
-     "url": "https://www.instagram.com/p/DfhgU7PoLTt/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-0a0a65f2-c213-40a0-b177-954017bea0de",
-   "titulo": "FLUP PE — Existe futuro tecnológico para e com o protagonismo negro?",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "PE",
-   "cidade": "Recife",
-   "data": "2026-12-13",
-   "publicadoEm": "2026-11-26T20:36:07.596Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-recife-pe-compaz-dom-helder-camara/"
-   },
-   "hora": "15:30",
-   "local": "COMPAZ Dom Hélder Câmara",
-   "endereco": "Rua Lourenço de Sá, 140 - Ilha Joana Bezerra / Coque",
-   "notas": "Mesa do seminário \"As Filhas das Filhas das Filhas\" da FLUP PE sobre a presença negra na inovação, ciência e tecnologia, com Lu Ain_Zaila e Vinicius Nicéas e mediação de Janaina Martins. Gratuito e aberto ao público.",
-   "outrasFontes": [
-    {
-     "nome": "Post da FLUP PE",
-     "url": "https://www.instagram.com/p/DgKjE_slcb1/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-8f4c376c-9d83-464b-a883-2ef1595a4c6a",
-   "titulo": "VI Encontro de Juventudes (dia 3)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "ES",
-   "cidade": "Conceição da Barra",
-   "data": "2026-12-13",
-   "publicadoEm": "2026-11-26T20:11:33.340Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-conceicao-da-barra-es-vila-de-itaunas/"
-   },
-   "local": "Vila de Itaúnas",
-   "endereco": "Vila de Itaúnas",
-   "notas": "Terceiro e último dia do VI Encontro de Juventudes, três dias de troca, diálogo e cultura dos povos de matrizes africanas, com participação de Kinho Tupinikim sobre juventude indígena e justiça climática. Organizado pela Abatyba.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Abatyba",
-     "url": "https://www.instagram.com/p/DgNelbczQkJ/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-b239f913-f719-4660-9671-e2f64212a044",
-   "titulo": "II Feira Cultural da Agrobiodiversidade (dia 3)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "MG",
-   "cidade": "Belo Horizonte",
-   "data": "2026-12-13",
-   "publicadoEm": "2026-11-26T19:33:54.760Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-13-belo-horizonte-mg-mercado-distrital-de-santa-tereza/"
-   },
-   "local": "Mercado Distrital de Santa Tereza",
-   "endereco": "Rua São Gotardo, 273 - Santa Tereza",
-   "notas": "Terceiro e último dia da II Feira Cultural da Agrobiodiversidade, com produtores de comunidades quilombolas, assentamentos, pescadores artesanais e extrativistas: alimentos saudáveis, artesanato, gastronomia e cultura popular, pela agricultura familiar e a autonomia dos territórios frente à mineração. Entrada gratuita. Realização do MAM (Movimento pela Soberania Popular na Mineração).",
-   "outrasFontes": [
-    {
-     "nome": "Post do MAM",
-     "url": "https://www.instagram.com/p/DgNw7bWmP5j/"
-    }
-   ]
-  },
   {
    "id": "6e6cbe007ee7",
    "titulo": "14/12: Ato no MPF marca reparação pela Chacina da Candelária",
@@ -1545,7 +1204,7 @@
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZFJDQmc5b1RHS3FMTm9iV1BucEkwRnhNdlhOU2sycEU4VDY5c0QtQmJCQ3lGNUZ1aTN1akRqXzFfSG45dDMxc0ZDUC1DeHRDMHJ2RzNnQWdiOU9BdFB2YTMzaFVhaDdIMUoxU0RtUzU1TFZLSmZ0dlRETUdEZ3lCNFgyTnBfS2JyMFRvNUNBc1VKRHZDeVl0MWJBRkxKb0VycDJVRkNoWUxJVVBFYjBPN3lTVjRoQThXQ2lyaUdaaW5CRk0?oc=5"
     },
     {
-     "nome": "www.bra1.com.br",
+     "nome": "bra1.com.br",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMVFZNUlnZjZzZk9QYmVXSllrcXJiUkxPNTZhbE5SeDRRM0h1N1o1YzJ4NEtMV2dzSTBTQjZoMVB4bzZqM3VuaXVmV0FJZVVIYUx4LWhobkxNZmNWT2JFUEFXaWVUQmhrcElsdVg0M09lX1hCYUR6ZFQtN1N2cXZaZHpXM2lnWVBjZ1BLdmpUbzQwR2xNeE9PMTkycEd6QVhsYVFWcHVpdHpEOVhUVWtubTJEZEs2d3A2bU5GczkzMkJCQQ?oc=5"
     },
     {
@@ -1569,7 +1228,24 @@
     "nome": "Primeira Página",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbU5OS3dndGtha0JiZ3c5UHBQVXRlWGhIaGNPQnVnUkZ5anNkNGw3V1Z1YTBDQkpPcjFFVk9BSVgxcjhHd0RURThILVlwWkhYZEFnWVBEdDBPcGEtMkpsbDBUWFVPZzhMZENOV1Y2MEEzX3EwRTBUdWs2dS1BNzBZUVdqMHBqM2s2cVEtMUFlM0FoYWZHZGhoeVdRSXJXODRDZGs0bUw1c2paS0E4VnNCSVQ0UG15dTNaUXNjUDJyN3h5TVBvWnVfbmpndUpCSE1kbm55NQ?oc=5"
    },
-   "cidade": "Cuiabá"
+   "cidade": "Cuiabá",
+   "outrasFontes": [
+    {
+     "nome": "Infoverus",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRGhQdnExTkcwWWJxVnN5WUNJNDlveXphRlp2c2lUZDhKcTl3Mk1LWHZaM250R3VzeFVmZjU5eUJ6SmNZYzNiMzA0MmNTamhfcHJvaVJnWTFxamdWc0NuTzhxUU9ERkZUSTFPcFBUUkx5SGtHYXctTm5vMzdpUElqa21aV3IxbVhJUm5EcTY3eDdqNHdtc0RQWVRhQ0RkY0gzaVpBeVRqcFlPVVRrTXAtSHpBRjZYbUQyR0h0ZjRUYTFjek9HSjl4aHhIWWg4dXBoRzFMWFNLdHpJTnZNUlVEUy1ZTkx2MzQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "f08bc4a3453c",
+   "titulo": "Líderes indígenas fazem ato no STF contra marco temporal",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-11T20:36:10.000Z",
+   "fonte": {
+    "nome": "Poder360",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXN4NXY1TlNnOUk5Rk4xb1hPZGNvTW9MR3ZITTVCbFpjQk13aWNvM3J6M1pla3FoRDM5NmNjNDVrNk5FdTZDTnptY1NVS0xxaDY0MURsTERmdjR5eE40dTVjeFNOMFZrTU5jRm9hdThqR0ZUbE5QaEtqMVZBMHNEMW5PcEt0Umg5bFZPbmFaYno2dDgwOUtNVlF4SzgzXzVP?oc=5"
+   }
   },
   {
    "id": "0285f15019b2",
@@ -1675,6 +1351,18 @@
    "cidade": "Salvador"
   },
   {
+   "id": "f60e76096dc3",
+   "titulo": "Ex-CBF, Caboclo desconversa sobre manifestação de mulheres contra sua eleição no Conselho do São Paulo",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-11T10:00:00.000Z",
+   "fonte": {
+    "nome": "Gazeta Esportiva",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTmJhRHhyZ1BST3NScXZKZDBpLVNDdU1MWjFBVFNZWjNoeGZOU0hJek56NWdja3VIa2dPdF9ZQlJKcmI5TVV3Q19LNjM1M3BQTjB2NmtGajFfRDU4ekxDak1pOXdaOW5Ib1QwanJCTnItVVF5bFlaV3hFU1NrWDJfdUNmX25ydTJZSkZSMUFEYnhtMC1ZQlBvTzR4LW9oNWZmTHZQUjZ30gGrAUFVX3lxTE1rZG5tdGw2U2JtRUp5QXIwUlpQLTdaaHR1Q1dNc0NaTTlyT2g1QU9SbElGbmJnd1R5NnBSeW12azJmc1hoVVdJUTFrTGJiWG1VTnNfYndKMXYwUWxscGpJZWRkQ0lCM1VMZ1V1SExveVFRRmlyekpRLTRmaFMzMWdfQkNYLW5YOWJRMzFaYzBvTmZLSzlQN054VThCN0RCTmMtb3NacGNld3V1dw?oc=5"
+   },
+   "cidade": "São Paulo"
+  },
+  {
    "id": "560f70bd99e7",
    "titulo": "Caos no transporte público: Salvador amanhece sem ônibus em meio a protesto de rodoviários",
    "tipo": "cobertura",
@@ -1687,119 +1375,6 @@
    "cidade": "Salvador"
   },
   {
-   "id": "230e1271af8d",
-   "titulo": "Ex-presidente da CBF reage à manifestação de mulheres contra candidatura no São Paulo",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-11T01:30:37.000Z",
-   "fonte": {
-    "nome": "Rádio Itatiaia",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeW9oclVKMzlIMnl0RkQ5ajlYN09mQl93bFh1ekVuM2hreGpFNDRmOHVjeWpyUGprSXljbVR3ZlpXSFM5UWlBeUlzVEFUSlpDSVhBLW9qbUlSNU42dlZoLW8wdF9IQmdKSzFfQWhLM3RieWtKNUg2SDYyc2ZZTDJLV2FCZ01tSDV1SENRbnBCVmNrYlZ1U1AzTmtST25NaXMyOFoyQm1NMUpMd2k0Q21jcDdzMUV5cUl0bGlFM3lDT1VHaTNCcTYtWk5ZTVZ3SF9OLUVkQnlRTVQwSHJYQXdpR01rNmlkZnlETjQ3YzhOUlVJS2JxaGN3cVVGcWNPdFFwY3hDbjNJenc0UQ?oc=5"
-   },
-   "cidade": "São Paulo",
-   "outrasFontes": [
-    {
-     "nome": "Gazeta Esportiva",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTmJhRHhyZ1BST3NScXZKZDBpLVNDdU1MWjFBVFNZWjNoeGZOU0hJek56NWdja3VIa2dPdF9ZQlJKcmI5TVV3Q19LNjM1M3BQTjB2NmtGajFfRDU4ekxDak1pOXdaOW5Ib1QwanJCTnItVVF5bFlaV3hFU1NrWDJfdUNmX25ydTJZSkZSMUFEYnhtMC1ZQlBvTzR4LW9oNWZmTHZQUjZ30gGrAUFVX3lxTE1rZG5tdGw2U2JtRUp5QXIwUlpQLTdaaHR1Q1dNc0NaTTlyT2g1QU9SbElGbmJnd1R5NnBSeW12azJmc1hoVVdJUTFrTGJiWG1VTnNfYndKMXYwUWxscGpJZWRkQ0lCM1VMZ1V1SExveVFRRmlyekpRLTRmaFMzMWdfQkNYLW5YOWJRMzFaYzBvTmZLSzlQN054VThCN0RCTmMtb3NacGNld3V1dw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "8892d2a10690",
-   "titulo": "Indígenas protestam no STF em meio a julgamento decisivo sobre o marco temporal",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-10T22:04:00.000Z",
-   "fonte": {
-    "nome": "Página1News",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZkxXZjF5ak1CRXBXTDBRR0JacGVMdWlORjF3ekx5U0lZVkEtSEJWekl2RWpkbENhOEtKX29GREJ0c2VoWDJTWjlfeW5MTUFzYzcxUXRPRVJKVnQtOUdLeXJOaXVVMFZRcnROTUVZczNSYTVoZU1tN3Nra29fU0VQa2xiRXREWjk1RVd4aUlxbkxOMGoxUWZ4cDA0ODVReWtadEQzVG1ITEd4TEk?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "TV Guararapes",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdGVGVXNGWHkzTmJYd1RnVnppbFdYRFFfbnhVa0R1dW9kTEIyR0wwUjczUFlOaE84Ty1pZURCNWVmNmwtSFRiVUJFRjZfaUlqODRXZWdfN0ZhNW9Oa1V0MGppMW53TlYtVkRDZF90MEE5by15UHdvbWdrX3ZJbDlLa05EeGlvZ3lVYXR6N2x0a25xakNTMVhnMTNpSkI0bFZ4XzRtRmNMVFlqWDFNaU5CRVBfR2FVb3pJa2dsQW42bUoxZmxw?oc=5"
-    },
-    {
-     "nome": "YacoNews",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMV25OQXBRVG5OcEM2WTUwZ2RLLUhUaWJ3SlZrOEowVHFRdnpmaTJsM2RPOFdrc1RSNF93Zzh2OXpURDFYcFg1U2dtVjZEbk1aNGlXM010LThCR2JNRzJOQ3ZpVVdxQQ?oc=5"
-    },
-    {
-     "nome": "Poder360",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXN4NXY1TlNnOUk5Rk4xb1hPZGNvTW9MR3ZITTVCbFpjQk13aWNvM3J6M1pla3FoRDM5NmNjNDVrNk5FdTZDTnptY1NVS0xxaDY0MURsTERmdjR5eE40dTVjeFNOMFZrTU5jRm9hdThqR0ZUbE5QaEtqMVZBMHNEMW5PcEt0Umg5bFZPbmFaYno2dDgwOUtNVlF4SzgzXzVP?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "e041202a1872",
-   "titulo": "Nova lei cria mobilização nacional de 21 dias pelo fim da violência e do racismo contra mulheres",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-10T19:00:00.000Z",
-   "fonte": {
-    "nome": "Francês News",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYklQSmtsOEdwV3FhNm04bFB2REJxQk1KbVpXTmo2TU5Ebkgxc0p6U2Ywc0tGUnJXanF0b0t1VlE5cnZrUVdvLVM0N0x3eWEweHlTVHctam1tbVJQQ2tHUnotcy10VlVITVpkV1BSTG9USndLV24tbXRqdzh6Z0YwQ1VRRV9ib2FHaUd4LVB0NGxnTnJMQ19zREtscXpHRUR0cngyS3A2aDdtRFlTUE4tejU0YVdQeUlMV1VfcG9rX2ZpdUVzNjZLQmtINUc3SWp6S3BuUXRtODlqQlV4SXc?oc=5"
-   }
-  },
-  {
-   "id": "79fa514b30fe",
-   "titulo": "Trabalhadores da limpeza urbana de Maceió protestam por salários atrasados",
-   "tipo": "cobertura",
-   "uf": "AL",
-   "publicadoEm": "2026-12-10T18:14:17.000Z",
-   "fonte": {
-    "nome": "Folha de Alagoas",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTDFpTlZ3MThSeHphQTZ3RnZEQnVxYTZsSDl5TVpJUzhqLVhZcTZRZWZqZE9QR1JkbVFuaV9TWWJ3SjVfc3lUOVZLRU5pREczUnR5T0xYR3FsRzNZUFhHRTZOY2U2dXBIeHV0aUprd0RxckJlTXhBdEZwQ3B2YkVQak9ISlR6aHRNTHdGVjNQMEFLYmpHbC1FU1ZDZUktOGRKRThaakxOSDBxVEVwaTQ2Z0hkN1BZTk3SAbwBQVVfeXFMTVVsakZjQjJfRGtwWERrOVVIZmVNVG5EeGZDX2RVc0xPOURheUVKSV93dE5CMDhLMlJoRThIY2ZWcktwMHlBMWlTQjUzbDZrRWVpRWpab3lEUDVzRmwwMURhbEhwYXl5Q2U1R2VmdThqNnBkQVBQOWM5VVoxdDJBd2E4OTlBT3lxUE5LNzU2cWFMVkZXb2t0R1JtMlBLV0luX1N2X2VGRVUzX2ZwNXZvaEUzRHphT215aXlIdlQ?oc=5"
-   },
-   "cidade": "Maceió"
-  },
-  {
-   "id": "74bdbd67295e",
-   "titulo": "Ato em Aracaju reúne movimentos sociais em defesa do meio ambiente",
-   "tipo": "cobertura",
-   "uf": "SE",
-   "publicadoEm": "2026-12-10T17:30:00.000Z",
-   "fonte": {
-    "nome": "A8SE",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3Jib3Eya2tveUwxcUdaTVZKaUZqQWJkdXMxS08yOV81cjAtY3BKZ0JMMXBYMjM1RnRTeTdHTWJPUVFuSlJCWnp1MDRBR2tCbjdBQ2VBNHFZZjcxMHlwS1Q2NXVqUk9QcEtlVnZiT0pBcDR6akl1M3ZORTVmTHhWSDZhSEdfYm9Gd1c5STAta1Nha1VfbGdzMUJXcW1FNlhCWFBtYkRjb25QMzliQ3dpQXo2WGhZZnFSUDd0MFNGUXEyU2F4Wkg2LXZneGNuaUE?oc=5"
-   },
-   "cidade": "Aracaju"
-  },
-  {
-   "id": "57426c8d994c",
-   "titulo": "‘Sistema cala, floresta grita’: ato em Brasília denuncia violência contra povos indígenas",
-   "tipo": "cobertura",
-   "uf": "DF",
-   "publicadoEm": "2026-12-10T17:15:00.000Z",
-   "fonte": {
-    "nome": "Brasil de Fato",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT2VEdXM1OWtYT2ZDU2hIOExDWlNhTXYwT25hMzBKeXRhdHpkdVFhYzlnc3Z0OTd6UGFYRW5TNy1ibmlHYThtZUJfTGhJcXBwajVfRE9wVFZZRzhqSHdIamtuOGRoQmdJSFB1Znk4MWZMRHloU2pzY1VlbkVLeFlHTS1STWxwWjY2R0MxWnNucUo0dlcwUXV5TGVhTnd3N3dTWTBRQkNDMEZ2YVMtU3BJVjBzVGVlcHItQm1hcmFoLUFWSEpuZEFUeg?oc=5"
-   },
-   "cidade": "Brasília"
-  },
-  {
-   "id": "3f90c92b9003",
-   "titulo": "Apesar de protesto de professores, deputados aprovam projeto que altera piso salarial em MS",
-   "tipo": "cobertura",
-   "uf": "MS",
-   "publicadoEm": "2026-12-10T16:09:45.000Z",
-   "fonte": {
-    "nome": "Primeira Página",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVEY1b1VmUDAxYlN0REZBVDExSEdQTWxTZ0dremY0b3ZSR3AxYTItWkJCWTFtRE1WLUk4U3F3N3RnTWxQZmxOeEgzYzQyRDk4RlZETWRZOUdvcXR5WUFwREFuUmRFLUFlUGYzUHFVY2lKX01DY1NnS2psQm0tcWtBSGFUZXUtUTNLTkhXeko4QkJkTWx5RV9EVGx1V2F2bm5mSjM2SFl4ZEh4SnNMR1Z3ZFp0SHZzNjJCdEZrbmFfWnV5RkJyTHVNaVhB?oc=5"
-   }
-  },
-  {
-   "id": "d312765f3db4",
-   "titulo": "Motoristas de aplicativo protestam contra taxas e cobram mudanças em São Luís",
-   "tipo": "cobertura",
-   "uf": "MA",
-   "publicadoEm": "2026-12-10T15:41:00.000Z",
-   "fonte": {
-    "nome": "O Imparcial",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3U0akVoMmttVXhKM0hrWmhvcy1JMXdGdGlzczUwQzZoOS0zeXlfLWtkejhDbU5yd1hJNGgxUzJQdV8wQkp2MnVsVkNDUFk0R19LZUlYWXRqUks3YlMydGVNT2VBUUlLZnZicFZMd0Frb2RiNnJrLTl5LXJCSWxzODhQbVFiZVZTMXBFbjQtVjVjdnFwZVc5QWsxOXlhZlZsdDU1NVdhVXdGMGFzNGRUOVEwdFNlSFhMc2VlejBB?oc=5"
-   },
-   "cidade": "São Luís"
-  },
-  {
    "id": "49450c0df7ac",
    "titulo": "Estudantes vão às ruas de Copacabana em defesa de Lula e da educação",
    "tipo": "convocacao",
@@ -1808,99 +1383,6 @@
    "fonte": {
     "nome": "Canal MyNews",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2I1MkhjSHBSdV9lc2VLTm1oczFPVDFmN2NSaFhaMGJ2SDhBZDlrRi1zZWVpOVNfRHR0cFBSbzU1UFZCbXplcWR0S3BydFpTTWNaWm1uV1RfWmRpVEJtSElRVG5paHpvLUcwbzZYMHhaUjNBdHdrcTBXZ21lZmE0bTRNa3hGa2VkbTJwVndrTGpxV2pyMUdsUjFUcnZLbFRyS0VOM0hHZF8?oc=5"
-   }
-  },
-  {
-   "id": "a8dff27517dc",
-   "titulo": "Sindicatos cobram direitos dos servidores em manifestação em frente à Prefeitura de Teresina",
-   "tipo": "cobertura",
-   "uf": "PI",
-   "publicadoEm": "2026-12-10T14:26:42.000Z",
-   "fonte": {
-    "nome": "Portal R10",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZUtJdWM3OTJzTzViS3o0V0htblpkMFFlUXIxRmZLdG9hZ21ZdEMwWW41WnFTblBNWmRhNUQtT1hHRmwxbS1VaWd2cHFBWDAyOVp5eVV0dGRkUXJNUE9HLTBFMEhianFlN0dlbzlBVUlFNm1lc09OTFJwc0tLTWxDZmNONmRXMWVScUpQbGZFNnp3eW1YNXhKWmZ2OGNHV1BlUGpuclZsaVdyLVZlN3FpUkJwaUZ4bmhfZ0lnRmJHNk9oTEdEZ0ZqcVBYYmJyT0VRRE5aaHhrRUpEQdIB3wFBVV95cUxOb0xWaXFvU0dKX2p4Sm83aVdsa1Z4QjNjWk9DZ21PNy1RemQ2Wmw0eHlVZEVwcXZGMWRYT01SamdNc3EyQmJTLW10NmlrZ3AtNTdkMXQ3UEdzQXI1c2hmc1FVT1EyczloY29XUHFCOUVDS1VZY1dvN2xrRk8tQWw4QllKQS0wNTk5WE5GeExfVXdLZ3psUy1vaVlYQno1aDBLV1JCMjFHQlBrcDhESWtCc2N1MTZqNW5CYVpJNFRIU0sxeWE4R0x4TFdoYWpPQ21tLVpHRTRhMWFaNGI4UHRr?oc=5"
-   },
-   "cidade": "Teresina",
-   "outrasFontes": [
-    {
-     "nome": "Viagora",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTTVnQ2NNcnk3QVVrUjVCQlFSR3N5UWF2VmlRRGU4TTBLSnhqX2traHpuUkdlUGVTbXdVQ0h4M0ZhOVI4SVA5bkVGelctdktsTDE4cFpjakVLVHJkaDhhSWZyaHJFYnpRQ29weUFzQlVRR2JrRGZSZlVvaHBtV01rdVBSa1dzSEVsM05NWHlEMWlUZFNfY3JjMXBrNFdxVTJOM0s0cWN4V3d2X21mcUM0ZDdjekgwNHpCT3ZqaXRWZ0lEblJXdElQb1dDY3B3dHREREJmTHRpUndEcEpxOFFSWXh5cEpCQzY0RXFJMTJNY2tXd0RsLXdMLTRrMk1iTmtObnVr0gGIAkFVX3lxTE9tWHpNRWpqN0lzQld3MmlENTNIV1RGVm5vVzhZRHBSb1Z0QXJobDJBNmFYeER1Tm11UkVjRGN3RngzcGdlTjZHUFdaVW5aN3hrSTJCQW0yNmo4aXl0SHQ4Ul9VUGlyTTFFVzJtVXZtV2I3TUNicE9PU1dCMUpnMTI5RGk5YWJRZXZFajBnSl9FemczWVh4dTJmdHJjcWNWaXZfaDZfUk1iTERvekZlRkR4bWxkQkEzT29Pa28yekRyVElXQjNqR0ZlMnNVU2ttR0JrWmdjRGRXdHhqbS1WYkFCalJQeEpjRHRySTQxUFd6eHJVd0JhdUtLZUVvYkVBM0NyRDZkMzhGSw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "83d4ab4653a6",
-   "titulo": "Ato em Manaus pede que morte de Julieta Hernández seja reconhecida como feminicídio",
-   "tipo": "cobertura",
-   "uf": "AM",
-   "publicadoEm": "2026-12-10T13:46:35.000Z",
-   "fonte": {
-    "nome": "R7",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY05DQzVEdlQtXzAwNkRHeW5BbUZjU3Y4RUw3ZndSNUJ1Q2JqMmhyRTQ4c2VmSHhoQ00wZHBneS1CeDB6dUhmd3BLdkwtcUZ2Skh2cDNIVVMzZG5KWTQ2Y19wZDFUdnlsVjdMTnZ0MjkyeXdOWENQTlNESVdtT0pSX3dtc21zTnNxTjd2amZNM1Awd1AtSmVzcTlLVnlyRC1FWFJxTmFDN0loZWlJVk1nX01za1pKeWNudGtSdXd4S09yZWlr?oc=5"
-   },
-   "cidade": "Manaus"
-  },
-  {
-   "id": "f4af59ab3396",
-   "titulo": "Povos indígenas cobram demarcação de terras em ato em Natal",
-   "tipo": "cobertura",
-   "uf": "RN",
-   "publicadoEm": "2026-12-10T12:28:44.000Z",
-   "fonte": {
-    "nome": "Saiba Mais",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa29saGE3bmhkRWo3SlJsa2h6bGY2eUNJVnlKUUtYZ3J0TG9wSzNZZ203ZFRCbndKSHpGSmVlaFFZeVBDdWVIVHd1d0VER3gtYkdXNV9RbWh0dC1ueUpvSkFYSnl2YVNKT05ZSGo5TzNBa3B6dFJfU0dTazZZSVY2TnBMMHFPZVNSeUJDSTN1YU45UmZZMFl0dA?oc=5"
-   },
-   "cidade": "Natal"
-  },
-  {
-   "id": "1f52fa11a565",
-   "titulo": "Indígenas protestam contra queimadas na Amazônia em 15 estados do Brasil",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-10T10:00:12.000Z",
-   "fonte": {
-    "nome": "bra1.com.br",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRnZsTU9tOHJscDlrRTNtNkZENi1WSE1KWWxCeTRKUW9UNEt5WnZmUGdSa25HTU1NT3ZzLVZ5WVVBbWo0MS04WkVuVWJBR2o4OHdPUEtaanZCU2lMNFBtaFlBZ0QzYzYzVjA4R05sSkEydjdhcXlJY2Z0d2l3VnpEd0REdVNETi11ejZLOG1rNHd5YlhIMVhFRy0xS2hUbDZ2TXVwY3JmR29HRmxIMXZKSzR3?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Ilhéus Eventos",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSl9mWi03LWdUUjlQT3FSS21oUVU0cXVXdGJHbzBxYjFqUFlPUG1NUnNfcTNQNjlubmlwOFdHX0hNN3VIa2JteVc4UnFLUWNKX2gwRzRock41MzdqSXRscGFkUGt3ckt1SnZNd3l4QzNxVTNadkFfSXA0UDZjOUhoQlBUTThtMGpUd2NBRFdxVUk2ME5BY1hCZUJBc2podlVIakd4T1pRY2ZSMXVXOUJ5eVIzQks?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "5e6355bdcf5a",
-   "titulo": "Bancários realizam ato em Natal contra privatização de bancos públicos",
-   "tipo": "cobertura",
-   "uf": "RN",
-   "publicadoEm": "2026-12-10T08:00:00.000Z",
-   "fonte": {
-    "nome": "Portal Diário do RN",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWVE4V0ZNRTNwMDl1a1VmMmY3Y0I1SDRNWTRfcGRnRk5wTDNQMG5ZZEQwRXdRcGxyb3lwSHM4YkQwbVQ2ZDBfbXpKb3Y2ZEh4TTJVdzBRVW01ejFORWpFZ3lpZVpJMFp2UFNWZExVWXdROUQ1NWdCaGlvUHoyVkxhRVVCZjlZdnhocEZHVGp1bnlOWHc3UUprVVVGcG5VZw?oc=5"
-   },
-   "cidade": "Natal"
-  },
-  {
-   "id": "7362412a1f95",
-   "titulo": "Janja defende mais mulheres no STF em ato contra o feminicídio",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-10T08:00:00.000Z",
-   "fonte": {
-    "nome": "Correio Braziliense",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVkhsclByX2lWUUt5Y1JJcjlMcV9kN1pOOTZyM21fWXdkdFpNajFxSE9Ya25kajVhc1lSMVNFWV9OLVlITklPYnVqdXRHejduc2dNNi1JRTNGQTZXSW1hUWZGZzF3Y1lfaHk2ejg5VDJ6MTI2RVJKaXFRekxqR0toczNjN3RhU3R5TzRGM3JiM2xEelRKM1BIc01sNGZwTWpKMGR3NGYzMmYyWWZTVGJ4SUZCZWRVU1N3TzRXUlQ0eEFCTkJwOUdF0gHMAUFVX3lxTE5jNmJiVXFSY0w2bFlJbTc5TmNqa1ZLbE1BeTdDOEkzQ3pVUE9vUUxJNEV5bTNLaTBtMllLVWZJcHN2YnVjT2Vrd2FIZVZEaDRCVVlFUmNrWFRLc0JnbTllYV9uOTYtRXlKVEVjVEdPai1PT0k3OVAyMFFpRkJvbllPMk5JY0VFb0ZGbVBHU1dNRVMzMXduSi1aWG96aEZUUE84c3RiVUZjc3VVSm9mWUQ1cjV4LW56Q2o1X09iM2ptWnhsSGFfMEhSaG1PMw?oc=5"
-   }
-  },
-  {
-   "id": "810d2d1c05b4",
-   "titulo": "Milhares ocupam Copacabana em ato pela democracia e em apoio a Lula",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-10T08:00:00.000Z",
-   "fonte": {
-    "nome": "Coluna do Meio",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYnVIYTg3b0tlTDk4b2xHa0NXdEhfUWZkR3RKeXpvc3MyUmNnUV8yVVp4ZmN1UlFoUTRyWGNLOTVnMjdPeDJSTnNyOWtYb1FsM3dpSnhHeXQxUjZrT05DZUU4cWtoc2hfaHh0dlE1TEliZWYyYVZBb1dKQlZkYlZEX21qQzNPbXhBUlN6Ymx5bWVfQkQ2MDBsQmFhdFBRYjVmbzdWTUVld3o3MHM?oc=5"
    }
   },
   {
