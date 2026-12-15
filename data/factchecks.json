@@ -1,10 +1,11 @@
 {
- "updatedAt": "2026-12-14T14:36:23.508Z",
+ "updatedAt": "2026-12-15T14:13:48.371Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 404"
   },
   {
    "name": "Agência Lupa",
@@ -33,6 +34,103 @@
   }
  ],
  "items": [
+  {
+   "title": "Vídeo tira de contexto falta de água em Aracaju para culpar governo Lula",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/15/video-tira-de-contexto-falta-de-agua-em-aracaju-para-culpar-governo-lula",
+   "source": "Agência Lupa",
+   "date": "2026-12-15T13:53:48.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Racionamento foi adotado pelo governo de Sergipe diante da estiagem e da queda no nível da Barragem do Poxim; distribuição é feita pela Iguá"
+  },
+  {
+   "title": "É falso que governo federal tenha reduzido imposto de importação sobre botijões de gás da China",
+   "link": "https://www.estadao.com.br/estadao-verifica/e-falso-que-governo-federal-tenha-reduzido-imposto-de-importacao-sobre-botijoes-de-gas-da-china",
+   "source": "Estadão Verifica",
+   "date": "2026-12-15T13:39:52.000Z",
+   "rating": "FALSO"
+  },
+  {
+   "title": "Mensagem com alerta policial sobre ‘saidinha’ de presos no fim de ano é falsa",
+   "link": "https://www.estadao.com.br/estadao-verifica/falso-mensagem-alerta-saidinha-presos",
+   "source": "Estadão Verifica",
+   "date": "2026-12-15T12:00:09.000Z",
+   "rating": "FALSO"
+  },
+  {
+   "title": "Vídeo em que Lula diz que Estados estão ‘quebrados’ é de 2016",
+   "link": "https://www.estadao.com.br/estadao-verifica/video-lula-estados-quebrados-2016",
+   "source": "Estadão Verifica",
+   "date": "2026-12-15T11:29:59.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "Vídeo que mostra Paulista lotada não é de manifestação contra Tarcísio e Nunes, mas de ato pró-Lula",
+   "link": "https://www.estadao.com.br/estadao-verifica/manifestacao-paulista-contra-tarcisio-enganoso",
+   "source": "Estadão Verifica",
+   "date": "2026-12-14T22:41:02.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "É falso que Lula foi impedido de ficar em hotel de Trump durante o G20",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/14/e-falso-que-lula-foi-impedido-de-ficar-em-hotel-de-trump-durante-o-g20",
+   "source": "Agência Lupa",
+   "date": "2026-12-14T20:11:42.000Z",
+   "rating": "FALSO",
+   "summary": "Presidente escolheu outra hospedagem por questões logísticas; outros chefes de Estado também não ficaram no hotel"
+  },
+  {
+   "title": "É falso que China comprou maior empresa de gás do Brasil",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/14/e-falso-que-china-comprou-maior-empresa-de-gas-do-brasil",
+   "source": "Agência Lupa",
+   "date": "2026-12-14T19:12:23.000Z",
+   "rating": "FALSO",
+   "summary": "Vídeo distorce participação de uma companhia japonesa na Bahiagás com uma suposta compra da empresa pelos chineses"
+  },
+  {
+   "title": "Lula não confessou que PT quebrou o país nem propôs cortes de benefícios",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/14/lula-nao-confessou-que-pt-quebrou-o-pais-nem-propos-cortes-de-beneficios",
+   "source": "Agência Lupa",
+   "date": "2026-12-14T17:49:33.000Z",
+   "rating": "FALSO",
+   "summary": "Vídeo em que presidente critica política econômica gravado em 2016 já foi desmentido e voltou a circula"
+  },
+  {
+   "title": "Vídeo que afirma que Pernambuco foi devastado por tornado em 13 de dezembro de 2026 utiliza imagens de outros países",
+   "link": "https://www.boatos.org/brasil/pernambuco-foi-devastado-por-tornado-e-temporal-em-dezembro-de-2026.html",
+   "source": "Boatos.org",
+   "date": "2026-12-14T17:42:56.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Boatos.org Boato – Um vídeo afirma que Pernambuco foi devastado por tornados e temporais em 13 de dezembro de 2026, com imagens de cidades destruídas e fenômenos climáticos extremos. Análise Um vídeo publicado no YouTube afirma que Pernambuco foi devastado por temporais e…"
+  },
+  {
+   "title": "É falso que Raúl Castro tenha morrido aos 95 anos em dezembro de 2026",
+   "link": "https://www.boatos.org/mundo/raul-castro-morreu-aos-95-anos-em-dezembro-de-2026.html",
+   "source": "Boatos.org",
+   "date": "2026-12-14T17:41:12.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – O ex-presidente cubano Raúl Castro morreu aos 95 anos em dezembro de 2026, segundo uma imagem que anuncia seu falecimento com as datas 1931–2026. Análise Uma imagem que circula nas redes sociais anuncia a morte do ex-presidente cubano Raúl Castro, com a…"
+  },
+  {
+   "title": "Foto dos olhos de Lula é manipulada para fazer parecer que presidente usa máscara",
+   "link": "https://www.estadao.com.br/estadao-verifica/moacir-se-passa-por-lula-foto-recente-mostra-pessoa-usando-mascara-falso",
+   "source": "Estadão Verifica",
+   "date": "2026-12-14T17:34:55.000Z",
+   "rating": "MONTAGEM"
+  },
+  {
+   "title": "Vídeo enganoso mostra falsa crise do turismo em Porto Seguro",
+   "link": "https://www.estadao.com.br/estadao-verifica/praia-com-baixo-movimento-nao-significa-que-turistas-estejam-abandonando-nordeste",
+   "source": "Estadão Verifica",
+   "date": "2026-12-14T16:36:06.000Z",
+   "rating": "ENGANOSO"
+  },
+  {
+   "title": "Para deslegitimar eleições, empresário espalha vídeo enganoso de transferência de votos para Lula",
+   "link": "https://www.estadao.com.br/estadao-verifica/enganoso-video-prova-transferencia-votos-nulos-brancos-lula",
+   "source": "Estadão Verifica",
+   "date": "2026-12-14T14:52:43.000Z",
+   "rating": "ENGANOSO"
+  },
   {
    "title": "Nikolas Ferreira não fez postagem contra ‘clã Bolsonaro’; vídeo antigo foi manipulado",
    "link": "https://www.estadao.com.br/estadao-verifica/nikolas-ferreira-nao-fez-postagem-contra-cla-bolsonarista-publicacao-antiga-foi-editada-com-ia",
