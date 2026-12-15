@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T06:39:44.365Z",
+ "updatedAt": "2026-12-15T14:26:44.197Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,13 +21,13 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 33,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 39,
+   "manchetes": 40,
    "atos": 0
   },
   {
@@ -39,170 +39,170 @@
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 55,
-   "atos": 1
+   "manchetes": 53,
+   "atos": 2
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 63,
-   "atos": 17
+   "manchetes": 65,
+   "atos": 14
   },
   {
    "busca": "CE",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 50,
+   "atos": 1
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 59,
    "atos": 2
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 54,
-   "atos": 2
+   "manchetes": 36,
+   "atos": 1
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 48,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 42,
    "atos": 1
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 55,
    "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 66,
+   "manchetes": 68,
    "atos": 2
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 66,
-   "atos": 2
+   "manchetes": 65,
+   "atos": 3
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 62,
    "atos": 2
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 39,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 62,
    "atos": 0
   },
   {
    "busca": "PE",
    "ok": true,
    "manchetes": 61,
-   "atos": 0
+   "atos": 1
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 43,
+   "manchetes": 46,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 44,
    "atos": 3
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 66,
+   "manchetes": 56,
    "atos": 3
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 67,
    "atos": 3
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 32,
+   "manchetes": 34,
    "atos": 1
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 57,
-   "atos": 2
+   "manchetes": 51,
+   "atos": 1
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 57,
-   "atos": 9
+   "manchetes": 60,
+   "atos": 10
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 37,
+   "manchetes": 22,
    "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 38,
+   "manchetes": 26,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 58,
    "atos": 2
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 54,
    "atos": 6
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 62,
    "atos": 9
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 48,
-   "atos": 3
+   "manchetes": 54,
+   "atos": 2
   }
  ],
  "eventos": [
@@ -215,7 +215,7 @@
    "uf": "RJ",
    "cidade": "Rio de Janeiro",
    "data": "2026-12-15",
-   "publicadoEm": "2026-12-14T09:02:02.697Z",
+   "publicadoEm": "2026-12-15T09:02:22.094Z",
    "fonte": {
     "nome": "Esquerda nas Ruas · Comitê Popular",
     "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-rio-de-janeiro-rj-concentracao-no-predio-do-relogio-em-alc/"
@@ -1085,6 +1085,58 @@
    "data": "2027-01-12"
   },
   {
+   "id": "eb62618696b5",
+   "titulo": "Servidores do BRB fazem manifestação e pedem ajuda do governo federal.",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-15T13:40:00.000Z",
+   "fonte": {
+    "nome": "Metrópoles",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbDdFWVZGNGJQdFFNTGo0a0FiVVVSSDNOUG1LLWtBSXNwaFZRdWNDUXBESDJ3R19OckhVeU53UXZjMHZZQkVQRkZ5N2Qwd2xFTTRoWnBkZHRDVld6dlpkdEtpa0J0aldMYlFMaExZMjAtZEZPeVFCUk5jM2pPRUZmdXl4RlVRU1FhZGV6ejZDYnJnQndvejZEWDE3SU5wQk5idzIyS2ZYR1pUM08tZnZhX0s4ckI1b0xlT293?oc=5"
+   }
+  },
+  {
+   "id": "51f90ccc0c45",
+   "titulo": "BYD cancela contrato com terceirizada após protesto de trabalhadores em Camaçari",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-15T13:21:15.000Z",
+   "fonte": {
+    "nome": "Ilhéus Eventos",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTWtaVkpqaWNzcU1sUUZzNEh3UDBoSGNqV2p2YnpoQ3dfMTlDU3REMFAtUFMxMGRrNmhPakhHMTUzMnpOMnhvanhKSDJjc3hhampSN3FvX2VIbEpUdXhTUHpCanJPV3ZVRHJXOGxDMGFQVzl6SGJtMHc2Sk9rMmQwU0pUVEQ1YS1wbVN2YW5kNnhjUmtEd1RqbFFlRE9Ua3pKdVNQTUpRdElXZzNzWW5nMzd5STBtdHVsbzBTNFV5OWNrRTQ?oc=5"
+   },
+   "cidade": "Camaçari"
+  },
+  {
+   "id": "be92571a1167",
+   "titulo": "Coren realiza ato em Goiana após agressão a técnica de enfermagem durante plantão",
+   "tipo": "cobertura",
+   "uf": "GO",
+   "publicadoEm": "2026-12-15T12:40:00.000Z",
+   "fonte": {
+    "nome": "Blog do Magno",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTVoY0NKdDNkSW1Vd3k0NkF4SVhmQ2F4Sjg2QW1KTG5KSmJqT3k3ekY3T0tPT1ROY3FpT1NKY3hqN1pYU285UEJMNl9IYVdSS1lvUGZJcWdJZGR5YlFGY0xnSVFHMmJicF9PbHQ3OFc2bE11cGI0YXgxdXB6NDhPM1NNc0ZWSHJEWUFUY2s4Zzc5RHZ5SmFGb0VfSGlTR21QSWg2bFF6bVFsSVE1aWc?oc=5"
+   }
+  },
+  {
+   "id": "263ac0e8a048",
+   "titulo": "BYD rompe com empreiteira após protesto de operários chineses em Camaçari",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-15T11:41:52.000Z",
+   "fonte": {
+    "nome": "Estadão",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSUtkRDNnZjYtb1dJSGFTZUdTUlFIZ2Z5VTdBV2xhS09YdldKVDhobVBiVlFSenFrbDNvQTJGSDB2c053YXZ3ODAzQ3JVQ1dSVjFETk45ekFhX00wQmh1U2liT1U4VTZvbUZ0dGVYSUI2MUtHazQ5dmdESDJTNFJjUnA0LUduV1pya1hYbzdwWFc5Qng3aE9FOTZuN09NcGIxaEV1c1o1akwwT010VXVWRnVkaWF5Uy04QjdXYy1yWlNBQWtSMTBMN1lhNGQ1VUR4aE1hUNIB2gFBVV95cUxQYlZLRUpMLTV1OGFFZi16dVFCZWljWDlpbjdNeEI4bk5VcThVSnJVenVXa3NHUUl3NTZ0LVI1OGJNTkhaT29SREw1ZGlTdzhwdmZ1ZXRTRVVhN3RqZGFKZnN6dW9WRl9RVXdlVGZHZG5IMDBpRjNTX1lzQm1tTnQ3aEJCa3l4NXUwSEctdWlfTHZ3VUR3aEg3ZTZfUEU0bFNna0UyMXFCdzdUVmNSWWt6alBmNDd4b0h2S3FVY3dDYWU0NFlyb0ZiUHNuUGVWcy1iaUg2cGJKMU0zUQ?oc=5"
+   },
+   "cidade": "Camaçari",
+   "outrasFontes": [
+    {
+     "nome": "oecojornal.com.br",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWNhQVpiNXl1VGd0V0F4Y21GWkJyQm9NcDhSV3hLYWZpS1ExcW9lNzFLRFRjN09tZlBvSGdHdWU4RDhPc1MxS2dNMS1UZTdLNC1KWTRwOGJOcWVHZHR0SlZpLVIwbE90QkQ2bFBlT1E2QXk4VHNmeXVCMjVnbEx6OFN3?oc=5"
+    }
+   ]
+  },
+  {
    "id": "6aa1a0aebe5c",
    "titulo": "Manifestantes protestam em Juiz de Fora contra aumento da passagem",
    "tipo": "cobertura",
@@ -1178,6 +1230,18 @@
    "cidade": "Belo Horizonte"
   },
   {
+   "id": "4276b3d83cec",
+   "titulo": "Morte de motoboy em acidente com Porsche mobiliza colegas em manifestação por justiça em Uberlândia",
+   "tipo": "cobertura",
+   "uf": "MG",
+   "publicadoEm": "2026-12-14T15:07:46.000Z",
+   "fonte": {
+    "nome": "G1",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdHllWE9TUnZTZWprYzdSLTY3VUZIUHJWaTB2bm1nUTRXZ3U2X0tWUHVIcnZhMk1uSGlTWXByMnZjR0ZWSUtrZFFQc1ZHUTY2T2o3TkxRM3R2TzB5NGpGRU9takZrZkR6dGphVmpxSjFGekRqYW9vdUhWVmR6Xy1kTVl3UU1ELXhaVDk2UW9ZU3RzS0U5X3RoODBtUFBmQUtmczQ4a01sVjQ3ZzdzMnRnSWtkMFVXT1JTZlA1cTJMUkttamV2OFhZb0JpVzA0elk1OVpBamVLTjNWNkNZbnVGUjQwZWNPR2l5bHhEOV85WUtYeFRLa2wzTnpB?oc=5"
+   },
+   "cidade": "Uberlândia"
+  },
+  {
    "id": "dba850b48e88",
    "titulo": "Laklãnõ-Xokleng protestam contra o marco temporal e exigem julgamento presencial no STF",
    "tipo": "cobertura",
@@ -1199,6 +1263,18 @@
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdUxPakxnOG5XZHRQMldzMEt3TWNjTDd1OVdKZVdueTEzdDViOGpQMW5qSzBWRTVhbHJKVkMwSmFQcGc3cVRoNXFBdHFpUExFZlY1SUUyeElWRllFcGdOR1VRUy1YbnlKU3lqcXU5WW0zLVBYeGRDejVJcG0wOW9ZZmdadjU4a1hzR3ltb3lPUjBpRnVWa1ZORU9NY2NWNnE4WEtxSy10R3BuQ2hXMzNYcw?oc=5"
    },
    "cidade": "Camaçari"
+  },
+  {
+   "id": "b12547ca69d3",
+   "titulo": "Brasil: Ato na Paulista pede fim das privatizações em São Paulo e cobra saneamento e transporte",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-14T06:13:56.000Z",
+   "fonte": {
+    "nome": "Prensa Mercosur",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYmp1ZDRTVnMwSnZPeXd1b0tkX3JCVnVTV3N4RFlPbzVSX2JlMDdzbDY2SlZPYzdMclEtdUlmWVp2czFaZldBYUs4T0h6ZTM5YnZRUXE1YU1uM25Jdm9tbUk2N2JiN19TbzA2UHIxNHNBcEhZLXl5SUZqVTAwVmZoVlpqdmtETlhPU0taakF4QUtEamxrTkZFVWxGRWhZWVJ3Ml9wV0hHY3FOX1k4dnpSQjJzTk1nM0sxRWJNZWFyX1l5R00xUjhpVk5jRmxqdw?oc=5"
+   },
+   "cidade": "São Paulo"
   },
   {
    "id": "fa23f2a10b05",
@@ -1230,14 +1306,6 @@
    },
    "outrasFontes": [
     {
-     "nome": "Jornal Metropolitan",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTkzZDVjSEN4X2hrV2diMThNcVdkNTM3RVYwMVN2UnUwRjUtMkIxcW9sWkFCZGF3UDQ4UDZuTzBFeXUyN0JWSVc4R0g3eGFkQXV2R0ZVMC1rUHF2LVBDcHhsdW5ZcEkzRWI2TUdYMXFVR0dMMzhpbXo0RnJDSXExSEhZcGZEVjdBLXlvV3hQM0hOTkEzYmlaMQ?oc=5"
-    },
-    {
-     "nome": "Diário do Estado",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcDluMnFaQkM2dHk4VDhZTFFkcW5kOVVXaEsydFRwbU1OaURjNVNXNWVqNm91US16Ym5ELVNSQjFLQjF5T3dJY2Y3S2JrSGlRaGxXcC1HWkZJQUdpY3BGUnNZMXZGZWg3UG5Kb1BXME9URmIyX0FKLUZsajU5b0ZuWjNOVlJYRVJ4MF9HVXNyVmNscDhYNXc?oc=5"
-    },
-    {
      "nome": "Rádio Itatiaia",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT1pPVHBBMkUxeExyTmtsQndSZHNpdFE5Tnh0aHZseUpWVXB3RFZvQmZuUWlvam1Vb1Q0eWlpcFNpTXU4N2ZCVkFKMWxuZEdOeVBVamFMaW1aLU5wUWdxTFFWYnVVU3BHX1VUV3N6RjRNeFpENVJiUDdlUjlDN1VfV1JaODZqTzA3bXh2Ukp1RFgtbDA3NjgtSXRyVlh2cVZVZ1QwVzg2Qy1OdVR6WFFSb2NFaVE3Vm0wcFNSNUVGdExVZlBoNGRiXzVQYTRlOTN5?oc=5"
     },
@@ -1248,6 +1316,14 @@
     {
      "nome": "Bahia Notícias",
      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRUhWazNieEw0TVhMeXYxa0xoaWRWdzBpREJUMHpReTV5TFRHZ1RqdXl0bWFmVkR2bllER3gtMk92d1dXajlSVkQyR2RaXzdhLUN0eGpPRVVMb0dualNQRWlFM0JQYUstN2U1NUx1OXJQWU1VQXdyTzBUdlBPdlltN3RBX0hTR3ZBMHB4aHJLM05OSEFNNDdFMTNEdEVjQnRpRDQtRnhRTGlQaC1MZ3dqcEZ6WktFclJ1ZTdYOWV2UXlka2xpVlA1SDltQnFYX3JZWDQ0cVZRMTIyaW0zR3pUci1xY0liNjc5bDZwUDNDSzlpRHRiLU82Ym9PNjc2ekZGY3RVYQ?oc=5"
+    },
+    {
+     "nome": "Portal VV8",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOenVIR01fMElUYVN5SWsyb3UwV182YUFNeHg0X0F0T2k2QS1uMUUyN0NmbS0tNjVWOWJKeTk4Wm5EOFg1TEZOcGRSYVdLd044MFdXbkFiUlBIQmtPd3J1V2hkcGdpNk5xczZPcm1ZZnM4V3BCZWJIY1duaER0MjFETHNhVFNadkxZY0w0LWdZSzkyZ0NoSDdpRmFEbHJ2ejB4MTVhQVlhQ0R5UXRRVlE?oc=5"
+    },
+    {
+     "nome": "Notícias Automotivas",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdUtEeFU3YmstZEFlUmhyb0NQY3J4U0hZV3YyTUVjMk9HNElKNm9INHBHQ1JXWHBkNU5sR1QwdGg4N1o0RFJuT2JrM2RlMEw5alA1QlRtVm5FM24zX2g0bnZxZjU4Y01oM2ZlaXBUV2FWQ1ZwOENzQ2MwLUdXSGQ0R2FuNDduSnpuUTNBbmdQZ01MSHVIYlNRS1BpRXNHV0M2ZkxYTWlSemo4bmo0dWhUZWFRbm1hV3dkQzhDc2psOFFqT1dXcjc5YWZRSi1VVTZjVXRVWS1VRUVMZXZPUUxQTVozd3JWaGVQNzlpUmdFN1JraGtnb0FmZktXT1Vfb0dnaVhFMlZQbWxGZw?oc=5"
     }
    ],
    "cidade": "Camaçari"
