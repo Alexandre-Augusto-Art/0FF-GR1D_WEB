@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T14:13:48.371Z",
+ "updatedAt": "2026-12-16T08:44:12.355Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -34,6 +34,69 @@
   }
  ],
  "items": [
+  {
+   "title": "O Governo Federal criou um imposto de 10,5% sobre a água?",
+   "link": "https://www.e-farsas.com/o-governo-federal-criou-um-imposto-de-105-sobre-a-agua.html",
+   "source": "E-farsas",
+   "date": "2026-12-15T21:18:49.000Z",
+   "rating": "CHECAGEM",
+   "summary": "É verdade que a reforma tributária proposta pelo Governo Lula criou um imposto de 10,5% sobre a água mineral? A alegação surgiu nas redes sociais na primeira quinzena de dezembro de 2026 e afirma que o Governo teria criado uma faixa de imposto para a água mineral engarrafada,…"
+  },
+  {
+   "title": "É #FAKE que vídeo de briga de funcionários em refeitório foi gravado na fábrica da BYD na Bahia; cena ocorreu na Rússia",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/15/e-fake-que-video-de-briga-de-funcionarios-em-refeitorio-foi-gravado-na-fabrica-da-byd-na-bahia-cena-ocorreu-na-russia.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-15T21:08:10.000Z",
+   "rating": "FALSO",
+   "summary": "Conteúdo associado à briga em refeitório de Camaçari circula desde 2019, anos antes de início da operação da montadora na Bahia Reprodução Circulam nas redes sociais publicações exibindo o vídeo de uma briga de funcionários de uma empresa em um refeitório. As legendas alegam…"
+  },
+  {
+   "title": "É golpe vaquinha que pede doações para Dona Bruna após suposta perda dos dois braços em acidente ao pintar igreja",
+   "link": "https://www.boatos.org/brasil/dona-bruna-perdeu-os-dois-bracos-pintando-igreja-e-precisa-de-doacoes.html",
+   "source": "Boatos.org",
+   "date": "2026-12-15T20:15:12.000Z",
+   "rating": "GOLPE",
+   "summary": "Boatos.org Boato – Uma mulher chamada Dona Bruna teria perdido os dois braços após cair de um andaime enquanto pintava voluntariamente uma igreja e precisa de R$ 140 mil para comprar próteses e manter a moradia com as filhas. Análise Uma campanha divulgada nas redes sociais…"
+  },
+  {
+   "title": "Vídeo que mostra soldados israelenses jogando água em criança palestina foi criado por inteligência artificial",
+   "link": "https://www.boatos.org/mundo/soldados-do-exercito-de-israel-jogam-agua-em-uma-crianca-palestina.html",
+   "source": "Boatos.org",
+   "date": "2026-12-15T20:12:58.000Z",
+   "rating": "FEITO COM IA",
+   "summary": "Boatos.org Boato – Um vídeo mostra dois soldados do exército israelense jogando água no rosto de uma menina palestina caída entre escombros durante o conflito em Gaza. Análise Um vídeo que circula nas redes sociais mostra dois homens vestidos com uniformes militares…"
+  },
+  {
+   "title": "É falso que vídeo de briga entre trabalhadores mostre protesto na fábrica da BYD na Bahia",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/15/e-falso-que-video-de-briga-entre-trabalhadores-mostre-protesto-na-fabrica-da-byd-na-bahia",
+   "source": "Agência Lupa",
+   "date": "2026-12-15T20:05:12.000Z",
+   "rating": "FALSO",
+   "summary": "Gravação foi feita em setembro de 2019 em um canteiro de obras de uma usina de gás na Rússia"
+  },
+  {
+   "title": "É falso que Trump prometeu ‘presentão’ ao Brasil no Ano Novo",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/15/e-falso-que-trump-prometeu-presentao-ao-brasil-no-ano-novo",
+   "source": "Agência Lupa",
+   "date": "2026-12-15T19:56:47.000Z",
+   "rating": "FALSO",
+   "summary": "Não há registro de anúncio ou declaração do presidente dos EUA sobre o suposto presente ao Brasil"
+  },
+  {
+   "title": "É #FAKE que vídeo mostre macaco Punch ao lado de orangotango de pelúcia em 'velório'; cena foi criada inteligência artificial",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/15/e-fake-que-video-mostre-macaco-punch-ao-lado-de-orangotango-de-pelucia-em-velorio-cena-foi-criada-inteligencia-artificial.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-15T17:11:07.000Z",
+   "rating": "FALSO",
+   "summary": "É #FAKE que vídeo mostre macaco Punch ao lado de orangotango de pelúcia em 'velório'; cena foi criada inteligência artificial Reprodução Circula nas redes sociais um vídeo que supostamente mostraria o velório do macaco Punch, que morreu na última sexta-feira (11). É #FAKE.…"
+  },
+  {
+   "title": "Governo Lula não debate aumentar idade mínima da aposentadoria para 67 anos no próximo mandato",
+   "link": "https://www.estadao.com.br/estadao-verifica/governo-lula-aumentar-idade-aposentadoria-67-anos-enganoso",
+   "source": "Estadão Verifica",
+   "date": "2026-12-15T14:32:21.000Z",
+   "rating": "CHECAGEM"
+  },
   {
    "title": "Vídeo tira de contexto falta de água em Aracaju para culpar governo Lula",
    "link": "https://www.agencialupa.org/verificacao/2026/12/15/video-tira-de-contexto-falta-de-agua-em-aracaju-para-culpar-governo-lula",
