@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T08:50:58.405Z",
+ "updatedAt": "2026-12-16T19:28:17.378Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,191 +21,205 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 36,
+   "manchetes": 42,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 42,
-   "atos": 0
+   "manchetes": 49,
+   "atos": 1
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 30,
-   "atos": 0
+   "manchetes": 39,
+   "atos": 1
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 55,
    "atos": 2
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 61,
-   "atos": 16
+   "manchetes": 62,
+   "atos": 19
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 62,
    "atos": 3
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 58,
    "atos": 3
   },
   {
    "busca": "ES",
    "ok": true,
    "manchetes": 51,
-   "atos": 2
+   "atos": 1
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 45,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 37,
+   "manchetes": 48,
    "atos": 1
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 57,
    "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 68,
+   "manchetes": 71,
    "atos": 2
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 66,
+   "manchetes": 65,
    "atos": 3
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 55,
-   "atos": 3
+   "manchetes": 48,
+   "atos": 4
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 50,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 63,
    "atos": 0
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 56,
    "atos": 1
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 43,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
    "manchetes": 44,
-   "atos": 4
+   "atos": 5
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 62,
-   "atos": 5
+   "manchetes": 64,
+   "atos": 12
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 66,
+   "manchetes": 64,
    "atos": 3
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 48,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 36,
-   "atos": 1
+   "manchetes": 45,
+   "atos": 2
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 56,
    "atos": 1
   },
   {
    "busca": "SP",
    "ok": true,
    "manchetes": 62,
-   "atos": 13
+   "atos": 16
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 29,
-   "atos": 0
+   "manchetes": 42,
+   "atos": 1
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 27,
+   "manchetes": 44,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 56,
-   "atos": 5
+   "manchetes": 54,
+   "atos": 10
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 52,
-   "atos": 8
+   "manchetes": 54,
+   "atos": 9
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 71,
-   "atos": 22
+   "manchetes": 81,
+   "atos": 30
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 54,
-   "atos": 3
+   "manchetes": 56,
+   "atos": 2
   }
  ],
  "eventos": [
+  {
+   "id": "40ddfaed7239",
+   "titulo": "Passageiros da Linha 15-Prata do Metrô de São Paulo realizaram uma manifestação na manhã desta quarta-feira (16), por volta das 6h47, em frente à estação Vila União, na Zona Leste da capital. As imagens mostram…",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-16T10:30:24.000Z",
+   "fonte": {
+    "nome": "Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUFRteWg3NVNIdlVnMGRzVW1PWXBwN01GVjZudDY5bUFNM20xWDdXdTVRU1JTS2tLN2tOeTlnSDlweWlMNWFJWXJ5MnBSVVZ0d0hhZkN1eFBjVTNhVlZjQXJBYzN1TmdOam5MSm9UNHh0X252T0FmdDZoNWFGbk5fRDhlMTdMVE50bzdWaG5ydVF2LU56NFFUSHNnczJXTDU3eGpmclAwR0FQeWZOUjctM3hNTV9UNDRNUUNnT3YteS1VZjJjMEJNcjJjSmhLdFFvaHVPZWdBb2FzWkFXbFdVOG5ldVBIUnIteFZReFJEVjE?oc=5"
+   },
+   "cidade": "São Paulo",
+   "data": "2026-12-16",
+   "hora": "06:47"
+  },
   {
    "id": "386e287c6271",
    "titulo": "Sem recursos de editais, trabalhadores da cultura do DF organizam ato nesta quarta (16)",
@@ -419,6 +433,35 @@
    ]
   },
   {
+   "id": "806e008f848b",
+   "titulo": "SINDJUS realiza novo ato pela derrubada dos Vetos 45 e 17 e intensifica pressão para sessão do Congresso Nacional desta quinta-feira (17/12)",
+   "tipo": "convocacao",
+   "uf": "DF",
+   "publicadoEm": "2026-12-16T18:15:55.000Z",
+   "fonte": {
+    "nome": "Sindjus-DF",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTy1RUVY1Y2hYMFA5NDFJYUJYYjVJeVMtV213NEQ1UjJwVmtWcGtLc0hMcDRka3kySHZ6OXprb3RWZEJtOTBnWXNFOGozaGJqZW5rSW1Ndnk5OG5LQ3dyZ01UTFBuRVJCWWFPNHNCS3ROLUdGX1dHV1BNaWt0M3U5WTRlRm1ydWpMSXA5T3JkOUNOakxfVmdacF8zU1VXWmllQndtdUVqbVdTWGE4Nm9pMUxNNF9KbmNQT2JWUXlfUGVqV0NkMXplNHR6dVZXbzRWZ0ZWZDc1YUxFYWthVVpPMGRMTGU2SHMtQjY4cHlUZ1N3U2Q4MEdZ?oc=5"
+   },
+   "data": "2026-12-17"
+  },
+  {
+   "id": "07b92a495169",
+   "titulo": "O Sindicato dos Trabalhadores em Educação de Alagoas (Sinteal) realiza uma manifestação em defesa da educação pública de Maceió nesta quinta-feira (17), às 18h, no Parque de Natal, localizado no bairro de Jaraguá.…",
+   "tipo": "convocacao",
+   "uf": "BR",
+   "publicadoEm": "2026-12-16T12:39:43.000Z",
+   "fonte": {
+    "nome": "Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHMTVWRHl1dGU1UkkzOC0tWmNQT0M5cEZXcnRhUjU5bTg0d0dNQnlVLXN1S0Z6U21UYnRqV1pWMjk3OHU5MHRSWUQ5S2NlcUlvWXc?oc=5"
+   },
+   "estados": [
+    "RN",
+    "AL"
+   ],
+   "data": "2026-12-17",
+   "hora": "18:00"
+  },
+  {
    "id": "enr-api-316fef03-71ae-4924-b1a2-2b3028df2ae2",
    "titulo": "Natal Solidário: marmitaço na Cozinha Popular Savoy",
    "tipo": "convocacao",
@@ -488,6 +531,24 @@
     {
      "nome": "Post do MST Bahia",
      "url": "https://www.instagram.com/p/DgZw6F5BVul/"
+    }
+   ]
+  },
+  {
+   "id": "c28b9554adb2",
+   "titulo": "Sem previsão de pagamento, servidores estaduais do RN convocam protesto pelo 13º salário para sexta-feira (18)",
+   "tipo": "convocacao",
+   "uf": "RN",
+   "publicadoEm": "2026-12-16T13:42:40.000Z",
+   "fonte": {
+    "nome": "Portal 96FM",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaWprM0RraEVkVGRrbXpTV2R3dC11Y2FORlhZeVcwMDdiSC01Z2QwMVJKazdhTTRDVVEtLWtHTEFsOWVRLXM0azZYMUlsSFkzTGlTS0ZtdHN6eXk0OFBwX2RJZ1RET3dlenFodExzZFVGRDl5SzRJY01PTkdtbDNMNU9RekZVOU5fWm5WMXgyOWFBX3FaaXlXNUNUN21uNnhsRUtORGVfQWJqTnJwNXFVLXlFaTJWbG00S1BGZkhWbWktTUQ3eEgzZjFmeklXR1JuR3c?oc=5"
+   },
+   "data": "2026-12-18",
+   "outrasFontes": [
+    {
+     "nome": "Blog do BG",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTkhfVC1ZU29CUHo2Q0cxZDJkelZ0WVdHWVJWQVFHSWo2czZMT3Ytc1NTcFJQek9vekhYU2dqV3JYTDA2YWZ5bEx1M0o5S2xNd1BqZHgyUDJxR3BzajN3T2s3RnhjN21rTV82Tm9TQnU1QzVSZVViZmJvemhjU19aZnJLY21ScllJWEtBZDBGN01EMl8yTGhvS2tRZ0FRX0xSMDZSajdXQkN0UjN6Qko1U1E2VU5DX0VVeExvYnUtZEE1MnBxa0hXN0dSUk52OGdzWHc?oc=5"
     }
    ]
   },
@@ -983,6 +1044,69 @@
    "data": "2027-01-12"
   },
   {
+   "id": "b7d397105e31",
+   "titulo": "Greve dos rodoviários: motoristas protestam em frente à Prefeitura de Macapá e bloqueiam via",
+   "tipo": "cobertura",
+   "uf": "AP",
+   "publicadoEm": "2026-12-16T19:11:10.000Z",
+   "fonte": {
+    "nome": "G1",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOVRFcmxiMnZBbUVJNEVhLVVyaFEtVVpGM3pGaW9qeFgzajY2emFaT2xtWnBvVjVlem5JUy1uWWsxUFVKZW1uNGdmNEJ1MHUxc1FtSkNJVnc4d2FicV9TWTQzRHpMbVRSRV9MVDNIbmpXdGx3dXNLbEdLdFpJZUp4MlUxdWYzUFA1SHh5bktENkY5dE54bndITWZYQWxaYm5UR25aaWdLV3Q1OHhZV3BJT2I2TW5mSXBwTDBrUDBRaHYwSHNTemRjV1FJZU92YW5lV2JqMEhVamR5X3FqRkNB0gHuAUFVX3lxTFBBd1poVVFBbFVfN19teW1qcFAxdDhocDh5M0RhRmNPQjFSQ1kyQjNWQ2d5cU1pWkpKRWZkVURtOENpdjFPTklDRFlCbXI5anBNR1B3UUN2TExQaTBad3lrWWx6RWRvRHl0bW9vby1TemNwTkJjTl9XY0hVWWhaeHpOclpnVVJDM0xBbm85RzEtcnl3c3pPYzNQeEs5OGk0cFNfQ1Vyal9EWEVoS20wTlhlSnpkN2tjYldER3EtWW12QTZDMldtSXo3aVJtWG1RQjV4cnRxNkF5Y3M5UUVWUkRrMlVvMGVicndrcEJHbEE?oc=5"
+   },
+   "cidade": "Macapá"
+  },
+  {
+   "id": "86e7646efea0",
+   "titulo": "Movimentos protestam contra possível aumento da passagem de ônibus em Belém",
+   "tipo": "cobertura",
+   "uf": "PA",
+   "publicadoEm": "2026-12-16T17:32:00.000Z",
+   "fonte": {
+    "nome": "Estado do Pará Online",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0dPa2hmLUZSLU16SDN0dHFVVllETXEwaHFZbFRTRnR0ald6R2VMRnR0d1J3MUM4RmI4TjBNN1I1dF9mTDJ4U3lqTnhQVW4yQ2toVlE5UFlCU2daT3J3cGtJMVE1Z1hTWWJVaXR6Wk1VSDZ5a1JiTVFsSy1MUlVvYjVuT1BRYmRQN2V4RngtcHVjMVIxd3hpazVTTGF0RWxzX2o1Tkprc3Q0MUU?oc=5"
+   },
+   "cidade": "Belém"
+  },
+  {
+   "id": "cee3b9dcf1df",
+   "titulo": "Sindicato convoca protesto por falta de calendário do 13º no RN",
+   "tipo": "convocacao",
+   "uf": "RN",
+   "publicadoEm": "2026-12-16T13:56:34.000Z",
+   "fonte": {
+    "nome": "Portal do RN",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmV3TVM3d0ZSbHdVS3NpS1hJaXpQNElGRE1kNk5qR3BCbHlxUnlCNDdqREhUb016U0JpZHVROWlxU2VlY0xRLXdoc24yTXFyd0hib20zS2lOaEctZHA4SVA2OHU4Z2hUVFRsdWNKNDYyZmJjZjlLdG9fRmtycnQwTHZuYlhNVHB0XzBFZlp3LW8?oc=5"
+   }
+  },
+  {
+   "id": "75601fa1a89d",
+   "titulo": "Sindicato convoca protesto na Governadoria por definição do pagamento do 13º salário no RN",
+   "tipo": "convocacao",
+   "uf": "RN",
+   "publicadoEm": "2026-12-16T13:15:40.000Z",
+   "fonte": {
+    "nome": "Ponta Negra News",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSDg1VDRabHBzX05YOUtKUlVKMEVQYlFPS3pjYk03LXNXU2lVTXNOVTg1UFltVW9ua1VWRzJHSExWWWNXVUdjOURMTXh1U2xIUnpGQWZHbVZ1YUdwVUdwR0o3aUFBU25hWkVlck5CN0prTWpUR1N2VUV2RllHZ0RIYVBGTDI3aW04RUJFT0pCd2XSAZYBQVVfeXFMT1lMZVJxVFpwM1NLQ0lZdlNNV2pLZUlKVlUwN0Vac0c3NnJuRWtrSXdOVnR3OWdvZlFCeFdvMnhQNE12YW9vQWtCZk90MWdPMVM0aTlWNVBtMUdzSGZXRDY1T3BJR0I2ZjZUTjB6SUl5RDRQRzBSSERlSmhOaWVNcXdyTG50eV9sU0pZSlFJRTdYdzc4UmJn?oc=5"
+   }
+  },
+  {
+   "id": "65a9653849a2",
+   "titulo": "Sem data para o 13º, servidores do RN convocam ato em frente à Governadoria",
+   "tipo": "convocacao",
+   "uf": "RN",
+   "publicadoEm": "2026-12-16T11:58:39.000Z",
+   "fonte": {
+    "nome": "mossoró news",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQblRCSWNRdlV1TmZSc3NMSHN4dVRtbWp4Q2pNZkNoZFJIajBHX1pQeVdnSnFoMVNDX1F4X2VDM2xTRDBhbUtxT3FabXVPb0hqZTR3OTNPMmVZSWdmaTFDRWVvbjJhTDZQc2U1VENtbUQ2cG1ycHNiUUtxRUN6RjBEdnktbVltVjJUU2ZZUUNpWnpoU0RSSnVrN0tWRUV0V083UHNVMA?oc=5"
+   },
+   "outrasFontes": [
+    {
+     "nome": "BNews RN",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMTB0QVYyNHhjRmRXWVFBRU16bzBjWkZrUmI5R2lTSGdaMzVVakVJelQzU2ozZklsT2NrellVSVdsT3dPVFVIM2owb3hmMzBkQ2xZTkYxSmNSSEkzT3k4bnp6V0ZzYkVuYjJQdF9ydFcxVUtmWC1Ja0R6dVhwZklDU0RwQ1BRN1JlQ3ZqYnFtZXRfWV9UTldEUG45QVZYVFpkcFk0R1NDRlFCZFkwSUpQb2RybTZWMHZmdHJ4WEVmb29KcXgzOHZrdXRlLVNEQdIB0wFBVV95cUxPamVnajNCOUpmR2FzVVRxUTNWMkFQNWxlYUVTWU96WEhwR2luUlA1bXM0LUFldEl1R0o4cTRZX090VGQySmt6dEZXM0pwLUlraTM4TjRwdzEwUXo4NDZnMVBNVFpJU0RSQVhIaFFNZEJDRnV3OFo0TG1nWTBOcXhLTllFMzNpZjhBMVRXc3FUdEVCa3lHOVJGMVNaRnRKRjVXclVrTjRRam9VOGZSM3MzVlR0NEtPWExRUi1CUEZERG5BdXR4RzJLMmtkVEc3ZDNpWHBR?oc=5"
+    }
+   ]
+  },
+  {
    "id": "a2fd8fecbcb6",
    "titulo": "Professores de São Paulo promovem ato para celebrar fim da escala 6×1",
    "tipo": "cobertura",
@@ -1019,7 +1143,7 @@
   {
    "id": "f72375f2c9c5",
    "titulo": "Lula deve ir a ato de filiação de Boulos e Erika Hilton ao PT em SP",
-   "tipo": "cobertura",
+   "tipo": "convocacao",
    "uf": "SP",
    "publicadoEm": "2026-12-15T20:42:00.000Z",
    "fonte": {
@@ -1030,6 +1154,10 @@
     {
      "nome": "Portal VV8",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX1dSZHVNbU9VZXc1RHFiVXB3a3VCVVZaVnN3N1JoNWFaMUJ6S1dkM1JaRVZtSzR6TjQ1VnBpcmNvUW1RTjdHV3hhS1gzUjQ0TUZ3TFY1Vkg2Q0lCLVBCcWd2WGVHVXJyWjAtdmxzUXMtLTNUMEw4Z0xnTmtSTng2OE5KRTBHUnUwNTdodHBwdExRZWdaQXh3N0VxM2d3cDMxUnkzUENSSWlqUE0zVGZ2YUZJZTNxUmgtOC1mcWZ3cw?oc=5"
+    },
+    {
+     "nome": "BOL",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXRPQXZYTWdybmZBM2M4X1NiR0NudHdqZHh5T3pSNURfeWtEdjBLOGYybTdfOGFVeDJPYmtUcmFhT3FUYjhGbWx0YWNNRE9GT1lyWW9PUERkdlZNMk1femtjY2pJZDh6X25uMklqa0MzQzFaYWlBMVFwcXVmOWN0ZS13V0JMSmlkbGs2YTN0SXQ0YV9GLTNmSzBuWUIxempxYnU4X0dlONIBpwFBVV95cUxNNXRPQXZYTWdybmZBM2M4X1NiR0NudHdqZHh5T3pSNURfeWtEdjBLOGYybTdfOGFVeDJPYmtUcmFhT3FUYjhGbWx0YWNNRE9GT1lyWW9PUERkdlZNMk1femtjY2pJZDh6X25uMklqa0MzQzFaYWlBMVFwcXVmOWN0ZS13V0JMSmlkbGs2YTN0SXQ0YV9GLTNmSzBuWUIxempxYnU4X0dlOA?oc=5"
     }
    ],
    "cidade": "São Paulo"
@@ -1072,7 +1200,17 @@
    "fonte": {
     "nome": "BNews RN",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNXl3Z1RzUUUzSE9vcTZzUEc4WXVTb2RKV1QtTVVwVzBtdVhsZWhJMW1zaXFJbUQyZzA1V1hQYlNFNEZRTzN0V2dBTjlQeE1kYkl0Z0x3Tk56UTg5NXVuSHVVWTZLdGJGek4xTFBVSkp5d1hlbmFUZFJCNm1oT1M3N2Z6SGZGUjB0Mi1DaHF6RTc2bG5wTTA2M2lxcVloTnE1WWh6bTlHenNnbi1RVzQ2Z211bXh2ODRXZ1F2Y21YMmNDOWxMUEkyWS1jZjBXRUZLZ1N6RUdmVlB0VzlSbjFv?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "Saulo Vale",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVlheVEwWFBld1hwZF96MHNhMS0wRUV2YkRZa1ZhZEtOdzJqemZkS3NaNnNKSGk3NUlUYVRLZlRNbk9BcERnTnI4a3d3T1F2YmFoMU9WNVBva1l6LThZZDFjOWFKa19OZVRMZ29jVndmaWVBTU1wUGdJbXpkRG1rTjZEWkFsdHdQVy13cEc1SFNqNDVu?oc=5"
+    },
+    {
+     "nome": "Agora RN",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KQjJsSURWZS1QRzlXcFliMnBmNlJESTlrMzRoZHZEbGlRVzZhMXd5Yk5PdEMycmhtbGVYZng0RUotSF9Lbk1UWVJmUVdzeTVhWWY4Uk00X094TmdiZ3ZOZ2MwREt6MVBueHVxM3NWX1l5M090N3U5aw?oc=5"
+    }
+   ]
   },
   {
    "id": "f0321e79a484",
