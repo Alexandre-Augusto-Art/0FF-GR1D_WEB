@@ -1,11 +1,10 @@
 {
- "updatedAt": "2026-12-16T08:44:12.355Z",
+ "updatedAt": "2026-12-16T21:16:39.194Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 404"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "Agência Lupa",
@@ -34,6 +33,143 @@
   }
  ],
  "items": [
+  {
+   "title": "Vídeo sobre suposta tragédia com Renata Vasconcellos inventa problema de saúde da jornalista",
+   "link": "https://www.boatos.org/entretenimento/renata-vasconcellos-sofreu-um-problema-neurologico-de-saude-na-redacao-do-jornal-nacional.html",
+   "source": "Boatos.org",
+   "date": "2026-12-16T20:38:36.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Boatos.org Boato – Renata Vasconcellos teria apresentado sintomas neurológicos na redação do Jornal Nacional, passado por exames e recebido um diagnóstico que teria mudado sua vida. Análise Um vídeo publicado no YouTube utiliza o título “Aos 54 anos, a tragédia que atingiu…"
+  },
+  {
+   "title": "Notícia falsa sobre atentado contra Ronaldo Nazário promove golpe de plataforma de investimentos",
+   "link": "https://www.boatos.org/esporte/ronaldo-nazario-sofreu-um-atentado-e-anunciou-uma-plataforma-de-investimentos.html",
+   "source": "Boatos.org",
+   "date": "2026-12-16T20:37:49.000Z",
+   "rating": "GOLPE",
+   "summary": "Boatos.org Boato – Ronaldo Nazário sofreu um atentado a tiros em São Paulo, recebeu alta do Hospital Sírio-Libanês e anunciou uma plataforma de investimentos chamada ProsperaOuro Dinamica. Análise Uma publicação que imita uma reportagem de O Globo afirma que Ronaldo Nazário…"
+  },
+  {
+   "title": "Vídeo de briga atribuído à fábrica da BYD em Camaçari é antigo e foi gravado na Rússia",
+   "link": "https://www.boatos.org/brasil/video-mostra-briga-entre-trabalhadores-brasileiros-e-chineses-no-refeitorio-da-fabrica-da-byd.html",
+   "source": "Boatos.org",
+   "date": "2026-12-16T20:33:32.000Z",
+   "rating": "ANTIGO",
+   "summary": "Boatos.org Boato – Um vídeo mostra uma briga generalizada entre trabalhadores brasileiros e chineses no refeitório da fábrica da BYD em Camaçari, na Bahia, em meio a denúncias de salários atrasados. Análise Uma publicação nas redes sociais afirma que um vídeo mostra uma briga…"
+  },
+  {
+   "title": "Imagens de festival na Índia são falsamente associadas ao funeral de Raoni",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/16/imagens-de-festival-na-india-sao-falsamente-associadas-ao-funeral-de-raoni",
+   "source": "Agência Lupa",
+   "date": "2026-12-16T20:25:04.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Circula no X um vídeo que, segundo a legenda, mostraria uma manifestação de milhares de indígenas em uma cerimônia de despedida ao cacique Raoni Metuktire, líder do povo Kayapó Mebêngôkre, que morreu na segunda-feira (14), aos 94 anos. É falso. Por WhatsApp, leitores da Lupa…"
+  },
+  {
+   "title": "Lula prova ao vivo que servidor não é seu sósia, mas conspiracionistas o acusam de usar IA",
+   "link": "https://www.estadao.com.br/estadao-verifica/lula-prova-ao-vivo-que-servidor-nao-e-seu-sosia-mas-conspiracionistas-o-acusam-de-usar-ia",
+   "source": "Estadão Verifica",
+   "date": "2026-12-16T19:59:40.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "É falso que Trump tenha prometido ‘presentão’ aos brasileiros após o Réveillon",
+   "link": "https://www.estadao.com.br/estadao-verifica/falso-trump-presentao-brasileiros-reveillon",
+   "source": "Estadão Verifica",
+   "date": "2026-12-16T19:41:47.000Z",
+   "rating": "FALSO"
+  },
+  {
+   "title": "Vídeo em que líder de Cuba lança desafio a Trump é ‘deepfake’",
+   "link": "https://www.aosfatos.org/noticias/lider-cuba-desafio-trump-deepfake",
+   "source": "Aos Fatos",
+   "date": "2026-12-16T19:15:52.000Z",
+   "rating": "FEITO COM IA",
+   "summary": "<p style=\" margin-bottom:13px\">Não é real, mas uma <em>deepfake</em>, o vídeo em que o líder de Cuba, Miguel Díaz-Canel, desafia o presidente dos EUA, Donald Trump, a capturá-lo. As imagens que circulam nas redes foram produzidas com IA a partir de uma gravação de julho de…"
+  },
+  {
+   "title": "Vídeo de briga em refeitório não foi gravado em fábrica da BYD na Bahia",
+   "link": "https://www.aosfatos.org/noticias/video-briga-refeitorio-fabrica-byd-bahia",
+   "source": "Aos Fatos",
+   "date": "2026-12-16T18:43:49.000Z",
+   "rating": "CHECAGEM",
+   "summary": "<p style=\" margin-bottom:13px\">Não é verdade que um vídeo que mostra uma briga generalizada em um refeitório tenha sido gravado na fábrica da montadora chinesa BYD em Camaçari (BA), como afirmam postagens nas redes sociais. O registro mostra uma confusão entre funcionários…"
+  },
+  {
+   "title": "Site usa nome da Sadia para aplicar golpe do “kit de natal”",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/16/site-usa-nome-da-sadia-para-aplicar-golpe-do-kit-de-natal",
+   "source": "Agência Lupa",
+   "date": "2026-12-16T18:14:00.000Z",
+   "rating": "GOLPE",
+   "summary": "Página falsa promete kit de alimentos natalinos a quem responder quiz premiado, mas solicita dados pessoais e cobrança de frete"
+  },
+  {
+   "title": "É #FAKE que Janja tenha sido excluída de foto oficial com primeiras-damas do G20",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/16/e-fake-que-janja-tenha-sido-excluida-de-foto-oficial-com-primeiras-damas-do-g20.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-16T18:07:36.000Z",
+   "rating": "FALSO",
+   "summary": "É #FAKE Janja tenha sido excluída de foto oficial com primeiras-damas do G20 Reprodução Circulam nas redes sociais publicações alegando que a primeira-dama Janja da Silva teria sido barrada da foto oficial das primeiras-damas no G20, nos Estados Unidos. É #FAKE. Selo Fake…"
+  },
+  {
+   "title": "Posts usam imagens descontextualizadas para associar Maranhão à pobreza e criticar ação contra Havan",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/16/posts-usam-imagens-descontextualizadas-para-associar-maranhao-a-pobreza-e-criticar-acao-contra-havan",
+   "source": "Agência Lupa",
+   "date": "2026-12-16T17:05:11.000Z",
+   "rating": "FORA DE CONTEXTO",
+   "summary": "Vídeo original mostra relato de moradora de Tefé (AM) durante período de chuvas, mas são compartilhadas como se retratasse a realidade maranhense"
+  },
+  {
+   "title": "É falso que tornado atingiu Pernambuco em 13 de dezembro de 2026",
+   "link": "https://www.aosfatos.org/noticias/tornado-pernambuco-13-dezembro-2026",
+   "source": "Aos Fatos",
+   "date": "2026-12-16T15:50:51.000Z",
+   "rating": "FALSO",
+   "summary": "<p style=\" margin-bottom:13px\">Não é verdade que um tornado atingiu cidades de Pernambuco no dia 13 de dezembro deste ano, como alegam posts. A Apac (Agência Pernambucana de Águas e Clima) desmentiu a ocorrência do fenômeno no estado. O compilado de vídeos que circula nas…"
+  },
+  {
+   "title": "Não existe lei que proíba publicação de imagens de crianças por familiares em redes sociais",
+   "link": "https://www.estadao.com.br/estadao-verifica/esta-proibido-expor-criancas-nas-redes-sociais-enganoso",
+   "source": "Estadão Verifica",
+   "date": "2026-12-16T14:29:48.000Z",
+   "rating": "FALSO"
+  },
+  {
+   "title": "Postagens distorcem regras sobre obrigatoriedade de CNPJ técnico para autônomos",
+   "link": "https://www.estadao.com.br/estadao-verifica/cnpj-tecnico-todos-autonomos-enganoso",
+   "source": "Estadão Verifica",
+   "date": "2026-12-16T14:01:21.000Z",
+   "rating": "ENGANOSO"
+  },
+  {
+   "title": "Repasse de emendas a associações aumentou 552% na atual legislatura",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/16/repasse-de-emendas-a-associacoes-aumentou-552-na-atual-legislatura",
+   "source": "Agência Lupa",
+   "date": "2026-12-16T14:00:00.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Levantamento exclusivo da Lupa analisou mais de 25,2 mil emendas parlamentares entre 2023 e 2026 para identificar como e por quem o dinheiro público foi gasto"
+  },
+  {
+   "title": "Postagens usam imagens antigas de protestos em Cuba para ilustrar crise atual",
+   "link": "https://www.estadao.com.br/estadao-verifica/postagens-usam-imagens-antigas-de-protestos-em-cuba-para-ilustrar-crise-atual",
+   "source": "Estadão Verifica",
+   "date": "2026-12-16T13:38:24.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "Vídeo alega falsamente que Lula não foi convidado para resort de Trump na cúpula do G-20",
+   "link": "https://www.estadao.com.br/estadao-verifica/falso-trump-convidou-lula-resort-cupula-g20",
+   "source": "Estadão Verifica",
+   "date": "2026-12-16T13:25:36.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "Vídeo ignora cronograma oficial e liga falta de água em canal na Paraíba ao calendário eleitoral",
+   "link": "https://www.estadao.com.br/estadao-verifica/pausa-fluxo-agua-ramal-apodi-eleicoes",
+   "source": "Estadão Verifica",
+   "date": "2026-12-16T12:20:03.000Z",
+   "rating": "CHECAGEM"
+  },
   {
    "title": "O Governo Federal criou um imposto de 10,5% sobre a água?",
    "link": "https://www.e-farsas.com/o-governo-federal-criou-um-imposto-de-105-sobre-a-agua.html",
@@ -83,12 +219,28 @@
    "summary": "Não há registro de anúncio ou declaração do presidente dos EUA sobre o suposto presente ao Brasil"
   },
   {
+   "title": "Homem em foto com dinheiro na cueca não é ministro indicado por Lula",
+   "link": "https://www.aosfatos.org/noticias/homem-foto-dinheiro-cueca-ministro-lula",
+   "source": "Aos Fatos",
+   "date": "2026-12-15T19:15:49.000Z",
+   "rating": "CHECAGEM",
+   "summary": "<p>Posts nas redes sociais enganam ao afirmar que uma foto mostre Luiz Carlos Trabuco, indicado por Lula para o Ministério da Fazenda, com dinheiro na cueca. Quem aparece no registro é Renildo Lima, empresário preso em flagrante em 2024 após denúncias de compra de votos.</p>…"
+  },
+  {
    "title": "É #FAKE que vídeo mostre macaco Punch ao lado de orangotango de pelúcia em 'velório'; cena foi criada inteligência artificial",
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/15/e-fake-que-video-mostre-macaco-punch-ao-lado-de-orangotango-de-pelucia-em-velorio-cena-foi-criada-inteligencia-artificial.ghtml",
    "source": "Fato ou Fake (g1)",
    "date": "2026-12-15T17:11:07.000Z",
    "rating": "FALSO",
    "summary": "É #FAKE que vídeo mostre macaco Punch ao lado de orangotango de pelúcia em 'velório'; cena foi criada inteligência artificial Reprodução Circula nas redes sociais um vídeo que supostamente mostraria o velório do macaco Punch, que morreu na última sexta-feira (11). É #FAKE.…"
+  },
+  {
+   "title": "Foto em que Milei ri de Lula em cúpula do Mercosul é obra de IA",
+   "link": "https://www.aosfatos.org/noticias/foto-milei-lula-mercosul-ia",
+   "source": "Aos Fatos",
+   "date": "2026-12-15T17:01:18.000Z",
+   "rating": "CHECAGEM",
+   "summary": "<p style=\" margin-bottom:13px\">Não é real uma foto que mostra o presidente da Argentina, Javier Milei, rindo durante o discurso de Lula (PT) na 69ª Cúpula de Presidentes do Mercosul, diferentemente do que alegam posts nas redes. A imagem tem marca d’água que sinaliza que foi…"
   },
   {
    "title": "Governo Lula não debate aumentar idade mínima da aposentadoria para 67 anos no próximo mandato",
@@ -134,12 +286,28 @@
    "rating": "CHECAGEM"
   },
   {
+   "title": "É falso que Trump excluiu Lula de resort em reunião do G20",
+   "link": "https://www.aosfatos.org/noticias/trump-lula-resort-g20",
+   "source": "Aos Fatos",
+   "date": "2026-12-14T20:54:22.000Z",
+   "rating": "FALSO",
+   "summary": "<p style=\" margin-bottom:13px\">Não é verdade que o presidente Lula (PT) foi excluído por Donald Trump da lista de líderes convidados para se hospedar no resort do presidente americano durante a cúpula do G20 nos EUA. O petista recebeu o convite, mas optou por outra hospedagem…"
+  },
+  {
    "title": "É falso que Lula foi impedido de ficar em hotel de Trump durante o G20",
    "link": "https://www.agencialupa.org/verificacao/2026/12/14/e-falso-que-lula-foi-impedido-de-ficar-em-hotel-de-trump-durante-o-g20",
    "source": "Agência Lupa",
    "date": "2026-12-14T20:11:42.000Z",
    "rating": "FALSO",
    "summary": "Presidente escolheu outra hospedagem por questões logísticas; outros chefes de Estado também não ficaram no hotel"
+  },
+  {
+   "title": "Trump não disse que Brasil vai receber ‘presentão’ após Ano Novo",
+   "link": "https://www.aosfatos.org/noticias/trump-brasil-presentao-ano-novo",
+   "source": "Aos Fatos",
+   "date": "2026-12-14T19:51:38.000Z",
+   "rating": "FALSO",
+   "summary": "<p style=\" margin-bottom:13px\">Não é verdade que o presidente americano Donald Trump disse que os brasileiros vão receber um “presentão” após o Réveillon, insinuando uma possível intervenção americana no país, como alegam posts. <strong>Aos Fatos</strong> não localizou…"
   },
   {
    "title": "É falso que China comprou maior empresa de gás do Brasil",
