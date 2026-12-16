@@ -153,5 +153,28 @@
     }
   }
 
+  /* ---------- para a 2B ----------
+   * O app 2B abre esta página escondida e chama a função declarada em data/tools.json ("run").
+   * Contrato: window.OFFGRID_2B[nome](texto) devolve uma Promise com
+   *   { ok, title, text, items: [{ level, title, detail }], links: [{ title, url }] }
+   * Só texto e links: a 2B mostra na conversa. A análise é a mesma da aba LINK e nada sai do aparelho.
+   */
+  const LEVEL = { danger: 0, warn: 1, ok: 2, info: 3 };
+  window.OFFGRID_2B = Object.assign(window.OFFGRID_2B || {}, {
+    link(text) {
+      return new Promise(resolve => App.onRules(r => {
+        const res = L.analyze(String(text || '').slice(0, 2000), r);
+        if (!res.ok) return resolve({ ok: false, text: res.error });
+        const v = LINK_VERDICTS[res.verdict];
+        resolve({
+          ok: true, title: v.tag, text: v.text,
+          items: res.signals.slice().sort((a, b) => LEVEL[a.level] - LEVEL[b.level])
+            .map(s => ({ level: s.level, title: s.title, detail: s.detail })),
+          links: L.investigateLinks(res).map(l => ({ title: l.label, url: l.href }))
+        });
+      }));
+    }
+  });
+
   init();
 })();
