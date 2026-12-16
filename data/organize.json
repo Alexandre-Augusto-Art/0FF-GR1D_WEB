@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T14:26:44.197Z",
+ "updatedAt": "2026-12-16T04:20:07.277Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -16,7 +16,7 @@
    "busca": "Esquerda nas Ruas",
    "ok": true,
    "manchetes": 1571,
-   "atos": 32
+   "atos": 27
   },
   {
    "busca": "AC",
@@ -27,67 +27,67 @@
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 42,
    "atos": 0
   },
   {
    "busca": "AP",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 29,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 51,
    "atos": 2
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 65,
-   "atos": 14
+   "manchetes": 62,
+   "atos": 15
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 50,
-   "atos": 1
+   "manchetes": 53,
+   "atos": 3
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 59,
-   "atos": 2
+   "manchetes": 54,
+   "atos": 3
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 36,
-   "atos": 1
+   "manchetes": 45,
+   "atos": 2
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 45,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 42,
+   "manchetes": 38,
    "atos": 1
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 56,
    "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 68,
+   "manchetes": 69,
    "atos": 2
   },
   {
@@ -99,49 +99,49 @@
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 62,
-   "atos": 2
+   "manchetes": 54,
+   "atos": 3
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 39,
+   "manchetes": 45,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 57,
    "atos": 0
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 53,
    "atos": 1
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
    "manchetes": 44,
-   "atos": 3
+   "atos": 4
   },
   {
    "busca": "RN",
    "ok": true,
    "manchetes": 56,
-   "atos": 3
+   "atos": 5
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 67,
+   "manchetes": 64,
    "atos": 3
   },
   {
@@ -153,197 +153,83 @@
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 34,
+   "manchetes": 40,
    "atos": 1
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 51,
-   "atos": 1
+   "manchetes": 55,
+   "atos": 2
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 60,
-   "atos": 10
+   "manchetes": 62,
+   "atos": 13
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 22,
+   "manchetes": 25,
    "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 26,
+   "manchetes": 27,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 58,
-   "atos": 2
+   "manchetes": 57,
+   "atos": 5
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 54,
-   "atos": 6
+   "manchetes": 51,
+   "atos": 8
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 62,
-   "atos": 9
+   "manchetes": 64,
+   "atos": 19
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 54,
-   "atos": 2
+   "manchetes": 53,
+   "atos": 3
   }
  ],
  "eventos": [
   {
-   "id": "enr-67119",
-   "titulo": "Caminhada em Rio de Janeiro · Concentração no Prédio do Relógio, em Alcântara, e destino na Praça de Nova Cidade",
+   "id": "386e287c6271",
+   "titulo": "Sem recursos de editais, trabalhadores da cultura do DF organizam ato nesta quarta (16)",
    "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "caminhada",
-   "uf": "RJ",
-   "cidade": "Rio de Janeiro",
-   "data": "2026-12-15",
-   "publicadoEm": "2026-12-15T09:02:22.094Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas · Comitê Popular",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-rio-de-janeiro-rj-concentracao-no-predio-do-relogio-em-alc/"
-   },
-   "hora": "21:00",
-   "local": "Concentração no Prédio do Relógio, em Alcântara, e destino na Praça de Nova Cidade",
-   "endereco": "Concentração no Prédio do Relógio, em Alcântara, e destino na Praça de Nova Cidade",
-   "notas": "Caminhada da Educação de São Gonçalo com Lula",
-   "outrasFontes": [
-    {
-     "nome": "Post da organização",
-     "url": "https://boralula.org/acao/2662"
-    },
-    {
-     "nome": "Comitê Popular",
-     "url": "https://comitepopular.org.br/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-f20d0140-be07-4f92-b1f5-5e8f9bc8dee6",
-   "titulo": "3ª Copa Estadual da Reforma Agrária do MST Bahia",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "BA",
-   "cidade": "Salvador",
-   "data": "2026-12-15",
-   "publicadoEm": "2026-12-09T17:23:56.606Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-salvador-ba-campo-do-ctn-ebda/"
-   },
-   "local": "Campo do CTN – EBDA",
-   "endereco": "Campo do CTN – EBDA",
-   "notas": "Torneio de futebol com times masculinos e femininos das regionais do MST na Bahia, como momento de confraternização e fortalecimento das famílias Sem Terra na luta pela Reforma Agrária Popular. Aberto à torcida. O post não informa horário nem endereço completo.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Voz do Movimento",
-     "url": "https://www.instagram.com/p/DguZc-rReQ_/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-704d0c3e-8362-4709-acb6-a50a86805b14",
-   "titulo": "Ciclo de palestras: Educação patrimonial antirracista (dia 1)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "RJ",
-   "cidade": "Rio de Janeiro",
-   "data": "2026-12-15",
-   "publicadoEm": "2026-12-09T17:07:22.613Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-rio-de-janeiro-rj-cdhs-campus-fiocruz-manguinhos/"
-   },
-   "hora": "09:00",
-   "local": "CDHS – Campus Fiocruz Manguinhos",
-   "endereco": "Av. Brasil, 4365, Manguinhos",
-   "notas": "Ciclo de palestras de extensão do PPGPAT (Fiocruz) sobre educação patrimonial antirracista, com saberes tradicionais e cultura afro-brasileira: hortas comunitárias, plantas medicinais, territórios de resistência e jogos como ferramenta de aprendizagem. No CDHS, com transmissão online pelo YouTube da Casa de Oswaldo Cruz. Programação completa em coc.fiocruz.br.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Casa de Oswaldo Cruz",
-     "url": "https://www.instagram.com/p/DgsUKNVRlfp/"
-    }
-   ]
-  },
-  {
-   "id": "f0330030def9",
-   "titulo": "PEC da Data-Base no RS: manobra barra votação na Assembleia e servidores convocam ato para 15 de dezembro",
-   "tipo": "convocacao",
-   "uf": "RS",
-   "publicadoEm": "2026-12-09T08:08:52.000Z",
-   "fonte": {
-    "nome": "Luíz Müller Blog",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX1dzMFRSRU5SeVU5MkJyU2ZSRUx6MEFUNW9PcDVlSlVSYXMyc1N4Z2xab01wUXBxUXR5RVVmSFpfYmtqZm9BRm5DeE1RVkVaUnpsYlVRMWpXUWNUTHJDYXk1UWVtRHBnZVFUdU9La3NBd1JlenczRGdlSnFvUGxrRlZ3aG5oaFhqY2tnYnhPYV9Dc3ZWckg5Ni1SSjdMZzgyY3FrX29TR3RkekpwMEcxT25rcml3WkNIM3ZCd0tzb3pPeU1WaldLclVaRkRyNl90a015VGtn?oc=5"
-   },
-   "data": "2026-12-15"
-  },
-  {
-   "id": "enr-api-134c8883-dd29-4307-9f9e-5f83c40b93e0",
-   "titulo": "39º Encontro Estadual do MST na Bahia (dia 1)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "BA",
-   "cidade": "Salvador",
-   "data": "2026-12-15",
-   "publicadoEm": "2026-12-02T16:17:12.543Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-salvador-ba-parque-de-exposicoes/"
-   },
-   "local": "Parque de Exposições",
-   "endereco": "Parque de Exposições",
-   "notas": "Encontro estadual do MST na Bahia, de 15 a 18 de dezembro, com celebração, debates e reflexões sobre os desafios da luta pela terra e da Reforma Agrária Popular, após os encontros de brigadas e regionais em todo o estado. Horário ainda não divulgado.",
-   "outrasFontes": [
-    {
-     "nome": "Post do MST Bahia",
-     "url": "https://www.instagram.com/p/DgZw6F5BVul/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-1775c7bc-2c35-4cc9-b16e-936de7f8c22f",
-   "titulo": "Consulta pública do CNE: enfrentamento às violências machistas e homotransfóbicas nas escolas (até 15/12)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
    "uf": "DF",
-   "cidade": "Brasília",
-   "data": "2026-12-15",
-   "publicadoEm": "2026-12-01T11:04:46.578Z",
+   "publicadoEm": "2026-12-15T20:10:00.000Z",
    "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-15-brasilia-df-online/"
+    "nome": "Brasil de Fato",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnJyYjVBWUhsUzZSbWN4Z1dtYjBYSkZhX0Jka2lBVlA1Ui1hWC1lcENjcC05bU1hV09Zc1JpYVhEZXdaTU45R2YyNmtSa3JDdzR0VFJJNHZpMHJ1dlAwZEZGRnZ4TXlveGVsWUNxZWNXdmZjWWRydjJldXJNMnhqUGZ0Y1cyTzdabXNjdDhTOFJPRE1KRnBCM09NT3pObGVKOTNKMjFPWS05T1FONVBQMHhmUldPVEdkZkg5OGVXdzJubkhrYUpj?oc=5"
    },
-   "local": "Online",
-   "endereco": "Online",
-   "online": true,
-   "notas": "Consulta pública aberta até 15 de dezembro sobre a minuta de parecer do Conselho Nacional de Educação, no contexto da ADI 5668, sobre o enfrentamento às violências machistas e homotransfóbicas nas escolas. A ANTRA convoca travestis, pessoas trans, coletivos, educadoras(es) e a sociedade civil a contribuir para que o parecer reconheça a luta LGBTI+. Data cadastrada = prazo final.",
-   "outrasFontes": [
-    {
-     "nome": "Post da ANTRA",
-     "url": "https://www.instagram.com/p/DgXokxjRbx7/"
-    }
-   ]
+   "data": "2026-12-16"
+  },
+  {
+   "id": "849b2f5899de",
+   "titulo": "Centrais sindicais convocam ato em Natal nesta quarta (16): \"Tirem as mãos da 5x2\"",
+   "tipo": "convocacao",
+   "uf": "RN",
+   "publicadoEm": "2026-12-15T14:38:00.000Z",
+   "fonte": {
+    "nome": "CUT-RN",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd1BtMXI1NTZYY3dmazdLaWJ2ZjlScXoxQzc4WTlwbkwyMFQ4NU9aNXNNLTg4dzJlZW9NOEJkc3o2V0NvUk1WR3FCbkJVazAyd0VRcEhZZmM2WlVfTjh3WGZ2dmlrODNFcmNUdGg1UklheURUSjdtY19yX0p6cGk2SmpGV0cxamM3c1JUTF9tRjJiaEg1U252RXVlai1hN08zeWxmY0gxcU1RRmd5dnlpU0tOUQ?oc=5"
+   },
+   "cidade": "Natal",
+   "data": "2026-12-16"
   },
   {
    "id": "enr-api-a4236815-9e9f-4cce-ba55-5b867b9b8e6b",
@@ -604,6 +490,18 @@
      "url": "https://www.instagram.com/p/DgZw6F5BVul/"
     }
    ]
+  },
+  {
+   "id": "54beeb9b4edc",
+   "titulo": "Médicos do RS entram em estado de greve e aderem a mobilização nacional para sexta-feira (18)",
+   "tipo": "convocacao",
+   "uf": "RS",
+   "publicadoEm": "2026-12-15T19:26:00.000Z",
+   "fonte": {
+    "nome": "RD Foco",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcVQ3RnhSOHZfYlVuZEVQUnNVeE1yXzFlT2c2d3dsWjVscFNqZjk3OEVyVFhHQWg4bV9Md2FpMzdGVFd1LTZaMy1vV3RSNFRiOUZGZmNBTEFMclV1bVhkYWpuYWEzY1A4MEE2em1QQk9NeVRaelk5dnVJRXNoRWRPMW0wc3lIcE56TVNkU091c3NDd3BIcU9VVUk3SmZjMTg2SzA2Nml5NU81Ty1wV1NYb0U2NVRoRnFuUDdlTDFLV3p1YUVXZFhR?oc=5"
+   },
+   "data": "2026-12-18"
   },
   {
    "id": "50dc6ceb8f4f",
@@ -1085,6 +983,173 @@
    "data": "2027-01-12"
   },
   {
+   "id": "a2fd8fecbcb6",
+   "titulo": "Professores de São Paulo promovem ato para celebrar fim da escala 6×1",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-15T21:42:00.000Z",
+   "fonte": {
+    "nome": "TVT News",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tTVJBdm5WQjlzVFJKMXhXTUdwRVVURjVSVXBCb3FFZ3B2Q3luM1dvaEVtQmRucEtKY1R3cDZ2V1F4OUdZd3JIb2FUdEVWX01iTXZ6SXZXTVVWaDBhNjg4UHFvT3RoV2dzQkhpSDR1NzVlTkxBZjJmVw?oc=5"
+   },
+   "cidade": "São Paulo"
+  },
+  {
+   "id": "1743683aa399",
+   "titulo": "Candelária Nunca Mais: MDHC realiza ato em memória das vítimas e sobreviventes da chacina",
+   "tipo": "cobertura",
+   "uf": "RJ",
+   "publicadoEm": "2026-12-15T21:39:47.000Z",
+   "fonte": {
+    "nome": "MINUTO MT",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTXVqVUltWFFoUWR0aXROa3JkUE5VSEdodlBwNFJSa3VFU1k4cDk1VmV2SUJWUGY0cVcxVENxVTU4dnAtdlFNSTVvSEFvRDR0OHRCZlZRNUMxTWlQcXpYVndhNzVMZ0Mya3BOSlFlSm5yNEV2ck5jbkpBczdrT1BCZ2FDU3hOTHRFa2N3cVlxc0RhUDVUY2VscjJRTzdvb0tjOVF4OThoUi1kZzR6UlRZYUJJdFpVc0d4Wnc4?oc=5"
+   },
+   "cidade": "Rio de Janeiro"
+  },
+  {
+   "id": "30e0a532c174",
+   "titulo": "Lula filiará grupo de Boulos ao PT em ato simbólico no Sindicato dos Metalúrgicos do ABC",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-15T21:24:43.000Z",
+   "fonte": {
+    "nome": "Valor Econômico",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQU2RucktCQnVEdE1oZmZCYl9KR3J0VlZXZC1McVlXWmZmTV94RGRoQXpzWXBRS1BZSFlsU2Zwc0pXOGJzTWNNS3NRS2tqU251VVVXdUNteGh1SWhKUncyZVZxNUVwVFU2UTloVzJwbVlBaXJTOTJ2dXJ3dTdEcXNvc1N6ajFKNnNfSlNlcGZDU3NjQ1N0emtsdXFicE9uRlk0SjdOajdHYlBjb01WbVhNbzNzMlRPRERleHFXWlh4UDFXaXlJaERVcVlDekFhdTVwVThFZTdFelNIRFl6eHVZ0gHuAUFVX3lxTE1uWWd4TmJUNmZFT1YzeGJVOGJBa3JQalJfTnNWZHZ3U0VGdmpSeWI2ZHdTLV9Lcms4UW8wOVo3TWpiWWVGOU41TUNFaXM2bXhBVXBIMHl2YUhzWGVyc0xkS1djM0FLbGNYQ2VmVVBRZElzZlZxc1pzaDBxVk1sWmVNQlp5bXJ1Q1JRcHBLOEZ5RTZTRmh1ZWJZdFhQX0Y2WUZmUkhveWJPS3VqMWg3OHpLYUVMNHo1bkgwZUtzbERlRWJFWFBBMUZDd0daMzZSZE55N3ZCVDJJRzJQUWkycnJxdXFvVXNRU21rVTdVQ2c?oc=5"
+   }
+  },
+  {
+   "id": "b3fd59994314",
+   "titulo": "Professores do DF convocam ato contra mudanças nas matrizes curriculares",
+   "tipo": "convocacao",
+   "uf": "DF",
+   "publicadoEm": "2026-12-15T20:58:00.000Z",
+   "fonte": {
+    "nome": "Brasil de Fato",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb3Z0WVlSOWh6V2gxcTFhdlN0cHhuWDMzVHFiYnRWNHQ5MExSa245QVhPOXVmRlBLRUcxYXFqMlEyTXRHcUtkTk90bzhhYjA1OWZBZFlZYkZIdlo1QW9KcHJrZ3JQN28zalNUMm9EQjk4aG9DeWJ2WnJQZDJsQlI2eDRIeXRRRlBCb3RScmVuQXV4TnlSTktpMm5hMnUxa3VaQkw3cnRBZzhBWkZ4cm5PWjRKTW9sLVE?oc=5"
+   }
+  },
+  {
+   "id": "f72375f2c9c5",
+   "titulo": "Lula deve ir a ato de filiação de Boulos e Erika Hilton ao PT em SP",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-15T20:42:00.000Z",
+   "fonte": {
+    "nome": "Metrópoles",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ2dFQ285NlNBRHVDZERYV1owc0x2VlloblpXeDJaX0xvT19rRHhiZmlLMmNLR3lZTEFyVk92eEdjU0ZwUWZtU2szVi05WU9oX2Z4bmFKRHZ5LU0zcG9PaHlZa2xHeXJxb1N2VFNtVzRXcXBNNU5nM3g0VWdSNF9uZm5nM2I1ck0yODAtUVlnaDk2c29RRGRtQ3dVakoxeU1fSjJN?oc=5"
+   },
+   "outrasFontes": [
+    {
+     "nome": "Portal VV8",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX1dSZHVNbU9VZXc1RHFiVXB3a3VCVVZaVnN3N1JoNWFaMUJ6S1dkM1JaRVZtSzR6TjQ1VnBpcmNvUW1RTjdHV3hhS1gzUjQ0TUZ3TFY1Vkg2Q0lCLVBCcWd2WGVHVXJyWjAtdmxzUXMtLTNUMEw4Z0xnTmtSTng2OE5KRTBHUnUwNTdodHBwdExRZWdaQXh3N0VxM2d3cDMxUnkzUENSSWlqUE0zVGZ2YUZJZTNxUmgtOC1mcWZ3cw?oc=5"
+    }
+   ],
+   "cidade": "São Paulo"
+  },
+  {
+   "id": "37e1c682736d",
+   "titulo": "É falso que vídeo de briga entre trabalhadores mostre protesto na fábrica da BYD na Bahia • Lupa",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-15T20:05:12.000Z",
+   "fonte": {
+    "nome": "Agência Lupa",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLTFraVUzbjlVbVQyMGNwY1p2ZXF0RmtBbFJDR0ZnZUdWRzhTT1NjZXhWRVZTZ1ZTNFotQkhpdjI5aUh1WjRoLUVFdU51eDcxay1CMW4zdlBrY1RzN0xnZG42U1RHWXNoUUI1X2ZRTnBtQ01Ud19VX0I5MjJjMktSai04bDAtV1Qwbzh6eDJmVHhTcWdWS0tCdWxKbUVzSUJaNjhON2NCY1FGMmtZR3l5N3lLbzdMYkwxcTN6dFRtbkM5NjJsblpBb0FzbGM2cEVZVTJBOGlCRHI?oc=5"
+   }
+  },
+  {
+   "id": "4c808abca0ab",
+   "titulo": "Sem definição sobre 13º salário, servidores estaduais do RN são convocados para protesto unificado",
+   "tipo": "convocacao",
+   "uf": "RN",
+   "publicadoEm": "2026-12-15T19:14:17.000Z",
+   "fonte": {
+    "nome": "BNews RN",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNXl3Z1RzUUUzSE9vcTZzUEc4WXVTb2RKV1QtTVVwVzBtdVhsZWhJMW1zaXFJbUQyZzA1V1hQYlNFNEZRTzN0V2dBTjlQeE1kYkl0Z0x3Tk56UTg5NXVuSHVVWTZLdGJGek4xTFBVSkp5d1hlbmFUZFJCNm1oT1M3N2Z6SGZGUjB0Mi1DaHF6RTc2bG5wTTA2M2lxcVloTnE1WWh6bTlHenNnbi1RVzQ2Z211bXh2ODRXZ1F2Y21YMmNDOWxMUEkyWS1jZjBXRUZLZ1N6RUdmVlB0VzlSbjFv?oc=5"
+   }
+  },
+  {
+   "id": "f0321e79a484",
+   "titulo": "Manifestação em BH cobra início das obras do Anel Rodoviário",
+   "tipo": "cobertura",
+   "uf": "MG",
+   "publicadoEm": "2026-12-15T18:51:00.000Z",
+   "fonte": {
+    "nome": "Metrópoles",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalFKU2RkUkNiWWtMWm5jV1pxaEZhWWE2MkV2Y3J3N3JjQl91MnRUZU1SMVRLU2ZPZW9CeG1ySGNiUnFfTENEb05KZ1Mxc2cxUHVmanVLblJ4aGRzVnZMMEgxNl9ZdHMxWFpfcFN2a25uWno2eHpGVkJqeEZGQ1YzOFBSVkFqZmtIOXpoVjBaRDhERl9KOElGeFhGT1NtS1U3ZGc?oc=5"
+   },
+   "cidade": "Belo Horizonte"
+  },
+  {
+   "id": "cd784509a8cb",
+   "titulo": "APLB convoca professores de Feira para protesto e cobra reformulação do Plano de Carreira",
+   "tipo": "convocacao",
+   "uf": "BA",
+   "publicadoEm": "2026-12-15T17:58:08.000Z",
+   "fonte": {
+    "nome": "Blog do Velame",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcnFtd25RbmtfbTd4ZVFhQkpNTnI4SW5TWTRiSFdWLUphZk43dzd0dU54NWRYUTNESzRURzJLUW5kR0c0Nms1QmhIemE4a3I3Y1lQQnR2Q0FMSzJhQlhYUk93czh2ejIyLTNtUVd0X1RPU0ZqV0s1V1VwVnpzdlN4ZktIMExhUVZJMWp5eURzakZmRmVtVEFTUzNrNEJQV2wtakpBN1F0V1VwQ3ZpYzRSNUVXWV9ySGV4TWMw?oc=5"
+   }
+  },
+  {
+   "id": "59985966340c",
+   "titulo": "Sindicato dos motoristas de BH pede para que manifestação pare: ‘lei não se discute, se acata’",
+   "tipo": "cobertura",
+   "uf": "MG",
+   "publicadoEm": "2026-12-15T17:22:00.000Z",
+   "fonte": {
+    "nome": "Hoje em Dia",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRzNObEpoeFNXUGVnZjlDSHNjNG4zalpHREJTOTRxWTdPNTFxc3FfQjh1SmlGZC1yRnFXWFhvc3I3c2tKV3h1MFVYSHNJUnV2WjNjXzY2U091ZGRTVHp5d2ZBQkt4WExvaDQ2S0VCZWRDUWhhTHZQdjVVb0pGNk5BSTZKTzlMNTNuQlhlVnNFZGZidUFyQ2dUYzA5NUJYanBSUDhoUG1uRzlWR25YMWRiSUkzNmpxZVNodW51WXhBMHAxM1pHZ3lSdk02dkt4a3I3?oc=5"
+   },
+   "cidade": "Belo Horizonte"
+  },
+  {
+   "id": "b2cad1ec44e2",
+   "titulo": "Senado terá mais gastos fora do teto que universidades, IBGE, Ipea e Fiocruz após ato de Alcolumbre",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-15T17:03:00.000Z",
+   "fonte": {
+    "nome": "Estadão",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOEJWUkxfZFhrbmthdnlFY3FhRVA3bHl1OUFkVjZLU084R0dSMHZPbVRTZUdhMDFmR2tHWTNEdHFVbnA0R3llaVNYRFF6X0F2bzczV3R5N0M4eV91bmFrQmRhc1dCaUc4RnBxQllMTWpwU3B4eVNHejR3MEJ5NjJPQXh5dHpHdGRfZDN2cGhmbTdQTUFuV3Q4X2tTVHhkRWtndFRRdTJrZjhpSzh5cFd4bXRwbjk4U2dWY0pON25qQ0I3T3FLeHpyZFRYN21GeGfSAdQBQVVfeXFMTUhLMlJDY05zWkJ6OE4xWmVIODRNQlNWZDJpUVpEdjVsSG42S0FpZ0tQODR3T2RVLXBsSEQwUUplc2lNREh3bG5PMmp4dk9WYXk5Z2QxMF9NM3F0SlhEZmFLWFozNnhtRk1XR0duTDJEa003NHVoem5iRmhTZ1V3OTJCdThHZEFwQ3hIb1JVd1daUGZZcWMwZ3RmSjFMRVhyMFo4UXVJRG9maGJOVERLOWpJM3Rwb1R1Mk43OVRtRF9yVDU1X2JyczNxcjVLSFpLUm45QjI?oc=5"
+   }
+  },
+  {
+   "id": "ca436481913e",
+   "titulo": "Na véspera do fim da escala 6×1, funcionários da TP-Link protestam contra novo horário em Joinville",
+   "tipo": "cobertura",
+   "uf": "SC",
+   "publicadoEm": "2026-12-15T15:41:08.000Z",
+   "fonte": {
+    "nome": "Jornal Razão",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONEV0dHBwREk2U25fVGRlamtEYmhxTUhWalVkaFAwZUhLb0RNcEhwZnpjZjVqaHE4SGlfNUtRLVMtMlozVlVjTTlmOERrVXZDOXJNVy00QXlfQU9PX2NvLWpnUExadDdobHVwVGFySzJpeU92OTNCNGF3ZmxweldyWTlXRDlldDZ1Xzhj?oc=5"
+   },
+   "cidade": "Joinville"
+  },
+  {
+   "id": "f34732450192",
+   "titulo": "Confusão entre rodoviários e Guarda Municipal em protesto em BH",
+   "tipo": "cobertura",
+   "uf": "MG",
+   "publicadoEm": "2026-12-15T14:39:36.000Z",
+   "fonte": {
+    "nome": "Conexão 424",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNHlCRTNuTExCVVJ6YnhheHRqdHFpMi1qeEpheE5DcUtjZ2lLaEVHbnNNc1VXNlNmc2xHZ0ZjNXRLcTNNc2dTQTVfV3NCVnZoMlM0ZHVIamIxWkw2VzBHUFpCOEFSb3F3ZVRheGV3Sy1zQmZqdzN3RDEwVU0xUmpJUzdySG5yeUFrcEs4REpQVlRiYWlDcFVtUE01OGZFSHdaNXBDTHFlVlF0S3JLNGprQ0FBWUI?oc=5"
+   },
+   "cidade": "Belo Horizonte"
+  },
+  {
+   "id": "be92571a1167",
+   "titulo": "Coren realiza ato em Goiana após agressão a técnica de enfermagem durante plantão",
+   "tipo": "cobertura",
+   "uf": "GO",
+   "publicadoEm": "2026-12-15T14:19:22.000Z",
+   "fonte": {
+    "nome": "Blog do Magno",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTVoY0NKdDNkSW1Vd3k0NkF4SVhmQ2F4Sjg2QW1KTG5KSmJqT3k3ekY3T0tPT1ROY3FpT1NKY3hqN1pYU285UEJMNl9IYVdSS1lvUGZJcWdJZGR5YlFGY0xnSVFHMmJicF9PbHQ3OFc2bE11cGI0YXgxdXB6NDhPM1NNc0ZWSHJEWUFUY2s4Zzc5RHZ5SmFGb0VfSGlTR21QSWg2bFF6bVFsSVE1aWc?oc=5"
+   }
+  },
+  {
    "id": "eb62618696b5",
    "titulo": "Servidores do BRB fazem manifestação e pedem ajuda do governo federal.",
    "tipo": "cobertura",
@@ -1100,23 +1165,12 @@
    "titulo": "BYD cancela contrato com terceirizada após protesto de trabalhadores em Camaçari",
    "tipo": "cobertura",
    "uf": "BA",
-   "publicadoEm": "2026-12-15T13:21:15.000Z",
+   "publicadoEm": "2026-12-15T13:20:53.000Z",
    "fonte": {
     "nome": "Ilhéus Eventos",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTWtaVkpqaWNzcU1sUUZzNEh3UDBoSGNqV2p2YnpoQ3dfMTlDU3REMFAtUFMxMGRrNmhPakhHMTUzMnpOMnhvanhKSDJjc3hhampSN3FvX2VIbEpUdXhTUHpCanJPV3ZVRHJXOGxDMGFQVzl6SGJtMHc2Sk9rMmQwU0pUVEQ1YS1wbVN2YW5kNnhjUmtEd1RqbFFlRE9Ua3pKdVNQTUpRdElXZzNzWW5nMzd5STBtdHVsbzBTNFV5OWNrRTQ?oc=5"
    },
    "cidade": "Camaçari"
-  },
-  {
-   "id": "be92571a1167",
-   "titulo": "Coren realiza ato em Goiana após agressão a técnica de enfermagem durante plantão",
-   "tipo": "cobertura",
-   "uf": "GO",
-   "publicadoEm": "2026-12-15T12:40:00.000Z",
-   "fonte": {
-    "nome": "Blog do Magno",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTVoY0NKdDNkSW1Vd3k0NkF4SVhmQ2F4Sjg2QW1KTG5KSmJqT3k3ekY3T0tPT1ROY3FpT1NKY3hqN1pYU285UEJMNl9IYVdSS1lvUGZJcWdJZGR5YlFGY0xnSVFHMmJicF9PbHQ3OFc2bE11cGI0YXgxdXB6NDhPM1NNc0ZWSHJEWUFUY2s4Zzc5RHZ5SmFGb0VfSGlTR21QSWg2bFF6bVFsSVE1aWc?oc=5"
-   }
   },
   {
    "id": "263ac0e8a048",
@@ -1135,18 +1189,6 @@
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWNhQVpiNXl1VGd0V0F4Y21GWkJyQm9NcDhSV3hLYWZpS1ExcW9lNzFLRFRjN09tZlBvSGdHdWU4RDhPc1MxS2dNMS1UZTdLNC1KWTRwOGJOcWVHZHR0SlZpLVIwbE90QkQ2bFBlT1E2QXk4VHNmeXVCMjVnbEx6OFN3?oc=5"
     }
    ]
-  },
-  {
-   "id": "6aa1a0aebe5c",
-   "titulo": "Manifestantes protestam em Juiz de Fora contra aumento da passagem",
-   "tipo": "cobertura",
-   "uf": "MG",
-   "publicadoEm": "2026-12-15T00:35:00.000Z",
-   "fonte": {
-    "nome": "RCWTV",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRVlSU1VxNUtaOHdFd0dEUTBmbndoeUw3V2VfMXh1VlhiWVZJM1dqcWZxSzVjNWstWDVXUUpWTF9Ya1k2ZTdVRVA0VDZPRDhCZkpDQkppNk9kdXRBczAtdTJXRWgzTFpocHBLay0waEZaWXFKWXBaTXJMMWJhSFVtZlhhMkRVR2pJT3YyN3JfVkI5NWJBNlR2Z3VYUWFGYnVB?oc=5"
-   },
-   "cidade": "Juiz de Fora"
   },
   {
    "id": "7b73fcf098b9",
@@ -1170,6 +1212,18 @@
     "nome": "TRF2",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZEFua2V0RkxlRl9RbmFYRmFzajgyZ0Njcm5UZXdZNk9TLXA1ZVZvWU5qYlFFTGFBTTRva1ZaM3VWc3FObHMwRUplVVdvRUNQbksxaWY4OE4tOUJVNjNCUURaZXQ4QWNPbkhmOTlZTmNJQ25aNlhQLXo4YzVQM0dVaHNfNVR2dlBKMS1RLWtuVU9rejNoc0VaeTh1T3hJQW9veW9iQk44RXF0YW5yN2tiX01xTkEyUWoyelhMMkxYUQ?oc=5"
    }
+  },
+  {
+   "id": "2bf77efec5ce",
+   "titulo": "Igor Normando diz que não cederá e Belém terá ato contra reajuste",
+   "tipo": "cobertura",
+   "uf": "PA",
+   "publicadoEm": "2026-12-14T22:32:11.000Z",
+   "fonte": {
+    "nome": "Estado do Pará Online",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORmNUOXJRSUh3bjRJSnk0S3VycVF1OEZvOXE1Ukg5SmxOTkRneFRCTGw1Z3p6aGpmcHg0cEJVRWRHSlh5Sll6dEd4TTRhRTNzYWYtTko4SXhIVmtpdnJCdU9MUlA0eVl0Tm05N2VDV1lyVFkweDlZdHREalQxTHpqZl90X2xwWDJaV3FUWlBUcERNRmZJdEcwYmtrRXBOVVJFbW1NT1B2aWFKS2RuUG0wQ2lEbVIwUQ?oc=5"
+   },
+   "cidade": "Belém"
   },
   {
    "id": "ca0a10b60bc7",
@@ -1220,14 +1274,38 @@
   {
    "id": "9ead79bbdf51",
    "titulo": "Sindicato das empresas repudia paralisação de ônibus em BH e aponta ilegalidade; atos chegam à Pampulha",
-   "tipo": "cobertura",
+   "tipo": "convocacao",
    "uf": "MG",
    "publicadoEm": "2026-12-14T19:34:08.000Z",
    "fonte": {
     "nome": "Rádio Itatiaia",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWUlZTHhvbXI4MDR4aUp6VzlPVWNvMXdZX1dwSHYzLXJoRDNJb2tKZ1JieWJ4b1BsVkd5ZURodVcxazNnUlR2bktuVUNURUk3ZlRJaUtuak9OY1h4MGVha3lUUUM1ZEkzZTRvSWZmbVdkR0MteDdIZV9NaUUyR0hNXzBkYnNIbXdnMFNXR3RIV2VyYU03VVRXYVo0SmJIZ1h3UGh0RWVUQzZocXBHMHIyWW82Y1NiSml1NWJKbWZGRUpSUXNCdUlsTF9IQ3lvMWdpRkhxeFlmWUNJZm5xSDcxX083Zw?oc=5"
    },
-   "cidade": "Belo Horizonte"
+   "cidade": "Belo Horizonte",
+   "outrasFontes": [
+    {
+     "nome": "Hoje em Dia",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzdCbnpwSkVyQnFGc09mSTNmUmY2TlpHcFVnRXhPa01zcVhGYzBhYllXcHAxN0ZCRFFwYWhlMVZtN0Y3T25QYTlnNXZGaTlBNEJUYTFsRXNQcEhEUTQ4QVFOV0xxVXRVMThBTExyODVJWmR5MWh2eHp0VXdlTWNBS3l4RUR2VmlSQmNuSnpDaXZTVWhncFZ2VHpkRm5tZ3h4ZkRyNG04VmFHSTl5MTFNSjBHNUtBOFF2amlZQnVMR2huNVRfSEg5a2t1VQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "5cf224da65f7",
+   "titulo": "Protesto contra aumento da passagem de ônibus reúne manifestantes em Juiz de Fora",
+   "tipo": "cobertura",
+   "uf": "MG",
+   "publicadoEm": "2026-12-14T19:04:00.000Z",
+   "fonte": {
+    "nome": "RCWTV",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNejkyM0hfc2VnUzl1Z2U2RUxLNV83c2VBb3pxc1FBTmRvUWNDd1VPdUdVd3kxOFZRV2tYazNlbWN6NVN3SkViTldCOWV5aWxwLWhwNXFNelRQcFdhY2xNRXlPb0M3Smo5UDdfRmh5Rl9zUTdCSV9mMF90bkZvTWE4Ukl0aG5KUVlZWWxYS1hQVXd1T2hWWWNDUGtCUDFkdHFkSVB1V1EwNmNlWWNNRjc4M3hR?oc=5"
+   },
+   "cidade": "Juiz de Fora",
+   "outrasFontes": [
+    {
+     "nome": "RCWTV",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRVlSU1VxNUtaOHdFd0dEUTBmbndoeUw3V2VfMXh1VlhiWVZJM1dqcWZxSzVjNWstWDVXUUpWTF9Ya1k2ZTdVRVA0VDZPRDhCZkpDQkppNk9kdXRBczAtdTJXRWgzTFpocHBLay0waEZaWXFKWXBaTXJMMWJhSFVtZlhhMkRVR2pJT3YyN3JfVkI5NWJBNlR2Z3VYUWFGYnVB?oc=5"
+    }
+   ]
   },
   {
    "id": "4276b3d83cec",
@@ -1262,7 +1340,31 @@
     "nome": "De Olho na Cidade",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdUxPakxnOG5XZHRQMldzMEt3TWNjTDd1OVdKZVdueTEzdDViOGpQMW5qSzBWRTVhbHJKVkMwSmFQcGc3cVRoNXFBdHFpUExFZlY1SUUyeElWRllFcGdOR1VRUy1YbnlKU3lqcXU5WW0zLVBYeGRDejVJcG0wOW9ZZmdadjU4a1hzR3ltb3lPUjBpRnVWa1ZORU9NY2NWNnE4WEtxSy10R3BuQ2hXMzNYcw?oc=5"
    },
-   "cidade": "Camaçari"
+   "cidade": "Camaçari",
+   "outrasFontes": [
+    {
+     "nome": "Se Ligue Bahia",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGZuT2oyeGV0ZHQ2RU91b2JXaGlJT3p2Q2U1dC0xYlo3RGUyX2RLcHFHalNIb3VrRzRxY2MtZjZuTlZWRkFoVS1yZDhKMktwMko1ZzhxZ1lJNUFocUJBVFZFTHFGWlhPaV92Q2NsVlVQa3Jid0NfdU1xSTZ1ZFFhcGt6SFlOelVRbHlaU2QyVmJIcGpZMnBIaHg1SlBMZXRYcUxOSWpQb3E3SmQyelhZZHVENmtrU0F4Z3p5NnRn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "fdfddccea458",
+   "titulo": "Em ato, servidores públicos de Belém cobram reajuste salarial",
+   "tipo": "cobertura",
+   "uf": "PA",
+   "publicadoEm": "2026-12-14T08:00:00.000Z",
+   "fonte": {
+    "nome": "O Liberal",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS1RRN2J3OUQ0c3o0UlVkSG0yZ1YwdGJaaGo2ZnVnQlBIQ0doaDlMeGZTYmVEQnB1S1JQVkxmRlpsZTRCcW83NG9pTkxrTjJEbU5DR3pCMk5MVDBWd2JpMm5qRXVZZldOSEFUTzdyYU02NWFPTTE4RVRkMi0tZWpTaUgzRHZudlpFdnRud0FGMTY3Vlh2WC0zMUVRU0lpMXRTcXc1LXV2NkJ5RENqVVI5V2hyZ0p1ZFVNVXc?oc=5"
+   },
+   "cidade": "Belém",
+   "outrasFontes": [
+    {
+     "nome": "O Liberal",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdDVNcmJ1WDVlcXlONEZ3Y3o2aVoyVXNxYUU1bzdrNDg2Y2RUeUppcDZHNnpxckdJWElzTkVFR3hWNXppdWVmVFEza3F6SmwtRjgxUjB0UWU1UjR1NTZGbmp4UUZoakM4dE5JWEU4eFk1clNmdjV6dWVJNTk4OU4tTUJPZGtFTGFjd2RqSkcyRms4alpWa1hpbWo4cWpYNV9Ib0h4SzlLZTZSYUtLVDFQTUpfbw?oc=5"
+    }
+   ]
   },
   {
    "id": "b12547ca69d3",
@@ -1349,40 +1451,6 @@
    "fonte": {
     "nome": "Cidades em Foco",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMGtCd3liSHFQVkFtb25GLTZYbmxFbHpBWllCSENwR3BBWnhVSjFJaXRKZjNaanotTU9rVUtydENpR0NvSUpsSE1XTWNrLUlwUlhyeWNOR2dxSFNDaUg4ZkZWMFZuYm5SdXpSbWVhZFYxbWZVZFNWREhLcTF3ZUJxaWhDbGY0UUlCUjI3clBjZGs3SElkU2c5QlhLQ2lEZno2T2Z4U0RTWQ?oc=5"
-   }
-  },
-  {
-   "id": "198ccb471bf9",
-   "titulo": "Manifestação em Juiz de Fora cobra justiça pela morte do cão Pablo",
-   "tipo": "cobertura",
-   "uf": "MG",
-   "publicadoEm": "2026-12-12T19:52:35.000Z",
-   "fonte": {
-    "nome": "Conexão 424",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTNCRTNacTRMRHV3ZGpkSXc5Sm1SUHg1YVctbmdQTkFDZHdMTjRITzZwTzNnaENTbmIwSUpDMkEyLXFBeFZEWFhuQUkwUE9nZFNIQzA4Y2lwUDlpUFdadExic2R6dkNvYm9sQm5INVF5N1ZyTzU0ZzNwbDlra2QxblBnQXM3bXN0QlFETkRZUTVkeXhkSWh3ai1jYWlhbXdTSE4yZkN6VnpSS01DdTB2aXdUNXFUY2pJM3RNaWt3?oc=5"
-   },
-   "cidade": "Juiz de Fora"
-  },
-  {
-   "id": "976aa898780f",
-   "titulo": "NOVA LEI INSTITUI 21 DIAS DE MOBILIZAÇÃO NACIONAL CONTRA VIOLÊNCIA E RACISMO CONTRA MULHERES",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-12T16:00:00.000Z",
-   "fonte": {
-    "nome": "Revista Raça Brasil",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdnNtWVZPV3VmdzI4aFBXcW5lSHp5TW9yNVp5NjN1VW1sRGZ5Mk1Qb0FmLTdJR0ZjWV9WU294aXRxYW1GV1JZOTUtZjVHMzNlNG1KRHVUZWlib19sTUp3MFMtN2czMzh4cjFIZjRwMkhjOHp4U0NoLWNocFNScEM3VlRlUFpBSk1QakZmMUlldnVNalRqeHBVNDF5NFNyRUtraUNoNWhUNDFTNHc0d2tBd2NoS3YxeFRFa3NRZQ?oc=5"
-   }
-  },
-  {
-   "id": "02b295da1ecb",
-   "titulo": "PGR defende adiar primeira etapa do fim da escala 6×1 em manifestação ao STF",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-12T13:06:46.000Z",
-   "fonte": {
-    "nome": "Portal Debate",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFd5X1lsY0RLdzNOangzcVFxaVJ5MERfcXJKaGJKR2QxeEJoNjR4UlB4VmY4Q0txeDVXTjFpVENEdlRXclEyWUNFazA4X0tkaGJZMGJOYWFCaldWYWJSMV83bzM4SHhhUUI4NTZPSTEzSUd2S3MyR0FLTFdXWHY3YnFjSFVoN1MxRGhGMzcteFdpUkcxb1N3T1hFMU5kX1l0Q3Q1VHE1dkF4UQ?oc=5"
    }
   },
   {
