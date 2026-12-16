@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T04:20:07.277Z",
+ "updatedAt": "2026-12-16T08:50:58.405Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,7 +21,7 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 33,
+   "manchetes": 36,
    "atos": 0
   },
   {
@@ -33,49 +33,49 @@
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 29,
+   "manchetes": 30,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 53,
    "atos": 2
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 62,
-   "atos": 15
+   "manchetes": 61,
+   "atos": 16
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 59,
    "atos": 3
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 53,
    "atos": 3
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 51,
    "atos": 2
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 44,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 38,
+   "manchetes": 37,
    "atos": 1
   },
   {
@@ -87,43 +87,43 @@
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 69,
+   "manchetes": 68,
    "atos": 2
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 66,
    "atos": 3
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 55,
    "atos": 3
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 44,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 60,
    "atos": 0
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 57,
    "atos": 1
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 43,
    "atos": 0
   },
   {
@@ -135,32 +135,32 @@
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 62,
    "atos": 5
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 66,
    "atos": 3
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 40,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 36,
    "atos": 1
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 55,
-   "atos": 2
+   "manchetes": 57,
+   "atos": 1
   },
   {
    "busca": "SP",
@@ -171,7 +171,7 @@
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 25,
+   "manchetes": 29,
    "atos": 0
   },
   {
@@ -183,25 +183,25 @@
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 56,
    "atos": 5
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 52,
    "atos": 8
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 64,
-   "atos": 19
+   "manchetes": 71,
+   "atos": 22
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 54,
    "atos": 3
   }
  ],
@@ -995,18 +995,6 @@
    "cidade": "São Paulo"
   },
   {
-   "id": "1743683aa399",
-   "titulo": "Candelária Nunca Mais: MDHC realiza ato em memória das vítimas e sobreviventes da chacina",
-   "tipo": "cobertura",
-   "uf": "RJ",
-   "publicadoEm": "2026-12-15T21:39:47.000Z",
-   "fonte": {
-    "nome": "MINUTO MT",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTXVqVUltWFFoUWR0aXROa3JkUE5VSEdodlBwNFJSa3VFU1k4cDk1VmV2SUJWUGY0cVcxVENxVTU4dnAtdlFNSTVvSEFvRDR0OHRCZlZRNUMxTWlQcXpYVndhNzVMZ0Mya3BOSlFlSm5yNEV2ck5jbkpBczdrT1BCZ2FDU3hOTHRFa2N3cVlxc0RhUDVUY2VscjJRTzdvb0tjOVF4OThoUi1kZzR6UlRZYUJJdFpVc0d4Wnc4?oc=5"
-   },
-   "cidade": "Rio de Janeiro"
-  },
-  {
    "id": "30e0a532c174",
    "titulo": "Lula filiará grupo de Boulos ao PT em ato simbólico no Sindicato dos Metalúrgicos do ABC",
    "tipo": "cobertura",
@@ -1045,6 +1033,24 @@
     }
    ],
    "cidade": "São Paulo"
+  },
+  {
+   "id": "3f1ea8ef2472",
+   "titulo": "Candelária Nunca Mais: MDHC realiza ato em memória das vítimas e sobreviventes da chacina",
+   "tipo": "cobertura",
+   "uf": "RJ",
+   "publicadoEm": "2026-12-15T20:34:00.000Z",
+   "fonte": {
+    "nome": "plantaonews.com.br",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGV2NTVJdGdGdjE3b3lNaGlhYTBVaUswdkRlZmdBX3hRR1JVMzZxTmEzYmx4UEc0dnFGeVdXZTBJSkZEUXhUcHplQWdtYURoeFJtREg5MHI4MlBVZXdacDhJNm9GRVpkSDN3dDdlUlVFcGhOdGxUWVhlNUtrbnhwTFFBNm0tUFZDLTY0UmRDcDZWSUV3ZWJIYlVYS3pESEFvRWZQbkl6LTNJc2FaT3JSX3BJYWhXa0U?oc=5"
+   },
+   "cidade": "Rio de Janeiro",
+   "outrasFontes": [
+    {
+     "nome": "MINUTO MT",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTXVqVUltWFFoUWR0aXROa3JkUE5VSEdodlBwNFJSa3VFU1k4cDk1VmV2SUJWUGY0cVcxVENxVTU4dnAtdlFNSTVvSEFvRDR0OHRCZlZRNUMxTWlQcXpYVndhNzVMZ0Mya3BOSlFlSm5yNEV2ck5jbkpBczdrT1BCZ2FDU3hOTHRFa2N3cVlxc0RhUDVUY2VscjJRTzdvb0tjOVF4OThoUi1kZzR6UlRZYUJJdFpVc0d4Wnc4?oc=5"
+    }
+   ]
   },
   {
    "id": "37e1c682736d",
