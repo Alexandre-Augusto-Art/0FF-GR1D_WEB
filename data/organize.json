@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T00:37:25.789Z",
+ "updatedAt": "2026-12-17T15:49:54.850Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -16,91 +16,91 @@
    "busca": "Esquerda nas Ruas",
    "ok": true,
    "manchetes": 1571,
-   "atos": 27
+   "atos": 20
   },
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 48,
    "atos": 2
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 50,
    "atos": 1
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 47,
    "atos": 1
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 55,
-   "atos": 2
+   "manchetes": 52,
+   "atos": 3
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 63,
-   "atos": 19
+   "manchetes": 62,
+   "atos": 14
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 61,
-   "atos": 3
+   "manchetes": 62,
+   "atos": 2
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 55,
-   "atos": 4
+   "manchetes": 60,
+   "atos": 3
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 48,
    "atos": 1
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 42,
+   "manchetes": 44,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 54,
    "atos": 1
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 52,
    "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 66,
-   "atos": 2
+   "manchetes": 63,
+   "atos": 1
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 65,
-   "atos": 3
+   "manchetes": 67,
+   "atos": 2
   },
   {
    "busca": "PA",
    "ok": true,
    "manchetes": 47,
-   "atos": 4
+   "atos": 3
   },
   {
    "busca": "PB",
@@ -111,80 +111,80 @@
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 61,
    "atos": 0
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 48,
    "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 45,
-   "atos": 0
+   "manchetes": 44,
+   "atos": 1
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 47,
    "atos": 5
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 64,
-   "atos": 12
+   "manchetes": 65,
+   "atos": 15
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 63,
-   "atos": 3
+   "manchetes": 61,
+   "atos": 4
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 48,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
    "manchetes": 42,
-   "atos": 1
+   "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
    "manchetes": 55,
-   "atos": 1
+   "atos": 2
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 62,
-   "atos": 17
+   "manchetes": 63,
+   "atos": 15
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 39,
-   "atos": 3
+   "manchetes": 42,
+   "atos": 4
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 49,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 54,
-   "atos": 11
+   "manchetes": 51,
+   "atos": 14
   },
   {
    "busca": "movimentos",
@@ -195,243 +195,17 @@
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 80,
+   "manchetes": 88,
    "atos": 31
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 55,
    "atos": 2
   }
  ],
  "eventos": [
-  {
-   "id": "40ddfaed7239",
-   "titulo": "Passageiros da Linha 15-Prata do Metrô de São Paulo realizaram uma manifestação na manhã desta quarta-feira (16), por volta das 6h47, em frente à estação Vila União, na Zona Leste da capital. As imagens mostram…",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-16T10:30:24.000Z",
-   "fonte": {
-    "nome": "Facebook",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUFRteWg3NVNIdlVnMGRzVW1PWXBwN01GVjZudDY5bUFNM20xWDdXdTVRU1JTS2tLN2tOeTlnSDlweWlMNWFJWXJ5MnBSVVZ0d0hhZkN1eFBjVTNhVlZjQXJBYzN1TmdOam5MSm9UNHh0X252T0FmdDZoNWFGbk5fRDhlMTdMVE50bzdWaG5ydVF2LU56NFFUSHNnczJXTDU3eGpmclAwR0FQeWZOUjctM3hNTV9UNDRNUUNnT3YteS1VZjJjMEJNcjJjSmhLdFFvaHVPZWdBb2FzWkFXbFdVOG5ldVBIUnIteFZReFJEVjE?oc=5"
-   },
-   "cidade": "São Paulo",
-   "data": "2026-12-16",
-   "hora": "06:47"
-  },
-  {
-   "id": "386e287c6271",
-   "titulo": "Sem recursos de editais, trabalhadores da cultura do DF organizam ato nesta quarta (16)",
-   "tipo": "convocacao",
-   "uf": "DF",
-   "publicadoEm": "2026-12-15T20:10:00.000Z",
-   "fonte": {
-    "nome": "Brasil de Fato",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnJyYjVBWUhsUzZSbWN4Z1dtYjBYSkZhX0Jka2lBVlA1Ui1hWC1lcENjcC05bU1hV09Zc1JpYVhEZXdaTU45R2YyNmtSa3JDdzR0VFJJNHZpMHJ1dlAwZEZGRnZ4TXlveGVsWUNxZWNXdmZjWWRydjJldXJNMnhqUGZ0Y1cyTzdabXNjdDhTOFJPRE1KRnBCM09NT3pObGVKOTNKMjFPWS05T1FONVBQMHhmUldPVEdkZkg5OGVXdzJubkhrYUpj?oc=5"
-   },
-   "data": "2026-12-16"
-  },
-  {
-   "id": "849b2f5899de",
-   "titulo": "Centrais sindicais convocam ato em Natal nesta quarta (16): \"Tirem as mãos da 5x2\"",
-   "tipo": "convocacao",
-   "uf": "RN",
-   "publicadoEm": "2026-12-15T14:38:00.000Z",
-   "fonte": {
-    "nome": "CUT-RN",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd1BtMXI1NTZYY3dmazdLaWJ2ZjlScXoxQzc4WTlwbkwyMFQ4NU9aNXNNLTg4dzJlZW9NOEJkc3o2V0NvUk1WR3FCbkJVazAyd0VRcEhZZmM2WlVfTjh3WGZ2dmlrODNFcmNUdGg1UklheURUSjdtY19yX0p6cGk2SmpGV0cxamM3c1JUTF9tRjJiaEg1U252RXVlai1hN08zeWxmY0gxcU1RRmd5dnlpU0tOUQ?oc=5"
-   },
-   "cidade": "Natal",
-   "data": "2026-12-16"
-  },
-  {
-   "id": "enr-api-a4236815-9e9f-4cce-ba55-5b867b9b8e6b",
-   "titulo": "Identidades que Constroem – encontro de Consciência Negra",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "MG",
-   "cidade": "Belo Horizonte",
-   "data": "2026-12-16",
-   "publicadoEm": "2026-12-10T12:44:57.301Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-16-belo-horizonte-mg-itaka-escolapios-bh/"
-   },
-   "hora": "19:00",
-   "local": "Itaka-Escolápios BH",
-   "endereco": "Rua dos Coqueiros, 205, Maria Goretti",
-   "notas": "Encontro de reflexão e celebração da identidade, da história e da cultura negra e de suas contribuições para a sociedade, promovido pelo Itaka-Escolápios, que mantém oficinas de capoeira e muay thai no bairro.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Itaka-Escolápios BH",
-     "url": "https://www.instagram.com/p/DgutgECTHNT/"
-    }
-   ]
-  },
-  {
-   "id": "2087a6d87626",
-   "titulo": "Baixe o panfleto do Dia Nacional de Luta em 16/12: redução da jornada já, abaixo o ajuste fiscal e por direitos",
-   "tipo": "convocacao",
-   "uf": "BR",
-   "publicadoEm": "2026-12-09T17:58:39.000Z",
-   "fonte": {
-    "nome": "CSP-Conlutas",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNXh0Ukw0LXNCRzlQbzlNMEpEM0s5b1VURjYwYW5pTTVhcFh1TlJzcGhmZkdPSC1hOUZfeTllTXdnblB0WXdibWIwLW9RYmdGSGRlRm04MjdBNUlTM0kza09FckotV3RkU2ZXdW84cUpZRXJFTU9VdVNBY0FHb2dKR1Bvd0Q2NlVtcUJmbFFTNDZLWUt1OTY3TnRxTE1ZQ1AyWXRXNEhDOFB2ZXgwMXFaVkw5dFY4a0MxZ3dXQU81MEJLdDk3TFNLdUZfcjhndjVqY0NEWUNIZWJCcUE?oc=5"
-   },
-   "data": "2026-12-16"
-  },
-  {
-   "id": "enr-api-a6e60430-28ac-4830-8996-8af2800a3695",
-   "titulo": "Ciclo de palestras: Educação patrimonial antirracista (dia 2)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "RJ",
-   "cidade": "Rio de Janeiro",
-   "data": "2026-12-16",
-   "publicadoEm": "2026-12-09T17:07:27.985Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-16-rio-de-janeiro-rj-cdhs-campus-fiocruz-manguinhos/"
-   },
-   "hora": "09:00",
-   "local": "CDHS – Campus Fiocruz Manguinhos",
-   "endereco": "Av. Brasil, 4365, Manguinhos",
-   "notas": "Ciclo de palestras de extensão do PPGPAT (Fiocruz) sobre educação patrimonial antirracista, com saberes tradicionais e cultura afro-brasileira: hortas comunitárias, plantas medicinais, territórios de resistência e jogos como ferramenta de aprendizagem. No CDHS, com transmissão online pelo YouTube da Casa de Oswaldo Cruz. Programação completa em coc.fiocruz.br.",
-   "outrasFontes": [
-    {
-     "nome": "Post da Casa de Oswaldo Cruz",
-     "url": "https://www.instagram.com/p/DgsUKNVRlfp/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-4c580807-8af6-481c-a55d-0de16f917bc3",
-   "titulo": "Natal Solidário: marmitaço na Cozinha Popular Nossa Casa",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "SP",
-   "cidade": "São José dos Campos",
-   "data": "2026-12-16",
-   "publicadoEm": "2026-12-09T16:55:58.765Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-16-sao-jose-dos-campos-sp-cozinha-popular-nossa-casa/"
-   },
-   "hora": "18:30",
-   "local": "Cozinha Popular Nossa Casa",
-   "endereco": "Rua Manoel Bosco Ribeiro, 116, Jd. das Indústrias",
-   "notas": "Marmitaço da campanha Natal Solidário 2026 (\"Menos bets, mais comida no prato\"), do Movimento Brasil Popular com as Cozinhas Populares. Venha ajudar a preparar e distribuir refeições.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Movimento Brasil Popular SP",
-     "url": "https://www.instagram.com/p/DgslyFphkv2/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-517e598e-3c47-4098-8e94-0ca6130533e0",
-   "titulo": "Natal Solidário: marmitaço na Cozinha Popular São Marcos",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "SP",
-   "cidade": "Campinas",
-   "data": "2026-12-16",
-   "publicadoEm": "2026-12-09T16:55:46.430Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-16-campinas-sp-cozinha-popular-sao-marcos/"
-   },
-   "hora": "09:00",
-   "local": "Cozinha Popular São Marcos",
-   "endereco": "Rua Felinto de Abreu, 95, Jd. São Marcos",
-   "notas": "Marmitaço da campanha Natal Solidário 2026 (\"Menos bets, mais comida no prato\"), do Movimento Brasil Popular com as Cozinhas Populares. Venha ajudar a preparar e distribuir refeições.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Movimento Brasil Popular SP",
-     "url": "https://www.instagram.com/p/DgslyFphkv2/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-674b0afc-6f0d-40a1-a5c9-f994a6c47e47",
-   "titulo": "Sessão pública: Protocolos de identificação e resposta ao racismo nas escolas de BH",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
-   "uf": "MG",
-   "cidade": "Belo Horizonte",
-   "data": "2026-12-16",
-   "publicadoEm": "2026-12-08T17:30:14.629Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-16-belo-horizonte-mg-sindibel/"
-   },
-   "hora": "13:00",
-   "local": "Sindibel",
-   "endereco": "Av. Afonso Pena, 726, 18º andar, Centro",
-   "notas": "Sessão pública convocada pela Articulação de Mulheres Negras de MG e pelo COMPIR-BH para que instituições de ensino, da creche à universidade, assumam compromissos com os protocolos de prevenção e resposta ao racismo. Das 13h às 17h.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Ações Afirmativas UFMG",
-     "url": "https://www.instagram.com/p/Dgqe0T4B8T3/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-2e970009-fc94-47c5-ae47-36a67dc089c0",
-   "titulo": "Grupo de Estudos Marxistas do PCdoB RJ (2º encontro)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "RJ",
-   "cidade": "Rio de Janeiro",
-   "data": "2026-12-16",
-   "publicadoEm": "2026-12-03T20:36:54.208Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-16-rio-de-janeiro-rj-online/"
-   },
-   "hora": "19:00",
-   "local": "Online",
-   "endereco": "Online",
-   "online": true,
-   "notas": "Segundo encontro online do grupo de estudos da Secretaria Estadual de Formação do PCdoB RJ sobre marxismo e socialismo (leitura: As três fontes e as três partes constitutivas do marxismo). Inscrição pelo formulário no Linktree da bio.",
-   "outrasFontes": [
-    {
-     "nome": "Post do PCdoB RJ",
-     "url": "https://www.instagram.com/p/DgfY6FtxUnK/"
-    }
-   ]
-  },
-  {
-   "id": "enr-api-6364deab-30df-46a1-964c-822fafb7cbc0",
-   "titulo": "39º Encontro Estadual do MST na Bahia (dia 2)",
-   "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "aula-magna",
-   "uf": "BA",
-   "cidade": "Salvador",
-   "data": "2026-12-16",
-   "publicadoEm": "2026-12-02T16:17:31.892Z",
-   "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-16-salvador-ba-parque-de-exposicoes/"
-   },
-   "local": "Parque de Exposições",
-   "endereco": "Parque de Exposições",
-   "notas": "Encontro estadual do MST na Bahia, de 15 a 18 de dezembro, com celebração, debates e reflexões sobre os desafios da luta pela terra e da Reforma Agrária Popular, após os encontros de brigadas e regionais em todo o estado. Horário ainda não divulgado.",
-   "outrasFontes": [
-    {
-     "nome": "Post do MST Bahia",
-     "url": "https://www.instagram.com/p/DgZw6F5BVul/"
-    }
-   ]
-  },
   {
    "id": "806e008f848b",
    "titulo": "SINDJUS realiza novo ato pela derrubada dos Vetos 45 e 17 e intensifica pressão para sessão do Congresso Nacional desta quinta-feira (17/12)",
@@ -535,6 +309,36 @@
    ]
   },
   {
+   "id": "d2755f3745bb",
+   "titulo": "Médicos que atuam em unidades da rede pública de saúde da Bahia devem realizar uma paralisação nesta sexta (18), em protesto contra os atrasos nos pagamentos dos profissionais. A mobilização foi convocada pela…",
+   "tipo": "convocacao",
+   "uf": "BA",
+   "publicadoEm": "2026-12-17T15:30:03.000Z",
+   "fonte": {
+    "nome": "Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50eWEyZGFQejc3S1piTFJaZU5EMk5WVEpYWFc0MVhScEd5RjhnT3BDT041QXBNaGVmVENIaE9abm03bVpXYm0wbEk4cHRTQVZMR0E?oc=5"
+   },
+   "data": "2026-12-18"
+  },
+  {
+   "id": "4a772190cc97",
+   "titulo": "Médicos do Piauí aderem à mobilização nacional e devem entrar em greve nesta sexta (18)",
+   "tipo": "convocacao",
+   "uf": "PI",
+   "publicadoEm": "2026-12-17T10:53:01.000Z",
+   "fonte": {
+    "nome": "Portal O Dia",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRENQdWJ6THMwWlJBd0JmY2Z5MGVMOEVvdXhDeUtTOS1FWVUxbDlCTnF3ZEp6a2tBSlpqd3JJazkwcWVISGhSamNhUHlBclBOOUNPTUtSLVhBNjl2SGpFUnZySk1kdV8zNVlYWEJPY05vcmx0QlQzTzQwal84ZFF1Rk0tenNMVEY3R0pIdnMxS0pCc2hGSmhPTzY1R0VlVDRWQVB3U240ejdmd3k3dGhLN1duVnJrM2xBcW9PSUREdi0yNzJhUlo1ZHhVVlg3TlRSUDlpTA?oc=5"
+   },
+   "data": "2026-12-18",
+   "outrasFontes": [
+    {
+     "nome": "FM Imperial",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQXlPRFRnR01jcmg1R3RONm4tUk9qcllPOVhGc0RYS3hCbXBCMVJ0bFNHMWlRYXR1eG9vSGl5RGlQUV9NazEyWGtRc2tCaDRIalZWaUc5c25hT2lQY1ViYUJYbktranM4R3lkZUpDZXdXeTdVRzI2ZmhnU3VMNlJsb3NwMm5JbGk3cjJDMjJMVkZINzFSUVl2OTBGei1yWGlBaG1WLS1abUREblpucjdwcFZ4X2RCVlFtY19LTU9jTGxhVkpheWc0WA?oc=5"
+    }
+   ]
+  },
+  {
    "id": "c28b9554adb2",
    "titulo": "Sem previsão de pagamento, servidores estaduais do RN convocam protesto pelo 13º salário para sexta-feira (18)",
    "tipo": "convocacao",
@@ -553,6 +357,14 @@
     {
      "nome": "RN News",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcGRuQTFoajIybnk5WWF1QzZNQU9hbW1UNldleU13Z2FLS0hjOHlRMnFJblktVjYzMjZwY08wd3VxN0luS1NqRU5jdFh2Y0ZROUhTNlhzRXhZUVQzLWxtUnY0d1piRXpwM3Y4THcxTkwxMFZSQkJtZm85Qlg3NlFSTmpNUnM3LXlHSURmYTl3SmpYYkVTbHRVVlBMUU9IVjc2Qm90Ymh1WnBCUUhTclZFajZacDRrOWxVYWt6YUJucGZzeDZyeFZjbnl3?oc=5"
+    },
+    {
+     "nome": "Portal N10",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNalNuckYyVE9kRTdocW5XMFkwUTBsTXNodGRzMi1UdTFNdVo0NEJLN2dBcEJtbHVINDlvOTVRRzdkT2k2MklfZGFMd0FVSTJ5SUV3dGRNWF91aXJ2UDU3bjdrSXhGdjR6OGxPZ1U2Uk1BSGFCWGFZMXhXUTViQzltS2xtVkJXbEJWZG9NT0ZGc2lmY3ZuT2JjVVd4aG9GaWQ4aEpUV1pEbDRIelJzVHN5Nk9JRQ?oc=5"
+    },
+    {
+     "nome": "difusoramossoro.com.br",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMFJoUXNUcmtsemFfamZJdUktYVFPSE50QmY3dlJfc180MXZ4TVJxc2lYVmZtckx1NmdXekx0M0VwWnBiTXE5U29zZ05JQnVwOGdGRERjSlh0OFdFUU1aVG1TLXU2ZUpQSndEQ0J2d1RWYzdGRUxRcHg4ZVVxMGJIOUdBSGlWLW9MSW5sU01mYXhzMGtWQ2ZPVi1ybC0yWDhGVS1aWndSU1REOFgwLURwMkk4LVItTkpVLTdXNA?oc=5"
     }
    ]
   },
@@ -566,7 +378,13 @@
     "nome": "RD Foco",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcVQ3RnhSOHZfYlVuZEVQUnNVeE1yXzFlT2c2d3dsWjVscFNqZjk3OEVyVFhHQWg4bV9Md2FpMzdGVFd1LTZaMy1vV3RSNFRiOUZGZmNBTEFMclV1bVhkYWpuYWEzY1A4MEE2em1QQk9NeVRaelk5dnVJRXNoRWRPMW0wc3lIcE56TVNkU091c3NDd3BIcU9VVUk3SmZjMTg2SzA2Nml5NU81Ty1wV1NYb0U2NVRoRnFuUDdlTDFLV3p1YUVXZFhR?oc=5"
    },
-   "data": "2026-12-18"
+   "data": "2026-12-18",
+   "outrasFontes": [
+    {
+     "nome": "Jornal Dimensão",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNFllQjFGYll5SWxDcEpZeWpFQzdEXy1DdlJFYVFVU1VqR0kzZ0FUTDNaTXB3YW85ZmtYXzktQ3FCZXBxTkZiRDVMd3pra0FfcHI2LWE5RW53MWFUWDZKWWV4cEtJWGxRbV9MV2xhV2ZaYWhzM1RVWmZGWjhxcF96OWRzazFwNW5wb0FNc0I0M3ZSR3pyVmVxUUI4WkVROGw4QkFDOHo3SUktV2s5eG9UUlEyRVpsR0lCOGszbjJCMUQ?oc=5"
+    }
+   ]
   },
   {
    "id": "50dc6ceb8f4f",
@@ -603,7 +421,17 @@
     "nome": "Metrópoles",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFVDc21UQWxlamVxdFlfcFlmcEI2TDg2cUpHQ3hkdFJ0Qm9YUTZQZm02UGI5ZHdaN0FFQzFVM2xaVG5rUlZxaWo2bVJlaGp5bzEwMGNXdnNQdjYtWU5XY1hpaEJ4ZGJLYVdKOWxvaWlJMW1HNlRXM3lidUVPR2hCdDVqTHN3RlB6YVNWem9PaDVBbmZFVFdjVkFvSEtEMVdBWkVkVnRPak1RRGxYS01SWUF0OVp1WlNjcG1R?oc=5"
    },
-   "data": "2026-12-18"
+   "data": "2026-12-18",
+   "outrasFontes": [
+    {
+     "nome": "Farol da Bahia",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbHROanYyOFlja2dUTlQ3TGFnNFFOcDl5d3pyRGw5RU9kUHhQSm0xLVBwWHhTZmhiYldPV09UdXFBX1NuZzJyQ2l1eHVNYkh6UDlSSUp1a0FBWVdBZDc4RHNPQWh5TmhXc3lzYnFpSm9FbkxObmROY2FLTGJaR1JqNmw2MVY5dGlXbW5seWlpb0JVYndMVWtXOUEyX25Lc3RrWlpFNXN5VUJQeHJsQXBscUE3eVBUNS1tRFVvN1dteGNCN0h2?oc=5"
+    },
+    {
+     "nome": "InfoMoney",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY3UyTnZmN1Y0TEprbGRIdWNjYzVSU1hTWll6RURvWnpka3hFdU5kWVNWZ3VkWUxoWl85eklqNzdHU0VaWmE2dTFPSWJCRE91MmJ2T2p1VmZaeUs3NFF2RjRKSmYyMEo2RGg5Uk9Fd3dYUDZMbm9TWlpOUUF0YjVoOWNOZzZSTnZzajBCcl9lcjJUcVJXYnBuZ1UzaUYxSU45QmE3S21TTkc5R0RPZ0ExQnoybzV0VXZRbjh4c9IBwgFBVV95cUxNMklsaGhUejhIMXhBa193UXA2WFZrV3dYdGQ0VVpheGcxRnlDckVIZlo0a0NOdVV1ODhrX2ptbWVEVjkzMHcwaUltdWdUR0NrX0YzUlhRb0cxaWZ4YTVzdU9IR0M1NWxfU1dHQWY0T01QMEdwMTI3eHRpODAydzJkV19OVzNjZF9PQlA2MWJTdEk0WG1mRS1GOXdMUHZTT2RVbExSOWJVZm12NGJMdWpxRGpUR2FuRTVIRS1Ebk0zSTBTZw?oc=5"
+    }
+   ]
   },
   {
    "id": "enr-api-e05a1c38-d571-40e9-869c-12d81ecf4d22",
@@ -1048,6 +876,76 @@
    "data": "2027-01-12"
   },
   {
+   "id": "99ddd04d0a08",
+   "titulo": "Apeoesp convoca manifestação contra demissões de professores e cobrança do piso salarial em São Paulo",
+   "tipo": "convocacao",
+   "uf": "SP",
+   "publicadoEm": "2026-12-17T15:35:34.000Z",
+   "fonte": {
+    "nome": "TVT News",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTWlJXzBGZG5WN0x2QTl6eVdWNWNVNWhXMEplZkFlTkhhdDZVaEk3U3RUM0tCOTVyRWtQZF9LbDNOQnQ1bTF2bWlnLThkXzJmcWdHcV9naXpNSGdFY1IwdkFCNzhBd1Z3aXJSakZYcUxQa0p2ZzVSUEZRamE2Wk1mMw?oc=5"
+   },
+   "cidade": "São Paulo"
+  },
+  {
+   "id": "e681bd302832",
+   "titulo": "Médicos farão protesto em Manaus para alertar sobre precarização",
+   "tipo": "convocacao",
+   "uf": "AM",
+   "publicadoEm": "2026-12-17T13:10:00.000Z",
+   "fonte": {
+    "nome": "amazonas atual",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0xPREJBRnhBaEp6eENkbTIwVFBDYTdzWjBaWXh1MW1hUGladEk1UUg0VlJrbDFVQ0JRdTMzRWFpc2phdUVwMkJidVl3UG15alloaVhpTU5xTmpqdmFjcEVZM2FaYmZCWVl4eHBCbTRNY0c4cG9VODQxckxHT2ZKYURCN0ZGRk9pdWYyRF9wRVZpa2E0a01UYWtGV184dw?oc=5"
+   },
+   "cidade": "Manaus"
+  },
+  {
+   "id": "54877866b32b",
+   "titulo": "PT prepara ato com Lula para receber Boulos, Erika Hilton e parlamentares do PSOL; veja nomes",
+   "tipo": "convocacao",
+   "uf": "BR",
+   "publicadoEm": "2026-12-17T12:36:46.000Z",
+   "fonte": {
+    "nome": "Acesse Política",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU1FFQmh1ZWY4ekxCYWZsZWxmSjdxTmZVRTlPNVRaS0F5N0ZpVmZCbXFtR1VaSkpxUmg4dUFSZG9DVDF0NFhCemZ0Ni1QZU83MHRpQWZTQ3RybDdrV3ByWlBtbXctbS02LW9nRVJHdGJuLU5ScjFQWDZXeW15Z2hTVk5OQXhweGlHSExPaUdHd0R1QjNNa1dCRkRFTW5uTTZSdEU2UE5sUGVhU0dVbDJkWDJ4SVNrYnhJMXlWQXJJWXhVRm5OeXBUVEJ3bmlDQmdVYlE?oc=5"
+   }
+  },
+  {
+   "id": "571bfe67a9c8",
+   "titulo": "Em Belo Horizonte, estudantes e artistas fazem ato com dança em apoio à greve dos motoristas",
+   "tipo": "cobertura",
+   "uf": "MG",
+   "publicadoEm": "2026-12-17T12:33:00.000Z",
+   "fonte": {
+    "nome": "Tudo Aqui SC",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbS1aa0lnY2JVNHdCUUcxTkhDc215OXVTNEdUbGxhUHlrM3BwUzg3bHRKMXJDRG9KdTZoZFZkQWFTUURncUlxVW9jU2R3eVpSUGY1LTQwOUplT01VQmpPTktEWVhxRTd2X3Rfd0p2bTdFN2R2TUMtV1RoZV9JdFg1Y3pJdDQ5ZnJlTmRsVUZ0U3BFbnlKa3FVQzMwYzFVLUxQYzA1Rzh1VkU0dXdTLUk3QkRyTWZ5S0JUNzF1N0RnSGVIdG8?oc=5"
+   },
+   "cidade": "Belo Horizonte"
+  },
+  {
+   "id": "93c98c0065cc",
+   "titulo": "Léo Suricate participa de ato de filiação ao PT ao lado de Lula e Guilherme Boulos",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-17T11:53:09.000Z",
+   "fonte": {
+    "nome": "programa do rubão",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkM5eHo3SnZ3eGRDYW5FM2pFSlVzRVg4b1pYRW93MTF5ajJ6WXV1RElHa0pOTEtSRVd0Q0REeEw3dXdrdlJEazdsbnlNaGVIZTZzbUV2YnRHV28tdVlpLTdrdWtFbjh0R3hkZDl2OW9wVVI3Y0pvQ0hoNXQ1YTAxdlVUNEh4ZXhpNjNIT05tUTZNTXhELThSdm5uQ3plQ21wVVFtLWhYQmZ1ZVZtejRVcThsMmtwYnNOLUE?oc=5"
+   }
+  },
+  {
+   "id": "a8b8005541ea",
+   "titulo": "Ato de filiação de Boulos ao PT terá Lula e Dilma em São Bernardo do Campo",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-17T01:08:38.000Z",
+   "fonte": {
+    "nome": "Estadão",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT1BrcHpJM0psZ2xKbGZIdlE3TTlGdE9fbTBpaWZ4TTZLcUl5RDFReUlwazFUbnp6aU1OSXRwYVUyTWNKb0d4c3A0bC03LVZ1dmNidGxpX2p6VjZMQ1Nud19rdlBGRnltXy12WWVaMDdjcjRnVmF3WURuVUlDcDR6V2ExWDR3TkUyNmJtYmxKaV9CSURxeWhWZmt1NVowR19uVllJN9IBqgFBVV95cUxPa2V0WFctTk1xb1lqNDBoejAzZy1NWFBEY3pBN1V5Qm9ONFdQSGEyaDN5elBVclZJNHd5cVVPSWhDdEF0U09mNklSellYMkhycGRVOWp2c2dhaXl5UUUzRHMySHNKWTVZMDVuUXFUN29LbTFvQjR1R2Iybmo3T2VaRUIyWVVZbWRvWTV2cnk1Mjc2bDNTOEVITC1XaFhGU3R4V00zRTgyd1ZLUQ?oc=5"
+   },
+   "cidade": "São Bernardo"
+  },
+  {
    "id": "9de3f197e65a",
    "titulo": "Motoristas e motociclistas de aplicativo protestam contra proposta de aumento de 50% no IPVA no Acre",
    "tipo": "cobertura",
@@ -1232,12 +1130,20 @@
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX1dSZHVNbU9VZXc1RHFiVXB3a3VCVVZaVnN3N1JoNWFaMUJ6S1dkM1JaRVZtSzR6TjQ1VnBpcmNvUW1RTjdHV3hhS1gzUjQ0TUZ3TFY1Vkg2Q0lCLVBCcWd2WGVHVXJyWjAtdmxzUXMtLTNUMEw4Z0xnTmtSTng2OE5KRTBHUnUwNTdodHBwdExRZWdaQXh3N0VxM2d3cDMxUnkzUENSSWlqUE0zVGZ2YUZJZTNxUmgtOC1mcWZ3cw?oc=5"
     },
     {
+     "nome": "BOL",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXRPQXZYTWdybmZBM2M4X1NiR0NudHdqZHh5T3pSNURfeWtEdjBLOGYybTdfOGFVeDJPYmtUcmFhT3FUYjhGbWx0YWNNRE9GT1lyWW9PUERkdlZNMk1femtjY2pJZDh6X25uMklqa0MzQzFaYWlBMVFwcXVmOWN0ZS13V0JMSmlkbGs2YTN0SXQ0YV9GLTNmSzBuWUIxempxYnU4X0dlONIBpwFBVV95cUxNNXRPQXZYTWdybmZBM2M4X1NiR0NudHdqZHh5T3pSNURfeWtEdjBLOGYybTdfOGFVeDJPYmtUcmFhT3FUYjhGbWx0YWNNRE9GT1lyWW9PUERkdlZNMk1femtjY2pJZDh6X25uMklqa0MzQzFaYWlBMVFwcXVmOWN0ZS13V0JMSmlkbGs2YTN0SXQ0YV9GLTNmSzBuWUIxempxYnU4X0dlOA?oc=5"
+    },
+    {
+     "nome": "G1",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPazVyeFd1QTFlRkZFbzBGMzNVTS1ESGl2dFY4NnBWWnVaVFJJb1RJT0ROZjRDTnkxR3VvVTVxNnpkM0hocjdNRy0zX0U3LW5HOVMycFlzTTFoU2doUzJFWXdhajBnejBERS1meTQxcWVKaXlHZFVwRnpDZnNubmhqTzBaaE1hNjhuS1djWkUtei11YUJVYXFYd3hCeWFFQ2lpMTlOeWZ4WlZocG9zLVZiUHlxTUhxTjF5cnfSAcgBQVVfeXFMTlEwakRpTDNHdFE4RDRkazRpX2RPWVdJalB0bUtlWUQwN2VLelAzQVNYTXNsbDd1c0VaNVREVTFFTzl0enkxMlBOX1ltSFJpNE5seFR0XzRQRDl5UTB2ck1LdW5tZU9IeFZxeFZYc1VxQ2szdWRtenVReGo0SzVNYW5uODhnTFFpbnBRUk5IemJ5dENZenNqUW1IZXc0OU1tbTJlMEExY2JCUkhBbmZvdDFROFVSVkNlQ2dpSnpNUmwwWHBzZWNYTDg?oc=5"
+    },
+    {
      "nome": "UOL Notícias",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORDQ0UV9hWFl3aTIwbE8zQ3Qya2VaQkY2RFE4bTJOcl96NnB3MWw0ZWR4ZndjT0NsbkFEZjRtYjVKT2hiN3QtVjJkWnNpc0NLY19tNGJDUEFpV1dldVBlT1RDcjJ4eHEzZGNXRjFUV2RPbndFWjdVZ3FWX3ZCTmRiMUI0QWZjQ2hQVW03cC1WSUpVbmxUMWU3UjlZQ1FIdlIxb1FlWGZDeW9UclVub1lxb0VaSW1UWWdobXc?oc=5"
     },
     {
-     "nome": "BOL",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXRPQXZYTWdybmZBM2M4X1NiR0NudHdqZHh5T3pSNURfeWtEdjBLOGYybTdfOGFVeDJPYmtUcmFhT3FUYjhGbWx0YWNNRE9GT1lyWW9PUERkdlZNMk1femtjY2pJZDh6X25uMklqa0MzQzFaYWlBMVFwcXVmOWN0ZS13V0JMSmlkbGs2YTN0SXQ0YV9GLTNmSzBuWUIxempxYnU4X0dlONIBpwFBVV95cUxNNXRPQXZYTWdybmZBM2M4X1NiR0NudHdqZHh5T3pSNURfeWtEdjBLOGYybTdfOGFVeDJPYmtUcmFhT3FUYjhGbWx0YWNNRE9GT1lyWW9PUERkdlZNMk1femtjY2pJZDh6X25uMklqa0MzQzFaYWlBMVFwcXVmOWN0ZS13V0JMSmlkbGs2YTN0SXQ0YV9GLTNmSzBuWUIxempxYnU4X0dlOA?oc=5"
+     "nome": "O GLOBO",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNb2lPSzU3a3pHZnFPMnc1YVRKVlUyUVdpM091c0V0V2lrUU9RU3VFOEFROFZNNVVjazZBWjA4S1V6WHNiZkJEM19MU2dEdXctSGpBOVVBektnTXhQcU1kd3dUdmQyUHBTREctclBXZzZLS3pHTjVoT1p1WFJHN05GcWpDUWczZEN5WlBYb3ZobTZINkd3a0l5V0JUMmVWNEpVRW9JZmtYOVp3a0J2MU8yLTI2R0xEX09wYy05SUlmejlfSkZYYjNsdUJhUmFtdk9ZTHIyQ0pOT2hmQ2xEemdSYXVfbm42NkRsUVRmODlhWm1tTm9MUEJyeHNRdWdRV19GeVN3WGZwV2bSAZcCQVVfeXFMT2VlV2FpNWNyYVlOTVJtc2loWnJEN2ZBSU03eDE2M0ZiZlM4M25CVHZNRFRTT2o1ZWVhOXBZM0lkSHF1M0VxSFBEM1piekZKaEY1MTJxak90emJyNHJQVENqS3FGYnF6TWI2ZFdPU2w1enYyMnBRQUVIZ0k1clZPNWU0RTNrWTllNEdhUEswS1E2N0c3QmtJWm1icU50ZjBDYkR6TmxHRGI1NmFacFpDQTJXNVpZMWM2Qjl4cHJXb1dHRGRyRF9YbUxQY2xmVHY5N0ZiX1ZWR3dWU21DT21xdjNib1Rnc1R5bWxMUkVCSWs1WDRmS0tLREY1M1hyYlhFd1d4dWZuRVlwQ0FrdUZuX1B4akdpOVZV?oc=5"
     }
    ],
    "cidade": "São Paulo"
@@ -1282,10 +1188,6 @@
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNXl3Z1RzUUUzSE9vcTZzUEc4WXVTb2RKV1QtTVVwVzBtdVhsZWhJMW1zaXFJbUQyZzA1V1hQYlNFNEZRTzN0V2dBTjlQeE1kYkl0Z0x3Tk56UTg5NXVuSHVVWTZLdGJGek4xTFBVSkp5d1hlbmFUZFJCNm1oT1M3N2Z6SGZGUjB0Mi1DaHF6RTc2bG5wTTA2M2lxcVloTnE1WWh6bTlHenNnbi1RVzQ2Z211bXh2ODRXZ1F2Y21YMmNDOWxMUEkyWS1jZjBXRUZLZ1N6RUdmVlB0VzlSbjFv0gHkAUFVX3lxTE5YeEhuclBfUjZTMEI0S3ZlUDUxS2ZxTXJnTVhEZ1ZoQmR2dE1nQ04xeG85OTdmUU8xbHNZT0p4c3FaMkhoSTdObmxnQ0ZId2JneFVMWW1uZlV2YU9aNW9yQ3lhWHg5WnBJQ1lyVWRmRU53Q0dFV2FCa09HRHg1eDR3MVBVRWY4UmVDWklSNU5ETzdpOWJOQkc1NjdDUnZVcE9rZDZzLVo3ZEJWNHdfcmRQamFORV94UzNDV0h3aE9hMzgyLWlDTHZfczlFa2pYNmZybTFPeTNzejJoV0dvZ0xxOUhxZA?oc=5"
    },
    "outrasFontes": [
-    {
-     "nome": "BNews RN",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNXl3Z1RzUUUzSE9vcTZzUEc4WXVTb2RKV1QtTVVwVzBtdVhsZWhJMW1zaXFJbUQyZzA1V1hQYlNFNEZRTzN0V2dBTjlQeE1kYkl0Z0x3Tk56UTg5NXVuSHVVWTZLdGJGek4xTFBVSkp5d1hlbmFUZFJCNm1oT1M3N2Z6SGZGUjB0Mi1DaHF6RTc2bG5wTTA2M2lxcVloTnE1WWh6bTlHenNnbi1RVzQ2Z211bXh2ODRXZ1F2Y21YMmNDOWxMUEkyWS1jZjBXRUZLZ1N6RUdmVlB0VzlSbjFv?oc=5"
-    },
     {
      "nome": "Saulo Vale",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVlheVEwWFBld1hwZF96MHNhMS0wRUV2YkRZa1ZhZEtOdzJqemZkS3NaNnNKSGk3NUlUYVRLZlRNbk9BcERnTnI4a3d3T1F2YmFoMU9WNVBva1l6LThZZDFjOWFKa19OZVRMZ29jVndmaWVBTU1wUGdJbXpkRG1rTjZEWkFsdHdQVy13cEc1SFNqNDVu?oc=5"
@@ -1415,6 +1317,10 @@
     {
      "nome": "oecojornal.com.br",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWNhQVpiNXl1VGd0V0F4Y21GWkJyQm9NcDhSV3hLYWZpS1ExcW9lNzFLRFRjN09tZlBvSGdHdWU4RDhPc1MxS2dNMS1UZTdLNC1KWTRwOGJOcWVHZHR0SlZpLVIwbE90QkQ2bFBlT1E2QXk4VHNmeXVCMjVnbEx6OFN3?oc=5"
+    },
+    {
+     "nome": "Diário do Pará",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPalRqeHhSSHIwSERlY0MyUkhWQ19ON25XMURkV1o1amlHRTRmZ0lTcjVpWFpkdF8zeW9wT0pQYmlqMDJVeUFGTldIamlQZUtOUlY3OHJsUnI0ay1zZ0NzMUxJNGpoVXBZZWZMUlNtS2t3MWZvdUlyNUdXTC13ZDJqU09Kc1dhZ19qTlc1eGNUQ0Jyd0gxNkxQLU05ZVc?oc=5"
     }
    ]
   },
@@ -1502,20 +1408,14 @@
   {
    "id": "9ead79bbdf51",
    "titulo": "Sindicato das empresas repudia paralisação de ônibus em BH e aponta ilegalidade; atos chegam à Pampulha",
-   "tipo": "convocacao",
+   "tipo": "cobertura",
    "uf": "MG",
    "publicadoEm": "2026-12-14T19:34:08.000Z",
    "fonte": {
     "nome": "Rádio Itatiaia",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWUlZTHhvbXI4MDR4aUp6VzlPVWNvMXdZX1dwSHYzLXJoRDNJb2tKZ1JieWJ4b1BsVkd5ZURodVcxazNnUlR2bktuVUNURUk3ZlRJaUtuak9OY1h4MGVha3lUUUM1ZEkzZTRvSWZmbVdkR0MteDdIZV9NaUUyR0hNXzBkYnNIbXdnMFNXR3RIV2VyYU03VVRXYVo0SmJIZ1h3UGh0RWVUQzZocXBHMHIyWW82Y1NiSml1NWJKbWZGRUpSUXNCdUlsTF9IQ3lvMWdpRkhxeFlmWUNJZm5xSDcxX083Zw?oc=5"
    },
-   "cidade": "Belo Horizonte",
-   "outrasFontes": [
-    {
-     "nome": "Hoje em Dia",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzdCbnpwSkVyQnFGc09mSTNmUmY2TlpHcFVnRXhPa01zcVhGYzBhYllXcHAxN0ZCRFFwYWhlMVZtN0Y3T25QYTlnNXZGaTlBNEJUYTFsRXNQcEhEUTQ4QVFOV0xxVXRVMThBTExyODVJWmR5MWh2eHp0VXdlTWNBS3l4RUR2VmlSQmNuSnpDaXZTVWhncFZ2VHpkRm5tZ3h4ZkRyNG04VmFHSTl5MTFNSjBHNUtBOFF2amlZQnVMR2huNVRfSEg5a2t1VQ?oc=5"
-    }
-   ]
+   "cidade": "Belo Horizonte"
   },
   {
    "id": "5cf224da65f7",
@@ -1577,6 +1477,40 @@
    ]
   },
   {
+   "id": "c0ea064715a3",
+   "titulo": "Trabalhadores chineses sobem em telhado da fábrica da BYD na Bahia em protesto por salários atrasados",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-14T10:18:53.000Z",
+   "fonte": {
+    "nome": "Natal em Foco",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb1FyOFpyVk9fYnUxYzZFZ09tRWxVQnlDR1p6MjNpSVh5SERsQVJESHpOaElhbEQ4MEVzWXYxcFB2RDB5c0lOQzBOVEs3OXVaQl9yWWVnTi1PdkJ4RC1hNm5feC1JRWRfQnJ6MkdrRHdCVjdsbW41TVdOc05IRFBnR3cxUzRiT1hKWFRUc1N3NmJ3Q1Q0aTNRb2RPMnViTkVvTFhWbmt0NFZHSkY1VEtJQlU4TDkzT2pseXV4WklTVjdjWk5PYzJjcm10YXZwbWZHaUU3X3FxMEpSZw?oc=5"
+   },
+   "outrasFontes": [
+    {
+     "nome": "Vitória da Conquista Notícias",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQODdsanRQaDVpQnpJQTBYWXZZNGNJX3BGejVvNnBRZ3JwTkpkZy1WeXhBbGprUmZ4dTFNd1Q0NGlLVklneDdQMmkwV01TQmt5eUFCQ3JFRy16b25oMFp4LXk3dXViWHhxUTByUHhkSndBYXFCTXBwWWg3Tm02a1hMblRRbjlGeW5OWjVYeGpEbm5WVmI5dnFsU0FyS0JXU0t4ZFpLcFJ6cnVxX18zd3o5czVMOHlWNXFiNDNBWHF1OGZXd1pyVHRPTmw5X1FYVlhwa2xFUk1zV3pSWUw4a3BzU2s2TGlIcms4VGlHbUdzMFVaUTIyYnFZWlF4NW1tb1lIRWc?oc=5"
+    },
+    {
+     "nome": "Times Brasil | CNBC",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdHlNNjZVTnJFeUZzWTJJeE1jZ1ltd2hQWVJ4LXFWQml1eHBqQVF4cy11TVk1YWN2TmRCTzRKR0gzeWQ3QmJZaklBcDlZWjJqSzl3YTBUSUZscmluUllQLWRXMGVSY0YzemRBUXpXR194Y1BwU1J5dVRkcWJXdHFvdHZkVy12NHYzZFFsSkw1T09IQTVObmh6NnpkRVVndWlqeEtoaUJQaG10b1NmcHNlS2VMcHhDclZNakZOdm4tTF81aDA4WnBJOG1aeG1LVGM?oc=5"
+    },
+    {
+     "nome": "VEJA",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeERmR2owSTMwRFFCMWR5VHFKUEtHb0FfWDZSeGdmSDhJMnl4RHo3RllHX0pyRUFaaWdmR1RPNDNsWEVNVGdfSmlUazhlQzM1bHZLUFJNdWNqU0RkZGpCRmlKSjFmazYwNEVfdWxiZUNDVWN6OFhJTHE5ZFpGMGJZUUg1R3EtRnhKM2J2OEZ1bDdEYUo1dEdSdzVqbw?oc=5"
+    },
+    {
+     "nome": "Giro Ipiaú",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb2hnU3pFUExSYjFiQnF2WXdhdXlETXlkSndGa0o3aUtOM29PNkpSa1E0aUFUZm5qcE0yMVNOWkR6Q2M5dU1FdGdhVjZOSDJZc1REbko5Tll0cUZmRmYycktuc0R2RGFYbWtheEcyRndFcGtYTk0tdVJpR2lGTmdkX2hWVnVEMElkemIwSWh3RFBHYl9TSjdTdlZOTEkwWUg2UFhMX0Q3WERaYi1La3BGdjUyanI3RVRkcGozR0FJT2MzZw?oc=5"
+    },
+    {
+     "nome": "UOL Notícias",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd0lObXZEdWZMRmtPbXNtQ0tkclZ2WnZ6VmREeU9HV1AyTUJuUzYzQlVxR05kMzNyVlFYR0RDWHRaN3BzUjZNZnN1aG1Tdm8xSUxwdHJNcndIWmZaTmVxME1WeDhETlZWWXBjZ0NLcjZtUDNmWWEwVjhZa1JPSFY1aHJQZmtmaE9RN3BYaVZMbWEtTDBJWWhqeHBIaWRVR3VjaHRaN3l5VVAzaFVENmVjZElwRk9QMnpZRml3aXBLWmtrMGpyalVILWE5bXNyRWRIVnhpeU04THRTMm9wcnhqeWw1N0ZkTjhCZ3p5VFFB?oc=5"
+    }
+   ],
+   "cidade": "Camaçari"
+  },
+  {
    "id": "fdfddccea458",
    "titulo": "Em ato, servidores públicos de Belém cobram reajuste salarial",
    "tipo": "cobertura",
@@ -1620,18 +1554,6 @@
     "nome": "Prensa Mercosur",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYmp1ZDRTVnMwSnZPeXd1b0tkX3JCVnVTV3N4RFlPbzVSX2JlMDdzbDY2SlZPYzdMclEtdUlmWVp2czFaZldBYUs4T0h6ZTM5YnZRUXE1YU1uM25Jdm9tbUk2N2JiN19TbzA2UHIxNHNBcEhZLXl5SUZqVTAwVmZoVlpqdmtETlhPU0taakF4QUtEamxrTkZFVWxGRWhZWVJ3Ml9wV0hHY3FOX1k4dnpSQjJzTk1nM0sxRWJNZWFyX1l5R00xUjhpVk5jRmxqdw?oc=5"
    },
-   "cidade": "São Paulo"
-  },
-  {
-   "id": "fa23f2a10b05",
-   "titulo": "Protestos em São Paulo: Alunos e artistas se mobilizam contra privatizações e criticam qualidade de água e transporte público em meio a polêmicas da prefeitura.",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-13T21:21:00.000Z",
-   "fonte": {
-    "nome": "Repórter Maceió",
-    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPaS1Hdm5sa2k4c21jVFdBbUNoVEpCT3ZxRHRKRUlGSGx1NGF1anlGaUNnUmk0ZHpqZV9ZZ0IyeWNvZmNCLXdyVVd6R3AxQnFPMDYwSVNLVloySXBNb2tQc2VEbTFyVGdETUlJaGJXWXZkTjEwVU1OZ3laV3c3YWlPT21hSWdPQXJqNnFFeThjWEJtbktFeVFXNF9memg4Yk1uZmhzdUJ3NXdYZWw3aDFTQjMxOFlBbmh4bDNlaUx5NU5oN19FdmVLSG1FY0tLN3RBRHBvS1I1MzJHSE5IRDU3a0JlTktLSUtlVF9KTEFjOGxrUG1lZnhiTXpUQzdudUFQdFp6RHY4RlFuYTQ4Z01NMEZMS2JkbWxz?oc=5"
-   },
    "cidade": "São Paulo",
    "outrasFontes": [
     {
@@ -1639,63 +1561,6 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHVEOGlWVkQ0TTd0WkdidEhOelQ1NFdXWGFTNDlqZFRNWnRtOFBmNFBsQzhPTG1SN3hPMVF6V0VPaFplNE5sR3QyTzYtWm1UWWNyQ2xRMmdEbXlrcEpVVTFrdWw4VEpnR2pqRVNnWWtNaDRyMlJ6bmNvaEQzMkNyZXZsb2hKQmJCcTQzU0NuZnZrSHpTcnNJejNSSmdXMTdhYjBv?oc=5"
     }
    ]
-  },
-  {
-   "id": "42d8a11fa057",
-   "titulo": "Trabalhadores chineses com salários atrasados protestam em telhado de fábrica da BYD na Bahia",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-12-13T20:15:00.000Z",
-   "fonte": {
-    "nome": "Terra",
-    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaUN3R0tSN1llTldxUTA4dzdWenJLa2V0dXRBOWlGVE5KSjJqaFR3cW1kcW9md2VYa0NmajRxS0M5NGtJajNjVjFBcS1HRklkLXVaWjhfaWZNS3lqZHFDajVWamM0MHhZbUpSV1VySERVZDBlUHgtYkNFVVhGeTlmdlozdTBhaFFqTGkzaGxvcDlKMFV1VW1mam9PQ3l5bUpwVmZKY002dXctNERMbTlXdHhrX2tOREY4bmZNSE13cktJTzZYbDdzcWpzblYzMFN1WXViOVBxaUJKLVZMWGl6XzhXUUxZUmVyTzhTY2txU21Xek8xVFdjdUdFRHVvYjVrVFpXZC1KWnpCZTlNc2xYNnJVbUl2Nmc?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Rádio Itatiaia",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT1pPVHBBMkUxeExyTmtsQndSZHNpdFE5Tnh0aHZseUpWVXB3RFZvQmZuUWlvam1Vb1Q0eWlpcFNpTXU4N2ZCVkFKMWxuZEdOeVBVamFMaW1aLU5wUWdxTFFWYnVVU3BHX1VUV3N6RjRNeFpENVJiUDdlUjlDN1VfV1JaODZqTzA3bXh2Ukp1RFgtbDA3NjgtSXRyVlh2cVZVZ1QwVzg2Qy1OdVR6WFFSb2NFaVE3Vm0wcFNSNUVGdExVZlBoNGRiXzVQYTRlOTN5?oc=5"
-    },
-    {
-     "nome": "Diário do Pará",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT1hWbG5IZnppQnhYMFE5Y083bTNLQ0FtUHFJRUVDc1BzT2xDYjhUSHFaTE50ZWRFYWt4Z0NjSVhjTnlNQzktNzFSUm94ejBfMmRLcGNvX2RheWd0cllSMncwWkRQZWZFT2J6MnBxSXRiY0J4bVlVdDF0SEVGVUV4cm9zMm15QlVWd05aUS1PdURVdDdYZUJDYkVEZTM2THFLYVRRSGhIWi1HdENWWllBTzJzYTVfR3VaRXc?oc=5"
-    },
-    {
-     "nome": "Bahia Notícias",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRUhWazNieEw0TVhMeXYxa0xoaWRWdzBpREJUMHpReTV5TFRHZ1RqdXl0bWFmVkR2bllER3gtMk92d1dXajlSVkQyR2RaXzdhLUN0eGpPRVVMb0dualNQRWlFM0JQYUstN2U1NUx1OXJQWU1VQXdyTzBUdlBPdlltN3RBX0hTR3ZBMHB4aHJLM05OSEFNNDdFMTNEdEVjQnRpRDQtRnhRTGlQaC1MZ3dqcEZ6WktFclJ1ZTdYOWV2UXlka2xpVlA1SDltQnFYX3JZWDQ0cVZRMTIyaW0zR3pUci1xY0liNjc5bDZwUDNDSzlpRHRiLU82Ym9PNjc2ekZGY3RVYQ?oc=5"
-    },
-    {
-     "nome": "Portal VV8",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOenVIR01fMElUYVN5SWsyb3UwV182YUFNeHg0X0F0T2k2QS1uMUUyN0NmbS0tNjVWOWJKeTk4Wm5EOFg1TEZOcGRSYVdLd044MFdXbkFiUlBIQmtPd3J1V2hkcGdpNk5xczZPcm1ZZnM4V3BCZWJIY1duaER0MjFETHNhVFNadkxZY0w0LWdZSzkyZ0NoSDdpRmFEbHJ2ejB4MTVhQVlhQ0R5UXRRVlE?oc=5"
-    },
-    {
-     "nome": "Notícias Automotivas",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdUtEeFU3YmstZEFlUmhyb0NQY3J4U0hZV3YyTUVjMk9HNElKNm9INHBHQ1JXWHBkNU5sR1QwdGg4N1o0RFJuT2JrM2RlMEw5alA1QlRtVm5FM24zX2g0bnZxZjU4Y01oM2ZlaXBUV2FWQ1ZwOENzQ2MwLUdXSGQ0R2FuNDduSnpuUTNBbmdQZ01MSHVIYlNRS1BpRXNHV0M2ZkxYTWlSemo4bmo0dWhUZWFRbm1hV3dkQzhDc2psOFFqT1dXcjc5YWZRSi1VVTZjVXRVWS1VRUVMZXZPUUxQTVozd3JWaGVQNzlpUmdFN1JraGtnb0FmZktXT1Vfb0dnaVhFMlZQbWxGZw?oc=5"
-    }
-   ],
-   "cidade": "Camaçari"
-  },
-  {
-   "id": "006d8b440620",
-   "titulo": "BYD diz que vai apurar denúncias após protesto de terceirizados em Camaçari",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-12-13T19:31:00.000Z",
-   "fonte": {
-    "nome": "Relata Bahia",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUnJxc09qTTlGd2VaUXRnS2hHTVFxeHViVkFma1hvakJER1RzRV9VODFseWtBWi1oYWU5UWpsLWVoX2RGQ0dvWi1lLVN0akFldjFLMVM3Q3FveEJkZ1pkQWpOeUZJQ21xVnUwTFFlODNZQ0VGQWt2S2JkUmNEOHFvMGZFN250Q2NDT0xfUF84XzJ4SFhDYzljdkFtLWUzUHRVNjlHME1B?oc=5"
-   },
-   "cidade": "Camaçari"
-  },
-  {
-   "id": "7bf8a5a480cd",
-   "titulo": "Em clima de celebração, XX Marcha para Cristo reúne fiéis em Floresta do Piauí",
-   "tipo": "cobertura",
-   "uf": "PI",
-   "publicadoEm": "2026-12-13T18:21:10.000Z",
-   "fonte": {
-    "nome": "Cidades em Foco",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMGtCd3liSHFQVkFtb25GLTZYbmxFbHpBWllCSENwR3BBWnhVSjFJaXRKZjNaanotTU9rVUtydENpR0NvSUpsSE1XTWNrLUlwUlhyeWNOR2dxSFNDaUg4ZkZWMFZuYm5SdXpSbWVhZFYxbWZVZFNWREhLcTF3ZUJxaWhDbGY0UUlCUjI3clBjZGs3SElkU2c5QlhLQ2lEZno2T2Z4U0RTWQ?oc=5"
-   }
   },
   {
    "id": "593fd9dfc8b9",
@@ -1709,27 +1574,10 @@
    },
    "outrasFontes": [
     {
-     "nome": "Poder360",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVZVYmNYeWZQUjB6UzhKNjRPSFJudkJEZmZaa1p0cFVidXZNQ3pYNXBlbnZqeXFhWldJSnczQ2pZc2d1V2ZhU2MyTDh0eEZzZ09kTVRHRWlPLWdRNGg5bjRiSC1TNXN6SUhOTjF0V243V1NZdmltZVZrZzZTb3FjaG5DcWJ0TU5ZLWxzTmF5bmdvOWxQR1BTSWJZR3RnNXRx?oc=5"
-    },
-    {
-     "nome": "Brasil de Fato",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZFJDQmc5b1RHS3FMTm9iV1BucEkwRnhNdlhOU2sycEU4VDY5c0QtQmJCQ3lGNUZ1aTN1akRqXzFfSG45dDMxc0ZDUC1DeHRDMHJ2RzNnQWdiOU9BdFB2YTMzaFVhaDdIMUoxU0RtUzU1TFZLSmZ0dlRETUdEZ3lCNFgyTnBfS2JyMFRvNUNBc1VKRHZDeVl0MWJBRkxKb0VycDJVRkNoWUxJVVBFYjBPN3lTVjRoQThXQ2lyaUdaaW5CRk0?oc=5"
-    },
-    {
-     "nome": "bra1.com.br",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMVFZNUlnZjZzZk9QYmVXSllrcXJiUkxPNTZhbE5SeDRRM0h1N1o1YzJ4NEtMV2dzSTBTQjZoMVB4bzZqM3VuaXVmV0FJZVVIYUx4LWhobkxNZmNWT2JFUEFXaWVUQmhrcElsdVg0M09lX1hCYUR6ZFQtN1N2cXZaZHpXM2lnWVBjZ1BLdmpUbzQwR2xNeE9PMTkycEd6QVhsYVFWcHVpdHpEOVhUVWtubTJEZEs2d3A2bU5GczkzMkJCQQ?oc=5"
-    },
-    {
-     "nome": "Tribuna do Sertão",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWjNNOFRkTWNaR1JYM1VvdlQ1MXdqSmpNZ2NDN3Qwb0FMU3hROVlaczNoY0YwZnBGeXJHdE9hSWdYTmgxQlI1Z0hKTWVRWUpta24xMkVGbzZ2elV6Y0dlT1hMZE82c0p0N1poM051aC1WV3ZRZE41RnI1X182MHRYWU5oNHY5Zzg5ZER2ZlplYVVDRXpUdmVXdjkzVGVhekVGWlJnYUVTU3VHQ2tyMlNpMEh5U2NTVlZmYkxmTWFkWVlYQmVZZlZUVlZldF9hdFBfVUZibU5WUUtGNklHaUlzejFqU3l5NDBt?oc=5"
-    },
-    {
-     "nome": "Repórter Maceió",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMzFkRlM0ZFVyZzhvdk5mYlk4RU1jcTJkbnlTZ0RkS1c0ZTk2S2ZTbVNLVENWOUNjZEoySkNEcGJYT1UxbkFlcDlPUUVnVlVLX2F3T0JjaWtBUEJWcEY3ekxGY1lBTGQ0OE0taFd4RkZ6Z3Jrd1M0bzVkRjdtM082MEgzalJndHpCS3A3aHhqTXdMYy15RWYyZVdwNlBnQ1p4LTh1OVRubGhwTVUxcDZqaTRCemZvd2xrZUt5aENIUDdORVVZMlpfNVpJZFFUcmVJYkhn?oc=5"
+     "nome": "Sindicato dos Bancários",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQTNOeXRiX2lQaTNMQWM4bkxXQ0g5dElLRGo4RE9vbmppN3NncVpYckFjM0NuSVBBWFVZaTREZnNITDlvQVJKTXA0X080SHF6VlRjTXdwaDZESzhhdUlweUJKLXY1SVhKaTJDR19WMWRjOV9qaEJBWjUycVczTHRHUHZVbGZSejNWRWpoRzY3Z3ZtaGluWjE5ZFk4cVNWdllpYTlsXzZiR2ZtVml6U2tKcVRwdjNpNG1nSFQw?oc=5"
     }
-   ],
-   "cidade": "São Paulo"
+   ]
   },
   {
    "id": "49450c0df7ac",
