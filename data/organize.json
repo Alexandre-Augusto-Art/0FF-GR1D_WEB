@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T19:28:17.378Z",
+ "updatedAt": "2026-12-17T00:37:25.789Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,19 +21,19 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 42,
-   "atos": 0
+   "manchetes": 45,
+   "atos": 2
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 46,
    "atos": 1
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 39,
+   "manchetes": 44,
    "atos": 1
   },
   {
@@ -45,49 +45,49 @@
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 63,
    "atos": 19
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 61,
    "atos": 3
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 58,
-   "atos": 3
+   "manchetes": 55,
+   "atos": 4
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 52,
    "atos": 1
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 42,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 52,
    "atos": 1
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 53,
    "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 71,
+   "manchetes": 66,
    "atos": 2
   },
   {
@@ -99,37 +99,37 @@
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 47,
    "atos": 4
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 51,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 63,
+   "manchetes": 62,
    "atos": 0
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 56,
-   "atos": 1
+   "manchetes": 54,
+   "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 45,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 45,
    "atos": 5
   },
   {
@@ -141,62 +141,62 @@
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 63,
    "atos": 3
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 45,
-   "atos": 2
+   "manchetes": 42,
+   "atos": 1
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 55,
    "atos": 1
   },
   {
    "busca": "SP",
    "ok": true,
    "manchetes": 62,
-   "atos": 16
+   "atos": 17
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 42,
-   "atos": 1
+   "manchetes": 39,
+   "atos": 3
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 48,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
    "manchetes": 54,
-   "atos": 10
+   "atos": 11
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 54,
-   "atos": 9
+   "manchetes": 56,
+   "atos": 7
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 81,
-   "atos": 30
+   "manchetes": 80,
+   "atos": 31
   },
   {
    "busca": "pautas",
@@ -549,6 +549,10 @@
     {
      "nome": "Blog do BG",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTkhfVC1ZU29CUHo2Q0cxZDJkelZ0WVdHWVJWQVFHSWo2czZMT3Ytc1NTcFJQek9vekhYU2dqV3JYTDA2YWZ5bEx1M0o5S2xNd1BqZHgyUDJxR3BzajN3T2s3RnhjN21rTV82Tm9TQnU1QzVSZVViZmJvemhjU19aZnJLY21ScllJWEtBZDBGN01EMl8yTGhvS2tRZ0FRX0xSMDZSajdXQkN0UjN6Qko1U1E2VU5DX0VVeExvYnUtZEE1MnBxa0hXN0dSUk52OGdzWHc?oc=5"
+    },
+    {
+     "nome": "RN News",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcGRuQTFoajIybnk5WWF1QzZNQU9hbW1UNldleU13Z2FLS0hjOHlRMnFJblktVjYzMjZwY08wd3VxN0luS1NqRU5jdFh2Y0ZROUhTNlhzRXhZUVQzLWxtUnY0d1piRXpwM3Y4THcxTkwxMFZSQkJtZm85Qlg3NlFSTmpNUnM3LXlHSURmYTl3SmpYYkVTbHRVVlBMUU9IVjc2Qm90Ymh1WnBCUUhTclZFajZacDRrOWxVYWt6YUJucGZzeDZyeFZjbnl3?oc=5"
     }
    ]
   },
@@ -1044,6 +1048,46 @@
    "data": "2027-01-12"
   },
   {
+   "id": "9de3f197e65a",
+   "titulo": "Motoristas e motociclistas de aplicativo protestam contra proposta de aumento de 50% no IPVA no Acre",
+   "tipo": "cobertura",
+   "uf": "AC",
+   "publicadoEm": "2026-12-16T21:45:30.000Z",
+   "fonte": {
+    "nome": "A Gazeta do Acre",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNlZtTDRxZ1RMdHhLVEZYd3pxRzVDNFl6ZEhZTHphazZWM1dfUkU2TDNlRS1tb1JXc0duenY0MXl2MHlrRW5nNnRJMXRCbm9UdTFLcjVVa3Y0RzlDcDNoNDJBb2cxWGdwR3J0YVhSSnp3ZW8yRHo1RjZ4WHhaVEVsbDZfX0RCTzhfbEM0WW9CQmlsTFdDdHZrd19hNTVSRURncXJPWGRiUFlYMzhmd1VNSGE1UDIwYzcycEFUM3VzUU5YV3FDVmoxdUJvMUJ4S3cwRnhZbHlROEc?oc=5"
+   },
+   "outrasFontes": [
+    {
+     "nome": "Portal Acre",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmVEV3VMY2phS25mQVlmRkJyRzN2T1dmMEhwNGkwU2hSTFgyVV9SaUVJYjhXOW9haE5VT2M3cXliVlBMWW9hNkZGc0VscE9mRG5sUFo0OG5kcFFrTkVoZmNGSXh4NDBMc1ZYUW1lUS0tMF9za25zUV9tQmR0Ql9iSFFkTHRYUHN6d2s1a0MwVXppQlYwaDFOa18tamZjNzlmd05nVHVXeFBSdHI1Q0E?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "1b1f3dbebb26",
+   "titulo": "Se não for proferida por causa da raça, manifestação ofensiva não é racismo, diz TJ-SP",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-16T21:39:33.000Z",
+   "fonte": {
+    "nome": "Consultor Jurídico",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2F6YnNyNkhsTDhCNXhaUnJJQTNnRWk5LUpYMTl3QTBOY0xqT1J4VTJoSUNIS1dqYlVTYlJPYk14Zm9Gc1Y3QzZfX3F4WHZocWt5LVhjNC1wVHVVWGZJa3AyMnRfQzFmM3FjTk5ZUWtFUmx1eVFDWUdjb3VsQnRNeG5lbkpQdFZYcnFvSndCS29KbEZF?oc=5"
+   }
+  },
+  {
+   "id": "d743ad69bcc6",
+   "titulo": "Sinteal convoca servidores para ato contra reforma da Previdência e cobra salários em Maceió",
+   "tipo": "convocacao",
+   "uf": "AL",
+   "publicadoEm": "2026-12-16T19:37:21.000Z",
+   "fonte": {
+    "nome": "082noticias.com",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWR3SjRzYTVIanhYNF83c3NHbjdaN2ZXV0pXZ0RVQjlxSDJ4bTRueXV0UVdMVFV6YURSdDRyVnBqX1JhTGYtVGc0SEFHa0tPV2JQbkpmMm4yWXJFUlVFRnNuMlJ6OV9CU0JXUENrVmduOVRuUUt2UENMNUcwajljMHV3LTVoVFhGcWtMeUlFbXZVQTRyb1UteUVsWlNWcTVqZWNYQWsxZFRrT1RWUzNIQWdaaG5tUVl6NEFmdVcwYkVvUQ?oc=5"
+   },
+   "cidade": "Maceió"
+  },
+  {
    "id": "b7d397105e31",
    "titulo": "Greve dos rodoviários: motoristas protestam em frente à Prefeitura de Macapá e bloqueiam via",
    "tipo": "cobertura",
@@ -1056,6 +1100,21 @@
    "cidade": "Macapá"
   },
   {
+   "id": "0dd14060c151",
+   "titulo": "Fábrica da BYD na Bahia: trabalhadores chineses que subiram em telhado em protesto foram encontrados em Sergipe",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-16T19:03:27.000Z",
+   "fonte": {
+    "nome": "BBC",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwWDRqZ2NvMWVNOWtJUzUtOU91WWJSZ2lRRHozTjBFTlhmVlpDZ2hCZTR1Z2VweXp3dXpEYkxhZkVBNkIzdnhwaXZEWHl1aW5WdlU4QWQ3eXNkRWg4aFZUbmN1NNIBaEFVX3lxTFBnZU4ybjBMaDlsVXBNV0lIMDJqRGpRTzFnMlBNUklMRnlzYWY3dGc4dXE1ZUlHdWNfSUNCeGZzM05WcGhXdWhfZG5KeTFKZEJ6MzAtWTAxcFlGeHlKS1AzcG00QU1ZQ0dM?oc=5"
+   },
+   "estados": [
+    "BA",
+    "SE"
+   ]
+  },
+  {
    "id": "86e7646efea0",
    "titulo": "Movimentos protestam contra possível aumento da passagem de ônibus em Belém",
    "tipo": "cobertura",
@@ -1065,7 +1124,24 @@
     "nome": "Estado do Pará Online",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0dPa2hmLUZSLU16SDN0dHFVVllETXEwaHFZbFRTRnR0ald6R2VMRnR0d1J3MUM4RmI4TjBNN1I1dF9mTDJ4U3lqTnhQVW4yQ2toVlE5UFlCU2daT3J3cGtJMVE1Z1hTWWJVaXR6Wk1VSDZ5a1JiTVFsSy1MUlVvYjVuT1BRYmRQN2V4RngtcHVjMVIxd3hpazVTTGF0RWxzX2o1Tkprc3Q0MUU?oc=5"
    },
-   "cidade": "Belém"
+   "cidade": "Belém",
+   "outrasFontes": [
+    {
+     "nome": "Portal & TV Gurupi",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUXRTeDB1amJYQlQ4OGlNOHdPRmg2akw2WjhBVmNxZjg0U1RNeVZiT1A4VkZuMzJ3MndaTHFUTmpxNWxPY04zRXVPS0l5MVpXOWtwYVNxa2hVV1dLOTk0aFNlc3JjV05EV1hhZFFQZEI4UTZUeE9nNFgyZXVwQ2tpS1JCeDh0ajVGVXdpaW5aYnZPTzJ2ajQ5aDRkdEE2bHl1RWZ0VjZsLTlhWWZmd2NUenBZSF9pUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "0733219b28c7",
+   "titulo": "BYD: operários chineses são localizados em Sergipe após protesto",
+   "tipo": "cobertura",
+   "uf": "SE",
+   "publicadoEm": "2026-12-16T15:12:38.000Z",
+   "fonte": {
+    "nome": "Mix Vale",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWEZpWVQ1TFpQYndpVl9QcENZazJsM0Z6amx3R0NzUVA3RndwVFVYZmRvTXEwVzdPMk9ybmFFMmhWeXBWTTFhTE0zbmYxRE14eUdGZTdaa1hzZlRfSHNKVHVUZk9pdjNjZHFrakk2Z3hEVi1zZnVFMzJ2ZVVqdFpxTzlkNFROSzFzaXlnLVpqTFV6M21nM09keG9oWmtDS1VXejREUQ?oc=5"
+   }
   },
   {
    "id": "cee3b9dcf1df",
@@ -1156,6 +1232,10 @@
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX1dSZHVNbU9VZXc1RHFiVXB3a3VCVVZaVnN3N1JoNWFaMUJ6S1dkM1JaRVZtSzR6TjQ1VnBpcmNvUW1RTjdHV3hhS1gzUjQ0TUZ3TFY1Vkg2Q0lCLVBCcWd2WGVHVXJyWjAtdmxzUXMtLTNUMEw4Z0xnTmtSTng2OE5KRTBHUnUwNTdodHBwdExRZWdaQXh3N0VxM2d3cDMxUnkzUENSSWlqUE0zVGZ2YUZJZTNxUmgtOC1mcWZ3cw?oc=5"
     },
     {
+     "nome": "UOL Notícias",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORDQ0UV9hWFl3aTIwbE8zQ3Qya2VaQkY2RFE4bTJOcl96NnB3MWw0ZWR4ZndjT0NsbkFEZjRtYjVKT2hiN3QtVjJkWnNpc0NLY19tNGJDUEFpV1dldVBlT1RDcjJ4eHEzZGNXRjFUV2RPbndFWjdVZ3FWX3ZCTmRiMUI0QWZjQ2hQVW03cC1WSUpVbmxUMWU3UjlZQ1FIdlIxb1FlWGZDeW9UclVub1lxb0VaSW1UWWdobXc?oc=5"
+    },
+    {
      "nome": "BOL",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXRPQXZYTWdybmZBM2M4X1NiR0NudHdqZHh5T3pSNURfeWtEdjBLOGYybTdfOGFVeDJPYmtUcmFhT3FUYjhGbWx0YWNNRE9GT1lyWW9PUERkdlZNMk1femtjY2pJZDh6X25uMklqa0MzQzFaYWlBMVFwcXVmOWN0ZS13V0JMSmlkbGs2YTN0SXQ0YV9GLTNmSzBuWUIxempxYnU4X0dlONIBpwFBVV95cUxNNXRPQXZYTWdybmZBM2M4X1NiR0NudHdqZHh5T3pSNURfeWtEdjBLOGYybTdfOGFVeDJPYmtUcmFhT3FUYjhGbWx0YWNNRE9GT1lyWW9PUERkdlZNMk1femtjY2pJZDh6X25uMklqa0MzQzFaYWlBMVFwcXVmOWN0ZS13V0JMSmlkbGs2YTN0SXQ0YV9GLTNmSzBuWUIxempxYnU4X0dlOA?oc=5"
     }
@@ -1192,16 +1272,20 @@
    }
   },
   {
-   "id": "4c808abca0ab",
+   "id": "70b10b2042aa",
    "titulo": "Sem definição sobre 13º salário, servidores estaduais do RN são convocados para protesto unificado",
    "tipo": "convocacao",
    "uf": "RN",
    "publicadoEm": "2026-12-15T19:14:17.000Z",
    "fonte": {
     "nome": "BNews RN",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNXl3Z1RzUUUzSE9vcTZzUEc4WXVTb2RKV1QtTVVwVzBtdVhsZWhJMW1zaXFJbUQyZzA1V1hQYlNFNEZRTzN0V2dBTjlQeE1kYkl0Z0x3Tk56UTg5NXVuSHVVWTZLdGJGek4xTFBVSkp5d1hlbmFUZFJCNm1oT1M3N2Z6SGZGUjB0Mi1DaHF6RTc2bG5wTTA2M2lxcVloTnE1WWh6bTlHenNnbi1RVzQ2Z211bXh2ODRXZ1F2Y21YMmNDOWxMUEkyWS1jZjBXRUZLZ1N6RUdmVlB0VzlSbjFv?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNXl3Z1RzUUUzSE9vcTZzUEc4WXVTb2RKV1QtTVVwVzBtdVhsZWhJMW1zaXFJbUQyZzA1V1hQYlNFNEZRTzN0V2dBTjlQeE1kYkl0Z0x3Tk56UTg5NXVuSHVVWTZLdGJGek4xTFBVSkp5d1hlbmFUZFJCNm1oT1M3N2Z6SGZGUjB0Mi1DaHF6RTc2bG5wTTA2M2lxcVloTnE1WWh6bTlHenNnbi1RVzQ2Z211bXh2ODRXZ1F2Y21YMmNDOWxMUEkyWS1jZjBXRUZLZ1N6RUdmVlB0VzlSbjFv0gHkAUFVX3lxTE5YeEhuclBfUjZTMEI0S3ZlUDUxS2ZxTXJnTVhEZ1ZoQmR2dE1nQ04xeG85OTdmUU8xbHNZT0p4c3FaMkhoSTdObmxnQ0ZId2JneFVMWW1uZlV2YU9aNW9yQ3lhWHg5WnBJQ1lyVWRmRU53Q0dFV2FCa09HRHg1eDR3MVBVRWY4UmVDWklSNU5ETzdpOWJOQkc1NjdDUnZVcE9rZDZzLVo3ZEJWNHdfcmRQamFORV94UzNDV0h3aE9hMzgyLWlDTHZfczlFa2pYNmZybTFPeTNzejJoV0dvZ0xxOUhxZA?oc=5"
    },
    "outrasFontes": [
+    {
+     "nome": "BNews RN",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNXl3Z1RzUUUzSE9vcTZzUEc4WXVTb2RKV1QtTVVwVzBtdVhsZWhJMW1zaXFJbUQyZzA1V1hQYlNFNEZRTzN0V2dBTjlQeE1kYkl0Z0x3Tk56UTg5NXVuSHVVWTZLdGJGek4xTFBVSkp5d1hlbmFUZFJCNm1oT1M3N2Z6SGZGUjB0Mi1DaHF6RTc2bG5wTTA2M2lxcVloTnE1WWh6bTlHenNnbi1RVzQ2Z211bXh2ODRXZ1F2Y21YMmNDOWxMUEkyWS1jZjBXRUZLZ1N6RUdmVlB0VzlSbjFv?oc=5"
+    },
     {
      "nome": "Saulo Vale",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVlheVEwWFBld1hwZF96MHNhMS0wRUV2YkRZa1ZhZEtOdzJqemZkS3NaNnNKSGk3NUlUYVRLZlRNbk9BcERnTnI4a3d3T1F2YmFoMU9WNVBva1l6LThZZDFjOWFKa19OZVRMZ29jVndmaWVBTU1wUGdJbXpkRG1rTjZEWkFsdHdQVy13cEc1SFNqNDVu?oc=5"
@@ -1507,8 +1591,24 @@
     {
      "nome": "O Liberal",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdDVNcmJ1WDVlcXlONEZ3Y3o2aVoyVXNxYUU1bzdrNDg2Y2RUeUppcDZHNnpxckdJWElzTkVFR3hWNXppdWVmVFEza3F6SmwtRjgxUjB0UWU1UjR1NTZGbmp4UUZoakM4dE5JWEU4eFk1clNmdjV6dWVJNTk4OU4tTUJPZGtFTGFjd2RqSkcyRms4alpWa1hpbWo4cWpYNV9Ib0h4SzlLZTZSYUtLVDFQTUpfbw?oc=5"
+    },
+    {
+     "nome": "O Liberal",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOGtsN3I2S0ZVdXVOWF9UMVdQQXRDdklCVXllemxCbENRZER0LThuVlMxX2wxSUxnMTF0ODVrcFRIYjA5TWQ4RHZ6QWZyTG44VW5pTTBjcUZHenQtVHhxX19aZGw3cS1xRGVLcWlTdjd0YV9yOWhJVWRxV0RKNC1FWDNEdlpZMHRHNDNFc09FS2RHR2R0TkpwZW41bjRMd1VsMkdSUW91UXk2ZTdDSWhiN19KTTR4Y21xLVpHVTV3?oc=5"
     }
    ]
+  },
+  {
+   "id": "57ecdc0b84c9",
+   "titulo": "Sem verba do GDF, Parada de Taguatinga vai às ruas como “Parada da Resistência” e cobra Celina Leão",
+   "tipo": "convocacao",
+   "uf": "DF",
+   "publicadoEm": "2026-12-14T08:00:00.000Z",
+   "fonte": {
+    "nome": "Gay1",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS3JINzJHOEdQVWk0X1Z5ZFdSRTRCaW1KYnJodFgtakhBQ2xnWV93QlJublBQUjB1SFNkTk10T3BtamdPWndNTmlBS3pwcjdyN0NEX3pFUlhkQjBWSUx0MTQwam9lYm1zckVaR2RkTnNxYXU3eDNCWm5mLUlOREYzX25MNDliUDEzaVNoRTFVQXVCT2U5cEZ3bG95ZWNaVTNWUDhFTmdrQXdVNHpfMEdXY1BueWptYzg3X2ZKc3ZvYzJJU3IxYlo0TNIBzgFBVV95cUxQeHZoZjNkYk5ya0tlNVlsd3VkWGZqMExqT1loQ3pscWRuSUQ0djJacTVPZ3FOdHV5c0w3aGhHLVpnZHVUNm42Umpkb3dYTGwtSGx2STFEV3BvZ0tUVEp1R2dDT0d0b2JJQkQyTHZsTjBBX1dpRTFWSjFrTTdyRlZHQkxDMWlncnpMTVhiU2dvaUdHS2prVnZwTFl1NVRLME1tenVCUkEzN0FMeW9vLVBJaG5nRTFiTU9TT3hELUxJaUtyRlZiVXIxYlZINDBZdw?oc=5"
+   },
+   "cidade": "Taguatinga"
   },
   {
    "id": "b12547ca69d3",
@@ -1664,7 +1764,13 @@
     "nome": "Sul 21",
     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc2cxQkFpTk5CX19Sd1NxVHhmNnVBaFFHejEwZXVhSVYzd3Y4MzlCUXJvNkhadlFwVGtfMEl6dlZWbHI5Mkx4ekMzOXBIWTVtQkxWWlktWXBUN2xFZllkNEJPUEtReHhsOUlZc1h4andpOE1GZ1lrNEktTF90TDI1S040aVFmNVNHWjFBcGZoSGhSaDcyaS00Vklza2ZseUxaZHFkWFVocDRMUUtucEVxRnJMM0tfM24xUTIzTnpsdGFCV0luQ2V4ZmRhQmxKU21fZ2JLRVhYN0t4UDBpTEVEbWFWbUJOZw?oc=5"
    },
-   "cidade": "Porto Alegre"
+   "cidade": "Porto Alegre",
+   "outrasFontes": [
+    {
+     "nome": "Sul 21",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVByY05Rc2ZseFlGaVRWTVNBUkd4YlpYdndCTU1sWFhseXcxMV9SUkxGZHVRZm5heC14ZmxQc2ZCZ2FiVVptOEI3WHRyUy1RYktacjY3cm5LWUpjWlEzWWtVdHhhRGFyeEtjY1c0d0ZPTTd0UDkzTlFnMVgwSjdZWXRCQjFIUWdZQXdHcGR2NEVFVzh3YjVKNVpTNWRGcHpzdUo1d1ppMXJaTEI4RG1fYnQwekRMNWdXdkFR?oc=5"
+    }
+   ]
   },
   {
    "id": "ddb7bfca6890",
