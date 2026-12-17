@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T13:32:57.486Z",
+ "updatedAt": "2026-12-17T22:18:49.985Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -33,6 +33,69 @@
   }
  ],
  "items": [
+  {
+   "title": "Vídeo de Lula aplaudido por representantes internacionais é de evento do G20 em 2024",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/17/video-de-lula-aplaudido-por-representantes-internacionais-e-de-evento-do-g20-em-2024",
+   "source": "Agência Lupa",
+   "date": "2026-12-17T21:28:02.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Gravação mostra discurso do presidente no pré-lançamento da Aliança Global contra Fome e a Pobreza, realizado no Rio de Janeiro, e não na cúpula deste ano"
+  },
+  {
+   "title": "Roberto Carlos não prometeu ajudar fãs com dificuldades financeiras",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/17/roberto-carlos-nao-prometeu-ajudar-fas-com-dificuldades-financeiras",
+   "source": "Agência Lupa",
+   "date": "2026-12-17T20:26:54.000Z",
+   "rating": "FALSO",
+   "summary": "Não existe qualquer comunicado oficial do cantor sobre o assunto"
+  },
+  {
+   "title": "Vídeo de Flávio Bolsonaro anunciando chegada em aeroporto de São Paulo é antigo e foi publicado em dezembro de 2025",
+   "link": "https://www.boatos.org/politica/flavio-bolsonaro-acabou-de-chegar-no-aeroporto-de-sao-paulo-em-dezembro-de-2026.html",
+   "source": "Boatos.org",
+   "date": "2026-12-17T20:17:13.000Z",
+   "rating": "ANTIGO",
+   "summary": "Boatos.org Boato – Um vídeo mostra Flávio Bolsonaro acabando de chegar ao aeroporto de São Paulo em dezembro de 2026. Análise Uma publicação nas redes sociais utiliza um vídeo em que o senador Flávio Bolsonaro aparece gravando uma mensagem em um aeroporto e afirma que acabou…"
+  },
+  {
+   "title": "Vídeo mostra festival na Índia, não homenagem ao cacique Raoni",
+   "link": "https://www.aosfatos.org/noticias/festival-india-homenagem-cacique-raoni",
+   "source": "Aos Fatos",
+   "date": "2026-12-17T18:49:04.000Z",
+   "rating": "FORA DE CONTEXTO",
+   "summary": "<p style=\" margin-bottom:13px\">Posts nas redes sociais enganam ao exibir um vídeo gravado em um festival na Índia como se fosse uma cerimônia de despedida ao cacique Raoni, morto nesta segunda-feira (14). As imagens mostram o Wangala, evento indiano realizado em novembro…"
+  },
+  {
+   "title": "Vídeo de Lula é editado para simular cinco dedos na mão esquerda",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/17/video-de-lula-e-editado-para-simular-cinco-dedos-na-mao-esquerda",
+   "source": "Agência Lupa",
+   "date": "2026-12-17T18:41:13.000Z",
+   "rating": "MONTAGEM",
+   "summary": "Gravação original mostra que os cinco dedos visíveis são da mão direita do presidente; edição alimenta teoria de que ele teria um sósia"
+  },
+  {
+   "title": "É #FAKE promoção da Sadia de 10 mil kits com produtos de Natal; trata-se de golpe",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/17/e-fake-promocao-da-sadia-de-10-mil-kits-com-produtos-de-natal-trata-se-de-golpe.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-17T17:45:58.000Z",
+   "rating": "GOLPE",
+   "summary": "É #FAKE promoção da Sadia de 10 mil kits com produtos de Natal; trata-se de golpe Reprodução Circulam nas redes sociais anúncios sobre uma suposta promoção da Sadia de distribuição gratuita de 10 mil kits de produtos de Natal. É #FAKE. Selo Fake (Horizontal) g1 🔴 Como são os…"
+  },
+  {
+   "title": "Lula não estava no jantar do G-20 em que Trump disse não respeitar alguns dos convidados",
+   "link": "https://www.estadao.com.br/estadao-verifica/trump-nao-deu-indireta-a-lula-ao-dizer-que-havia-em-evento-do-g20-pessoas-que-nao-respeitava",
+   "source": "Estadão Verifica",
+   "date": "2026-12-17T17:35:19.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "Site falso imita página do Magazine Luiza para aplicar golpe",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/17/site-falso-imita-pagina-do-magazine-luiza-para-aplicar-golpe",
+   "source": "Agência Lupa",
+   "date": "2026-12-17T15:56:46.000Z",
+   "rating": "GOLPE",
+   "summary": "Página fraudulenta coleta dados pessoais das vítimas e solicita pagamento via Pix"
+  },
   {
    "title": "Vídeo em que homem bate em pessoa vestida de burca foi publicado em perfil de humor iraquiano",
    "link": "https://www.estadao.com.br/estadao-verifica/video-em-que-homem-bate-em-pessoa-vestida-de-burca-foi-publicado-em-perfil-de-humor-iraquiano",
