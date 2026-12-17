@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T21:16:39.194Z",
+ "updatedAt": "2026-12-17T06:14:15.949Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -33,6 +33,29 @@
   }
  ],
  "items": [
+  {
+   "title": "Foto mostra viagem de Barroso a Roraima, e não tentativa de entrada nos Estados Unidos",
+   "link": "https://www.estadao.com.br/estadao-verifica/foto-viagem-barroso-roraima-nao-eua",
+   "source": "Estadão Verifica",
+   "date": "2026-12-17T00:05:04.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "É falso que Lula aparece em vídeo com cinco dedos na mão esquerda",
+   "link": "https://www.aosfatos.org/noticias/lula-cinco-dedos-mao-esquerda",
+   "source": "Aos Fatos",
+   "date": "2026-12-16T21:53:08.000Z",
+   "rating": "FALSO",
+   "summary": "<p style=\" margin-bottom:13px\">Não é verdade que o presidente Lula (PT) apareceu com cinco dedos na mão esquerda em um vídeo recente, como alegam postagens nas redes sociais. A imagem original foi espelhada, dando a impressão de se tratar da mão esquerda, mas era a direita. O…"
+  },
+  {
+   "title": "Vídeo mostra paquistanesa pedindo doação, não afegã com nome removido de documentos",
+   "link": "https://www.aosfatos.org/noticias/paquistanesa-doacao-afega-nome-removido-documentos",
+   "source": "Aos Fatos",
+   "date": "2026-12-16T21:17:41.000Z",
+   "rating": "FORA DE CONTEXTO",
+   "summary": "<p style=\" margin-bottom:13px\">É falso que um vídeo mostre uma mulher afegã chorando após descobrir que terá seu nome retirado de documentos, como afirmam posts. As imagens são de outubro e exibem uma paquistanesa pedindo doações. Não há comprovação de que o regime Talibã…"
+  },
   {
    "title": "Vídeo sobre suposta tragédia com Renata Vasconcellos inventa problema de saúde da jornalista",
    "link": "https://www.boatos.org/entretenimento/renata-vasconcellos-sofreu-um-problema-neurologico-de-saude-na-redacao-do-jornal-nacional.html",
