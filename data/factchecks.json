@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T05:40:25.950Z",
+ "updatedAt": "2026-12-18T13:06:02.011Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -13,9 +13,8 @@
   },
   {
    "name": "Boatos.org",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 18
   },
   {
    "name": "E-farsas",
@@ -34,6 +33,13 @@
   }
  ],
  "items": [
+  {
+   "title": "Janja não foi excluída de foto de reunião do G-20; primeira-dama nem sequer participou do evento",
+   "link": "https://www.estadao.com.br/estadao-verifica/janja-excluida-foto-g20-enganoso",
+   "source": "Estadão Verifica",
+   "date": "2026-12-18T12:54:42.000Z",
+   "rating": "CHECAGEM"
+  },
   {
    "title": "É #FAKE que vídeo de protesto em Cuba foi gravado após Trump pressionar líderes de Cuba a saírem da ilha; cena ocorreu em 2021",
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/17/e-fake-que-video-de-protesto-em-cuba-foi-gravado-apos-trump-pressionar-lideres-de-cuba-a-sairem-da-ilha-cena-ocorreu-em-2021.ghtml",
