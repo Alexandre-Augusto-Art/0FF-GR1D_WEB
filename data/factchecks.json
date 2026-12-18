@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T13:06:02.011Z",
+ "updatedAt": "2026-12-18T22:14:05.303Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -33,6 +33,37 @@
   }
  ],
  "items": [
+  {
+   "title": "Vídeo não mostra Lula sendo aplaudido no G20 de 2026; gravação é de 2024",
+   "link": "https://www.aosfatos.org/noticias/video-lula-aplaudido-g20-2026-2024",
+   "source": "Aos Fatos",
+   "date": "2026-12-18T20:13:12.000Z",
+   "rating": "FORA DE CONTEXTO",
+   "summary": "<p style=\" margin-bottom:13px\">Não é recente nem foi gravado durante a Cúpula de Líderes do G20 de 2026 um vídeo que mostra o presidente Lula (PT) sendo aplaudido de pé por líderes internacionais ao entrar em um salão, como afirmam postagens nas redes sociais. As imagens…"
+  },
+  {
+   "title": "É #FAKE que governo Lula vendeu distribuidora de gás da Bahia à China; negócio foi com grupo do Japão e não tirou controle estadual",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/18/e-fake-que-governo-lula-vendeu-distribuidora-de-gas-da-bahia-a-china-negocio-foi-com-grupo-do-japao-e-nao-tirou-controle-estadual.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-18T20:03:59.000Z",
+   "rating": "FALSO",
+   "summary": "Governo estadual vendeu parte minoritária de empresa de gás g1 u Circulam nas redes sociais publicações alegando que o governo Lula (PT) teria vendido à China, concessionária responsável pela distribuição de gás natural canalizado em todo o estado da Bahia, à China. É #FAKE.…"
+  },
+  {
+   "title": "Compra de eletrodomésticos e móveis não cancela Bolsa Família, ao contrário do que alega vídeo",
+   "link": "https://www.estadao.com.br/estadao-verifica/compra-eletrodomesticos-moveis-nao-cancela-bolsa-familia",
+   "source": "Estadão Verifica",
+   "date": "2026-12-18T19:27:36.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "É falso que Janja foi excluída de foto oficial do G20",
+   "link": "https://www.aosfatos.org/noticias/janja-excluida-foto-oficial-g20",
+   "source": "Aos Fatos",
+   "date": "2026-12-18T15:11:13.000Z",
+   "rating": "FALSO",
+   "summary": "<p style=\" margin-bottom:13px\">Não é verdade que a primeira-dama Janja da Silva tenha sido excluída da foto oficial dos cônjuges de líderes do G20, como afirmam postagens nas redes. Ela não aparece no registro porque não viajou para a conferência nos EUA, permanecendo no…"
+  },
   {
    "title": "Janja não foi excluída de foto de reunião do G-20; primeira-dama nem sequer participou do evento",
    "link": "https://www.estadao.com.br/estadao-verifica/janja-excluida-foto-g20-enganoso",
