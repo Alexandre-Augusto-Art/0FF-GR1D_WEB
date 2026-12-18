@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T15:46:42.099Z",
+ "updatedAt": "2026-12-18T22:27:07.348Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,73 +21,73 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 44,
-   "atos": 4
+   "manchetes": 45,
+   "atos": 3
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 53,
    "atos": 2
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 43,
-   "atos": 2
+   "manchetes": 42,
+   "atos": 1
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 49,
    "atos": 2
   },
   {
    "busca": "BA",
    "ok": true,
    "manchetes": 62,
-   "atos": 11
+   "atos": 12
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 64,
-   "atos": 2
+   "manchetes": 63,
+   "atos": 5
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 55,
    "atos": 4
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 51,
-   "atos": 2
+   "manchetes": 56,
+   "atos": 1
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 38,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 54,
-   "atos": 1
+   "manchetes": 48,
+   "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 57,
    "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 68,
+   "manchetes": 64,
    "atos": 1
   },
   {
@@ -105,7 +105,7 @@
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 39,
    "atos": 0
   },
   {
@@ -118,42 +118,42 @@
    "busca": "PE",
    "ok": true,
    "manchetes": 59,
-   "atos": 2
+   "atos": 4
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 46,
-   "atos": 1
+   "manchetes": 47,
+   "atos": 2
   },
   {
    "busca": "RJ",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 47,
+   "atos": 4
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 62,
-   "atos": 10
+   "manchetes": 60,
+   "atos": 13
   },
   {
    "busca": "RS",
    "ok": true,
    "manchetes": 60,
-   "atos": 3
+   "atos": 5
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 48,
    "atos": 0
   },
   {
    "busca": "RR",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 29,
    "atos": 0
   },
   {
@@ -164,39 +164,39 @@
   },
   {
    "busca": "SP",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 63,
+   "atos": 13
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 41,
-   "atos": 4
+   "manchetes": 43,
+   "atos": 6
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 43,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 54,
-   "atos": 12
+   "manchetes": 53,
+   "atos": 14
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 33,
-   "atos": 3
+   "manchetes": 32,
+   "atos": 2
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 82,
-   "atos": 23
+   "manchetes": 91,
+   "atos": 26
   },
   {
    "busca": "pautas",
@@ -206,6 +206,45 @@
   }
  ],
  "eventos": [
+  {
+   "id": "405810624f39",
+   "titulo": "Jô Cavalcanti oficializa filiação ao PT em ato com Lula em São Paulo, nesta sexta (18)",
+   "tipo": "convocacao",
+   "uf": "SP",
+   "publicadoEm": "2026-12-18T21:25:21.000Z",
+   "fonte": {
+    "nome": "Blog Edmar Lyra",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSi1KOS0xVjh4VXJkMk8tQTV1RmNJQUJqQWhPSVhJVlRpUDU5OWtKcTB4bGZDUzAyVEdtQ2lIRUJfZVR2R194ekU1YVNhQXJzZTkyYkFqdzZEZmdVQkhfTGNlV3J2NTRQRnc3NEljTkIwRWMwbTYwZmgxOFpjZldLUER3UC1WT2FFTU9HeVI0eU5FOC1XMHFxUnZlajJIWWZZZlBBc05QbFBYbnRNV0pz?oc=5"
+   },
+   "cidade": "São Paulo",
+   "data": "2026-12-18"
+  },
+  {
+   "id": "929135d767fb",
+   "titulo": "Lula participa de Natal dos Catadores e de ato de filiação de ex-integrantes do PSOL ao PT nesta sexta (18)",
+   "tipo": "convocacao",
+   "uf": "RN",
+   "publicadoEm": "2026-12-18T14:45:48.000Z",
+   "fonte": {
+    "nome": "CBN",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNGhMbWZkSjZBV1g5MzQwSDA0a2d5ekZOZk42RjhnUW9tb1JUSzVTM0dPRE9DaWhRTF90aWFrSjdJQlI3cFVubGhLM051YmVDU015MG84R0RSWE1IaGxEdHFjUjU2VmxyU3dQUzA0RGwta2NaYW5HelEwczFYV1BlR0lzSGc3b1NJeHJtMHFmWTc0ZWNXYWNZd3djX0N6MG9PRDNFb1ozQmR3Qkg5d3pzb19zRkFWS1FmeS0xczBud0xUcW11LUt1NHZXbFB3VjY4YjZzWTF3ODgzZjRaQThj0gHuAUFVX3lxTE9nSzlCSmgwNmhhZk1qMWFFNWFUd20zTm1lN3ZMUDQzYjB6cVJxZDN6S3VJeTJMbEV2OFpOcnJFWnBjanNFTHhmbTN3V3JHZDAtTjdodzd5QmkwWEZBVnBvaWFLVHJ0ZE9TdjVhUGtLMWZ3RkxTSDhWSll3SWJHVGtNb0wzSV9EYlZoYlJ0dWlhUGxuUFBsalJ6b19DVkdMV1FUOTRxYWVucm9pc1FETjBzQ1ZCUV9sUU9zRVlvYW5Pc1VjcjhMOW11VWtZWHRzS1VDQzJ3NUZSS205NEVNOGVUdE9YRkx5RWs1OGxFZ3c?oc=5"
+   },
+   "cidade": "Natal",
+   "data": "2026-12-18"
+  },
+  {
+   "id": "14f44bc838e2",
+   "titulo": "LULA E DILMA DEVEM PARTICIPAR DE ATO DE FILIAÇÃO DE BOULOS AO PT NESTA SEXTA EM SÃO BERNARDO",
+   "tipo": "convocacao",
+   "uf": "SP",
+   "publicadoEm": "2026-12-18T09:43:15.000Z",
+   "fonte": {
+    "nome": "TV São Bernardo",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT2ZUWWd0UVgzY3p6Y0JRQjlJeldZbDlvSEN3aTEtazNFQmFaLVA3QVhDT29HRDFGamJobFlqOFpjcnlZNmFfVEtHY0kzamtybmxkNFNVdFFXWnpqSVdFVUplVmN5R1VxTl9HVThnRTJxLXBvYkVEeFN0c0YzTTYxQk9vNVk5ODdiU0xhRHQxZHc2Ri02ZkJJRmRPR0docDVrSDY0WW9HX0lEX2NZcWtUd1NuTGJ4cy1DWEk0?oc=5"
+   },
+   "cidade": "São Bernardo",
+   "data": "2026-12-18"
+  },
   {
    "id": "d2755f3745bb",
    "titulo": "Médicos que atuam em unidades da rede pública de saúde da Bahia devem realizar uma paralisação nesta sexta (18), em protesto contra os atrasos nos pagamentos dos profissionais. A mobilização foi convocada pela…",
@@ -711,11 +750,23 @@
    ]
   },
   {
+   "id": "a774bc4c276c",
+   "titulo": "Governo do RN adia calendário do 13º salário pela terceira vez e servidores farão protesto na segunda feira(21)",
+   "tipo": "convocacao",
+   "uf": "RN",
+   "publicadoEm": "2026-12-18T21:16:02.000Z",
+   "fonte": {
+    "nome": "Blog do BG",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbFEzei1FZm1KTGRMQkVETDgxMkNyY3pDR0pjY183X1p5TGl1OUVpMms4RDJLOWpuV1NuZmVDWWZja2QwV21hZkttZTlCY0NwbWc3cWh2UW5wZkxZWV93OG8xYnZRQ2dMODhnU0NfM2ZpdVJna0tyZnYzTzE2ZGxOYXBJdXBJRTU5eVQ4a0ZzYlJVSXhfZ0JtaEFIekJjN0VEZ1lCQUw3aF9PR1pMNW1TZ056S1RabFEzZXVHaDZabUNmekh3WG83VTdhTnRpeDJmRjN0eQ?oc=5"
+   },
+   "data": "2026-12-21"
+  },
+  {
    "id": "d0091dc03b26",
    "titulo": "Servidores da Educação Municipal fizeram um protesto, na noite desta quinta, 17, na Vila de Natal, em Jaraguá. Gritando palavras de ordem e exigindo o pagamento de terceirizados, os manifestares entraram em confronto…",
    "tipo": "convocacao",
    "uf": "RN",
-   "publicadoEm": "2026-12-18T11:42:35.000Z",
+   "publicadoEm": "2026-12-18T17:43:08.000Z",
    "fonte": {
     "nome": "Instagram",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GaVl0UkotVG5qZXBnby14NTREVWpVUEgxSjFfQ0xZbmhQZ1hVSWRxN3BqVVRIOXktbG9UQ0F5YlJMNXRIYmVOczRtRXZTV25oVGc?oc=5"
@@ -785,6 +836,63 @@
    "data": "2027-01-12"
   },
   {
+   "id": "30ab3f97fe4c",
+   "titulo": "Servidores do RN convocam novo protesto para cobrar pagamento do 13º salário",
+   "tipo": "convocacao",
+   "uf": "RN",
+   "publicadoEm": "2026-12-18T19:35:28.000Z",
+   "fonte": {
+    "nome": "BNews RN",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWmY0Ujl5Mi1PMWwwRGVlT2czTzVJTHh0eWNhdHJSdHRmTGVuMzc4Rk50VHBlbnQtNFFVWGxWUXRHc19zVEdkREdIVl9wWnVROVJyNHhISDJ2aTAwZVNhS0RKWlJ2ZVRmbm9FYnFDc1ZiNmt3NlkwTHJVR0pUODY5ekcxLXJ5ZXRjNGRWLWJwWGNiVzViRVJIajhOM0JhaEd2S0tsVG55dWxDY2NzM2JISGpJcUhSUHg5eDd6b2RZMNIBxAFBVV95cUxNTnRmTTZsYnpINUJ6cG85QWRxQVc4NmdxNTMyZ2RodW5INmczX3JjYWlKMHBKRmtwYTMxam9Cd29zSEV1Rmw2ajRhcGxnM1FiWXM3ZDM0a1pSaWxabTlpVXBHN2dVakdURXNSTUdFMnlqb3UtQWFUNkpxa09TVkgydVY0Wi1VeVZfWmNsbWU5cFhlaUY2N0tVdXNlQWVSeWdUYlpCQnFHNE5Sa1RDWjhvdVhVSTBBc243NHhfMmNxMzZsRFF5?oc=5"
+   }
+  },
+  {
+   "id": "e87d87ee20e4",
+   "titulo": "Professores protestam contra alta no plano de saúde em SC",
+   "tipo": "cobertura",
+   "uf": "SC",
+   "publicadoEm": "2026-12-18T19:24:18.000Z",
+   "fonte": {
+    "nome": "A Nova Democracia",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUDBDV1ZBZzQtTi1DX3Azd1FwQXBSZTdtMEItWDNVT2puaVZIczJGRTVDR0JZcFY0a2RhZkl0VlF0WmFQVTdrRVoyWHF5SU1IcHFaMUpfTFRTZFg3TFg4RVFqMkRrcVp0ZEUtelpwV0dZem43UndzVTR5YnJjWnZjUDVlandZQQ?oc=5"
+   }
+  },
+  {
+   "id": "85de834997d8",
+   "titulo": "Médicos cearenses aderem à Greve Nacional e participam de ato contra a precarização do trabalho",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-18T18:52:19.000Z",
+   "fonte": {
+    "nome": "Sindicato dos Médicos do Ceará",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ1FJaFU2YVQwQjkxRjdDN1J1R3lGWm80T2dqMV8tamxxMGVBRmlrejZ1UmRURUJ0aG8waEV2ZVNqUWUzZ2U2Nkh6ZTNRNHhnQy1oZ0laSHJqTmxETzFMdVpyZkNwaUJEelpTTHJCWjdEV1pZdE9aRHdJMkc0VXIyS1A5TFBNcmJ6MHVzQXB2R05NaU44enRvZWV5aE9aZjNXWUJKYUoyTG1OUTVTS0hBN2pIV0M3OF9iTkJjY1VFZTRfR3FPNVdZNWlmTzJTT2NjV0pKOWpzTDlZd24xWWpHTi12MA?oc=5"
+   }
+  },
+  {
+   "id": "e4fc6263bbb8",
+   "titulo": "Rodoviários realizam protesto na Avenida ACM em Salvador",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-18T17:11:03.000Z",
+   "fonte": {
+    "nome": "Portal N1N",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdkRSMUJGVnlhU3h1d3VPNkpQcUZCX2VNZnVWbjRVQUg2allYNmlBakVKdVJSQkhEOVczeDU4YzZqUGFJbTZZQXEwaHV4bzRuS3VETUIxZEJWWGp1d0ZzTDUzcEFrbXpNMi11NGNuMkNZS2lJMS1sTHZaSTRNRjk5NzZ4N1BOM2owaUMxR3M1dWRJbUpqbGFB?oc=5"
+   },
+   "cidade": "Salvador"
+  },
+  {
+   "id": "04023a4ec2bd",
+   "titulo": "Jô Cavalcanti oficializa filiação ao PT em ato com Lula em São Paulo",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-18T14:45:00.000Z",
+   "fonte": {
+    "nome": "Blog Cenário",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeXVHUEZUcnhiVXotQVFrckNON1UySGwtOUpMS1Zadk5sOTRVV1BQbEU4VlVZc3lXbkE1UFY0bDlid0RRR21pN1Q3Qk9aSk1EajRLUjlYRFgtOGY1cHdESHhnMnVuNjJZZlhSSzF1d0xBdjFMSUpMcEljYzVsVi0wS1pJTUJ0NFZOSHotendYa1o2aTA3eC1fWC1FajFwakoyTnNOMnBEUjV1dw?oc=5"
+   },
+   "cidade": "São Paulo"
+  },
+  {
    "id": "5568dbea2bf8",
    "titulo": "Durante protesto, servidores do RN ameaçam levar governo Fátima à Justiça por atraso do 13º",
    "tipo": "cobertura",
@@ -805,7 +913,13 @@
     "nome": "Diario de Pernambuco",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeEJTWHU0RmFPeThFeWI5NGdzNG5GQW5LN243Y2hoUjhKZy0wLS1fRnlPTkNBVGtGNV9aYUFGYkhnOFlEa2NySUtya2FrNEZtblJyYVB4aS1oQUV5OEhWdFhsLVFPbkVGLXRwSEJuYjZoSWh0cXpoOVRPZmE1MWlxNy1pTExUOWdOenJxYUdEX1FteXlIT2plZEZTSV9VRVFmSDQtaU9OSlY0eEJRWFNFMXF4VGZ5bnhpSDNZLXg3U3YyUEdwSE15Vm40eVBmRWhSVXBKY05OR0hULV8xMWpQRjB0ek0zNlZLVTgw?oc=5"
    },
-   "cidade": "Recife"
+   "cidade": "Recife",
+   "outrasFontes": [
+    {
+     "nome": "Diario de Pernambuco",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVGlncDdzYzRxSnBCT0pia3JCeGhyWXd4RzdrRmhiQkFtcmVvNmtMb0c5cHVsS1U2Sy1Gd1VWTkxydUdod2xiNjh4QnZNUmZTZm9HRF96VUdhZVF5dHJ5dGkyM2NIemNHMDJ5SktwUnluVkthWlJZb0tQQUhuaDZmeGJZQU5nT3E3Wi13RGJ2aXhZTy04QnhQNjQ0RGY1bXVEMnFCTUs5NlZYbUpPWXVSbl8zNFR5aVhCdkExY3Jpa2o3Ykx4Q3R3a3NlT2NrcEl5RVNNWkdrallVS1hfaV9YRGhzeWRSV21ocUFiYml3SVU?oc=5"
+    }
+   ]
   },
   {
    "id": "33f708741f98",
@@ -828,7 +942,13 @@
    "fonte": {
     "nome": "Metrópoles",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV3BELVJ1M2w4eHgxRjMtUmw1QmJqMThLa1UwWkdiaXhfT1k3RUQtRnhoVDVmSklsQ0x0cEM3V3Q4b1FkcG5RWGJmTnVHUTFQekExT0tDN0l0N3lmWm83RDNnaWc3b0I5cXAtaVRlelktZzEzNGdORkpSLW1rNURSaXJlRkowU2phM1ExV05xTFNWZlBrLTJHX09PX2otRjZ5NWxKZXY2YVd0QzFyVlJNUE9KWm5nQ3Vk?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "WebTV Paracatu",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb192cDZXS05yaHVhZmI2TE8yOWt4T1dfZXhseVFreTZxaHNMVUdkUzFzdkVKdGx3QzU5OWtmTUkyN19hQndjUUVtbldUbkJ6UnppM3FnNUNkSkVpc2ZiMm96NE0xcHpsbzFBeXVnRlhKY3VFTU5EQ1VHUHQ1OW5KMXJEZlNRR0UzU0dfcWRaYVZwNVNzMTVHZnNRT0lzbW5NMk9uSE9qUTB6a3h3MVhuZnJzLS11ZXhOMjNudXFlTkFzWS1wRnBLZkRPXzhjdWNjbktRT0ZUUXF2SzcyeEQyUkhONmYwUkZsRFE?oc=5"
+    }
+   ]
   },
   {
    "id": "96072040a588",
@@ -850,7 +970,13 @@
    "fonte": {
     "nome": "Blog do Valente",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNkdGTU5GclJoaV9FRlFid01Xbms5TERrMWJacUJybWZwQ1UzM0QtNHNYZktTbmJwc0hxcnl2U3Y5LW5xMlVfRW5FOFI2ck1ZWFE5alYzeFZXYzhVUkJSU3hiT1A4dnZ5bkJBUnpUUWZTc0xZU0ItUzYzWnNwSm1ydVk4QWlNZXdHb1FHb0Q3cTYxOEVDbGxfSUZHSWhNYnhzdWlPUHhtQ2FoVl83UEIzVXNmY01vZXBlTVRQSDU1LTVEUnNHeU94MHQ1RzBUeTMtelIxRTZtM0c3Z2p3LWJzbV9jOUxYUFJa?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "Francês News",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbVVydi1FTmxVVDkxMVlZeFBiSFpJcE92a1NlcElMRzlYQ2VrVzFPTmVjYklIVXI2dnB3X0ZrY0s0cWVkMjl2dGdhWDZfR1R3UkxkYVhZSmFhQTk4dm5ab1BEdmhWZFpZRnIwRVJLRjNWeXFpZWRtSkpPWVBVc3hmYXRhb0V1SzFsU0taZDVmN2xiMnRNVEJ5akhXY2pFVVpkbUU1eHpLdHV0NTV1SE04MDFrckVmbkJyTEM0T2JtSXZDOWhZczFBSlBnV21vQQ?oc=5"
+    }
+   ]
   },
   {
    "id": "2a41d51454e3",
@@ -1006,10 +1132,6 @@
     {
      "nome": "Portal Acre",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmVEV3VMY2phS25mQVlmRkJyRzN2T1dmMEhwNGkwU2hSTFgyVV9SaUVJYjhXOW9haE5VT2M3cXliVlBMWW9hNkZGc0VscE9mRG5sUFo0OG5kcFFrTkVoZmNGSXh4NDBMc1ZYUW1lUS0tMF9za25zUV9tQmR0Ql9iSFFkTHRYUHN6d2s1a0MwVXppQlYwaDFOa18tamZjNzlmd05nVHVXeFBSdHI1Q0E?oc=5"
-    },
-    {
-     "nome": "Na Hora da Notícia",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGRuS2ZZUC1BWXdhV0NwNXVpME5pVWVDVkZpMHhjZlF4STdZYU5RNHRWTFZQOWxCdDgzb2JIbFpOWEZSeEhyMndub21tb05uWDFlcEpSZ1AzWnlfMng5NHZodHgzeVRLUURBcE5jaVZCTngtSTBtZFdJSnVzZlZaa3g1S2Y?oc=5"
     }
    ]
   },
@@ -1046,13 +1168,7 @@
     "nome": "G1",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOVRFcmxiMnZBbUVJNEVhLVVyaFEtVVpGM3pGaW9qeFgzajY2emFaT2xtWnBvVjVlem5JUy1uWWsxUFVKZW1uNGdmNEJ1MHUxc1FtSkNJVnc4d2FicV9TWTQzRHpMbVRSRV9MVDNIbmpXdGx3dXNLbEdLdFpJZUp4MlUxdWYzUFA1SHh5bktENkY5dE54bndITWZYQWxaYm5UR25aaWdLV3Q1OHhZV3BJT2I2TW5mSXBwTDBrUDBRaHYwSHNTemRjV1FJZU92YW5lV2JqMEhVamR5X3FqRkNB0gHuAUFVX3lxTFBBd1poVVFBbFVfN19teW1qcFAxdDhocDh5M0RhRmNPQjFSQ1kyQjNWQ2d5cU1pWkpKRWZkVURtOENpdjFPTklDRFlCbXI5anBNR1B3UUN2TExQaTBad3lrWWx6RWRvRHl0bW9vby1TemNwTkJjTl9XY0hVWWhaeHpOclpnVVJDM0xBbm85RzEtcnl3c3pPYzNQeEs5OGk0cFNfQ1Vyal9EWEVoS20wTlhlSnpkN2tjYldER3EtWW12QTZDMldtSXo3aVJtWG1RQjV4cnRxNkF5Y3M5UUVWUkRrMlVvMGVicndrcEJHbEE?oc=5"
    },
-   "cidade": "Macapá",
-   "outrasFontes": [
-    {
-     "nome": "G1",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPREpPalpBbHgwYlNjNjh5MDg2N25Gc3RIOVZ2ZmRxUmZrbE9mM3dMRG9GdGpoSk84WmxPc3NMeWpMMHpXczlfX1NLMDI2WmNmYnFnbUUxejRfUDQ3U0g4b2kzTktEUDZJYnd6VUtWS244UGp1cFJpWjItNnBJTDB6b1hjOHNpMGdidklNZFFoc1BzbUhPalRrWDNiOHJ0RlhaVTRLenQtRzBNQmd4V1FfZEhuZm1vTUN3Vnk5OVdWc0pXS0t0S2loQnNEczZ0V1BwZHfSAeABQVVfeXFMTTZfYlZPUjA4NERwamJIZ05jQ2FQZlBOdHlRQ2pjRVBoQVhqNFZKZGFoUjU0Rk9weXl1blY4MGIyT3BDVUVyWHg4eXVQakJFTnlvQlFGZy0zNkZlQ2FKOTZHSXNPYndYRDktMHFUcENxcG1IaHYtNXVPNXpLcWtleDd1T1FmZExEYkN3T3hTaFNxaXZSSkprZXJUQ2N1MU14R1p2VkJOWnNhT2ZqY250UV9fNEpQNWJaZUJNVV9kN0NCLXEtVElsTlRnZEVISjE2LVpKZEtjbG55UmQ3bUpFUWo?oc=5"
-    }
-   ]
+   "cidade": "Macapá"
   },
   {
    "id": "0dd14060c151",
@@ -1129,7 +1245,13 @@
    "fonte": {
     "nome": "mossoró news",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQblRCSWNRdlV1TmZSc3NMSHN4dVRtbWp4Q2pNZkNoZFJIajBHX1pQeVdnSnFoMVNDX1F4X2VDM2xTRDBhbUtxT3FabXVPb0hqZTR3OTNPMmVZSWdmaTFDRWVvbjJhTDZQc2U1VENtbUQ2cG1ycHNiUUtxRUN6RjBEdnktbVltVjJUU2ZZUUNpWnpoU0RSSnVrN0tWRUV0V083UHNVMA?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "G1",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORkhma0cyckl6UDJwWVgxVEQ5emM2TzkxQlVZbmhQTlBXSElfVTNsUnFsdDkxTFJlVVlraHNFVXBRam5IX29YNGlhNHdaekVlbUo3MFNlSkxCTzQxZUVLQ1hPUG0wS1pVdzhPUnRmNWk4Q2dJa3dwMnBESWFTaHRSV3hpNDFYV19TbkYxb290QXNXU0Exb1JRcHo1U3RoZGtiN0JZc2RKTVpnVC12T0ZHazh2X0diWFVXbFHSAcgBQVVfeXFMUHlHZ2Zpd0FPTnJVNXcwWHpSNEVNZG1DZzc3Z2dVN0FXdHFSa2ttY1VVbGZvcW5aTzZWZzBFRWdWc0NWOWV2TVo1R2hRbnNKUWN3OTZGblNwMWZjdFRGdnNPamdDRWxzSWlyendnQ25Db0lPTWRNaEI0bk5PdHB6VzVSQ2ExRkZfM2dJZFI4aUdnNTRJMkhQSThUNXR2bWF2QjNhZmlyVkJsSWVDaW9pRnczeTF1dzBSVDI0Y0NZdzNBdHBfLUxoYkI?oc=5"
+    }
+   ]
   },
   {
    "id": "8d2260a1c87e",
@@ -1140,7 +1262,17 @@
    "fonte": {
     "nome": "BBC",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IQnpZSW9GdExJTnlRNkJCMkRNNjd3bENjODAzb2h2bC1HemhLa2JaNGhVTEJFOW9ITXJtY1pUNW16SmM3UmRGbmcxOTdBeE5TbFBZMVNfeVlLdnhXbnNteTdka9IBaEFVX3lxTE84VW4zQlcxMlBkMWdhNzlzcXNNbWltSGdlVV8wN0NqVkM2ZGRFZ3BUNU1vSkFXMjVOV1NMQ0FUQTJVRzdrQXlxVW16R1FiTGFwb0xBdGdMT3hBXzRUZG5ub0FveVV5T3Fl?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "Fato Amazônico",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbEZTNFJ5OS1XQU92RWU2SFI2X3hGUDdwTUJYNFFjcGYwbndGUDdRTjRtUkZaSUdfbU1zRTJCSVZLYVhSbDBlV1VISlZaX2ctMEZHeXM1Ul9Ya1BmcEF2NU5DV2tLYmpna0ZabGNjUVVBREpXNzhoOFZZODg0c2tJY3BiSHh4bDlBTHZydDB6R2NSb3RTSlNUQVhPWWNUMTBvMEZtMEttcEJFcklWTk1FNjVxaHRuQlpwdDNBdmNEeUZDSF9wTDF3Tw?oc=5"
+    },
+    {
+     "nome": "Meio News",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGN6ckdnS2ZYWDhndThBN01RMVRYSFREenZPaVIwZkZXY3drZ1JPNTZtVW12eFdic3EyOHdJNDhlR2FhVzJELUVGY3JkRWdvLWs1c0NHdjBITnBvcGM3Uy1xYlV2OTIyZXRZMndZa3loQXN3WkZ6c2paRWhCY285ZTZOZDhEX0FxUDBHV2JYcXZMQUpNbk83Nk4yc0dnQ0ZHTDk3MjdtZ19oTm4ySVdDZ2s3bWdpOWPSAbcBQVVfeXFMUDhjenJHZ0tmWFg4Z3U4QTdNUTFUWEhURHp2T2lSMGZGV2N3a2dSTzU2bVVtdnhXYnNxMjh3STQ4ZUdhYVcyRC1FRmNyZEVnby1rNXNDR3YwSE5wb3BjN1MtcWJVdjkyMmV0WTJ3WWt5aEFzd1pGenNqWkVoQmNvOWU2TmQ4RF9BcVAwR1diWHF2TEFKTW5PNzZOMnNHZ0NGR0w5NzI3bWdfaE5uMklXQ2drN21naTlj?oc=5"
+    }
+   ]
   },
   {
    "id": "a2fd8fecbcb6",
@@ -1174,13 +1306,7 @@
    "fonte": {
     "nome": "Brasil de Fato",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb3Z0WVlSOWh6V2gxcTFhdlN0cHhuWDMzVHFiYnRWNHQ5MExSa245QVhPOXVmRlBLRUcxYXFqMlEyTXRHcUtkTk90bzhhYjA1OWZBZFlZYkZIdlo1QW9KcHJrZ3JQN28zalNUMm9EQjk4aG9DeWJ2WnJQZDJsQlI2eDRIeXRRRlBCb3RScmVuQXV4TnlSTktpMm5hMnUxa3VaQkw3cnRBZzhBWkZ4cm5PWjRKTW9sLVE?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "bra1.com.br",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR19jWHFRdjhHN0tuVnQzYVA4bGM1QXZoSmM3a2xzWDQwWC0xNndRWkdRNWhOUzlVSXNMbFZ4Rm9JYTJsSnhuNzZ3S2RHN0hpaUNoUlU3MnFlRU1UNG1tbDZQeVhZQXhKYU5COGw5azRlN0RYWjEyQmNUU1gwZGVSTWZjb3Q4c0p5MS1fMFZxRS1PaGM3eTdRS0htVUJWbmxrU1Zwa3FUeUM5dTBMbWFiOFlKTVBWLXpsaF9UZlYzakFnUVdrWWc?oc=5"
-    }
-   ]
+   }
   },
   {
    "id": "f72375f2c9c5",
@@ -1217,17 +1343,21 @@
    "cidade": "São Paulo"
   },
   {
-   "id": "3f1ea8ef2472",
+   "id": "a512b03bbebd",
    "titulo": "Candelária Nunca Mais: MDHC realiza ato em memória das vítimas e sobreviventes da chacina",
    "tipo": "cobertura",
    "uf": "RJ",
-   "publicadoEm": "2026-12-15T20:34:00.000Z",
+   "publicadoEm": "2026-12-15T20:27:00.000Z",
    "fonte": {
-    "nome": "plantaonews.com.br",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGV2NTVJdGdGdjE3b3lNaGlhYTBVaUswdkRlZmdBX3hRR1JVMzZxTmEzYmx4UEc0dnFGeVdXZTBJSkZEUXhUcHplQWdtYURoeFJtREg5MHI4MlBVZXdacDhJNm9GRVpkSDN3dDdlUlVFcGhOdGxUWVhlNUtrbnhwTFFBNm0tUFZDLTY0UmRDcDZWSUV3ZWJIYlVYS3pESEFvRWZQbkl6LTNJc2FaT3JSX3BJYWhXa0U?oc=5"
+    "nome": "Governo Federal",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMkVIUUdoQy03bUxGZUJnNWl5cHVVNi1zQmthTmE2UGEtek9Na01XY3ZpM2N6LXI0ekFWSnExczlab1NtZ1UyakNvemttd3lvd2lxZ3dBczg2RWtVZ1RrZXlVQlQzQW1sNUx5cVZhOG5pZDR0R0UxejZwOEdfNmdFSGpwYXhjRDZQcC01UGdacEhEWXZ2Ti1FNkhUcldlMlF6U0dRSUp1cGg2QjIwOFZGcHJoa1JuSnZTd3hRUVVQcFhRN2VIYU9vaFhvS0N6cVVQSFNXTEdRUTRjMzlwajNobkViMA?oc=5"
    },
    "cidade": "Rio de Janeiro",
    "outrasFontes": [
+    {
+     "nome": "plantaonews.com.br",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGV2NTVJdGdGdjE3b3lNaGlhYTBVaUswdkRlZmdBX3hRR1JVMzZxTmEzYmx4UEc0dnFGeVdXZTBJSkZEUXhUcHplQWdtYURoeFJtREg5MHI4MlBVZXdacDhJNm9GRVpkSDN3dDdlUlVFcGhOdGxUWVhlNUtrbnhwTFFBNm0tUFZDLTY0UmRDcDZWSUV3ZWJIYlVYS3pESEFvRWZQbkl6LTNJc2FaT3JSX3BJYWhXa0U?oc=5"
+    },
     {
      "nome": "MINUTO MT",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTXVqVUltWFFoUWR0aXROa3JkUE5VSEdodlBwNFJSa3VFU1k4cDk1VmV2SUJWUGY0cVcxVENxVTU4dnAtdlFNSTVvSEFvRDR0OHRCZlZRNUMxTWlQcXpYVndhNzVMZ0Mya3BOSlFlSm5yNEV2ck5jbkpBczdrT1BCZ2FDU3hOTHRFa2N3cVlxc0RhUDVUY2VscjJRTzdvb0tjOVF4OThoUi1kZzR6UlRZYUJJdFpVc0d4Wnc4?oc=5"
@@ -1259,8 +1389,17 @@
     {
      "nome": "Saulo Vale",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVlheVEwWFBld1hwZF96MHNhMS0wRUV2YkRZa1ZhZEtOdzJqemZkS3NaNnNKSGk3NUlUYVRLZlRNbk9BcERnTnI4a3d3T1F2YmFoMU9WNVBva1l6LThZZDFjOWFKa19OZVRMZ29jVndmaWVBTU1wUGdJbXpkRG1rTjZEWkFsdHdQVy13cEc1SFNqNDVu?oc=5"
+    },
+    {
+     "nome": "Agora RN",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KQjJsSURWZS1QRzlXcFliMnBmNlJESTlrMzRoZHZEbGlRVzZhMXd5Yk5PdEMycmhtbGVYZng0RUotSF9Lbk1UWVJmUVdzeTVhWWY4Uk00X094TmdiZ3ZOZ2MwREt6MVBueHVxM3NWX1l5M090N3U5aw?oc=5"
+    },
+    {
+     "nome": "G1",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWWRva0k3ZVluYWtWOFJvNVdxajRBZzNSbzRjNmZVeUtiTXhPNzYtUURab0ttbzlqV3RtMDVsay1oWldVOGNjYW1CRFpmZVlfTVRjYTBCZjgtaHRrYU1JWmtkRGl4d0RhaFVxcTlnTm9oR0V3SlVmRVFERHgwNkZZcEF4alItckU4RDkzQUxSV2NMWU9Vejh1WHhDRTVROU5YdzRIXzdELVREbTFOVE00WU9JWUVQZ013dHozbXpMVy1KRlI1TGfSAdQBQVVfeXFMUHVtRnpTR3VrMHl4YU9DcXdBS0hsM3hRU3A1a3RJOVViMFlMS3hIU0hFZnNqZktNSzhGaTBwTlVnb2c4TmZoWTZlNHdpbHBIbWYtTEtCbkVlZTZjSkVfWEI1OXNRVTV0NHYyX2R6R19Xd3Iza0RXbElvX1VNOHk1c05vcmE1SE56RXFPcGtGcXlxS1dMX3FnckhzN0ZqcTZvZ3NmVGZwYklwMmFHY1ZuSDU5Szh2a1FHY3ByR0JaMkM5LUdmUG5xcjZOM2tJeWFxNVhZNjE?oc=5"
     }
-   ]
+   ],
+   "cidade": "Natal"
   },
   {
    "id": "f0321e79a484",
