@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T22:18:49.985Z",
+ "updatedAt": "2026-12-18T05:40:25.950Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -13,8 +13,9 @@
   },
   {
    "name": "Boatos.org",
-   "ok": true,
-   "count": 18
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 429"
   },
   {
    "name": "E-farsas",
@@ -33,6 +34,14 @@
   }
  ],
  "items": [
+  {
+   "title": "É #FAKE que vídeo de protesto em Cuba foi gravado após Trump pressionar líderes de Cuba a saírem da ilha; cena ocorreu em 2021",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/17/e-fake-que-video-de-protesto-em-cuba-foi-gravado-apos-trump-pressionar-lideres-de-cuba-a-sairem-da-ilha-cena-ocorreu-em-2021.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-17T22:23:35.000Z",
+   "rating": "FALSO",
+   "summary": "É #FAKE que vídeo mostre protesto em Cuba após ultimato de Trump em 2026; imagens são de 2021 Reprodução Circula nas redes sociais um vídeo que mostra protestos nas ruas de Cuba. A legenda alega que a população foi às ruas de Havana com objetivo de pressionar o governo local…"
+  },
   {
    "title": "Vídeo de Lula aplaudido por representantes internacionais é de evento do G20 em 2024",
    "link": "https://www.agencialupa.org/jornalismo/2026/12/17/video-de-lula-aplaudido-por-representantes-internacionais-e-de-evento-do-g20-em-2024",
