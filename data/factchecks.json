@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T22:14:05.303Z",
+ "updatedAt": "2026-12-19T05:30:06.807Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -14,7 +14,7 @@
   {
    "name": "Boatos.org",
    "ok": true,
-   "count": 18
+   "count": 20
   },
   {
    "name": "E-farsas",
@@ -33,6 +33,38 @@
   }
  ],
  "items": [
+  {
+   "title": "Vídeo que inventa agressões de Ernesto Paglia contra Sandra Annenberg é falso",
+   "link": "https://www.boatos.org/entretenimento/sandra-annenberg-revelou-que-sofreu-agressoes-de-ernesto-paglia-durante-o-casamento.html",
+   "source": "Boatos.org",
+   "date": "2026-12-19T00:12:29.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Sandra Annenberg teria revelado que sofreu agressões do marido, Ernesto Paglia, durante o casamento. Um maquiador teria escondido registros de hematomas e a Globo teria tentado silenciar o caso. Análise Um vídeo publicado no YouTube apresenta uma narrativa…"
+  },
+  {
+   "title": "É golpe campanha que pede doações via PIX para homem chamado Benedito que teria perdido os dois braços",
+   "link": "https://www.boatos.org/brasil/benedito-perdeu-os-dois-bracos-por-causa-da-diabetes-e-pede-doacoes-para-comprar-proteses.html",
+   "source": "Boatos.org",
+   "date": "2026-12-19T00:04:33.000Z",
+   "rating": "GOLPE",
+   "summary": "Boatos.org Boato – Um homem chamado Benedito, de 70 anos, teria perdido os dois braços por causa da diabetes e precisa de doações para comprar próteses. Ele remaria com os pés para levar o filho à escola em uma canoa. Análise Uma publicação nas redes sociais pede doações para…"
+  },
+  {
+   "title": "Vídeo que mostra político suíço rindo não tem relação com Lula e voltou a circular com legenda falsa",
+   "link": "https://www.boatos.org/politica/video-mostra-politico-estrangeiro-rindo-de-lula-e-dizendo-que-ele-virou-piada-fora-do-brasil.html",
+   "source": "Boatos.org",
+   "date": "2026-12-18T23:59:55.000Z",
+   "rating": "ENGANOSO",
+   "summary": "Boatos.org Boato – Um vídeo mostra um político estrangeiro rindo de Lula e dizendo que o presidente brasileiro virou piada fora do Brasil por causa de suas declarações. Análise Uma publicação nas redes sociais utiliza um vídeo do ex-ministro das Finanças da Suíça Hans-Rudolf…"
+  },
+  {
+   "title": "É falso post em que Lula diz que aulas de candomblé serão obrigatórias",
+   "link": "https://www.aosfatos.org/noticias/lula-aulas-candomble-obrigatorias",
+   "source": "Aos Fatos",
+   "date": "2026-12-18T22:22:54.000Z",
+   "rating": "FALSO",
+   "summary": "<p style=\" margin-bottom:13px\">Não são reais os tweets em que o presidente Lula (PT) afirma que aulas de candomblé e umbanda serão obrigatórias nas escolas a partir de 2027, diferentemente do que alegam posts. As publicações não existem na conta do mandatário nas redes…"
+  },
   {
    "title": "Vídeo não mostra Lula sendo aplaudido no G20 de 2026; gravação é de 2024",
    "link": "https://www.aosfatos.org/noticias/video-lula-aplaudido-g20-2026-2024",
