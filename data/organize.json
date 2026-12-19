@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:00:08.466Z",
+ "updatedAt": "2026-12-19T21:41:42.046Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,109 +21,109 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 45,
-   "atos": 2
+   "manchetes": 46,
+   "atos": 1
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 58,
    "atos": 2
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 46,
    "atos": 2
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 47,
-   "atos": 2
+   "manchetes": 50,
+   "atos": 3
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 64,
    "atos": 8
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 64,
-   "atos": 4
+   "manchetes": 61,
+   "atos": 5
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 56,
    "atos": 3
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 56,
    "atos": 0
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 44,
-   "atos": 0
+   "manchetes": 48,
+   "atos": 1
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 45,
    "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 49,
    "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 60,
    "atos": 0
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 64,
-   "atos": 1
+   "manchetes": 65,
+   "atos": 2
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 48,
    "atos": 1
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 40,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 62,
    "atos": 1
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 54,
    "atos": 2
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 50,
    "atos": 0
   },
   {
@@ -135,25 +135,25 @@
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 60,
-   "atos": 10
+   "manchetes": 61,
+   "atos": 7
   },
   {
    "busca": "RS",
    "ok": true,
    "manchetes": 60,
-   "atos": 2
+   "atos": 3
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 28,
+   "manchetes": 26,
    "atos": 0
   },
   {
@@ -166,42 +166,42 @@
    "busca": "SP",
    "ok": true,
    "manchetes": 62,
-   "atos": 12
+   "atos": 11
   },
   {
    "busca": "SE",
    "ok": true,
    "manchetes": 44,
-   "atos": 7
+   "atos": 6
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 49,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 52,
-   "atos": 10
+   "manchetes": 54,
+   "atos": 8
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 29,
-   "atos": 1
+   "manchetes": 35,
+   "atos": 2
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 91,
+   "manchetes": 92,
    "atos": 13
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 66,
    "atos": 1
   }
  ],
@@ -589,6 +589,40 @@
    "data": "2027-01-12"
   },
   {
+   "id": "e43cdad9aecf",
+   "titulo": "Protesto contra reajuste da passagem bloqueia Avenida Afonso Pena durante greve de ônibus em BH",
+   "tipo": "cobertura",
+   "uf": "MG",
+   "publicadoEm": "2026-12-19T19:06:32.000Z",
+   "fonte": {
+    "nome": "BH 24 Horas",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbFhnVGdHR3I3NlJiSEhTakpxM2RUTmM3ZFVXa3VISngza1ltbTd1SmR0OVFTNzAwaVZWY3pjbE9EWEtwWEtNR2FnRkRYOGRrYUZoYWQ1WjRlLUNJTERPUnpzY0NTUHpYV3o0cXl3cmU1NGRud0pPNTBBZndySkdEeENOM1A3bkFEbEVDYjdHd0dKVlhCaExHb0hYbDdBN25OakNKYm5XamxTZlRDN19RMFptbHNxLWpNWG94aF9UWm1hLWFkeHlxaG1XRlFsT28?oc=5"
+   },
+   "cidade": "Belo Horizonte"
+  },
+  {
+   "id": "ee1ad822e0a7",
+   "titulo": "Médicos do RS aprovam estado de greve e participam de mobilização nacional contra precarização do trabalho",
+   "tipo": "cobertura",
+   "uf": "RS",
+   "publicadoEm": "2026-12-19T17:36:17.000Z",
+   "fonte": {
+    "nome": "Carazinho News",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdnVQc2p1ZkZScTRVTFRST0hSTGU5Ukh2ZEpHdkRDRE82cDBwQ1hQUlM0ZzJEc1ppV0ZNZEdVYWlVakI4aUthNHV0UGp3eHYwbkJSdXU5bWh6Uk9BX1BnY3VCaXV0bFl0NEVySVhQZjhuYk52ZW1jQVNzTmx2QjE2TkI1ck51SzhaR2p0aWJpMGtwRUNpUGoxZVRfMkl3YlBhLWJtWVZxb3k5UDJlTi1uaXZYQlIzV094ZkQ5MzdrcFVfSEY2VUJRUFpESDgtNk1OaWxJMHc5T0lhdTN5?oc=5"
+   }
+  },
+  {
+   "id": "7f97a4f703e4",
+   "titulo": "MP-AM mais que dobra reajuste de auxílio-alimentação um dia após publicar o primeiro ato",
+   "tipo": "cobertura",
+   "uf": "AM",
+   "publicadoEm": "2026-12-19T14:43:00.000Z",
+   "fonte": {
+    "nome": "Amazonas1",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNd25MYUh2MEtCMW50b0RxTVctWGhOUmxsQ3VBUW9QMWZvYmprV29Gb2RkQkRpTVFJWE9uOTdINEd0T3NFMVZmVDVMS05rUHQtM2ZPWktRZkJvcmcxYVloNDNWQzhEcVhBTEJNNk1LZjlWOHMxcF9ZV0xjUQ?oc=5"
+   }
+  },
+  {
    "id": "da04ee482bf4",
    "titulo": "Ato do Coletivo Tarifa Zero cobra direitos de motoristas e critica sistema de ônibus em BH",
    "tipo": "cobertura",
@@ -643,6 +677,17 @@
    "fonte": {
     "nome": "Sindicato dos Médicos do Ceará",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ1FJaFU2YVQwQjkxRjdDN1J1R3lGWm80T2dqMV8tamxxMGVBRmlrejZ1UmRURUJ0aG8waEV2ZVNqUWUzZ2U2Nkh6ZTNRNHhnQy1oZ0laSHJqTmxETzFMdVpyZkNwaUJEelpTTHJCWjdEV1pZdE9aRHdJMkc0VXIyS1A5TFBNcmJ6MHVzQXB2R05NaU44enRvZWV5aE9aZjNXWUJKYUoyTG1OUTVTS0hBN2pIV0M3OF9iTkJjY1VFZTRfR3FPNVdZNWlmTzJTT2NjV0pKOWpzTDlZd24xWWpHTi12MA?oc=5"
+   }
+  },
+  {
+   "id": "fb618ecd9b78",
+   "titulo": "Lula pode anunciar permanência de Boulos na Secretaria-Geral em ato de filiação ao PT",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-18T17:15:00.000Z",
+   "fonte": {
+    "nome": "Goiás 246",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZHo5QUpnaVFNYnRNNzdBT2JiaHdUZUlaekE2aE5lZGtCZGxnd0V3WlJpNnQxQVRIa2RmaWs5cHI4ODFEZTMwRDVwa0Y4YllTX2szTV9CUjJlcTFsTHF1VUNlTmdKNmRsanV2Wk5XYTRDd2tCdTNqcnhNTHRTLXZRRVVab09JVzd4S2MzNzJTR2RNaEZFM2ZGVG45SXlDdFpsZDY5RnlzWTdoRUhHYTdVVjYtSHg3TF9XU1hyZlpDMmdxS0o1dUNuRFY3NVItazEwNENSUzdabGQ?oc=5"
    }
   },
   {
@@ -877,6 +922,14 @@
     {
      "nome": "Poder360",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmFpUkJpTDNIRjUtRFRRdUdCVGFDSUtVS2NVMWIzcUJxVFdpWDlSdE13czNmSno2X29XdlVXd18wYUY5Y3FkQ1pqSkh3NG04bG9VUUtseEtxb05ZNi1ha3U1LURMeVBKdWtmNTN1bnhaZ3BtbHZ1c0pqNFJGQS1qTzltXy1EbTV3LWRKd0dHNTdmLU4zNXdYS3VTZzNGcF9FdFZkd2podWxvWm5rYVcyaVV3?oc=5"
+    },
+    {
+     "nome": "Diário da Manhã",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUc5ZmxPSDdkSjVSd1FfakkyaEVPYThoSVc5RVRsODg3QlpPOVJQNjcwNnpZWmVGSHJUWHJNRDhJS2lORG5FcjkzV0V5VXpyTkRjNTFSWkhUN21ZNjFCQ0VZQ045MDlBOEdGWHcwd2kyOVVLSVRINzVsNHVZODNESFFndkVxb2xCNjRrOGExQjM2T3hmYlNweFZUZFNud25QMXM0ZQ?oc=5"
+    },
+    {
+     "nome": "O Chefão da Notícia",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcGdCTERDUWo3UGctdE55YlppRlhzSkRYTURNT081Ykx5QWtYdXc1WVhRYzZoWjZfYVRzclVXSERZRlJ0ZDlUSXRRdHQ2MUpaS0xNVzV6cnBwZmxOVHNFa1pwRnZQZWc0LXJzU0dOVXJKZm5zT182aGJSdE8wS1JBQllzY0tDcDUtMU9jdTZCY0ZVUEpKdDhCUWxwX25ZbGxkWmhzeDFvaTJWOE0?oc=5"
     }
    ]
   },
@@ -940,13 +993,7 @@
    "fonte": {
     "nome": "A Gazeta do Acre",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNlZtTDRxZ1RMdHhLVEZYd3pxRzVDNFl6ZEhZTHphazZWM1dfUkU2TDNlRS1tb1JXc0duenY0MXl2MHlrRW5nNnRJMXRCbm9UdTFLcjVVa3Y0RzlDcDNoNDJBb2cxWGdwR3J0YVhSSnp3ZW8yRHo1RjZ4WHhaVEVsbDZfX0RCTzhfbEM0WW9CQmlsTFdDdHZrd19hNTVSRURncXJPWGRiUFlYMzhmd1VNSGE1UDIwYzcycEFUM3VzUU5YV3FDVmoxdUJvMUJ4S3cwRnhZbHlROEc?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Portal Acre",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmVEV3VMY2phS25mQVlmRkJyRzN2T1dmMEhwNGkwU2hSTFgyVV9SaUVJYjhXOW9haE5VT2M3cXliVlBMWW9hNkZGc0VscE9mRG5sUFo0OG5kcFFrTkVoZmNGSXh4NDBMc1ZYUW1lUS0tMF9za25zUV9tQmR0Ql9iSFFkTHRYUHN6d2s1a0MwVXppQlYwaDFOa18tamZjNzlmd05nVHVXeFBSdHI1Q0E?oc=5"
-    }
-   ]
+   }
   },
   {
    "id": "1b1f3dbebb26",
