@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T05:30:06.807Z",
+ "updatedAt": "2026-12-19T21:31:42.734Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -33,6 +33,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Fake news sobre atropelamento de Luciano Huck para promove plataforma falsa Coroa Rendoria",
+   "link": "https://www.boatos.org/entretenimento/luciano-huck-sofreu-atentado-apos-entrevista-sobre-plataforma-de-investimento.html",
+   "source": "Boatos.org",
+   "date": "2026-12-19T17:59:14.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Luciano Huck foi atropelado em São Paulo após um confronto com Roberto Campos Neto no programa Roda Viva e teria recomendado a plataforma de investimentos Coroa Rendoria. Análise Uma página que imita o visual da CNN Brasil afirma que o apresentador Luciano…"
+  },
+  {
+   "title": "Notícia falsa sobre suposto atentado contra Wagner Moura promove golpe da plataforma Solara AI",
+   "link": "https://www.boatos.org/entretenimento/wagner-moura-sofreu-atentado-apos-entrevista-com-galipolo-sobre-plataforma-de-investimento.html",
+   "source": "Boatos.org",
+   "date": "2026-12-19T17:56:32.000Z",
+   "rating": "GOLPE",
+   "summary": "Boatos.org Boato – Wagner Moura foi atropelado em São Paulo após uma entrevista com Gabriel Galípolo e teria sofrido um atentado. A história é usada para divulgar uma plataforma de investimentos chamada Solara AI. Análise Uma página que imita uma notícia do G1 afirma que o…"
+  },
   {
    "title": "Vídeo que inventa agressões de Ernesto Paglia contra Sandra Annenberg é falso",
    "link": "https://www.boatos.org/entretenimento/sandra-annenberg-revelou-que-sofreu-agressoes-de-ernesto-paglia-durante-o-casamento.html",
