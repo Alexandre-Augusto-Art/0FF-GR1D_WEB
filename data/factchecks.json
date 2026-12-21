@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T05:57:25.782Z",
+ "updatedAt": "2026-12-21T15:52:31.965Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -34,6 +34,34 @@
   }
  ],
  "items": [
+  {
+   "title": "É falso que solicitação de passaporte pelo gov.br permitirá controle de férias da população",
+   "link": "https://www.estadao.com.br/estadao-verifica/emissao-passaporte-govbr-controle-governo-ferias",
+   "source": "Estadão Verifica",
+   "date": "2026-12-21T13:38:04.000Z",
+   "rating": "FALSO"
+  },
+  {
+   "title": "Vídeo que mostra Flávio Bolsonaro chegando em São Paulo é de 2025",
+   "link": "https://www.estadao.com.br/estadao-verifica/video-flavio-bolsonaro-chega-sao-paulo-enganoso",
+   "source": "Estadão Verifica",
+   "date": "2026-12-21T12:28:57.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "Big techs já recolhiam tributos no Brasil antes da Cide-Digital",
+   "link": "https://www.estadao.com.br/estadao-verifica/big-techs-recolhiam-impostos-brasil-antes-cide-digital",
+   "source": "Estadão Verifica",
+   "date": "2026-12-21T11:19:41.000Z",
+   "rating": "CHECAGEM"
+  },
+  {
+   "title": "Não há registro de que Trump tenha ‘fugido’ no meio de jantar para líderes do G-20",
+   "link": "https://www.estadao.com.br/estadao-verifica/enganoso-trump-fugiu-jantar-mar-a-lago",
+   "source": "Estadão Verifica",
+   "date": "2026-12-21T09:58:01.000Z",
+   "rating": "CHECAGEM"
+  },
   {
    "title": "Mensagem falsa sobre imposto do Pix em janeiro de 2027 distorce regras da Reforma Tributária",
    "link": "https://www.boatos.org/politica/governo-lula-vai-cobrar-imposto-do-pix-a-partir-de-janeiro-de-2027.html",
