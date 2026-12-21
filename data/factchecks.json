@@ -1,10 +1,11 @@
 {
- "updatedAt": "2026-12-19T21:31:42.734Z",
+ "updatedAt": "2026-12-21T05:57:25.782Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 404"
   },
   {
    "name": "Agência Lupa",
@@ -33,6 +34,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Mensagem falsa sobre imposto do Pix em janeiro de 2027 distorce regras da Reforma Tributária",
+   "link": "https://www.boatos.org/politica/governo-lula-vai-cobrar-imposto-do-pix-a-partir-de-janeiro-de-2027.html",
+   "source": "Boatos.org",
+   "date": "2026-12-20T15:16:12.000Z",
+   "rating": "ENGANOSO",
+   "summary": "Boatos.org Boato – O governo Lula vai criar um imposto sobre o Pix a partir de janeiro de 2027, que será cobrado de pedreiros, faxineiras, eletricistas, manicures e toda a população. Análise Uma mensagem que circula nas redes sociais afirma que o governo Lula vai criar um…"
+  },
   {
    "title": "Fake news sobre atropelamento de Luciano Huck para promove plataforma falsa Coroa Rendoria",
    "link": "https://www.boatos.org/entretenimento/luciano-huck-sofreu-atentado-apos-entrevista-sobre-plataforma-de-investimento.html",
