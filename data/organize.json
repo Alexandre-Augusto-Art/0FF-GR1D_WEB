@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T01:00:37.261Z",
+ "updatedAt": "2026-12-22T16:46:45.147Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,38 +21,38 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 52,
-   "atos": 0
+   "manchetes": 45,
+   "atos": 3
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 49,
    "atos": 2
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 39,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
    "manchetes": 54,
-   "atos": 3
+   "atos": 2
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 61,
-   "atos": 2
+   "manchetes": 65,
+   "atos": 3
   },
   {
    "busca": "CE",
-   "ok": true,
-   "manchetes": 66,
-   "atos": 3
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "DF",
@@ -63,14 +63,14 @@
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 63,
    "atos": 0
   },
   {
    "busca": "GO",
-   "ok": true,
-   "manchetes": 39,
-   "atos": 1
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "MA",
@@ -81,31 +81,31 @@
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 63,
+   "manchetes": 58,
    "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 66,
+   "manchetes": 59,
    "atos": 0
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 66,
-   "atos": 0
+   "manchetes": 65,
+   "atos": 2
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 51,
    "atos": 0
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 41,
    "atos": 0
   },
   {
@@ -116,139 +116,109 @@
   },
   {
    "busca": "PE",
-   "ok": true,
-   "manchetes": 55,
-   "atos": 2
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 0,
+   "manchetes": 46,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 70,
+   "manchetes": 65,
    "atos": 1
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 0,
-   "atos": 0
+   "manchetes": 63,
+   "atos": 2
   },
   {
    "busca": "RS",
-   "ok": true,
+   "ok": false,
    "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 0,
+   "manchetes": 31,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 62,
-   "atos": 1
+   "manchetes": 58,
+   "atos": 0
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 65,
-   "atos": 9
+   "manchetes": 66,
+   "atos": 4
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 45,
    "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 49,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 62,
    "atos": 4
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 43,
-   "atos": 3
+   "manchetes": 44,
+   "atos": 1
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 77,
-   "atos": 14
+   "manchetes": 67,
+   "atos": 10
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 59,
-   "atos": 2
+   "manchetes": 60,
+   "atos": 1
   }
  ],
  "eventos": [
   {
-   "id": "9ab4d77bacc9",
-   "titulo": "MTST | Integrantes do Movimento dos Trabalhadores Sem-Teto (MTST) se reuniram em frente à sede da Prefeitura de São Paulo, no Viaduto do Chá, na região central da capital, na tarde desta segunda-feira (21), para…",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-22T00:00:15.000Z",
-   "fonte": {
-    "nome": "Facebook",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWTRkVUZIczRQaHhsZ20tWGdIU0lDWmlMWlRCZjRlMkZNcTNRaHB0NndDM20zREY5end3VE5ZQ0RIaS1NZDJTYS1QVmZWaUpWYVZ6VFZaZGdVWUZRSl9CbGJHM2IydWVzMU1CNXJ4LVJESkZMZ21CYXhFVVRSaVlBRlBtRUNQVXNNU3lGSWJLZmtzU2pUSnBzbHRmSXBpWWNDRGpUT3FLZzNQbHU3ZVFENDRnbk02RGU1dVhkYkhiNE5sV2xqU3VYT0k3OGJnUnlpLWdMdzNUYw?oc=5"
-   },
-   "cidade": "São Paulo",
-   "data": "2026-12-21",
-   "hora": "13:00"
-  },
-  {
-   "id": "95f668eb91f6",
-   "titulo": "Sem definição sobre o 13º salário, servidores do RN fazem novo protesto nesta segunda (21)",
+   "id": "5b50db4dd978",
+   "titulo": "O Movimento Unificado dos Servidores Públicos de Maceió realiza uma manifestação nesta quarta-feira (23), a partir das 9h, na Câmara Municipal de Maceió, no bairro Jaraguá. O ato é contra a proposta de reforma da…",
    "tipo": "convocacao",
-   "uf": "RN",
-   "publicadoEm": "2026-12-21T12:06:53.000Z",
+   "uf": "AL",
+   "publicadoEm": "2026-12-22T14:01:54.000Z",
    "fonte": {
-    "nome": "BNews RN",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa09MTnliN1ltOGsya0I4SVRiTVRFcFVzVmI2VERzbjJtb3dGamJIajB4Z2txcU9jRl9oMEdMMDZDZ3dPbzZLMGJYdVhIbHFOWDROdFNmOGdVckNvZV8xR2Q4N2xtUHFHUFF2WFlrcEZsSXJDRFlKem5vUVI1MW41dU5VM1Z0a0tOb2hzY09FUmRxUHpJQ3A2TWNVTXpoMkl0c1pKcHlOd3VXUWVPWTRDYWRUR2xWODJrcW5MRi1WUVdteXdWcUtSTmxIQUt6RkswWVHSAdcBQVVfeXFMTURsX3RGcjJ6Wkg3M2tyX2ZpV1pJcDExRDFfeWZ2QjBSTkhzS2d3ZzhfaXlVZDdfYmZJMUU4N3dmWkRrVERpU3NnbVU4N2NNdnl6WDQ0TmhEVndldTFCYm9KbVVvcVFvajRNbDFtMXI3SnVLM05mMzNFRWcwWl9Fdzc0ekJtemFURlYwSndISlNxSlg3X1BvS0lmcnZFVDdBMXB4UjVMazltME1yNklRWDlCeVdvQU0wckxuMHROclJkTjdXYUtZcXdIWGItakY0WUZ6TGhnVGs?oc=5"
+    "nome": "Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LREFYWkdDdFBGcFdnLTBpa2d3c1ZNNVp3QTRRUkM3bmlweHgxVkJ0eGZhcHZxeExFZnpnU3Jmd0lzSl9neHhtM1Q2dzBoYVo2TEE?oc=5"
    },
-   "data": "2026-12-21"
-  },
-  {
-   "id": "a774bc4c276c",
-   "titulo": "Governo do RN adia calendário do 13º salário pela terceira vez e servidores farão protesto na segunda feira(21)",
-   "tipo": "convocacao",
-   "uf": "RN",
-   "publicadoEm": "2026-12-18T23:00:04.000Z",
-   "fonte": {
-    "nome": "Blog do BG",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbFEzei1FZm1KTGRMQkVETDgxMkNyY3pDR0pjY183X1p5TGl1OUVpMms4RDJLOWpuV1NuZmVDWWZja2QwV21hZkttZTlCY0NwbWc3cWh2UW5wZkxZWV93OG8xYnZRQ2dMODhnU0NfM2ZpdVJna0tyZnYzTzE2ZGxOYXBJdXBJRTU5eVQ4a0ZzYlJVSXhfZ0JtaEFIekJjN0VEZ1lCQUw3aF9PR1pMNW1TZ056S1RabFEzZXVHaDZabUNmekh3WG83VTdhTnRpeDJmRjN0eQ?oc=5"
-   },
-   "data": "2026-12-21",
-   "outrasFontes": [
-    {
-     "nome": "Gláucia Lima",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFhaSXlsSE5vN2pUakpnZjBaSlBZbWhDVk1PV3VubkZzRGJhNkIxRFdjOW50cllreWp5dUpDRWEySzdZeFp6VHl3VjgxT2ZiaGVJYUVUQ0ZzdENpa3N2MnUxYTl6TXZJbS1nNlN3c3NMV3cyVTR2X0t3YUxwVHdTWWlpT3RFbEgzdUlfY0xvZHRScXZCWUFfd2I1Zm52dXBWVnpFQWh2eDRqbFJFd3dZRlcxSQ?oc=5"
-    }
-   ]
+   "cidade": "Maceió",
+   "data": "2026-12-23",
+   "hora": "09:00"
   },
   {
    "id": "d0091dc03b26",
@@ -325,6 +295,56 @@
    "data": "2027-01-12"
   },
   {
+   "id": "971b7c7b7589",
+   "titulo": "Trabalhadores de aplicativo voltam a protestar contra proposta que aumenta IPVA em 50% no Acre",
+   "tipo": "cobertura",
+   "uf": "AC",
+   "publicadoEm": "2026-12-22T16:14:09.000Z",
+   "fonte": {
+    "nome": "G1",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWFNNTTNRNG5DbUZRRkJ4WnlQeTc2SXVILWZhX3RrZlNwWV9PWElRWmxzd2NTS196WUs3UWU0dl9KTENtWlZsdWZub3VFcEFSeXozcDQ5ZG9ZY09JRE1sSGk1UFBPLXpvYW9YTEtPbS0zRmNaR21IVEt4NVhTSWhLTmFscVhDU3ZQcVhlaG5HTGU3a2p3X1FQUnZyQ2NtQlExS0liMkhUbmc4emI3aVREeGkxUHNKNG0tQlp0N2ktV0tTRi1WLVNlTFJGVXdDMmhUVnhkWldnS1hBZ09CMjRlTGhBVGxkVkUtNVHSAfgBQVVfeXFMTlA5T1BUSWhZbm5LSmFJRjd3LVl1S0xnNVZtYWc1Q2ZvLTRRYm9BVXJhaDhKZjhFNHVQRUpldkc0TVUtZExveXdyNE5QSFc5c29ESWU5SkY3R25ETlVNSVl0NHp1V2Z5LUFVekh6d2VCczItLXl3M18zZ2xDZ0ljeGhpODBTMVpRZ19ha2hfbWd0SFpvRng0bE85XzBfQ3N4bmRIMHpjbXd1MnpFYUtFeEJTYUROcGQwMG82Z3lFOVBfVXpoYmFKRTVpWE9kVzlyaDkzRlRDTGlXLTR3U3lIUWJRVkM5Q3JBX0pzQ0Q5bVBoTWhyWF9OR00?oc=5"
+   }
+  },
+  {
+   "id": "363cc1a7c2fc",
+   "titulo": "Motoristas de aplicativo fecham avenida Ceará em protesto contra aumento do IPVA em Rio Branco",
+   "tipo": "cobertura",
+   "uf": "AC",
+   "publicadoEm": "2026-12-22T16:00:28.000Z",
+   "fonte": {
+    "nome": "o rio branco",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV05mNTdqdkJxckRIN3Q2aWwzOUU2THRRU19EeHhKMkd0V0ZHZm50SE9obFhLLWFyTWhnV29xZWNvYWxLNGZiWjlKekpVQm1xQWZDMEpQTFJhUHhLQVIxU3ZmMmh0cHAyZHhhUU84YmZ6XzF2LTJjYzl3b0RFVjcyLUNVVTh3dUhEUGJtOXgxbk1LRHY2d3NaUHEyOC1FTHcwUHU2Ylk1S05FbXUyREU1SDM3d0twbDR2OWc?oc=5"
+   },
+   "cidade": "Rio Branco"
+  },
+  {
+   "id": "d6e8c0acfa9d",
+   "titulo": "Trabalhadores protestam contra aumento do IPVA: “Não aceitamos esse presente de Natal”:",
+   "tipo": "cobertura",
+   "uf": "RN",
+   "publicadoEm": "2026-12-22T15:52:28.000Z",
+   "fonte": {
+    "nome": "ContilNet Notícias",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQktHb2tUZVk0c0hzTUxZUmFTZXVnemhkTXoxZWV5Z3ZiNTdGSWNVWjJoZjMtMGJzRFM3ZnV3R1phTkdRLWZUaGEwcGdWMjlzSjM0ZHctaW5kdjNWR2hOZ0FVWnFrcG1QTkRKWlA4T2tDZ0JlZjd3eTYtalJ6d0NKNURJdTNVWC0yOHZ3ZUh6NDFNQ0JNTFg4YUQycTJxbmJ2OTQ2bXRXZF9GM19MazFBSzJpQlhQWlVWZXFqQzc3V1dGTE12?oc=5"
+   },
+   "cidade": "Natal"
+  },
+  {
+   "id": "71e05dd49452",
+   "titulo": "Trabalhadores de usinas em AL e PE fazem protestos por jornada de 42h e folga 5×2",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-22T11:16:36.000Z",
+   "fonte": {
+    "nome": "BR104",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR1BGTXozNUpBd3Utdm5SbDFsempoYklPVWIzcnNFdjF1d3hMd3hIZ2cycHRtVy1iUFJ1dnl5RTBCMWJ1ZUs2NEJ0UzcwdFNwdFhLWDFlM0p5eW9UWGkyUmhIbW9BVExnM29MTlU5all2WHFaWTlBemoyOTUtdkxqY1ZoR0RHS2xOeGcwdU5XaFJxU2ktWDVERVBIYWE0NUM1Zi1B?oc=5"
+   },
+   "estados": [
+    "AL",
+    "PE"
+   ]
+  },
+  {
    "id": "6eaccc768920",
    "titulo": "Chineses terceirizados da obra da BYD na Bahia voltam a protestar em meio a impasse trabalhista",
    "tipo": "cobertura",
@@ -350,6 +370,10 @@
     {
      "nome": "MundoBA",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWJsbDdtdzlJQnM5TU9KNk9rT0hPNnJteklvdWhFclFRRHhhVDBjblg5eWtUTEFYb21qMi1pQjJVSklOdEd5N3FEUUkyZmRoSW9JZkpDeVAzLWsyQXhxMnFqM3RZdHNXeXZ6V1Z2cndWTXZpdl9kVG1fZXBfblNiYTl6blpkaU1nTnJvX3VNenFIRHB1VmxOWW0zX1QxVUY4ZXJQOExsMDM?oc=5"
+    },
+    {
+     "nome": "Rádio Itatiaia",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3dqV0J0cjNJdHVvWmZmYW9ZRFpkMnRfTU5lS3dVYTVjRElhaWZOTVJYM3ZrbnNmQnNvenRPNUNSOHBnU0oxYU1BdXRqVmpZYWhvN25fS0pHU1ZSTmxuZG9jMHJKcHF5Rmo0OHMwMUJKemduZXd3YXk5aTZ6NXlfdzFuQlZFUjNFdlZKMHotYVNRSEQtaXpxdFJvSS1hOUNIQlBuZXZYZTQ1ejZVaVBId3VacmdTZ2QzcEplZE1PamhjM2Q1U1YtOGhxVzVoYmxkT2wxRU0tejFfSWc?oc=5"
     }
    ]
   },
@@ -423,41 +447,6 @@
    "cidade": "Belo Horizonte"
   },
   {
-   "id": "ddf451145f1b",
-   "titulo": "Boulos deixa o PSOL e se filia ao PT em ato com Lula em São Bernardo do Campo",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-19T02:29:03.000Z",
-   "fonte": {
-    "nome": "MEON",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbF9uTUUzU09ZcGZnbm9GRzRVWWxuTVJ1Z1h6dFQwTnpGdkIxLUdCQmtyU0RKS195SXNXdGtacTV0QzBHUDg4VUJsaGZLME4xaFFCcVdmRFM1ZWFkVnY5dDNiMjFoZmF6NFdBWnk5VnBBN1V4eDZ0dUJyZHMyaEtYTTNXYVpmdEdwM0U1bTZ3dw?oc=5"
-   },
-   "cidade": "São Bernardo"
-  },
-  {
-   "id": "438ae37f24c0",
-   "titulo": "Dani Monteiro oficializa filiação ao PT em ato com Lula no ABC paulista",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-19T02:22:00.000Z",
-   "fonte": {
-    "nome": "Diário Carioca",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTWJFQzFfUG15T0hXMEY0SE1YY3pWV05LcnZOUmJUQTlKUElKRWlYdHEzNXdGN3ZPUHRtcnJCNEo5cGpuUks3eXNMOHFRVE9wVVlEOGJlcGVzRUxGbVBzc3IxT0lfNXpYeTB6WkZIYzNHRXhOY2Fjb001dGFpdDFPU2xraksxUkplWkhsZE5RN1pIMHJ0anVidmFEUkdMbVFmUEhwNDZyNTVpZGR5R0tTel9FQm5EMURJa0tCRWFUTQ?oc=5"
-   },
-   "cidade": "São Bernardo"
-  },
-  {
-   "id": "5b2181403c97",
-   "titulo": "Médicos da Bahia protestam contra atrasos nos pagamentos",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-12-18T20:50:49.000Z",
-   "fonte": {
-    "nome": "bahia.ba",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQjlVdEdiY3hLbXVVSTg2R0dUcWJFQjJ0Wlo0SDlWc1dlYnZCZ2RQUUttN0lSRGM5VGN4aDBxcUlJV2tvTTR0b19GSV9pdzFFelVBZi13TUpzczZDMjJCLWVuVi1JVVZDUDJVa1llMTBhTy12VTBwc1BNclU5MzhQQ25LRXRGNUU?oc=5"
-   }
-  },
-  {
    "id": "30ab3f97fe4c",
    "titulo": "Servidores do RN convocam novo protesto para cobrar pagamento do 13º salário",
    "tipo": "convocacao",
@@ -474,133 +463,6 @@
     }
    ],
    "cidade": "Natal"
-  },
-  {
-   "id": "e87d87ee20e4",
-   "titulo": "SC: Professores protestam na Alesc enquanto deputados barram isenção previdenciária e encarecem plano de saúde",
-   "tipo": "cobertura",
-   "uf": "SC",
-   "publicadoEm": "2026-12-18T19:24:18.000Z",
-   "fonte": {
-    "nome": "A Nova Democracia",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUDBDV1ZBZzQtTi1DX3Azd1FwQXBSZTdtMEItWDNVT2puaVZIczJGRTVDR0JZcFY0a2RhZkl0VlF0WmFQVTdrRVoyWHF5SU1IcHFaMUpfTFRTZFg3TFg4RVFqMkRrcVp0ZEUtelpwV0dZem43UndzVTR5YnJjWnZjUDVlandZQQ?oc=5"
-   }
-  },
-  {
-   "id": "85de834997d8",
-   "titulo": "Médicos cearenses aderem à Greve Nacional e participam de ato contra a precarização do trabalho",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-18T18:52:19.000Z",
-   "fonte": {
-    "nome": "Sindicato dos Médicos do Ceará",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ1FJaFU2YVQwQjkxRjdDN1J1R3lGWm80T2dqMV8tamxxMGVBRmlrejZ1UmRURUJ0aG8waEV2ZVNqUWUzZ2U2Nkh6ZTNRNHhnQy1oZ0laSHJqTmxETzFMdVpyZkNwaUJEelpTTHJCWjdEV1pZdE9aRHdJMkc0VXIyS1A5TFBNcmJ6MHVzQXB2R05NaU44enRvZWV5aE9aZjNXWUJKYUoyTG1OUTVTS0hBN2pIV0M3OF9iTkJjY1VFZTRfR3FPNVdZNWlmTzJTT2NjV0pKOWpzTDlZd24xWWpHTi12MA?oc=5"
-   }
-  },
-  {
-   "id": "fb618ecd9b78",
-   "titulo": "Lula pode anunciar permanência de Boulos na Secretaria-Geral em ato de filiação ao PT",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-18T17:15:00.000Z",
-   "fonte": {
-    "nome": "Goiás 246",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZHo5QUpnaVFNYnRNNzdBT2JiaHdUZUlaekE2aE5lZGtCZGxnd0V3WlJpNnQxQVRIa2RmaWs5cHI4ODFEZTMwRDVwa0Y4YllTX2szTV9CUjJlcTFsTHF1VUNlTmdKNmRsanV2Wk5XYTRDd2tCdTNqcnhNTHRTLXZRRVVab09JVzd4S2MzNzJTR2RNaEZFM2ZGVG45SXlDdFpsZDY5RnlzWTdoRUhHYTdVVjYtSHg3TF9XU1hyZlpDMmdxS0o1dUNuRFY3NVItazEwNENSUzdabGQ?oc=5"
-   }
-  },
-  {
-   "id": "e4fc6263bbb8",
-   "titulo": "Rodoviários realizam protesto na Avenida ACM em Salvador",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-12-18T17:11:03.000Z",
-   "fonte": {
-    "nome": "Portal N1N",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdkRSMUJGVnlhU3h1d3VPNkpQcUZCX2VNZnVWbjRVQUg2allYNmlBakVKdVJSQkhEOVczeDU4YzZqUGFJbTZZQXEwaHV4bzRuS3VETUIxZEJWWGp1d0ZzTDUzcEFrbXpNMi11NGNuMkNZS2lJMS1sTHZaSTRNRjk5NzZ4N1BOM2owaUMxR3M1dWRJbUpqbGFB?oc=5"
-   },
-   "cidade": "Salvador"
-  },
-  {
-   "id": "04023a4ec2bd",
-   "titulo": "Jô Cavalcanti oficializa filiação ao PT em ato com Lula em São Paulo",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-18T14:45:00.000Z",
-   "fonte": {
-    "nome": "Blog Cenário",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeXVHUEZUcnhiVXotQVFrckNON1UySGwtOUpMS1Zadk5sOTRVV1BQbEU4VlVZc3lXbkE1UFY0bDlid0RRR21pN1Q3Qk9aSk1EajRLUjlYRFgtOGY1cHdESHhnMnVuNjJZZlhSSzF1d0xBdjFMSUpMcEljYzVsVi0wS1pJTUJ0NFZOSHotendYa1o2aTA3eC1fWC1FajFwakoyTnNOMnBEUjV1dw?oc=5"
-   },
-   "cidade": "São Paulo"
-  },
-  {
-   "id": "5568dbea2bf8",
-   "titulo": "Durante protesto, servidores do RN ameaçam levar governo Fátima à Justiça por atraso do 13º",
-   "tipo": "cobertura",
-   "uf": "RN",
-   "publicadoEm": "2026-12-18T14:37:00.000Z",
-   "fonte": {
-    "nome": "Grande Ponto",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVHBBTGtLVjlTNGZ5SDcyM2ZkTzBncEl4RUJxZEs0QnBPOGlpQkhXdkJLbWQ4NHFlZGowdG1HdlZMWlZlbmxxdUh2bTBHTGNpZGs3ODJfR0NmQzVPNVZYVjExTldKNDI2bWVPcU5qYVdEbm1OQnJubmxEelQ3N01McjBYZjJIaXFBbU9sVjhsVUw2RlA5RjgyNlBKcmw5MHpQSlpHdFhOdVo4a05JNHFIYnFzWXJuaVhMYURaZDdkWXlsZWdKRGtXaA?oc=5"
-   }
-  },
-  {
-   "id": "7c54a159a611",
-   "titulo": "Estudantes realizam protesto contra aumento das passagens de ônibus no Grande Recife",
-   "tipo": "cobertura",
-   "uf": "PE",
-   "publicadoEm": "2026-12-18T14:14:00.000Z",
-   "fonte": {
-    "nome": "Diario de Pernambuco",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeEJTWHU0RmFPeThFeWI5NGdzNG5GQW5LN243Y2hoUjhKZy0wLS1fRnlPTkNBVGtGNV9aYUFGYkhnOFlEa2NySUtya2FrNEZtblJyYVB4aS1oQUV5OEhWdFhsLVFPbkVGLXRwSEJuYjZoSWh0cXpoOVRPZmE1MWlxNy1pTExUOWdOenJxYUdEX1FteXlIT2plZEZTSV9VRVFmSDQtaU9OSlY0eEJRWFNFMXF4VGZ5bnhpSDNZLXg3U3YyUEdwSE15Vm40eVBmRWhSVXBKY05OR0hULV8xMWpQRjB0ek0zNlZLVTgw?oc=5"
-   },
-   "cidade": "Recife",
-   "outrasFontes": [
-    {
-     "nome": "Diario de Pernambuco",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVGlncDdzYzRxSnBCT0pia3JCeGhyWXd4RzdrRmhiQkFtcmVvNmtMb0c5cHVsS1U2Sy1Gd1VWTkxydUdod2xiNjh4QnZNUmZTZm9HRF96VUdhZVF5dHJ5dGkyM2NIemNHMDJ5SktwUnluVkthWlJZb0tQQUhuaDZmeGJZQU5nT3E3Wi13RGJ2aXhZTy04QnhQNjQ0RGY1bXVEMnFCTUs5NlZYbUpPWXVSbl8zNFR5aVhCdkExY3Jpa2o3Ykx4Q3R3a3NlT2NrcEl5RVNNWkdrallVS1hfaV9YRGhzeWRSV21ocUFiYml3SVU?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "33f708741f98",
-   "titulo": "Servidores da Educação fazem protesto na Vila de Natal; Salários são pagos com cortes",
-   "tipo": "cobertura",
-   "uf": "RN",
-   "publicadoEm": "2026-12-18T10:59:00.000Z",
-   "fonte": {
-    "nome": "Alagoas 24 Horas",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSEtzS2tlUzZVQm1DSHF2VWllZWMxQ0tJUnEyVWlIODlLQThQSlREdFEyVEFMN2UzenU2Q3V6NmJhVkZ2VldVc21IRHQzbEdleGcxWFJmMFhDZUlzWVF1aEVhZzhNS1dfYWpDVUgxTHNLcnA1d2Q0bGs4TTF1RTlwQU5MT2oyOUZicGpCdDNrejlvdjVsMGRERkJoOWszZUQwdVlRNHo1LW5OZUlybVdON1J1eGtCcWxDOFpscjBUa3dvcHFsRHRrbmJqdTU1M1FabGpiWDZwT3VzUdIB3wFBVV95cUxQR2tsOGV4cERVNHhaWW54Y0tqSm5sYzRHU1FzQmxiOE9hZ0pFbmtjRXM3SVhfdWZPYm5iYjFfNXhDdTRBcWJGTWF0cy1yMjlOZy1aS2Y4VDF5SEQxc0VIS3hncGtpT3F2bnl3XzVpR2hieWkzN1g2cjg4bUlpcl9pVXBZWEFQeVIxb0VIQ19GT0dSTVEzLVh2MTFwcmh5WHdOcUxwcmVxVjI5aGY3bmZDOE82eXhKblVRd1dhOGdQX0E2a0JIT3dxSHg1OFZDSHdsUXBTZjM0QXRzVWVjUWJN?oc=5"
-   },
-   "cidade": "Natal"
-  },
-  {
-   "id": "98408f69d97d",
-   "titulo": "Professores da rede pública municipal e estadual fazem manifestação, em Manaus",
-   "tipo": "cobertura",
-   "uf": "AM",
-   "publicadoEm": "2026-12-18T08:00:00.000Z",
-   "fonte": {
-    "nome": "A Crítica",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ2x5b2ltaDNPNVhiRENhSUpkcXFrNGxUaTJxLWgxem1BZlhGTTN4NDFDTkJkRXBfck5vX2RuS3o0YnlKMEdmb3QtSk1wdlJUajdkemJJWjJ6TjBMLU1OREl4RjFSZTIzQVpJQldKSmVMUmVDdDU2Y1VKVk1iWlczZ19EdFRnbThjZGNrRzlna0dodVI1SE0xQ3FTMmdCM1YyTGVGMnIyLWJVeUt2b09n?oc=5"
-   },
-   "cidade": "Manaus"
-  },
-  {
-   "id": "6b837748419a",
-   "titulo": "DF: coordenadora de programa de aborto legal participou de atos antiaborto",
-   "tipo": "cobertura",
-   "uf": "DF",
-   "publicadoEm": "2026-12-18T05:29:00.000Z",
-   "fonte": {
-    "nome": "Metrópoles",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV3BELVJ1M2w4eHgxRjMtUmw1QmJqMThLa1UwWkdiaXhfT1k3RUQtRnhoVDVmSklsQ0x0cEM3V3Q4b1FkcG5RWGJmTnVHUTFQekExT0tDN0l0N3lmWm83RDNnaWc3b0I5cXAtaVRlelktZzEzNGdORkpSLW1rNURSaXJlRkowU2phM1ExV05xTFNWZlBrLTJHX09PX2otRjZ5NWxKZXY2YVd0QzFyVlJNUE9KWm5nQ3Vk?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "WebTV Paracatu",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb192cDZXS05yaHVhZmI2TE8yOWt4T1dfZXhseVFreTZxaHNMVUdkUzFzdkVKdGx3QzU5OWtmTUkyN19hQndjUUVtbldUbkJ6UnppM3FnNUNkSkVpc2ZiMm96NE0xcHpsbzFBeXVnRlhKY3VFTU5EQ1VHUHQ1OW5KMXJEZlNRR0UzU0dfcWRaYVZwNVNzMTVHZnNRT0lzbW5NMk9uSE9qUTB6a3h3MVhuZnJzLS11ZXhOMjNudXFlTkFzWS1wRnBLZkRPXzhjdWNjbktRT0ZUUXF2SzcyeEQyUkhONmYwUkZsRFE?oc=5"
-    }
-   ]
   },
   {
    "id": "bd2cb952bcf5",
