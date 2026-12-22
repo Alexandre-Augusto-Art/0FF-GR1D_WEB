@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:46:45.147Z",
+ "updatedAt": "2026-12-22T23:34:15.433Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,73 +21,73 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 45,
-   "atos": 3
+   "manchetes": 47,
+   "atos": 4
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 49,
-   "atos": 2
+   "manchetes": 51,
+   "atos": 1
   },
   {
    "busca": "AP",
    "ok": true,
    "manchetes": 39,
-   "atos": 0
+   "atos": 1
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 47,
    "atos": 2
   },
   {
    "busca": "BA",
    "ok": true,
    "manchetes": 65,
-   "atos": 3
+   "atos": 5
   },
   {
    "busca": "CE",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 56,
+   "atos": 2
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 55,
-   "atos": 1
+   "manchetes": 52,
+   "atos": 0
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 63,
+   "manchetes": 55,
    "atos": 0
   },
   {
    "busca": "GO",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 40,
    "atos": 0
   },
   {
    "busca": "MA",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 44,
+   "atos": 1
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 58,
+   "manchetes": 61,
    "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 56,
    "atos": 0
   },
   {
@@ -111,25 +111,25 @@
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 62,
    "atos": 0
   },
   {
    "busca": "PE",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 56,
    "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 67,
    "atos": 1
   },
   {
@@ -140,32 +140,32 @@
   },
   {
    "busca": "RS",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 63,
+   "atos": 1
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 44,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 31,
+   "manchetes": 33,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 58,
+   "manchetes": 60,
    "atos": 0
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 66,
+   "manchetes": 67,
    "atos": 4
   },
   {
@@ -177,32 +177,32 @@
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 62,
-   "atos": 4
+   "manchetes": 56,
+   "atos": 2
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 48,
    "atos": 1
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 67,
-   "atos": 10
+   "manchetes": 65,
+   "atos": 8
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 60,
-   "atos": 1
+   "manchetes": 62,
+   "atos": 3
   }
  ],
  "eventos": [
@@ -211,7 +211,7 @@
    "titulo": "O Movimento Unificado dos Servidores Públicos de Maceió realiza uma manifestação nesta quarta-feira (23), a partir das 9h, na Câmara Municipal de Maceió, no bairro Jaraguá. O ato é contra a proposta de reforma da…",
    "tipo": "convocacao",
    "uf": "AL",
-   "publicadoEm": "2026-12-22T14:01:54.000Z",
+   "publicadoEm": "2026-12-22T12:28:27.000Z",
    "fonte": {
     "nome": "Instagram",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LREFYWkdDdFBGcFdnLTBpa2d3c1ZNNVp3QTRRUkM3bmlweHgxVkJ0eGZhcHZxeExFZnpnU3Jmd0lzSl9neHhtM1Q2dzBoYVo2TEE?oc=5"
@@ -295,6 +295,35 @@
    "data": "2027-01-12"
   },
   {
+   "id": "cb6f0d4876c8",
+   "titulo": "Em ato histórico, governador Clécio Luís nomeia 163 novos servidores da educação indígena após 20 anos sem concurso público no Amapá",
+   "tipo": "cobertura",
+   "uf": "AP",
+   "publicadoEm": "2026-12-22T19:56:32.000Z",
+   "fonte": {
+    "nome": "Blog de Rocha",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWjBhSTYzalVUT0N2RDBQMkkzT0VycjVWOW56akYzSURsZFZFSy1RdzBHbVJpVlAtNmJzNm1ISkFMUDhvdnR5bkNuWGo4M1lXQUNrdTliT0RiM0lkZVBycE5uazFXNjZTN29NNUxPa2N0cDZ3bkt2YnRxTVVuYU5zR3ZpUTRVaHk2SThrQ0pIeURBNkkxY1piX2xiMkU5SVNSMjRiTUNnMC1sVkt3bktOOHdLQXUxcWtSRjRiNzd6TC1mb1lFZkQ2RDJjQ21IXzBDYWt5cWRIS1dsa01hOVBfanctelZWX25lXzllX2tlX3QxUDcxaGc?oc=5"
+   }
+  },
+  {
+   "id": "363cc1a7c2fc",
+   "titulo": "Motoristas de aplicativo fecham avenida Ceará em protesto contra aumento do IPVA em Rio Branco",
+   "tipo": "cobertura",
+   "uf": "AC",
+   "publicadoEm": "2026-12-22T16:25:15.000Z",
+   "fonte": {
+    "nome": "o rio branco",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV05mNTdqdkJxckRIN3Q2aWwzOUU2THRRU19EeHhKMkd0V0ZHZm50SE9obFhLLWFyTWhnV29xZWNvYWxLNGZiWjlKekpVQm1xQWZDMEpQTFJhUHhLQVIxU3ZmMmh0cHAyZHhhUU84YmZ6XzF2LTJjYzl3b0RFVjcyLUNVVTh3dUhEUGJtOXgxbk1LRHY2d3NaUHEyOC1FTHcwUHU2Ylk1S05FbXUyREU1SDM3d0twbDR2OWc?oc=5"
+   },
+   "cidade": "Rio Branco",
+   "outrasFontes": [
+    {
+     "nome": "A Gazeta do Acre",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQd0dwVllicm94MG0xdkJqbnUyUDEyTW9MQU12MGo5cTZHLXlRN05UZ3N4bzBwZDlqY1VLYW9xQ3owNHhENlpoTEdPdVdiQV9zcUFyZFg1SDZucHhHTDVWRkpEazF6YndkZ1FMZXR5SjBaMUpMVDFlVW81T29TTkFBcmdiaGRBTGRySGhNOU9QVnBVbXp4NjhLNGZwV2loTnpma1JXejg0blN0NDJ4WmtBOHBqZGx0ZU0wY05CR19DRVh3Uzh6Z1hMSVNDOEhMT1E5UDBTaklDSFJ0djlvSU5DSVBPM2lRckVyUmhXRHdlX05TMVZBRXc?oc=5"
+    }
+   ]
+  },
+  {
    "id": "971b7c7b7589",
    "titulo": "Trabalhadores de aplicativo voltam a protestar contra proposta que aumenta IPVA em 50% no Acre",
    "tipo": "cobertura",
@@ -306,20 +335,8 @@
    }
   },
   {
-   "id": "363cc1a7c2fc",
-   "titulo": "Motoristas de aplicativo fecham avenida Ceará em protesto contra aumento do IPVA em Rio Branco",
-   "tipo": "cobertura",
-   "uf": "AC",
-   "publicadoEm": "2026-12-22T16:00:28.000Z",
-   "fonte": {
-    "nome": "o rio branco",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV05mNTdqdkJxckRIN3Q2aWwzOUU2THRRU19EeHhKMkd0V0ZHZm50SE9obFhLLWFyTWhnV29xZWNvYWxLNGZiWjlKekpVQm1xQWZDMEpQTFJhUHhLQVIxU3ZmMmh0cHAyZHhhUU84YmZ6XzF2LTJjYzl3b0RFVjcyLUNVVTh3dUhEUGJtOXgxbk1LRHY2d3NaUHEyOC1FTHcwUHU2Ylk1S05FbXUyREU1SDM3d0twbDR2OWc?oc=5"
-   },
-   "cidade": "Rio Branco"
-  },
-  {
    "id": "d6e8c0acfa9d",
-   "titulo": "Trabalhadores protestam contra aumento do IPVA: “Não aceitamos esse presente de Natal”:",
+   "titulo": "Trabalhadores protestam contra aumento do IPVA: “Não aceitamos esse presente de Natal”",
    "tipo": "cobertura",
    "uf": "RN",
    "publicadoEm": "2026-12-22T15:52:28.000Z",
@@ -328,6 +345,18 @@
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQktHb2tUZVk0c0hzTUxZUmFTZXVnemhkTXoxZWV5Z3ZiNTdGSWNVWjJoZjMtMGJzRFM3ZnV3R1phTkdRLWZUaGEwcGdWMjlzSjM0ZHctaW5kdjNWR2hOZ0FVWnFrcG1QTkRKWlA4T2tDZ0JlZjd3eTYtalJ6d0NKNURJdTNVWC0yOHZ3ZUh6NDFNQ0JNTFg4YUQycTJxbmJ2OTQ2bXRXZF9GM19MazFBSzJpQlhQWlVWZXFqQzc3V1dGTE12?oc=5"
    },
    "cidade": "Natal"
+  },
+  {
+   "id": "da07f6e0b521",
+   "titulo": "Paralisação de rodoviários afeta linhas de ônibus em São Luís e categoria ameaça greve geral",
+   "tipo": "cobertura",
+   "uf": "MA",
+   "publicadoEm": "2026-12-22T13:25:00.000Z",
+   "fonte": {
+    "nome": "O Imparcial",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVzFRQXMyRzMxcjVHdXlrX1FOWVVYQ2VEcHJtMTNOMWJfeUVFSmRzdEh0REZqYXBEVFdwVmlYSEI3SWM1dUJuVFZQNXNYaFZmQzE5MFhPYTZ2T2ZyMjhtV3NfNWxlc1VpalZNY2haOFM1RHhoSUJwTHplVU12bG5JUVpYamk3SlIyVkpqMjZpZlRWZjVIYmlMYi02RkZoZEZBb1Q1Ny1TWnZLU1hNQ1F5NjI0XzRDbC1mRmFiTXpTQTlFcW9abzVjamZkcE12Y1JPVHc?oc=5"
+   },
+   "cidade": "São Luís"
   },
   {
    "id": "71e05dd49452",
@@ -353,7 +382,18 @@
    "fonte": {
     "nome": "CNN Brasil",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS3o1Q3FobVR0ejJKaENuRnRwTUx1YmNWMU15X1A4Wk9YNTdDY3V3aWZnemx1dDd3LVdCbTlzcGo4bDRUTXhjei1HNUZrS0tuU0tKQTc1aHY0dUJUU2tfY3JnSUgycGtKelJKSVZid0taRWxIZnpWdHl2ZlhRd002QjRXTzhYdTQ1RzZFclJpWjlVX2cwUVFaZTV6Uzl4cDdKNFlSeENSbnREM3hiSXRmdWg5VzdvRkpmYkN3d0xjNTVtaDV5UGZCMWdDYm1VcWFWZXBfaDhUWVE5ZndCVUZZ?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "Portal do Zacarias",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTmZnV0VtOGYtRmpmZzNFOW1TUWlPSWxXVU5pdmhDT1JyUVR4OWp5aFJWS0xpVW9GVzU3Mm90VkpLY3F0RTEyQjdNOUVLdmJ2T1BKd2tnVDc1cHNqLTJYLWRja1VEYk9qZUJESmhWNm91aFNFZGhkbXl4bEs5ajFXRlpjNFo3b2pvY1g5dzVWR204aVVDT1B3Rk1STnZENUtvM1lWSE5YZ2V5dG5pNWtOeEZsOVltaEF3ZU96emtlVnhnTjF3SmFOYzJVRVF4UGFDMDI1U3k1UFFqMm9Jb0tWVlVJTzduak0zcUswbEZfOEY?oc=5"
+    },
+    {
+     "nome": "Jornal da Chapada",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYWh6Sm5VSWt3YmFtWFd5WWlpQmd6VVZtMm9ocDNWTl81S3ZvT2cxdExjQnNrUHptcFgtNXVpUnBzZGZNOWd3cnQ1d1hValBTY2VfTi1OYzd6cFhmUWxGNjdXY0E5VkJxZk1hdTlnM3MwaVlqbmNFZXF2aHlrLXlrRWpaMl9JV0lNZnlFaTFaNUx1TjdwdlFNUTlzN0tXaWt6SzlqbFpHM3laTndYN2xwYWxFeFF4bExqck9HaktFaFlnM0NNM3lyQmFGNFpGc2RUTWg3LXc0a0NzNWJzN2RoSHdnTdIB6AFBVV95cUxOY0xiblo0ZkxIRFZEMl9mcFFNRERzUU5QeDJNT1huOENvdDJ3VXZfUHBnekUwSVpxdTYyeWVqZVJGZDROZ1NyUzB3M2dGdno3Z3ZzRGFIWEttMVFqN2ZHWWNnc3libWFhMnFLWTFHQVB4Y3JxYkpxQnpHQnFoWXA2NldKNnFVOXNIb1ZPVWV2UnFGT2JhZVQ2Y2VWeXZ5TThlMEpzV1BYTlRMRGxoV1VEVTR3VUozb0hqTm1IUl8wcEJBakhwZjRyb1FkTEhvbzhKczVLZGZreGxWRjgtWnZfNWkxRFdmM2ZX?oc=5"
+    }
+   ],
+   "cidade": "Camaçari"
   },
   {
    "id": "51227b8012c2",
