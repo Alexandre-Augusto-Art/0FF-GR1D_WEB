@@ -1,11 +1,10 @@
 {
- "updatedAt": "2026-12-21T15:52:31.965Z",
+ "updatedAt": "2026-12-22T00:52:17.793Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 404"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "Agência Lupa",
@@ -34,6 +33,46 @@
   }
  ],
  "items": [
+  {
+   "title": "'Reuters' e 'Bloomberg' não noticiaram que Trump avalia operação no Brasil",
+   "link": "https://www.aosfatos.org/noticias/reuters-bloomberg-trump-operacao-brasil",
+   "source": "Aos Fatos",
+   "date": "2026-12-21T21:57:31.000Z",
+   "rating": "CHECAGEM",
+   "summary": "<p style=\" margin-bottom:13px\">Não é verdade que as agências de notícias <em>Reuters</em> e <em>Bloomberg</em> tenham noticiado que o presidente dos Estados Unidos, Donald Trump, estaria avaliando uma operação no Brasil após supostas revelações do ex-líder venezuelano Nicolás…"
+  },
+  {
+   "title": "É #FAKE mensagem de WhatsApp cobrando taxa de embarque da Gol; trata-se de golpe",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/21/e-fake-mensagem-de-whatsapp-cobrando-taxa-de-embarque-da-gol-trata-se-de-golpe.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-21T21:25:55.000Z",
+   "rating": "GOLPE",
+   "summary": "É #FAKE mensagem de WhatsApp cobrando taxa de embarque da Gol; trata-se de golpe Reprodução Circula no WhatsApp uma mensagem sobre uma suposta pendência de pagamento de taxa de embarque da Gol. É #FAKE. Selo Fake (Horizontal) g1 🔴 Como é a mensagem? Enviada por um número que…"
+  },
+  {
+   "title": "EUA não descobriram banco secreto mantido pelo governo cubano",
+   "link": "https://www.aosfatos.org/noticias/eua-banco-secreto-governo-cubano",
+   "source": "Aos Fatos",
+   "date": "2026-12-21T19:58:30.000Z",
+   "rating": "CHECAGEM",
+   "summary": "<p style=\" margin-bottom:13px\">Não é verdade que os serviços de inteligência dos EUA e do Reino Unido tenham descoberto um banco secreto mantido pelo governo cubano para esconder fortunas de políticos de esquerda, como afirmam postagens nas redes sociais. A instituição citada…"
+  },
+  {
+   "title": "Vídeos falsos afirmam que Janja comprou casa de praia de R$ 11 milhões",
+   "link": "https://www.boatos.org/politica/janja-comprou-uma-casa-de-praia-de-r-11-milhoes.html",
+   "source": "Boatos.org",
+   "date": "2026-12-21T17:44:01.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Boatos.org Boato – Janja comprou uma casa de praia de luxo avaliada em R$ 11 milhões. Vídeos nas redes sociais mostram a primeira-dama apresentando o imóvel e questionam a origem do dinheiro usado na aquisição. Análise Duas publicações nas redes sociais afirmam que a…"
+  },
+  {
+   "title": "Não é recente vídeo que mostra Flávio Bolsonaro desembarcando em SP",
+   "link": "https://www.aosfatos.org/noticias/video-flavio-bolsonaro-desembarcando-sp",
+   "source": "Aos Fatos",
+   "date": "2026-12-21T16:58:13.000Z",
+   "rating": "ANTIGO",
+   "summary": "<p>Não é verdade que o senador Flávio Bolsonaro (PL-RJ) desembarcou recentemente em São Paulo, como alegam posts. O vídeo que circula com essa alegação foi publicado em dezembro de 2025, quando o parlamentar esteve na cidade para participar de um podcast. O ex-presidenciável…"
+  },
   {
    "title": "É falso que solicitação de passaporte pelo gov.br permitirá controle de férias da população",
    "link": "https://www.estadao.com.br/estadao-verifica/emissao-passaporte-govbr-controle-governo-ferias",
