@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T18:58:06.391Z",
+ "updatedAt": "2026-12-22T01:00:37.261Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,91 +21,91 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 52,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 48,
    "atos": 2
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 37,
+   "manchetes": 40,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 58,
+   "manchetes": 54,
    "atos": 3
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 66,
-   "atos": 1
+   "manchetes": 61,
+   "atos": 2
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 64,
-   "atos": 2
+   "manchetes": 66,
+   "atos": 3
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 55,
    "atos": 1
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 60,
    "atos": 0
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 43,
+   "manchetes": 39,
    "atos": 1
   },
   {
    "busca": "MA",
-   "ok": true,
-   "manchetes": 38,
-   "atos": 1
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 63,
    "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 67,
+   "manchetes": 66,
    "atos": 0
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 70,
+   "manchetes": 66,
    "atos": 0
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 53,
    "atos": 0
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 49,
    "atos": 0
   },
   {
@@ -117,13 +117,13 @@
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 55,
    "atos": 2
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 0,
    "atos": 0
   },
   {
@@ -135,77 +135,91 @@
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 67,
-   "atos": 6
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 66,
-   "atos": 2
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 49,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 21,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 62,
    "atos": 1
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 66,
-   "atos": 7
+   "manchetes": 65,
+   "atos": 9
   },
   {
    "busca": "SE",
-   "ok": true,
-   "manchetes": 48,
-   "atos": 0
-  },
-  {
-   "busca": "TO",
    "ok": true,
    "manchetes": 50,
    "atos": 0
   },
   {
+   "busca": "TO",
+   "ok": true,
+   "manchetes": 48,
+   "atos": 0
+  },
+  {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 60,
-   "atos": 5
+   "manchetes": 61,
+   "atos": 4
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 40,
-   "atos": 1
+   "manchetes": 43,
+   "atos": 3
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 73,
-   "atos": 10
+   "manchetes": 77,
+   "atos": 14
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 63,
-   "atos": 0
+   "manchetes": 59,
+   "atos": 2
   }
  ],
  "eventos": [
+  {
+   "id": "9ab4d77bacc9",
+   "titulo": "MTST | Integrantes do Movimento dos Trabalhadores Sem-Teto (MTST) se reuniram em frente à sede da Prefeitura de São Paulo, no Viaduto do Chá, na região central da capital, na tarde desta segunda-feira (21), para…",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-22T00:00:15.000Z",
+   "fonte": {
+    "nome": "Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWTRkVUZIczRQaHhsZ20tWGdIU0lDWmlMWlRCZjRlMkZNcTNRaHB0NndDM20zREY5end3VE5ZQ0RIaS1NZDJTYS1QVmZWaUpWYVZ6VFZaZGdVWUZRSl9CbGJHM2IydWVzMU1CNXJ4LVJESkZMZ21CYXhFVVRSaVlBRlBtRUNQVXNNU3lGSWJLZmtzU2pUSnBzbHRmSXBpWWNDRGpUT3FLZzNQbHU3ZVFENDRnbk02RGU1dVhkYkhiNE5sV2xqU3VYT0k3OGJnUnlpLWdMdzNUYw?oc=5"
+   },
+   "cidade": "São Paulo",
+   "data": "2026-12-21",
+   "hora": "13:00"
+  },
   {
    "id": "95f668eb91f6",
    "titulo": "Sem definição sobre o 13º salário, servidores do RN fazem novo protesto nesta segunda (21)",
@@ -309,6 +323,46 @@
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT3lha1JxWTktbjhRUEU4ekQ5S1dhcUVuRDFXZzVGZXJBRFVkbk5ncXZMS283SEV1emFvYWg4d3FESnBYT1F0cHY0RmtNajBTM2NKT1hWRm95WE9yQzRBLUVYNElVYk5yclVvM2xoMzl5d21NdDZZSTRwcU8yYmdNZWU0N2luNWptYmNPMXFYVzZzbWVWWkJFOHkxR081c2R6Tkk0ZEg3enVrS3J3aklTeVBsU2k5ZWw0dXRlZkpfMGlEWHhoZnFzSkdhZWxQSEdYQjAtX0lZTV9RWkZ5QTFROEQzcnRHR2lP?oc=5"
    },
    "data": "2027-01-12"
+  },
+  {
+   "id": "6eaccc768920",
+   "titulo": "Chineses terceirizados da obra da BYD na Bahia voltam a protestar em meio a impasse trabalhista",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-21T23:00:33.000Z",
+   "fonte": {
+    "nome": "CNN Brasil",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS3o1Q3FobVR0ejJKaENuRnRwTUx1YmNWMU15X1A4Wk9YNTdDY3V3aWZnemx1dDd3LVdCbTlzcGo4bDRUTXhjei1HNUZrS0tuU0tKQTc1aHY0dUJUU2tfY3JnSUgycGtKelJKSVZid0taRWxIZnpWdHl2ZlhRd002QjRXTzhYdTQ1RzZFclJpWjlVX2cwUVFaZTV6Uzl4cDdKNFlSeENSbnREM3hiSXRmdWg5VzdvRkpmYkN3d0xjNTVtaDV5UGZCMWdDYm1VcWFWZXBfaDhUWVE5ZndCVUZZ?oc=5"
+   }
+  },
+  {
+   "id": "51227b8012c2",
+   "titulo": "Trabalhadores chineses fazem protesto em Camaçari e reivindicam retorno à China após impasse em obra da BYD",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-21T19:46:33.000Z",
+   "fonte": {
+    "nome": "Bnews",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbmphNnZLMVhnVlc5d2RhRWR3MVo0Unh4RzVsMmtFYXRqbzNEeHJNVGcyeWZaZmhEbVlxbEZleUdiaWJJb2RBRnRPTTVQR1hXTW0zVWdaVmxlSzF1MmpUeG5yY3QxcUxTLURQVDluZ0k4UjJURTUzaEZoRjc5NGJmc0dEMzhicF9POWtNLVlFM3dMbm94VThwTk1kUmtvQlIxWGJYQzdVSUtMdVQxMHJLV1BCVklSX3ViLWZ2QnZJdjhva0d3WnZ6bGQ1b1hJd0luaFZQTm1lNTJWRDJ6RkNEWUdvZU1wTVnSAewBQVVfeXFMT19VZEhIdnBpTk9oMWhMOWFnbmRORFJxTlRtb3pkOXJNRDJEcG1kZ2FZVER0SzVVeDUxSUpqc0FBcFVXSGpERGgxNC05ZGk2eHROZmNWWVpYWkxLa3phcmoxZjV3S1dic19vQ3ctZGM0OWFySkFOeG94WGI0ZGVnbkFDemJOUURhQkxWSjdRZUI0em5qX004U05pOXhvSWxfd3pCdG01UjF1SVdGTi1ZcUlDMDBma3VTZ0VhSlVaUHRSMXNRc01zQXpRQnljUVI4T2pvVkVWaS1oa3c1SHpLSDBoeTRUOVJ4ZVg0Umk?oc=5"
+   },
+   "cidade": "Camaçari",
+   "outrasFontes": [
+    {
+     "nome": "MundoBA",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWJsbDdtdzlJQnM5TU9KNk9rT0hPNnJteklvdWhFclFRRHhhVDBjblg5eWtUTEFYb21qMi1pQjJVSklOdEd5N3FEUUkyZmRoSW9JZkpDeVAzLWsyQXhxMnFqM3RZdHNXeXZ6V1Z2cndWTXZpdl9kVG1fZXBfblNiYTl6blpkaU1nTnJvX3VNenFIRHB1VmxOWW0zX1QxVUY4ZXJQOExsMDM?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "e777c00450a7",
+   "titulo": "[VÍDEO] PROTESTO: Servidores voltam à Governadoria e cobram pagamento do 13º e dos salários de dezembro no RN",
+   "tipo": "cobertura",
+   "uf": "RN",
+   "publicadoEm": "2026-12-21T13:39:39.000Z",
+   "fonte": {
+    "nome": "Blog do BG",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMUVBVGlzcUxFNFdjbUZXZWdGaUVybUNVcU02Ykw0al9od01wZVB2Tm1tSHoxcmZGcjBxYkdOUm4tZjRoQnQ2SU1tZngtSXlVWm5sMW1oZWxaQXpZQjBfV0pFVVVrSEhTUTRoNzlRT0RuZ0E5QTVwZHVEWVVCc2dzZC1Pdld5bzhwUnJfRVFpTnBaX2VUc05sT0JSTTFYZ250RnhJU1dJczdTS09yVWV6Y0d6TWlhM1h0dUJUbnUySFVjYTN3MWFwX2wwMjk2Snk2?oc=5"
+   }
   },
   {
    "id": "c64e72808c15",
@@ -799,7 +853,14 @@
    "fonte": {
     "nome": "bra1.com.br",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzhzNnZNTmhCdmJrNkNySmtLY0RYSXpwazgtQ0d5RWJJbGxRaFNHQkh3MTRQdHpVSWd0VXRPNFp4Uk5tbkRseU1WMURqTXdmaTNUaEw1Y0ZkMjBYdG9VU3ZJNTJSbzdab1ZxVm9UaklvaFZmQ1B1cUNSV09LNVVWb0tHT0tLZVkya2NhNlM3SjdsSk1tWVhmU0RrWE1ydVhGN0N1VGRyd1BIWTlUdXpWcA?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "Brasil de Fato",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNXcxemh4XzQ3cWpVaUdVU2hjbjdNSkFEODlkZWRiX0JRLUVWLS13SGEyaVAzUnZuN3BDWHhPTncyTENVN0dkaGM4UmdTRmxtcnJ1RERUc2Mzd2UzbkJPbVFUbWptbHAwd1ZOX2JWZHR3dEN1OWVYMi14TEVSYm1NYUJBZnNJcTlqRDdMOWZUMFdUNzBFQUhJMXQ5LVo1blpoUXlvSUpjVFcySVkzVFdqM09OV040QThCSUxfMk5LLV9hTUo0Ykd2R0l4Z2lOS3F5YjV2Rg?oc=5"
+    }
+   ],
+   "cidade": "São Paulo"
   },
   {
    "id": "21295faf8847",
