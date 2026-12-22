@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T00:52:17.793Z",
+ "updatedAt": "2026-12-22T23:23:02.257Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -14,7 +14,7 @@
   {
    "name": "Boatos.org",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "name": "E-farsas",
@@ -33,6 +33,46 @@
   }
  ],
  "items": [
+  {
+   "title": "13 mentiras sobre a reforma tributária que estão circulando na internet",
+   "link": "https://www.e-farsas.com/13-mentiras-sobre-a-reforma-tributaria-que-estao-circulando-na-internet.html",
+   "source": "E-farsas",
+   "date": "2026-12-22T20:47:22.000Z",
+   "rating": "FALSO",
+   "summary": "O Pix vai ser taxado? O split payment vai proibir a troca de produtos com defeito? Descubra a verdade sobre informações falsas a respeito da reforma tributária brasileira! A reforma tributária brasileira tem sido um terreno fértil para a desinformação, em parte, por envolver…"
+  },
+  {
+   "title": "Vídeo não mostra Trump fugindo de jantar do G20",
+   "link": "https://www.aosfatos.org/noticias/video-trump-fugindo-jantar-g20",
+   "source": "Aos Fatos",
+   "date": "2026-12-22T20:38:07.000Z",
+   "rating": "FORA DE CONTEXTO",
+   "summary": "<p>Não é verdade que o presidente americano Donald Trump fugiu do jantar que ofereceu durante a Cúpula de Líderes do G20, porque ninguém foi ao evento, como afirmam postagens nas redes sociais. Na verdade, o casal presidencial americano estava deixando a recepção e entrando…"
+  },
+  {
+   "title": "Vídeo usa voz clonada de Romário para inventar negociação de Cristiano Ronaldo com o Flamengo",
+   "link": "https://www.boatos.org/esporte/flamengo-esta-negociando-a-contratacao-de-cristiano-ronaldo-para-2027.html",
+   "source": "Boatos.org",
+   "date": "2026-12-22T20:15:49.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Boatos.org Boato – O Flamengo está prestes a anunciar a contratação de Cristiano Ronaldo para 2027. Em vídeo nas redes sociais, uma narração atribuída a Romário afirma que a negociação está praticamente concluída. Análise Um vídeo publicado nas redes sociais afirma que o…"
+  },
+  {
+   "title": "História de mulher que teria dado à luz um bebê-sapo é ficção de terror e não tem lastro na realidade",
+   "link": "https://www.boatos.org/mundo/mulher-deu-a-luz-um-bebe-sapo-depois-de-ser-amaldicoada-por-uma-idosa.html",
+   "source": "Boatos.org",
+   "date": "2026-12-22T20:01:11.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Boatos.org Boato – Uma mulher chamada Brenda foi amaldiçoada por uma idosa depois de se recusar a oferecer água a ela e acabou dando à luz um sapo. Análise Um vídeo publicado no TikTok conta a história de uma mulher chamada Brenda que teria sido amaldiçoada por uma idosa…"
+  },
+  {
+   "title": "Vídeo mostra invasão a loja nas Filipinas, não no Brasil",
+   "link": "https://www.aosfatos.org/noticias/video-invasao-loja-filipinas-brasil",
+   "source": "Aos Fatos",
+   "date": "2026-12-22T19:25:26.000Z",
+   "rating": "FORA DE CONTEXTO",
+   "summary": "<p>Não foi gravado em uma cidade do Nordeste brasileiro o vídeo que mostra uma invasão a uma loja de roupas, como afirmam publicações nas redes sociais. Na verdade, o registro foi feito em um estabelecimento nas Filipinas e veiculado por uma moradora do país asiático em 14 de…"
+  },
   {
    "title": "'Reuters' e 'Bloomberg' não noticiaram que Trump avalia operação no Brasil",
    "link": "https://www.aosfatos.org/noticias/reuters-bloomberg-trump-operacao-brasil",
