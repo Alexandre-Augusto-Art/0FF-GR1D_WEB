@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:39:09.587Z",
+ "updatedAt": "2026-12-23T23:31:54.926Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,55 +21,55 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 49,
    "atos": 5
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 49,
-   "atos": 2
+   "manchetes": 51,
+   "atos": 4
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 43,
    "atos": 1
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 42,
+   "manchetes": 41,
    "atos": 1
   },
   {
    "busca": "BA",
-   "ok": true,
-   "manchetes": 66,
-   "atos": 4
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 62,
-   "atos": 2
+   "manchetes": 63,
+   "atos": 3
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 30,
+   "manchetes": 33,
    "atos": 0
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 58,
    "atos": 0
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 43,
    "atos": 0
   },
   {
@@ -86,14 +86,14 @@
   },
   {
    "busca": "MS",
-   "ok": true,
-   "manchetes": 56,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 59,
    "atos": 0
   },
   {
@@ -105,103 +105,103 @@
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 57,
-   "atos": 1
+   "manchetes": 56,
+   "atos": 4
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 55,
    "atos": 0
   },
   {
    "busca": "PI",
-   "ok": true,
-   "manchetes": 51,
-   "atos": 0
-  },
-  {
-   "busca": "RJ",
-   "ok": true,
-   "manchetes": 64,
-   "atos": 1
-  },
-  {
-   "busca": "RN",
-   "ok": true,
-   "manchetes": 64,
-   "atos": 1
-  },
-  {
-   "busca": "RS",
-   "ok": true,
-   "manchetes": 65,
-   "atos": 0
-  },
-  {
-   "busca": "RO",
-   "ok": true,
-   "manchetes": 39,
-   "atos": 0
-  },
-  {
-   "busca": "RR",
-   "ok": true,
-   "manchetes": 34,
-   "atos": 0
-  },
-  {
-   "busca": "SC",
-   "ok": true,
-   "manchetes": 56,
-   "atos": 0
-  },
-  {
-   "busca": "SP",
-   "ok": true,
-   "manchetes": 69,
-   "atos": 2
-  },
-  {
-   "busca": "SE",
-   "ok": true,
-   "manchetes": 48,
-   "atos": 0
-  },
-  {
-   "busca": "TO",
-   "ok": true,
-   "manchetes": 48,
-   "atos": 0
-  },
-  {
-   "busca": "convocações",
-   "ok": true,
-   "manchetes": 55,
-   "atos": 1
-  },
-  {
-   "busca": "movimentos",
    "ok": false,
    "manchetes": 0,
    "atos": 0
   },
   {
+   "busca": "RJ",
+   "ok": true,
+   "manchetes": 66,
+   "atos": 1
+  },
+  {
+   "busca": "RN",
+   "ok": true,
+   "manchetes": 65,
+   "atos": 1
+  },
+  {
+   "busca": "RS",
+   "ok": true,
+   "manchetes": 64,
+   "atos": 0
+  },
+  {
+   "busca": "RO",
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
+  },
+  {
+   "busca": "RR",
+   "ok": true,
+   "manchetes": 40,
+   "atos": 0
+  },
+  {
+   "busca": "SC",
+   "ok": true,
+   "manchetes": 55,
+   "atos": 0
+  },
+  {
+   "busca": "SP",
+   "ok": true,
+   "manchetes": 67,
+   "atos": 2
+  },
+  {
+   "busca": "SE",
+   "ok": true,
+   "manchetes": 57,
+   "atos": 0
+  },
+  {
+   "busca": "TO",
+   "ok": true,
+   "manchetes": 47,
+   "atos": 0
+  },
+  {
+   "busca": "convocações",
+   "ok": true,
+   "manchetes": 52,
+   "atos": 1
+  },
+  {
+   "busca": "movimentos",
+   "ok": true,
+   "manchetes": 45,
+   "atos": 5
+  },
+  {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 68,
-   "atos": 6
+   "manchetes": 67,
+   "atos": 9
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 57,
    "atos": 2
   }
  ],
@@ -301,6 +301,28 @@
    "data": "2027-01-12"
   },
   {
+   "id": "9ff09288c686",
+   "titulo": "‘Queremos deitar sem medo de despejo’: comunidade Irmã Dorothy marcha por reforma agrária no Paraná",
+   "tipo": "cobertura",
+   "uf": "PR",
+   "publicadoEm": "2026-12-23T20:53:00.000Z",
+   "fonte": {
+    "nome": "Brasil de Fato",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeUdiellsWG5rT0NUV0FZTzdONHZ0WVV2NGVMZnA1VnZmVzdEYmhZamdTR2FzV25NcVhHYU5yN0ZBVWI2SHJESEZHN0ltYnZVeXd0Y0dXOEhZT0k4UmV3aDdkUGtqRE9yTHQzRHV2RldQQno4N0NJeDhJQVpQT25uaVRwMEs2MndGUi02cjU0THFTaXJWWXBGVDdBMjBMalltd05zRlBuc0FsN2FYdUtJdGxOS0ZLN1lCX2NLdUdad3dQS25KeXgwNDZyN1ozZk1aeUtRdkNLYw?oc=5"
+   }
+  },
+  {
+   "id": "9b08a3fd9a8c",
+   "titulo": "Trabalhadores do GHC protestam contra mudanças nas escalas e cobram jornada de 30 horas",
+   "tipo": "cobertura",
+   "uf": "RS",
+   "publicadoEm": "2026-12-23T16:48:00.000Z",
+   "fonte": {
+    "nome": "Sul 21",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSW1SXzRvTjZZczFYcDFTQ0x3cGRUd2dVTUg3STh5ZWJmb25penFFVEZDOUZaWXJOTElsV09xaXhBVXdfMGVPR2xUX0pCRk5CVVpIdUxuZXZmSVBWekdxNGhNcU9iaDhIa3JmQmpDOFhPdk1uRHdXRWVRV1JQNzlpMnhCeVhscmhHN0IxZ0staW85MmZEenFNeVlOUjBiT1lOX0NHVTFocWwxZXN5UWJfcVNqOXFrSWVVdjY3VUFnbk5COFhOaVRQQjZ0M3U?oc=5"
+   }
+  },
+  {
    "id": "14f2e90c1d21",
    "titulo": "Comunidade do MST com mais de 20 anos de luta faz marcha para cobrar efetivação da Reforma Agrária, no Paraná",
    "tipo": "cobertura",
@@ -309,7 +331,17 @@
    "fonte": {
     "nome": "mst.org.br",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSmhjMS1lbWx0aVF6endEYm43aXZnNWJkUlIxaVVhZ3MzSGQ3amFCVk1kSXAzODFZZ1hJaVF1bVZjLVV4SkJoSmxmX2xQdG9NZm9wOW45SlduSUhnSTgxMEJibjhUMzMzX0xQS1kzZG43SkVzdno5SVpRWHIzYkM0eWxjSHF5Zk5rcTJNRHhfcmVfQUpTUnZ1TjE4Q3hyU1dLX29qOGNDOVVNcUZYaUNGczBlS0NBTFZrTmNUOEFZUWt3X0hpOWZSMjEzNTNjRzdMRi14Y01n?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "Blog da Jornalista Luciana Pombo",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZXF6WEFTV1ZtdWE3NE1zek1KbnlLRzBuVHF3VzJjNmMwbnFGM0x6TXNKUUlJemFtbWpIRkw3aVEzamFxcjJ6QWdDQTNjdXBZR1RvZnRKR0hvMXloaFVnQzV3bFlXUTA3aEI1UWEyZEpKOHhhY1M0eFlVTHhneng2bTZ4YmhSblhFSlJGYXUtM3NSbkttWGVvTklMZmc2TUM4TFpuWUM4c3htVWY2SVhfVkx0a01EckQ4TnRDRld2LUtxQUlxQ2cwV1JIWjA3RVBRU0xZQVJreTBSamVIc1ZHeNIB3wFBVV95cUxPNWtmVjNLRTJxTVhDbURBenBQT09DZi1sMVF4eTBoYjZ2LTJyeWdLejBaNHdOWldNWWJkYXBYRU5JMXNKS1R3ZS1KY3AweG1adnVaQTh4amZ6bmxXWFo3WWZILWI5X1E5WWprOXFheUZvZi00ZEN0Z3pxZS1KeWFhbUVQUlhEVnpBaVdwRWFpcG14VHRfSURObnh5YlNlM3pyRHN2YnlrZGhGRURsTHdfaVVxNno2Vk1VS0hMYS0zeE1fc1FidF9mNGZ4S0lYZmw2ZjgxMGU0MUJoTTV5bk9r?oc=5"
+    },
+    {
+     "nome": "XV Curitiba",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXZYWWtBeE5ySElCU043WmY2UUl4SnJjdTJTZmdfYWFZbktUOWFEQXFKczFmaEt4UGpJQkZSNHg4VVFHbmNYZjUxT29XWmlIazJiSC1LM01aT1U2Z0JkRjRIb29Zc2lWYjFfT2lxVUw0ZkRVSXVOWlRhSG5GSzZ3SXJCbGZFdWtzc2dlN0ZrLTZvcllZTTFKQTlZeEU?oc=5"
+    }
+   ]
   },
   {
    "id": "28bb538b626a",
@@ -421,18 +453,7 @@
    "fonte": {
     "nome": "CNN Brasil",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS3o1Q3FobVR0ejJKaENuRnRwTUx1YmNWMU15X1A4Wk9YNTdDY3V3aWZnemx1dDd3LVdCbTlzcGo4bDRUTXhjei1HNUZrS0tuU0tKQTc1aHY0dUJUU2tfY3JnSUgycGtKelJKSVZid0taRWxIZnpWdHl2ZlhRd002QjRXTzhYdTQ1RzZFclJpWjlVX2cwUVFaZTV6Uzl4cDdKNFlSeENSbnREM3hiSXRmdWg5VzdvRkpmYkN3d0xjNTVtaDV5UGZCMWdDYm1VcWFWZXBfaDhUWVE5ZndCVUZZ?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Portal do Zacarias",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTmZnV0VtOGYtRmpmZzNFOW1TUWlPSWxXVU5pdmhDT1JyUVR4OWp5aFJWS0xpVW9GVzU3Mm90VkpLY3F0RTEyQjdNOUVLdmJ2T1BKd2tnVDc1cHNqLTJYLWRja1VEYk9qZUJESmhWNm91aFNFZGhkbXl4bEs5ajFXRlpjNFo3b2pvY1g5dzVWR204aVVDT1B3Rk1STnZENUtvM1lWSE5YZ2V5dG5pNWtOeEZsOVltaEF3ZU96emtlVnhnTjF3SmFOYzJVRVF4UGFDMDI1U3k1UFFqMm9Jb0tWVlVJTzduak0zcUswbEZfOEY?oc=5"
-    },
-    {
-     "nome": "Jornal da Chapada",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYWh6Sm5VSWt3YmFtWFd5WWlpQmd6VVZtMm9ocDNWTl81S3ZvT2cxdExjQnNrUHptcFgtNXVpUnBzZGZNOWd3cnQ1d1hValBTY2VfTi1OYzd6cFhmUWxGNjdXY0E5VkJxZk1hdTlnM3MwaVlqbmNFZXF2aHlrLXlrRWpaMl9JV0lNZnlFaTFaNUx1TjdwdlFNUTlzN0tXaWt6SzlqbFpHM3laTndYN2xwYWxFeFF4bExqck9HaktFaFlnM0NNM3lyQmFGNFpGc2RUTWg3LXc0a0NzNWJzN2RoSHdnTdIB6AFBVV95cUxOY0xiblo0ZkxIRFZEMl9mcFFNRERzUU5QeDJNT1huOENvdDJ3VXZfUHBnekUwSVpxdTYyeWVqZVJGZDROZ1NyUzB3M2dGdno3Z3ZzRGFIWEttMVFqN2ZHWWNnc3libWFhMnFLWTFHQVB4Y3JxYkpxQnpHQnFoWXA2NldKNnFVOXNIb1ZPVWV2UnFGT2JhZVQ2Y2VWeXZ5TThlMEpzV1BYTlRMRGxoV1VEVTR3VUozb0hqTm1IUl8wcEJBakhwZjRyb1FkTEhvbzhKczVLZGZreGxWRjgtWnZfNWkxRFdmM2ZX?oc=5"
-    }
-   ],
-   "cidade": "Camaçari"
+   }
   },
   {
    "id": "b3f65c940f31",
@@ -599,6 +620,10 @@
     {
      "nome": "CBN Maceió",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWDAzVWFBMFN0YVVFa1hlbnVTTWtaYW9OczRCaGp2cFZDSmZJSXZNbHZNWmt5RWM4dVYyd05tNmFTLWpKRExNYnJhUEFOc24xUnBZeHM0R0JNX09xV0lqcmJKUW9nRnhtSGJpa2c5TVRONFo5c3RhYmNSYmFRYi03VGs4RnR4M3EtYWR1aktmYzRwU29IbEhNMjlzSFp0VUZIVnRBWkI0OXFYU1Y2cEgyT0FWSEp0cnlaZ0dSV084eTJyMHlXNmhPNWI2bXp4cFFO?oc=5"
+    },
+    {
+     "nome": "Instagram",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XNTRsWU9QVmFoa1ZPVFFvM1ZwZzhfcWpUajZfQjdJOWtyUmNvQ21ZUFhoazRzQ2ZCQjVZVmZWSlFVQ1lfQTJjWEpid2I4ZktVbGFmYnZ3?oc=5"
     }
    ]
   },
