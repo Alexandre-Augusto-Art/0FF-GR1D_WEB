@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T23:34:15.433Z",
+ "updatedAt": "2026-12-23T16:39:09.587Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -22,42 +22,42 @@
    "busca": "AC",
    "ok": true,
    "manchetes": 47,
-   "atos": 4
+   "atos": 5
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 51,
-   "atos": 1
+   "manchetes": 49,
+   "atos": 2
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 39,
+   "manchetes": 44,
    "atos": 1
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 47,
-   "atos": 2
+   "manchetes": 42,
+   "atos": 1
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 65,
-   "atos": 5
+   "manchetes": 66,
+   "atos": 4
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 62,
    "atos": 2
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 30,
    "atos": 0
   },
   {
@@ -69,19 +69,19 @@
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 49,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 44,
-   "atos": 1
+   "manchetes": 51,
+   "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 58,
    "atos": 0
   },
   {
@@ -93,26 +93,26 @@
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 65,
-   "atos": 2
+   "manchetes": 64,
+   "atos": 0
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 58,
    "atos": 0
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 48,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 62,
-   "atos": 0
+   "manchetes": 57,
+   "atos": 1
   },
   {
    "busca": "PE",
@@ -123,86 +123,86 @@
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 51,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 67,
+   "manchetes": 64,
    "atos": 1
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 63,
-   "atos": 2
+   "manchetes": 64,
+   "atos": 1
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 63,
-   "atos": 1
+   "manchetes": 65,
+   "atos": 0
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 39,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 33,
+   "manchetes": 34,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 56,
    "atos": 0
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 67,
-   "atos": 4
+   "manchetes": 69,
+   "atos": 2
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 48,
    "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 48,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 56,
-   "atos": 2
+   "manchetes": 55,
+   "atos": 1
   },
   {
    "busca": "movimentos",
-   "ok": true,
-   "manchetes": 48,
-   "atos": 1
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 65,
-   "atos": 8
+   "manchetes": 68,
+   "atos": 6
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 62,
-   "atos": 3
+   "manchetes": 59,
+   "atos": 2
   }
  ],
  "eventos": [
@@ -218,7 +218,13 @@
    },
    "cidade": "Maceió",
    "data": "2026-12-23",
-   "hora": "09:00"
+   "hora": "09:00",
+   "outrasFontes": [
+    {
+     "nome": "Instagram",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiMnBRWEdla0k1cWE5Zlo1eGpaOXpTeHd1dEN2RlR6UjNYMFQ4ZS1wNllaWWEtSEcySWxlQ202SUtPVG5xcGVEcVJCaGxQTWtqX0wtQmVR?oc=5"
+    }
+   ]
   },
   {
    "id": "d0091dc03b26",
@@ -295,6 +301,39 @@
    "data": "2027-01-12"
   },
   {
+   "id": "14f2e90c1d21",
+   "titulo": "Comunidade do MST com mais de 20 anos de luta faz marcha para cobrar efetivação da Reforma Agrária, no Paraná",
+   "tipo": "cobertura",
+   "uf": "PR",
+   "publicadoEm": "2026-12-23T13:35:06.000Z",
+   "fonte": {
+    "nome": "mst.org.br",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSmhjMS1lbWx0aVF6endEYm43aXZnNWJkUlIxaVVhZ3MzSGQ3amFCVk1kSXAzODFZZ1hJaVF1bVZjLVV4SkJoSmxmX2xQdG9NZm9wOW45SlduSUhnSTgxMEJibjhUMzMzX0xQS1kzZG43SkVzdno5SVpRWHIzYkM0eWxjSHF5Zk5rcTJNRHhfcmVfQUpTUnZ1TjE4Q3hyU1dLX29qOGNDOVVNcUZYaUNGczBlS0NBTFZrTmNUOEFZUWt3X0hpOWZSMjEzNTNjRzdMRi14Y01n?oc=5"
+   }
+  },
+  {
+   "id": "28bb538b626a",
+   "titulo": "Protesto no Acre cobra justiça urgente por 2 mulheres",
+   "tipo": "cobertura",
+   "uf": "AC",
+   "publicadoEm": "2026-12-23T01:11:13.000Z",
+   "fonte": {
+    "nome": "YacoNews",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XQVcwN2l2OHpyYWNEdFpUamtpYmhOeGlua01ISWtaSDFINVBYd05hS2FWbFZsTGJwSWpXaXRaaXkyVjdjWjBXeWpMUUxETUpqWkRPNGsyem9UcElpWkttRTRyQ3hOdjh1?oc=5"
+   }
+  },
+  {
+   "id": "43fe7825ba3d",
+   "titulo": "Homenagem a Dom Paulo E. Arns, Ato na Paulista, IA na Educação e Orgulho de Ser Professor!",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-22T23:24:16.000Z",
+   "fonte": {
+    "nome": "Apeoesp",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUUp0SVd0QzRYVFNRajA2cGNNUTRwZHRJc2RMTnFRWkE1blRsOGFLd3F0bm50bGszSzBnMlRJSW1YbnVkR2NlREc4b3NWWldRb1pPc1RiNl9zZ08wNHNkblhvMnI0cG1zc2NPTjNMODhDNkJLa3ptZEJjb293WVlaaV92cEFRRl85MWJwZ25SY3VPc0wwOXpRMGFhTFo1ZDBMd3ZZLVowTDhQMTFZNm9KWEJLalE0a2JIWl8xTmxRV1NkdXZhV0kyN2Y4clI?oc=5"
+   }
+  },
+  {
    "id": "cb6f0d4876c8",
    "titulo": "Em ato histórico, governador Clécio Luís nomeia 163 novos servidores da educação indígena após 20 anos sem concurso público no Amapá",
    "tipo": "cobertura",
@@ -336,7 +375,7 @@
   },
   {
    "id": "d6e8c0acfa9d",
-   "titulo": "Trabalhadores protestam contra aumento do IPVA: “Não aceitamos esse presente de Natal”",
+   "titulo": "Trabalhadores protestam contra aumento do IPVA: “Não aceitamos esse presente de Natal”:",
    "tipo": "cobertura",
    "uf": "RN",
    "publicadoEm": "2026-12-22T15:52:28.000Z",
@@ -396,6 +435,18 @@
    "cidade": "Camaçari"
   },
   {
+   "id": "b3f65c940f31",
+   "titulo": "Em marcha pelo centro de São Paulo, MTST cobra Tarcísio e Nunes por projetos de moradia popular",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-21T21:32:00.000Z",
+   "fonte": {
+    "nome": "Brasil de Fato",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNXcxemh4XzQ3cWpVaUdVU2hjbjdNSkFEODlkZWRiX0JRLUVWLS13SGEyaVAzUnZuN3BDWHhPTncyTENVN0dkaGM4UmdTRmxtcnJ1RERUc2Mzd2UzbkJPbVFUbWptbHAwd1ZOX2JWZHR3dEN1OWVYMi14TEVSYm1NYUJBZnNJcTlqRDdMOWZUMFdUNzBFQUhJMXQ5LVo1blpoUXlvSUpjVFcySVkzVFdqM09OV040QThCSUxfMk5LLV9hTUo0Ykd2R0l4Z2lOS3F5YjV2Rg?oc=5"
+   },
+   "cidade": "São Paulo"
+  },
+  {
    "id": "51227b8012c2",
    "titulo": "Trabalhadores chineses fazem protesto em Camaçari e reivindicam retorno à China após impasse em obra da BYD",
    "tipo": "cobertura",
@@ -439,52 +490,6 @@
     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcHNtVWZMdEVRNDNKS09BSUQzY19vZ3E4NW9SdGtLYndDZExHMXBoT1p1YXBKN1VCOTZQWURMYmNxQ1R2V2U2R3NOVVpWZWpFZEowVkdUMzRkbXI4ZG1EeXI3TThLQk5NbEhBUEI2TUhUQXpsNWVpWGtpTEtSdjkydkZiNzdFaE1mVVQwUFVfV216cm13dmpFcnV5eVlsbm91Q0w3MXBKbEhESmk4bnhXRC0wZzlpSEpYRkx0MlJWeGhJV0lXcWVyYm90SlUtcEJGdnZQSzI1bUZ4Mk4wRHZaX25NWUNSM0VZT09PcW5sNnFKVUUybFVLc2RMMGw3NWc3WlZNQjd4MnAwWkV2Vnc?oc=5"
    },
    "cidade": "Rio de Janeiro"
-  },
-  {
-   "id": "e43cdad9aecf",
-   "titulo": "Protesto contra reajuste da passagem bloqueia Avenida Afonso Pena durante greve de ônibus em BH",
-   "tipo": "cobertura",
-   "uf": "MG",
-   "publicadoEm": "2026-12-19T19:47:07.000Z",
-   "fonte": {
-    "nome": "BH 24 Horas",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbFhnVGdHR3I3NlJiSEhTakpxM2RUTmM3ZFVXa3VISngza1ltbTd1SmR0OVFTNzAwaVZWY3pjbE9EWEtwWEtNR2FnRkRYOGRrYUZoYWQ1WjRlLUNJTERPUnpzY0NTUHpYV3o0cXl3cmU1NGRud0pPNTBBZndySkdEeENOM1A3bkFEbEVDYjdHd0dKVlhCaExHb0hYbDdBN25OakNKYm5XamxTZlRDN19RMFptbHNxLWpNWG94aF9UWm1hLWFkeHlxaG1XRlFsT28?oc=5"
-   },
-   "cidade": "Belo Horizonte"
-  },
-  {
-   "id": "ee1ad822e0a7",
-   "titulo": "Médicos do RS aprovam estado de greve e participam de mobilização nacional contra precarização do trabalho",
-   "tipo": "cobertura",
-   "uf": "RS",
-   "publicadoEm": "2026-12-19T17:36:17.000Z",
-   "fonte": {
-    "nome": "Carazinho News",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdnVQc2p1ZkZScTRVTFRST0hSTGU5Ukh2ZEpHdkRDRE82cDBwQ1hQUlM0ZzJEc1ppV0ZNZEdVYWlVakI4aUthNHV0UGp3eHYwbkJSdXU5bWh6Uk9BX1BnY3VCaXV0bFl0NEVySVhQZjhuYk52ZW1jQVNzTmx2QjE2TkI1ck51SzhaR2p0aWJpMGtwRUNpUGoxZVRfMkl3YlBhLWJtWVZxb3k5UDJlTi1uaXZYQlIzV094ZkQ5MzdrcFVfSEY2VUJRUFpESDgtNk1OaWxJMHc5T0lhdTN5?oc=5"
-   }
-  },
-  {
-   "id": "7f97a4f703e4",
-   "titulo": "MP-AM mais que dobra reajuste de auxílio-alimentação um dia após publicar o primeiro ato",
-   "tipo": "cobertura",
-   "uf": "AM",
-   "publicadoEm": "2026-12-19T14:43:00.000Z",
-   "fonte": {
-    "nome": "Amazonas1",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNd25MYUh2MEtCMW50b0RxTVctWGhOUmxsQ3VBUW9QMWZvYmprV29Gb2RkQkRpTVFJWE9uOTdINEd0T3NFMVZmVDVMS05rUHQtM2ZPWktRZkJvcmcxYVloNDNWQzhEcVhBTEJNNk1LZjlWOHMxcF9ZV0xjUQ?oc=5"
-   }
-  },
-  {
-   "id": "da04ee482bf4",
-   "titulo": "Ato do Coletivo Tarifa Zero cobra direitos de motoristas e critica sistema de ônibus em BH",
-   "tipo": "cobertura",
-   "uf": "MG",
-   "publicadoEm": "2026-12-19T12:58:28.000Z",
-   "fonte": {
-    "nome": "BH 24 Horas",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWWR2OFdnS1UzN3REenItcUhiZ3RjaUFSV3dyWnJOVnZHVTExR0tUVklHRkVhc2RScVB2d2RuRmhGU0Vqb0lpMnltbVI2b2swVDh5YUxudC1LU3VDay1vc0lfb1FXelRraFplZElWczdNYjJWbHJxbFFBcmxNUVRLZVJhMzdTeDVKeFFNZmZTQVAwRlZRd18taFRERm9QcVdZTGJKT01RMFJiOE1Nb3Z2MUQzRThrdVVxLThZeFlwSkVNTWdPUy1ENA?oc=5"
-   },
-   "cidade": "Belo Horizonte"
   },
   {
    "id": "30ab3f97fe4c",
@@ -589,7 +594,13 @@
     "nome": "082noticias.com",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWR3SjRzYTVIanhYNF83c3NHbjdaN2ZXV0pXZ0RVQjlxSDJ4bTRueXV0UVdMVFV6YURSdDRyVnBqX1JhTGYtVGc0SEFHa0tPV2JQbkpmMm4yWXJFUlVFRnNuMlJ6OV9CU0JXUENrVmduOVRuUUt2UENMNUcwajljMHV3LTVoVFhGcWtMeUlFbXZVQTRyb1UteUVsWlNWcTVqZWNYQWsxZFRrT1RWUzNIQWdaaG5tUVl6NEFmdVcwYkVvUQ?oc=5"
    },
-   "cidade": "Maceió"
+   "cidade": "Maceió",
+   "outrasFontes": [
+    {
+     "nome": "CBN Maceió",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWDAzVWFBMFN0YVVFa1hlbnVTTWtaYW9OczRCaGp2cFZDSmZJSXZNbHZNWmt5RWM4dVYyd05tNmFTLWpKRExNYnJhUEFOc24xUnBZeHM0R0JNX09xV0lqcmJKUW9nRnhtSGJpa2c5TVRONFo5c3RhYmNSYmFRYi03VGs4RnR4M3EtYWR1aktmYzRwU29IbEhNMjlzSFp0VUZIVnRBWkI0OXFYU1Y2cEgyT0FWSEp0cnlaZ0dSV084eTJyMHlXNmhPNWI2bXp4cFFO?oc=5"
+    }
+   ]
   },
   {
    "id": "cee3b9dcf1df",
@@ -745,36 +756,6 @@
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS3JINzJHOEdQVWk0X1Z5ZFdSRTRCaW1KYnJodFgtakhBQ2xnWV93QlJublBQUjB1SFNkTk10T3BtamdPWndNTmlBS3pwcjdyN0NEX3pFUlhkQjBWSUx0MTQwam9lYm1zckVaR2RkTnNxYXU3eDNCWm5mLUlOREYzX25MNDliUDEzaVNoRTFVQXVCT2U5cEZ3bG95ZWNaVTNWUDhFTmdrQXdVNHpfMEdXY1BueWptYzg3X2ZKc3ZvYzJJU3IxYlo0TNIBzgFBVV95cUxQeHZoZjNkYk5ya0tlNVlsd3VkWGZqMExqT1loQ3pscWRuSUQ0djJacTVPZ3FOdHV5c0w3aGhHLVpnZHVUNm42Umpkb3dYTGwtSGx2STFEV3BvZ0tUVEp1R2dDT0d0b2JJQkQyTHZsTjBBX1dpRTFWSjFrTTdyRlZHQkxDMWlncnpMTVhiU2dvaUdHS2prVnZwTFl1NVRLME1tenVCUkEzN0FMeW9vLVBJaG5nRTFiTU9TT3hELUxJaUtyRlZiVXIxYlZINDBZdw?oc=5"
    },
    "cidade": "Taguatinga"
-  },
-  {
-   "id": "593fd9dfc8b9",
-   "titulo": "Vereadora convoca ato contra privatizações de Nunes e Tarcísio em SP",
-   "tipo": "convocacao",
-   "uf": "SP",
-   "publicadoEm": "2026-12-12T09:06:08.000Z",
-   "fonte": {
-    "nome": "bra1.com.br",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzhzNnZNTmhCdmJrNkNySmtLY0RYSXpwazgtQ0d5RWJJbGxRaFNHQkh3MTRQdHpVSWd0VXRPNFp4Uk5tbkRseU1WMURqTXdmaTNUaEw1Y0ZkMjBYdG9VU3ZJNTJSbzdab1ZxVm9UaklvaFZmQ1B1cUNSV09LNVVWb0tHT0tLZVkya2NhNlM3SjdsSk1tWVhmU0RrWE1ydVhGN0N1VGRyd1BIWTlUdXpWcA?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Brasil de Fato",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNXcxemh4XzQ3cWpVaUdVU2hjbjdNSkFEODlkZWRiX0JRLUVWLS13SGEyaVAzUnZuN3BDWHhPTncyTENVN0dkaGM4UmdTRmxtcnJ1RERUc2Mzd2UzbkJPbVFUbWptbHAwd1ZOX2JWZHR3dEN1OWVYMi14TEVSYm1NYUJBZnNJcTlqRDdMOWZUMFdUNzBFQUhJMXQ5LVo1blpoUXlvSUpjVFcySVkzVFdqM09OV040QThCSUxfMk5LLV9hTUo0Ykd2R0l4Z2lOS3F5YjV2Rg?oc=5"
-    }
-   ],
-   "cidade": "São Paulo"
-  },
-  {
-   "id": "21295faf8847",
-   "titulo": "Movimentos sociais organizam a Marcha pelo Clima de Campinas a partir do Largo do Pará",
-   "tipo": "convocacao",
-   "uf": "SP",
-   "publicadoEm": "2026-12-12T08:00:00.000Z",
-   "fonte": {
-    "nome": "Carta Campinas",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ0w5c3JvdmFPd19tWWFGM0NkYkdKd1B2RVdXazdBZ2hTcjRIdDhWbE9iakJWM0o4bWVjcWkyU1VMbUNnaHhMVk9qV01IbGYyc2xwQzFUeHhRSjR5U0lsMGNHcXVlbWRYNlc1WTdNeFZMZHJ4cUNkNlpRZS1kNFpVN1pqZWo0UElub3FFdFA3QXh6TWpHZGVaTENoVENiX2JNdjdrTTJBSFdXWENZWkJMNEdWSEo3ckpuUXo4eHh6V24yZ9IBxwFBVV95cUxPR2JWcnNwUUNJSkdNRlc3VFpkcXh3UnBCenlFbGNkVTVaYXFwTEpub1E3U25nTEZ5S2ItWHliUkdCc01OclM2VGNrS0FncDQ3Z2VxTGVHR3k1VGNkSk5Ebkp6dGJWRjVxYk5wRzVWd2thVmtPdTF6cXp6ZEZlSmcyOVVYRF9lR0pKMmdISDdwZk1CRUxkRlY0OVljWmxLWmItczV4c1JvRjVGbkVDNDVQdUt6OWk3ZUxFUS04VU1lQ09ZZ29Ndml3?oc=5"
-   },
-   "cidade": "Campinas"
   }
  ]
 }
