@@ -1,10 +1,11 @@
 {
- "updatedAt": "2026-12-23T06:19:34.710Z",
+ "updatedAt": "2026-12-23T14:09:10.462Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 404"
   },
   {
    "name": "Agência Lupa",
@@ -33,6 +34,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Registros de apoiamento revelam parlamentares por trás de R$ 32,3 bilhões em emendas de comissão",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/23/registros-de-apoiamento-revelam-parlamentares-por-tras-de-r-323-bilhoes-em-emendas-de-comissao",
+   "source": "Agência Lupa",
+   "date": "2026-12-23T11:00:00.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Mapeamento da Lupa mostra os congressistas e comissões que lideraram as indicações, com a Saúde na Câmara e senadores do Amazonas no topo dos repasses"
+  },
   {
    "title": "Em seu último aniversário, Clint Eastwood foi alvo de Fake News com foto manipulada com IA",
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/22/e-fake-foto-de-ultimo-aniversario-de-clint-eastwood-com-atores-renomados.ghtml",
