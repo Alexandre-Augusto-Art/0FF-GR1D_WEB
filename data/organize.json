@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T16:30:45.324Z",
+ "updatedAt": "2026-12-24T23:15:54.644Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,31 +21,31 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 48,
    "atos": 5
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 53,
-   "atos": 3
+   "manchetes": 50,
+   "atos": 2
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 39,
+   "manchetes": 34,
    "atos": 1
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 51,
    "atos": 1
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 66,
+   "manchetes": 67,
    "atos": 5
   },
   {
@@ -63,25 +63,25 @@
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 63,
-   "atos": 1
+   "manchetes": 55,
+   "atos": 0
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 52,
    "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 56,
    "atos": 0
   },
   {
@@ -93,7 +93,7 @@
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 59,
    "atos": 0
   },
   {
@@ -105,25 +105,25 @@
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 46,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 56,
    "atos": 5
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 56,
    "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 52,
    "atos": 0
   },
   {
@@ -135,13 +135,13 @@
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 63,
+   "manchetes": 65,
    "atos": 2
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 64,
    "atos": 1
   },
   {
@@ -153,55 +153,55 @@
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 46,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 57,
-   "atos": 1
+   "manchetes": 56,
+   "atos": 0
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 69,
+   "manchetes": 68,
    "atos": 3
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 48,
    "atos": 1
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 53,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 50,
    "atos": 1
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 43,
+   "manchetes": 41,
    "atos": 5
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 63,
    "atos": 9
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 56,
    "atos": 2
   }
  ],
@@ -279,6 +279,17 @@
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT3lha1JxWTktbjhRUEU4ekQ5S1dhcUVuRDFXZzVGZXJBRFVkbk5ncXZMS283SEV1emFvYWg4d3FESnBYT1F0cHY0RmtNajBTM2NKT1hWRm95WE9yQzRBLUVYNElVYk5yclVvM2xoMzl5d21NdDZZSTRwcU8yYmdNZWU0N2luNWptYmNPMXFYVzZzbWVWWkJFOHkxR081c2R6Tkk0ZEg3enVrS3J3aklTeVBsU2k5ZWw0dXRlZkpfMGlEWHhoZnFzSkdhZWxQSEdYQjAtX0lZTV9RWkZ5QTFROEQzcnRHR2lP?oc=5"
    },
    "data": "2027-01-12"
+  },
+  {
+   "id": "d91e25fb24c4",
+   "titulo": "Motoristas por aplicativo anunciam protesto contra IPVA e cobram isenção no Amazonas",
+   "tipo": "cobertura",
+   "uf": "AM",
+   "publicadoEm": "2026-12-24T18:25:00.000Z",
+   "fonte": {
+    "nome": "Amazonas1",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaXE0R3VoYkt0TGJGZ0FZU2VXMU9IZG9IaVg3MzBNNm1NTmNhckVGdGNod3JjR1ZpdFJ1LVRkd2cwbHdzTlNqR2t0XzEtRzZ2N2FwVjUyc3ZBMjlxU3VoOVNISGhzUnMwNXVBVlVZVWI1dWtvWjlSOHpKaTZWQUVlNmNMSk85aGNPdEMzZGdrVHJoM3FhZ0V6X3IzdkVtdnhoNEdmU0RoMmZFZE5oa19n?oc=5"
+   }
   },
   {
    "id": "ec09f770df86",
@@ -410,7 +421,7 @@
   },
   {
    "id": "d6e8c0acfa9d",
-   "titulo": "Trabalhadores protestam contra aumento do IPVA: “Não aceitamos esse presente de Natal”:",
+   "titulo": "Trabalhadores protestam contra aumento do IPVA: “Não aceitamos esse presente de Natal”",
    "tipo": "cobertura",
    "uf": "RN",
    "publicadoEm": "2026-12-22T15:52:28.000Z",
@@ -419,6 +430,17 @@
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQktHb2tUZVk0c0hzTUxZUmFTZXVnemhkTXoxZWV5Z3ZiNTdGSWNVWjJoZjMtMGJzRFM3ZnV3R1phTkdRLWZUaGEwcGdWMjlzSjM0ZHctaW5kdjNWR2hOZ0FVWnFrcG1QTkRKWlA4T2tDZ0JlZjd3eTYtalJ6d0NKNURJdTNVWC0yOHZ3ZUh6NDFNQ0JNTFg4YUQycTJxbmJ2OTQ2bXRXZF9GM19MazFBSzJpQlhQWlVWZXFqQzc3V1dGTE12?oc=5"
    },
    "cidade": "Natal"
+  },
+  {
+   "id": "029440ffa4ff",
+   "titulo": "Governo anuncia pagamento de dezembro e 13º enquanto servidores protestam",
+   "tipo": "cobertura",
+   "uf": "RN",
+   "publicadoEm": "2026-12-22T14:20:00.000Z",
+   "fonte": {
+    "nome": "Sinte-RN",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ2JSZ3dZelRfNzNBTTJrUVRUeXNwNVJPQkdqYnJ0UXF2OHlXN3JpUG8ycE1zclVOUG5pRW5GdzVZLXBfTFNRVnRNT29iSUFMamRnSXU0dWhRT2hpQTNBNXhVUjJiTTUyT0JuczFBQzlqTkNrOEZ4VzZDNnpLQ0N5T3k2d2hNUzY3Qm1GQU52OWhLRjhWYlB5dVhmNTk0aUpnNTlPUFBWbGNLb2FlNFp0OGJNQQ?oc=5"
+   }
   },
   {
    "id": "da07f6e0b521",
