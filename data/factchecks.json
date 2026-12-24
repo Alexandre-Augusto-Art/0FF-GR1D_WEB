@@ -1,10 +1,11 @@
 {
- "updatedAt": "2026-12-24T06:28:18.848Z",
+ "updatedAt": "2026-12-24T19:00:32.649Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 404"
   },
   {
    "name": "Agência Lupa",
@@ -14,7 +15,7 @@
   {
    "name": "Boatos.org",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "name": "E-farsas",
@@ -33,6 +34,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Áudio atribuído à bióloga Mônica Travassos volta a circular com informações falsas sobre a variante Ômicron da Covid-19",
+   "link": "https://www.boatos.org/saude/variante-omicron-da-covid-19-se-espalhou-pelo-litoral-e-a-biologa-monica-travassos-fez-um-alerta.html",
+   "source": "Boatos.org",
+   "date": "2026-12-24T18:21:04.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Boatos.org Boato – Uma bióloga chamada Mônica Travassos gravou um áudio alertando que a variante Ômicron já havia chegado a todos os estados brasileiros com litoral, era tão mortal quanto a Covid-19 e avançaria para o Centro-Oeste. Análise Um áudio que circula novamente nas…"
+  },
   {
    "title": "Lula não disse que ‘se pobre não tem onde dormir, que durma na rua’",
    "link": "https://www.aosfatos.org/noticias/lula-pobre-nao-tem-onde-dormir-que-durma-na-rua",
