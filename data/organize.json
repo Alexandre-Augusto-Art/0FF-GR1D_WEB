@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T23:31:54.926Z",
+ "updatedAt": "2026-12-24T16:30:45.324Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -27,31 +27,31 @@
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 51,
-   "atos": 4
+   "manchetes": 53,
+   "atos": 3
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 43,
+   "manchetes": 39,
    "atos": 1
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 48,
    "atos": 1
   },
   {
    "busca": "BA",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 66,
+   "atos": 5
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 63,
+   "manchetes": 59,
    "atos": 3
   },
   {
@@ -63,37 +63,37 @@
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 58,
-   "atos": 0
+   "manchetes": 63,
+   "atos": 1
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 43,
+   "manchetes": 40,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 53,
    "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 58,
+   "manchetes": 57,
    "atos": 0
   },
   {
    "busca": "MS",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 53,
    "atos": 0
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 61,
    "atos": 0
   },
   {
@@ -111,91 +111,91 @@
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 56,
-   "atos": 4
+   "manchetes": 55,
+   "atos": 5
   },
   {
    "busca": "PE",
-   "ok": true,
-   "manchetes": 55,
-   "atos": 0
-  },
-  {
-   "busca": "PI",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
-  },
-  {
-   "busca": "RJ",
-   "ok": true,
-   "manchetes": 66,
-   "atos": 1
-  },
-  {
-   "busca": "RN",
-   "ok": true,
-   "manchetes": 65,
-   "atos": 1
-  },
-  {
-   "busca": "RS",
-   "ok": true,
-   "manchetes": 64,
-   "atos": 0
-  },
-  {
-   "busca": "RO",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
-  },
-  {
-   "busca": "RR",
-   "ok": true,
-   "manchetes": 40,
-   "atos": 0
-  },
-  {
-   "busca": "SC",
-   "ok": true,
-   "manchetes": 55,
-   "atos": 0
-  },
-  {
-   "busca": "SP",
-   "ok": true,
-   "manchetes": 67,
-   "atos": 2
-  },
-  {
-   "busca": "SE",
    "ok": true,
    "manchetes": 57,
    "atos": 0
   },
   {
+   "busca": "PI",
+   "ok": true,
+   "manchetes": 51,
+   "atos": 0
+  },
+  {
+   "busca": "RJ",
+   "ok": true,
+   "manchetes": 63,
+   "atos": 0
+  },
+  {
+   "busca": "RN",
+   "ok": true,
+   "manchetes": 63,
+   "atos": 2
+  },
+  {
+   "busca": "RS",
+   "ok": true,
+   "manchetes": 65,
+   "atos": 1
+  },
+  {
+   "busca": "RO",
+   "ok": true,
+   "manchetes": 40,
+   "atos": 0
+  },
+  {
+   "busca": "RR",
+   "ok": true,
+   "manchetes": 48,
+   "atos": 0
+  },
+  {
+   "busca": "SC",
+   "ok": true,
+   "manchetes": 57,
+   "atos": 1
+  },
+  {
+   "busca": "SP",
+   "ok": true,
+   "manchetes": 69,
+   "atos": 3
+  },
+  {
+   "busca": "SE",
+   "ok": true,
+   "manchetes": 50,
+   "atos": 1
+  },
+  {
    "busca": "TO",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 50,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 53,
    "atos": 1
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 43,
    "atos": 5
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 67,
+   "manchetes": 65,
    "atos": 9
   },
   {
@@ -206,26 +206,6 @@
   }
  ],
  "eventos": [
-  {
-   "id": "5b50db4dd978",
-   "titulo": "O Movimento Unificado dos Servidores Públicos de Maceió realiza uma manifestação nesta quarta-feira (23), a partir das 9h, na Câmara Municipal de Maceió, no bairro Jaraguá. O ato é contra a proposta de reforma da…",
-   "tipo": "convocacao",
-   "uf": "AL",
-   "publicadoEm": "2026-12-22T12:28:27.000Z",
-   "fonte": {
-    "nome": "Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LREFYWkdDdFBGcFdnLTBpa2d3c1ZNNVp3QTRRUkM3bmlweHgxVkJ0eGZhcHZxeExFZnpnU3Jmd0lzSl9neHhtM1Q2dzBoYVo2TEE?oc=5"
-   },
-   "cidade": "Maceió",
-   "data": "2026-12-23",
-   "hora": "09:00",
-   "outrasFontes": [
-    {
-     "nome": "Instagram",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiMnBRWEdla0k1cWE5Zlo1eGpaOXpTeHd1dEN2RlR6UjNYMFQ4ZS1wNllaWWEtSEcySWxlQ202SUtPVG5xcGVEcVJCaGxQTWtqX0wtQmVR?oc=5"
-    }
-   ]
-  },
   {
    "id": "d0091dc03b26",
    "titulo": "Servidores da Educação Municipal fizeram um protesto, na noite desta quinta, 17, na Vila de Natal, em Jaraguá. Gritando palavras de ordem e exigindo o pagamento de terceirizados, os manifestares entraram em confronto…",
@@ -301,6 +281,17 @@
    "data": "2027-01-12"
   },
   {
+   "id": "ec09f770df86",
+   "titulo": "Operários da obra da BYD encontrados no interior de Sergipe após protesto fecham acordo e voltam à China",
+   "tipo": "cobertura",
+   "uf": "SE",
+   "publicadoEm": "2026-12-24T13:00:03.000Z",
+   "fonte": {
+    "nome": "Notícias Automotivas",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUk5TlFvQmpndGwtSl9NQ0NaTTRhQXhtVl90RHJaeHhHdGs0eHlUQ1h3WE15RnJWa0pqUUdFZmZTVjV5cFJ2REprelh5QXBqcnN5OVBiNHE1QzByR1N0VG9YSk5QZ0Z6QWMzbnpjaWlwbTVaWFA5WDRMa2h0eERrc2w1cHZieXFpSFc5NEdXMA?oc=5"
+   }
+  },
+  {
    "id": "9ff09288c686",
    "titulo": "‘Queremos deitar sem medo de despejo’: comunidade Irmã Dorothy marcha por reforma agrária no Paraná",
    "tipo": "cobertura",
@@ -309,7 +300,13 @@
    "fonte": {
     "nome": "Brasil de Fato",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeUdiellsWG5rT0NUV0FZTzdONHZ0WVV2NGVMZnA1VnZmVzdEYmhZamdTR2FzV25NcVhHYU5yN0ZBVWI2SHJESEZHN0ltYnZVeXd0Y0dXOEhZT0k4UmV3aDdkUGtqRE9yTHQzRHV2RldQQno4N0NJeDhJQVpQT25uaVRwMEs2MndGUi02cjU0THFTaXJWWXBGVDdBMjBMalltd05zRlBuc0FsN2FYdUtJdGxOS0ZLN1lCX2NLdUdad3dQS25KeXgwNDZyN1ozZk1aeUtRdkNLYw?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "bra1.com.br",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeG10SUtCcmRuSTNNT1V2aGRYV1NlWEo3Yl9zRW5qdDd0dUtZYzlXVUZYcHRucW1NTWVrZ01GQkhDeGJhNHktUmE0OWJubllUelRjbWJ0RlZ1dFBUVm1SLTNta0xQX1RwY3BYWEdHUlhXODdpWEhyYzUtbUIwN2dfcnlQV3MwSXR1WVFBM25aLVhlSng2c1ZLWDdoYzIzdnFMR1BtR3haRTFfZw?oc=5"
+    }
+   ]
   },
   {
    "id": "9b08a3fd9a8c",
@@ -361,7 +358,7 @@
    "uf": "SP",
    "publicadoEm": "2026-12-22T23:24:16.000Z",
    "fonte": {
-    "nome": "Apeoesp",
+    "nome": "APEOESP",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUUp0SVd0QzRYVFNRajA2cGNNUTRwZHRJc2RMTnFRWkE1blRsOGFLd3F0bm50bGszSzBnMlRJSW1YbnVkR2NlREc4b3NWWldRb1pPc1RiNl9zZ08wNHNkblhvMnI0cG1zc2NPTjNMODhDNkJLa3ptZEJjb293WVlaaV92cEFRRl85MWJwZ25SY3VPc0wwOXpRMGFhTFo1ZDBMd3ZZLVowTDhQMTFZNm9KWEJLalE0a2JIWl8xTmxRV1NkdXZhV0kyN2Y4clI?oc=5"
    }
   },
@@ -374,7 +371,13 @@
    "fonte": {
     "nome": "Blog de Rocha",
     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWjBhSTYzalVUT0N2RDBQMkkzT0VycjVWOW56akYzSURsZFZFSy1RdzBHbVJpVlAtNmJzNm1ISkFMUDhvdnR5bkNuWGo4M1lXQUNrdTliT0RiM0lkZVBycE5uazFXNjZTN29NNUxPa2N0cDZ3bkt2YnRxTVVuYU5zR3ZpUTRVaHk2SThrQ0pIeURBNkkxY1piX2xiMkU5SVNSMjRiTUNnMC1sVkt3bktOOHdLQXUxcWtSRjRiNzd6TC1mb1lFZkQ2RDJjQ21IXzBDYWt5cWRIS1dsa01hOVBfanctelZWX25lXzllX2tlX3QxUDcxaGc?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "amazônia brasil rádio web",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObDlkaFlnTW5MUTRGd3hsclRaamdYOUJoSDJZYjV6RnNWMVU1SWM4SDkwVGRZOW9QZFZaa21Ob2pPVlFQUEhWMmduek0zX1dHYnFtTmNIYjdWLUZ4YzdyeFNpZHhQcy1aa1hZa1lsM0hmZmo2Z2NmejRJeXBoU29YdndnekdHV25UaDRWVzZWcm91YVBLTkJyck40bmE0YVlfN1pzN3M2OS1nVEZfSEhFcjRKazNKTVRJSkcydDJadzRhbXd1M2s5WDVPTU42c3lvVk11MU0xZFlTTEpsR1JybGVNZVdZZktBRHgtdmkzTGRiSVpvY2xiZWNn?oc=5"
+    }
+   ]
   },
   {
    "id": "363cc1a7c2fc",
@@ -453,7 +456,18 @@
    "fonte": {
     "nome": "CNN Brasil",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS3o1Q3FobVR0ejJKaENuRnRwTUx1YmNWMU15X1A4Wk9YNTdDY3V3aWZnemx1dDd3LVdCbTlzcGo4bDRUTXhjei1HNUZrS0tuU0tKQTc1aHY0dUJUU2tfY3JnSUgycGtKelJKSVZid0taRWxIZnpWdHl2ZlhRd002QjRXTzhYdTQ1RzZFclJpWjlVX2cwUVFaZTV6Uzl4cDdKNFlSeENSbnREM3hiSXRmdWg5VzdvRkpmYkN3d0xjNTVtaDV5UGZCMWdDYm1VcWFWZXBfaDhUWVE5ZndCVUZZ?oc=5"
-   }
+   },
+   "outrasFontes": [
+    {
+     "nome": "Portal do Zacarias",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTmZnV0VtOGYtRmpmZzNFOW1TUWlPSWxXVU5pdmhDT1JyUVR4OWp5aFJWS0xpVW9GVzU3Mm90VkpLY3F0RTEyQjdNOUVLdmJ2T1BKd2tnVDc1cHNqLTJYLWRja1VEYk9qZUJESmhWNm91aFNFZGhkbXl4bEs5ajFXRlpjNFo3b2pvY1g5dzVWR204aVVDT1B3Rk1STnZENUtvM1lWSE5YZ2V5dG5pNWtOeEZsOVltaEF3ZU96emtlVnhnTjF3SmFOYzJVRVF4UGFDMDI1U3k1UFFqMm9Jb0tWVlVJTzduak0zcUswbEZfOEY?oc=5"
+    },
+    {
+     "nome": "Jornal da Chapada",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYWh6Sm5VSWt3YmFtWFd5WWlpQmd6VVZtMm9ocDNWTl81S3ZvT2cxdExjQnNrUHptcFgtNXVpUnBzZGZNOWd3cnQ1d1hValBTY2VfTi1OYzd6cFhmUWxGNjdXY0E5VkJxZk1hdTlnM3MwaVlqbmNFZXF2aHlrLXlrRWpaMl9JV0lNZnlFaTFaNUx1TjdwdlFNUTlzN0tXaWt6SzlqbFpHM3laTndYN2xwYWxFeFF4bExqck9HaktFaFlnM0NNM3lyQmFGNFpGc2RUTWg3LXc0a0NzNWJzN2RoSHdnTdIB6AFBVV95cUxOY0xiblo0ZkxIRFZEMl9mcFFNRERzUU5QeDJNT1huOENvdDJ3VXZfUHBnekUwSVpxdTYyeWVqZVJGZDROZ1NyUzB3M2dGdno3Z3ZzRGFIWEttMVFqN2ZHWWNnc3libWFhMnFLWTFHQVB4Y3JxYkpxQnpHQnFoWXA2NldKNnFVOXNIb1ZPVWV2UnFGT2JhZVQ2Y2VWeXZ5TThlMEpzV1BYTlRMRGxoV1VEVTR3VUozb0hqTm1IUl8wcEJBakhwZjRyb1FkTEhvbzhKczVLZGZreGxWRjgtWnZfNWkxRFdmM2ZX?oc=5"
+    }
+   ],
+   "cidade": "Camaçari"
   },
   {
    "id": "b3f65c940f31",
@@ -499,18 +513,6 @@
     "nome": "Blog do BG",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMUVBVGlzcUxFNFdjbUZXZWdGaUVybUNVcU02Ykw0al9od01wZVB2Tm1tSHoxcmZGcjBxYkdOUm4tZjRoQnQ2SU1tZngtSXlVWm5sMW1oZWxaQXpZQjBfV0pFVVVrSEhTUTRoNzlRT0RuZ0E5QTVwZHVEWVVCc2dzZC1Pdld5bzhwUnJfRVFpTnBaX2VUc05sT0JSTTFYZ250RnhJU1dJczdTS09yVWV6Y0d6TWlhM1h0dUJUbnUySFVjYTN3MWFwX2wwMjk2Snk2?oc=5"
    }
-  },
-  {
-   "id": "c64e72808c15",
-   "titulo": "Coordenadoras do MLB são soltas após protesto por doações de alimentos, mas enfrentam violência policial durante mobilização em Botafogo, Rio de Janeiro.",
-   "tipo": "cobertura",
-   "uf": "RJ",
-   "publicadoEm": "2026-12-21T00:59:00.000Z",
-   "fonte": {
-    "nome": "Repórter Maceió",
-    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcHNtVWZMdEVRNDNKS09BSUQzY19vZ3E4NW9SdGtLYndDZExHMXBoT1p1YXBKN1VCOTZQWURMYmNxQ1R2V2U2R3NOVVpWZWpFZEowVkdUMzRkbXI4ZG1EeXI3TThLQk5NbEhBUEI2TUhUQXpsNWVpWGtpTEtSdjkydkZiNzdFaE1mVVQwUFVfV216cm13dmpFcnV5eVlsbm91Q0w3MXBKbEhESmk4bnhXRC0wZzlpSEpYRkx0MlJWeGhJV0lXcWVyYm90SlUtcEJGdnZQSzI1bUZ4Mk4wRHZaX25NWUNSM0VZT09PcW5sNnFKVUUybFVLc2RMMGw3NWc3WlZNQjd4MnAwWkV2Vnc?oc=5"
-   },
-   "cidade": "Rio de Janeiro"
   },
   {
    "id": "30ab3f97fe4c",
