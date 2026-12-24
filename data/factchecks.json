@@ -1,11 +1,10 @@
 {
- "updatedAt": "2026-12-23T23:19:07.751Z",
+ "updatedAt": "2026-12-24T06:28:18.848Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 404"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "Agência Lupa",
@@ -35,6 +34,14 @@
  ],
  "items": [
   {
+   "title": "Lula não disse que ‘se pobre não tem onde dormir, que durma na rua’",
+   "link": "https://www.aosfatos.org/noticias/lula-pobre-nao-tem-onde-dormir-que-durma-na-rua",
+   "source": "Aos Fatos",
+   "date": "2026-12-23T20:59:53.000Z",
+   "rating": "FALSO",
+   "summary": "<p>É falso que o presidente Lula (PT) disse que “se pobre não tem onde dormir, que durma na rua”, como alegam nas redes. Os posts distorcem trechos de um discurso de 2025 sobre a COP30 em Belém. Na ocasião, ao rebater críticas sobre a organização do evento, o petista disse…"
+  },
+  {
    "title": "Vídeos de exercícios militares nos EUA e no México são usados para inventar fake news sobre entrada da Força Delta em Cuba",
    "link": "https://www.boatos.org/mundo/forca-delta-dos-eua-acaba-de-chegar-em-cuba-para-operacao-militar.html",
    "source": "Boatos.org",
@@ -49,6 +56,22 @@
    "date": "2026-12-23T19:48:34.000Z",
    "rating": "CHECAGEM",
    "summary": "Boatos.org Esqueceu a senha do celular e agora não consegue acessar suas fotos, mensagens, aplicativos e outros arquivos? Essa situação pode ser bastante frustrante, principalmente quando você precisa usar o aparelho com urgência. A boa notícia é que existem diferentes…"
+  },
+  {
+   "title": "Vídeo mostra ação de profissionais de saúde na China em 2022, não recentemente",
+   "link": "https://www.aosfatos.org/noticias/profissionais-saude-china-2022-mers",
+   "source": "Aos Fatos",
+   "date": "2026-12-23T18:37:01.000Z",
+   "rating": "FORA DE CONTEXTO",
+   "summary": "<p>Não é recente, mas de 2022, um vídeo que mostra dezenas de agentes sanitários em uma rua na China, diferentemente do que alegam posts. A gravação, compartilhada agora nas redes como se fosse uma ação contra um suposto surto de Mers (síndrome respiratória do Oriente Médio,…"
+  },
+  {
+   "title": "É falso que Janja anunciou compra de casa de luxo à beira-mar",
+   "link": "https://www.aosfatos.org/noticias/janja-compra-casa-luxo-beira-mar",
+   "source": "Aos Fatos",
+   "date": "2026-12-23T15:05:48.000Z",
+   "rating": "FALSO",
+   "summary": "<p>É uma montagem o vídeo em que a primeira-dama Janja da Silva supostamente mostra uma casa de luxo que comprou no litoral, diferentemente do que fazem crer posts. O conteúdo mescla imagens antigas de Janja com as de um imóvel projetado por arquitetos do Recife. O Palácio do…"
   },
   {
    "title": "Registros de apoiamento revelam parlamentares por trás de R$ 32,3 bilhões em emendas de comissão",
