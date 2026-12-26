@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T18:52:58.800Z",
+ "updatedAt": "2026-12-26T06:20:00.270Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -15,7 +15,7 @@
   {
    "name": "Boatos.org",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "name": "E-farsas",
@@ -34,6 +34,14 @@
   }
  ],
  "items": [
+  {
+   "title": "É falso que o governo vai descontar imposto de todos os pagamentos feitos pelo Pix em 2027",
+   "link": "https://www.boatos.org/politica/pix-vai-ser-taxado-automaticamente-pelo-governo-lula-a-partir-de-2027.html",
+   "source": "Boatos.org",
+   "date": "2026-12-25T20:48:53.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – A partir de 2027, o governo vai descontar automaticamente impostos de todos os pagamentos feitos pelo Pix. Uma pessoa que receber R$ 1 mil ficará com apenas R$ 750. Análise Publicações que circulam nas redes sociais afirmam que o Pix terá mudanças em 2027 e…"
+  },
   {
    "title": "Áudio atribuído à bióloga Mônica Travassos volta a circular com informações falsas sobre a variante Ômicron da Covid-19",
    "link": "https://www.boatos.org/saude/variante-omicron-da-covid-19-se-espalhou-pelo-litoral-e-a-biologa-monica-travassos-fez-um-alerta.html",
