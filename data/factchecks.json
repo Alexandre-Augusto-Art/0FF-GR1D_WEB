@@ -1,11 +1,10 @@
 {
- "updatedAt": "2026-12-26T06:20:00.270Z",
+ "updatedAt": "2026-12-26T22:10:00.699Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 404"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "Agência Lupa",
@@ -35,6 +34,22 @@
  ],
  "items": [
   {
+   "title": "Mensagem que ameaça cancelar linha telefônica e cobra pagamento em site externo é golpe",
+   "link": "https://www.boatos.org/tecnologia/mensagem-enviada-pelo-whatsapp-promete-evitar-o-cancelamento-da-linha-da-vivo-claro-e-tim-mediante-pagamento-em-site-externo.html",
+   "source": "Boatos.org",
+   "date": "2026-12-26T17:07:20.000Z",
+   "rating": "GOLPE",
+   "summary": "Boatos.org Boato – Uma mensagem enviada pelo WhatsApp ameaça cancelar permanentemente uma linha telefônica por falta de pagamento e direciona o consumidor para um site externo chamado regularizavivo.com. Análise Uma mensagem utiliza a expressão “LINHA SUSPENSA” e ameaça…"
+  },
+  {
+   "title": "Mensagem que aponta erro nas urnas não prova fraude nem anulação do segundo turno das eleições de 2026",
+   "link": "https://www.boatos.org/politica/segundo-turno-das-eleicoes-de-2026-esta-oficialmente-cancelado-por-erro-nas-urnas.html",
+   "source": "Boatos.org",
+   "date": "2026-12-26T17:02:35.000Z",
+   "rating": "ENGANOSO",
+   "summary": "Boatos.org Boato – O segundo turno das eleições presidenciais de 2026 foi oficialmente anulado porque 497.430 urnas eletrônicas teriam registrado acessos indevidos às suas mídias de resultado antes do início da votação. Análise Uma publicação nas redes sociais afirma que o…"
+  },
+  {
    "title": "É falso que o governo vai descontar imposto de todos os pagamentos feitos pelo Pix em 2027",
    "link": "https://www.boatos.org/politica/pix-vai-ser-taxado-automaticamente-pelo-governo-lula-a-partir-de-2027.html",
    "source": "Boatos.org",
@@ -49,6 +64,22 @@
    "date": "2026-12-24T18:21:04.000Z",
    "rating": "CHECAGEM",
    "summary": "Boatos.org Boato – Uma bióloga chamada Mônica Travassos gravou um áudio alertando que a variante Ômicron já havia chegado a todos os estados brasileiros com litoral, era tão mortal quanto a Covid-19 e avançaria para o Centro-Oeste. Análise Um áudio que circula novamente nas…"
+  },
+  {
+   "title": "Desinformação com IA dobra engajamento em 2026, apesar de recuo nas eleições",
+   "link": "https://www.aosfatos.org/noticias/desinformacao-ia-dobra-engajamento-2026-apesar-recuo-eleicoes",
+   "source": "Aos Fatos",
+   "date": "2026-12-24T15:18:58.000Z",
+   "rating": "FEITO COM IA",
+   "summary": "<p style=\" margin-bottom:13px\">A desinformação criada com inteligência artificial multiplicou seu engajamento nas redes em 2026, embora tenha perdido espaço em volume entre os conteúdos enganosos disseminados durante as eleições.</p> <p>Presente em 18,9% das 570 peças…"
+  },
+  {
+   "title": "As 10 fakes inesquecíveis de 2026",
+   "link": "https://www.aosfatos.org/noticias/as-10-fakes-inesqueciveis-de-2026",
+   "source": "Aos Fatos",
+   "date": "2026-12-24T14:09:29.000Z",
+   "rating": "CHECAGEM",
+   "summary": "<p>Quem está lendo este texto provavelmente acompanhou o trabalho do <strong>Aos Fatos </strong>neste ano eleitoral. E, olha, foi muito trabalho. Nós publicamos centenas de <a href=\"https://www.aosfatos.org/noticias/?formato=checagem\" target=\"_blank\">checagens</a>,…"
   },
   {
    "title": "Lula não disse que ‘se pobre não tem onde dormir, que durma na rua’",
