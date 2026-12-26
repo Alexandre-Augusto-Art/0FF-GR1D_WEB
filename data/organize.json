@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T23:16:56.839Z",
+ "updatedAt": "2026-12-26T15:42:41.518Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -20,153 +20,153 @@
   },
   {
    "busca": "AC",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "AL",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 56,
+   "atos": 2
   },
   {
    "busca": "AP",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 31,
    "atos": 0
   },
   {
    "busca": "AM",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 46,
+   "atos": 1
   },
   {
    "busca": "BA",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 64,
    "atos": 0
   },
   {
    "busca": "CE",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 60,
+   "atos": 1
   },
   {
    "busca": "DF",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 39,
    "atos": 0
   },
   {
    "busca": "ES",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "GO",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 46,
    "atos": 0
   },
   {
    "busca": "MA",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 39,
    "atos": 0
   },
   {
    "busca": "MT",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 59,
    "atos": 0
   },
   {
    "busca": "MS",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 54,
    "atos": 0
   },
   {
    "busca": "MG",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 58,
    "atos": 0
   },
   {
    "busca": "PA",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 56,
    "atos": 0
   },
   {
    "busca": "PB",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 50,
    "atos": 0
   },
   {
    "busca": "PR",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 61,
+   "atos": 4
   },
   {
    "busca": "PE",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 57,
    "atos": 0
   },
   {
    "busca": "PI",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 52,
    "atos": 0
   },
   {
    "busca": "RJ",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 63,
+   "atos": 1
   },
   {
    "busca": "RN",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 62,
+   "atos": 1
   },
   {
    "busca": "RS",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 63,
+   "atos": 1
   },
   {
    "busca": "RO",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "RR",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 37,
    "atos": 0
   },
   {
    "busca": "SC",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 59,
    "atos": 0
   },
   {
    "busca": "SP",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 67,
+   "atos": 1
   },
   {
    "busca": "SE",
@@ -182,26 +182,26 @@
   },
   {
    "busca": "convocações",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 53,
+   "atos": 1
   },
   {
    "busca": "movimentos",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 48,
+   "atos": 3
   },
   {
    "busca": "sindicatos",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 61,
+   "atos": 3
   },
   {
    "busca": "pautas",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 60,
    "atos": 0
   }
  ],
@@ -268,6 +268,18 @@
    "data": "2027-01-12"
   },
   {
+   "id": "3c70882d4fc0",
+   "titulo": "Marcha internacional contra o genocídio é realizada em Salvador",
+   "tipo": "cobertura",
+   "uf": "BA",
+   "publicadoEm": "2026-12-26T06:56:07.000Z",
+   "fonte": {
+    "nome": "Tribuna Feirense",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjZ2NllfdmlqSnB1R1VOTXpLMFM2T1d2Nzhkcjl2ak5KUlFZUW0xZ0QtZmU2U09VQkRzS2pyN3cwcGVxU0tfVDV1bGVXczg4Q2hMMFlEVGpPVU1JVG10SnhxX3BCNC1VSlhkWG5jMEZ1MHZvVUtNa2ZNWmM1bVRzTWhsd0RfWHhMeEVwSDFxdU5Qck11ZGNncDl1MGVmNk54aFE0RDd6RzN6RDJy?oc=5"
+   },
+   "cidade": "Salvador"
+  },
+  {
    "id": "d91e25fb24c4",
    "titulo": "Motoristas por aplicativo anunciam protesto contra IPVA e cobram isenção no Amazonas",
    "tipo": "cobertura",
@@ -331,141 +343,7 @@
     {
      "nome": "Blog da Jornalista Luciana Pombo",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZXF6WEFTV1ZtdWE3NE1zek1KbnlLRzBuVHF3VzJjNmMwbnFGM0x6TXNKUUlJemFtbWpIRkw3aVEzamFxcjJ6QWdDQTNjdXBZR1RvZnRKR0hvMXloaFVnQzV3bFlXUTA3aEI1UWEyZEpKOHhhY1M0eFlVTHhneng2bTZ4YmhSblhFSlJGYXUtM3NSbkttWGVvTklMZmc2TUM4TFpuWUM4c3htVWY2SVhfVkx0a01EckQ4TnRDRld2LUtxQUlxQ2cwV1JIWjA3RVBRU0xZQVJreTBSamVIc1ZHeNIB3wFBVV95cUxPNWtmVjNLRTJxTVhDbURBenBQT09DZi1sMVF4eTBoYjZ2LTJyeWdLejBaNHdOWldNWWJkYXBYRU5JMXNKS1R3ZS1KY3AweG1adnVaQTh4amZ6bmxXWFo3WWZILWI5X1E5WWprOXFheUZvZi00ZEN0Z3pxZS1KeWFhbUVQUlhEVnpBaVdwRWFpcG14VHRfSURObnh5YlNlM3pyRHN2YnlrZGhGRURsTHdfaVVxNno2Vk1VS0hMYS0zeE1fc1FidF9mNGZ4S0lYZmw2ZjgxMGU0MUJoTTV5bk9r?oc=5"
-    },
-    {
-     "nome": "XV Curitiba",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXZYWWtBeE5ySElCU043WmY2UUl4SnJjdTJTZmdfYWFZbktUOWFEQXFKczFmaEt4UGpJQkZSNHg4VVFHbmNYZjUxT29XWmlIazJiSC1LM01aT1U2Z0JkRjRIb29Zc2lWYjFfT2lxVUw0ZkRVSXVOWlRhSG5GSzZ3SXJCbGZFdWtzc2dlN0ZrLTZvcllZTTFKQTlZeEU?oc=5"
     }
-   ]
-  },
-  {
-   "id": "28bb538b626a",
-   "titulo": "Protesto no Acre cobra justiça urgente por 2 mulheres",
-   "tipo": "cobertura",
-   "uf": "AC",
-   "publicadoEm": "2026-12-23T01:11:13.000Z",
-   "fonte": {
-    "nome": "YacoNews",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XQVcwN2l2OHpyYWNEdFpUamtpYmhOeGlua01ISWtaSDFINVBYd05hS2FWbFZsTGJwSWpXaXRaaXkyVjdjWjBXeWpMUUxETUpqWkRPNGsyem9UcElpWkttRTRyQ3hOdjh1?oc=5"
-   }
-  },
-  {
-   "id": "43fe7825ba3d",
-   "titulo": "Homenagem a Dom Paulo E. Arns, Ato na Paulista, IA na Educação e Orgulho de Ser Professor!",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-22T23:24:16.000Z",
-   "fonte": {
-    "nome": "APEOESP",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUUp0SVd0QzRYVFNRajA2cGNNUTRwZHRJc2RMTnFRWkE1blRsOGFLd3F0bm50bGszSzBnMlRJSW1YbnVkR2NlREc4b3NWWldRb1pPc1RiNl9zZ08wNHNkblhvMnI0cG1zc2NPTjNMODhDNkJLa3ptZEJjb293WVlaaV92cEFRRl85MWJwZ25SY3VPc0wwOXpRMGFhTFo1ZDBMd3ZZLVowTDhQMTFZNm9KWEJLalE0a2JIWl8xTmxRV1NkdXZhV0kyN2Y4clI?oc=5"
-   }
-  },
-  {
-   "id": "cb6f0d4876c8",
-   "titulo": "Em ato histórico, governador Clécio Luís nomeia 163 novos servidores da educação indígena após 20 anos sem concurso público no Amapá",
-   "tipo": "cobertura",
-   "uf": "AP",
-   "publicadoEm": "2026-12-22T19:56:32.000Z",
-   "fonte": {
-    "nome": "Blog de Rocha",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWjBhSTYzalVUT0N2RDBQMkkzT0VycjVWOW56akYzSURsZFZFSy1RdzBHbVJpVlAtNmJzNm1ISkFMUDhvdnR5bkNuWGo4M1lXQUNrdTliT0RiM0lkZVBycE5uazFXNjZTN29NNUxPa2N0cDZ3bkt2YnRxTVVuYU5zR3ZpUTRVaHk2SThrQ0pIeURBNkkxY1piX2xiMkU5SVNSMjRiTUNnMC1sVkt3bktOOHdLQXUxcWtSRjRiNzd6TC1mb1lFZkQ2RDJjQ21IXzBDYWt5cWRIS1dsa01hOVBfanctelZWX25lXzllX2tlX3QxUDcxaGc?oc=5"
-   }
-  },
-  {
-   "id": "650265e50e21",
-   "titulo": "#Bahia: Trabalhadores chineses voltam a protestar em Camaçari em meio a impasse trabalhista nas obras da BYD",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-12-22T18:05:57.000Z",
-   "fonte": {
-    "nome": "Jornal da Chapada",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYWh6Sm5VSWt3YmFtWFd5WWlpQmd6VVZtMm9ocDNWTl81S3ZvT2cxdExjQnNrUHptcFgtNXVpUnBzZGZNOWd3cnQ1d1hValBTY2VfTi1OYzd6cFhmUWxGNjdXY0E5VkJxZk1hdTlnM3MwaVlqbmNFZXF2aHlrLXlrRWpaMl9JV0lNZnlFaTFaNUx1TjdwdlFNUTlzN0tXaWt6SzlqbFpHM3laTndYN2xwYWxFeFF4bExqck9HaktFaFlnM0NNM3lyQmFGNFpGc2RUTWg3LXc0a0NzNWJzN2RoSHdnTdIB6AFBVV95cUxOY0xiblo0ZkxIRFZEMl9mcFFNRERzUU5QeDJNT1huOENvdDJ3VXZfUHBnekUwSVpxdTYyeWVqZVJGZDROZ1NyUzB3M2dGdno3Z3ZzRGFIWEttMVFqN2ZHWWNnc3libWFhMnFLWTFHQVB4Y3JxYkpxQnpHQnFoWXA2NldKNnFVOXNIb1ZPVWV2UnFGT2JhZVQ2Y2VWeXZ5TThlMEpzV1BYTlRMRGxoV1VEVTR3VUozb0hqTm1IUl8wcEJBakhwZjRyb1FkTEhvbzhKczVLZGZreGxWRjgtWnZfNWkxRFdmM2ZX?oc=5"
-   },
-   "cidade": "Camaçari",
-   "outrasFontes": [
-    {
-     "nome": "Diário do Estado",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcllMYzRBZ3ktUWdtUF9ITVhWQWNSQ1hFQmhaYmRyTE4xTTFFUkxKWU5lSTVEYTNTTF9XWjVCMEg4LWpRTWYwTUl2emFtRkFZQ1d0dm9PSVB5a0RGdDZQakNibmYxem5WR1NhV3VYOUtqTnZsbDcyZUZZS29ia0VpcGdlajktNVQ0dHZab09QdVYySWN6NU53MGd3?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "363cc1a7c2fc",
-   "titulo": "Motoristas de aplicativo fecham avenida Ceará em protesto contra aumento do IPVA em Rio Branco",
-   "tipo": "cobertura",
-   "uf": "AC",
-   "publicadoEm": "2026-12-22T16:25:15.000Z",
-   "fonte": {
-    "nome": "o rio branco",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV05mNTdqdkJxckRIN3Q2aWwzOUU2THRRU19EeHhKMkd0V0ZHZm50SE9obFhLLWFyTWhnV29xZWNvYWxLNGZiWjlKekpVQm1xQWZDMEpQTFJhUHhLQVIxU3ZmMmh0cHAyZHhhUU84YmZ6XzF2LTJjYzl3b0RFVjcyLUNVVTh3dUhEUGJtOXgxbk1LRHY2d3NaUHEyOC1FTHcwUHU2Ylk1S05FbXUyREU1SDM3d0twbDR2OWc?oc=5"
-   },
-   "cidade": "Rio Branco",
-   "outrasFontes": [
-    {
-     "nome": "A Gazeta do Acre",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQd0dwVllicm94MG0xdkJqbnUyUDEyTW9MQU12MGo5cTZHLXlRN05UZ3N4bzBwZDlqY1VLYW9xQ3owNHhENlpoTEdPdVdiQV9zcUFyZFg1SDZucHhHTDVWRkpEazF6YndkZ1FMZXR5SjBaMUpMVDFlVW81T29TTkFBcmdiaGRBTGRySGhNOU9QVnBVbXp4NjhLNGZwV2loTnpma1JXejg0blN0NDJ4WmtBOHBqZGx0ZU0wY05CR19DRVh3Uzh6Z1hMSVNDOEhMT1E5UDBTaklDSFJ0djlvSU5DSVBPM2lRckVyUmhXRHdlX05TMVZBRXc?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "971b7c7b7589",
-   "titulo": "Trabalhadores de aplicativo voltam a protestar contra proposta que aumenta IPVA em 50% no Acre",
-   "tipo": "cobertura",
-   "uf": "AC",
-   "publicadoEm": "2026-12-22T16:14:09.000Z",
-   "fonte": {
-    "nome": "G1",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWFNNTTNRNG5DbUZRRkJ4WnlQeTc2SXVILWZhX3RrZlNwWV9PWElRWmxzd2NTS196WUs3UWU0dl9KTENtWlZsdWZub3VFcEFSeXozcDQ5ZG9ZY09JRE1sSGk1UFBPLXpvYW9YTEtPbS0zRmNaR21IVEt4NVhTSWhLTmFscVhDU3ZQcVhlaG5HTGU3a2p3X1FQUnZyQ2NtQlExS0liMkhUbmc4emI3aVREeGkxUHNKNG0tQlp0N2ktV0tTRi1WLVNlTFJGVXdDMmhUVnhkWldnS1hBZ09CMjRlTGhBVGxkVkUtNVHSAfgBQVVfeXFMTlA5T1BUSWhZbm5LSmFJRjd3LVl1S0xnNVZtYWc1Q2ZvLTRRYm9BVXJhaDhKZjhFNHVQRUpldkc0TVUtZExveXdyNE5QSFc5c29ESWU5SkY3R25ETlVNSVl0NHp1V2Z5LUFVekh6d2VCczItLXl3M18zZ2xDZ0ljeGhpODBTMVpRZ19ha2hfbWd0SFpvRng0bE85XzBfQ3N4bmRIMHpjbXd1MnpFYUtFeEJTYUROcGQwMG82Z3lFOVBfVXpoYmFKRTVpWE9kVzlyaDkzRlRDTGlXLTR3U3lIUWJRVkM5Q3JBX0pzQ0Q5bVBoTWhyWF9OR00?oc=5"
-   }
-  },
-  {
-   "id": "d6e8c0acfa9d",
-   "titulo": "Trabalhadores protestam contra aumento do IPVA: “Não aceitamos esse presente de Natal”",
-   "tipo": "cobertura",
-   "uf": "RN",
-   "publicadoEm": "2026-12-22T15:52:28.000Z",
-   "fonte": {
-    "nome": "ContilNet Notícias",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQktHb2tUZVk0c0hzTUxZUmFTZXVnemhkTXoxZWV5Z3ZiNTdGSWNVWjJoZjMtMGJzRFM3ZnV3R1phTkdRLWZUaGEwcGdWMjlzSjM0ZHctaW5kdjNWR2hOZ0FVWnFrcG1QTkRKWlA4T2tDZ0JlZjd3eTYtalJ6d0NKNURJdTNVWC0yOHZ3ZUh6NDFNQ0JNTFg4YUQycTJxbmJ2OTQ2bXRXZF9GM19MazFBSzJpQlhQWlVWZXFqQzc3V1dGTE12?oc=5"
-   },
-   "cidade": "Natal"
-  },
-  {
-   "id": "029440ffa4ff",
-   "titulo": "Governo anuncia pagamento de dezembro e 13º enquanto servidores protestam",
-   "tipo": "cobertura",
-   "uf": "RN",
-   "publicadoEm": "2026-12-22T14:20:00.000Z",
-   "fonte": {
-    "nome": "Sinte-RN",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ2JSZ3dZelRfNzNBTTJrUVRUeXNwNVJPQkdqYnJ0UXF2OHlXN3JpUG8ycE1zclVOUG5pRW5GdzVZLXBfTFNRVnRNT29iSUFMamRnSXU0dWhRT2hpQTNBNXhVUjJiTTUyT0JuczFBQzlqTkNrOEZ4VzZDNnpLQ0N5T3k2d2hNUzY3Qm1GQU52OWhLRjhWYlB5dVhmNTk0aUpnNTlPUFBWbGNLb2FlNFp0OGJNQQ?oc=5"
-   }
-  },
-  {
-   "id": "da07f6e0b521",
-   "titulo": "Paralisação de rodoviários afeta linhas de ônibus em São Luís e categoria ameaça greve geral",
-   "tipo": "cobertura",
-   "uf": "MA",
-   "publicadoEm": "2026-12-22T13:25:00.000Z",
-   "fonte": {
-    "nome": "O Imparcial",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVzFRQXMyRzMxcjVHdXlrX1FOWVVYQ2VEcHJtMTNOMWJfeUVFSmRzdEh0REZqYXBEVFdwVmlYSEI3SWM1dUJuVFZQNXNYaFZmQzE5MFhPYTZ2T2ZyMjhtV3NfNWxlc1VpalZNY2haOFM1RHhoSUJwTHplVU12bG5JUVpYamk3SlIyVkpqMjZpZlRWZjVIYmlMYi02RkZoZEZBb1Q1Ny1TWnZLU1hNQ1F5NjI0XzRDbC1mRmFiTXpTQTlFcW9abzVjamZkcE12Y1JPVHc?oc=5"
-   },
-   "cidade": "São Luís"
-  },
-  {
-   "id": "71e05dd49452",
-   "titulo": "Trabalhadores de usinas em AL e PE fazem protestos por jornada de 42h e folga 5×2",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-22T11:16:36.000Z",
-   "fonte": {
-    "nome": "BR104",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR1BGTXozNUpBd3Utdm5SbDFsempoYklPVWIzcnNFdjF1d3hMd3hIZ2cycHRtVy1iUFJ1dnl5RTBCMWJ1ZUs2NEJ0UzcwdFNwdFhLWDFlM0p5eW9UWGkyUmhIbW9BVExnM29MTlU5all2WHFaWTlBemoyOTUtdkxqY1ZoR0RHS2xOeGcwdU5XaFJxU2ktWDVERVBIYWE0NUM1Zi1B?oc=5"
-   },
-   "estados": [
-    "AL",
-    "PE"
    ]
   },
   {
@@ -621,88 +499,6 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORkhma0cyckl6UDJwWVgxVEQ5emM2TzkxQlVZbmhQTlBXSElfVTNsUnFsdDkxTFJlVVlraHNFVXBRam5IX29YNGlhNHdaekVlbUo3MFNlSkxCTzQxZUVLQ1hPUG0wS1pVdzhPUnRmNWk4Q2dJa3dwMnBESWFTaHRSV3hpNDFYV19TbkYxb290QXNXU0Exb1JRcHo1U3RoZGtiN0JZc2RKTVpnVC12T0ZHazh2X0diWFVXbFHSAcgBQVVfeXFMUHlHZ2Zpd0FPTnJVNXcwWHpSNEVNZG1DZzc3Z2dVN0FXdHFSa2ttY1VVbGZvcW5aTzZWZzBFRWdWc0NWOWV2TVo1R2hRbnNKUWN3OTZGblNwMWZjdFRGdnNPamdDRWxzSWlyendnQ25Db0lPTWRNaEI0bk5PdHB6VzVSQ2ExRkZfM2dJZFI4aUdnNTRJMkhQSThUNXR2bWF2QjNhZmlyVkJsSWVDaW9pRnczeTF1dzBSVDI0Y0NZdzNBdHBfLUxoYkI?oc=5"
     }
    ]
-  },
-  {
-   "id": "b3fd59994314",
-   "titulo": "Professores do DF convocam ato contra mudanças nas matrizes curriculares",
-   "tipo": "convocacao",
-   "uf": "DF",
-   "publicadoEm": "2026-12-15T20:58:00.000Z",
-   "fonte": {
-    "nome": "Brasil de Fato",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb3Z0WVlSOWh6V2gxcTFhdlN0cHhuWDMzVHFiYnRWNHQ5MExSa245QVhPOXVmRlBLRUcxYXFqMlEyTXRHcUtkTk90bzhhYjA1OWZBZFlZYkZIdlo1QW9KcHJrZ3JQN28zalNUMm9EQjk4aG9DeWJ2WnJQZDJsQlI2eDRIeXRRRlBCb3RScmVuQXV4TnlSTktpMm5hMnUxa3VaQkw3cnRBZzhBWkZ4cm5PWjRKTW9sLVE?oc=5"
-   }
-  },
-  {
-   "id": "f72375f2c9c5",
-   "titulo": "Lula deve ir a ato de filiação de Boulos e Erika Hilton ao PT em SP",
-   "tipo": "convocacao",
-   "uf": "SP",
-   "publicadoEm": "2026-12-15T20:42:00.000Z",
-   "fonte": {
-    "nome": "Metrópoles",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ2dFQ285NlNBRHVDZERYV1owc0x2VlloblpXeDJaX0xvT19rRHhiZmlLMmNLR3lZTEFyVk92eEdjU0ZwUWZtU2szVi05WU9oX2Z4bmFKRHZ5LU0zcG9PaHlZa2xHeXJxb1N2VFNtVzRXcXBNNU5nM3g0VWdSNF9uZm5nM2I1ck0yODAtUVlnaDk2c29RRGRtQ3dVakoxeU1fSjJN?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Portal VV8",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX1dSZHVNbU9VZXc1RHFiVXB3a3VCVVZaVnN3N1JoNWFaMUJ6S1dkM1JaRVZtSzR6TjQ1VnBpcmNvUW1RTjdHV3hhS1gzUjQ0TUZ3TFY1Vkg2Q0lCLVBCcWd2WGVHVXJyWjAtdmxzUXMtLTNUMEw4Z0xnTmtSTng2OE5KRTBHUnUwNTdodHBwdExRZWdaQXh3N0VxM2d3cDMxUnkzUENSSWlqUE0zVGZ2YUZJZTNxUmgtOC1mcWZ3cw?oc=5"
-    },
-    {
-     "nome": "BOL",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXRPQXZYTWdybmZBM2M4X1NiR0NudHdqZHh5T3pSNURfeWtEdjBLOGYybTdfOGFVeDJPYmtUcmFhT3FUYjhGbWx0YWNNRE9GT1lyWW9PUERkdlZNMk1femtjY2pJZDh6X25uMklqa0MzQzFaYWlBMVFwcXVmOWN0ZS13V0JMSmlkbGs2YTN0SXQ0YV9GLTNmSzBuWUIxempxYnU4X0dlONIBpwFBVV95cUxNNXRPQXZYTWdybmZBM2M4X1NiR0NudHdqZHh5T3pSNURfeWtEdjBLOGYybTdfOGFVeDJPYmtUcmFhT3FUYjhGbWx0YWNNRE9GT1lyWW9PUERkdlZNMk1femtjY2pJZDh6X25uMklqa0MzQzFaYWlBMVFwcXVmOWN0ZS13V0JMSmlkbGs2YTN0SXQ0YV9GLTNmSzBuWUIxempxYnU4X0dlOA?oc=5"
-    },
-    {
-     "nome": "G1",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPazVyeFd1QTFlRkZFbzBGMzNVTS1ESGl2dFY4NnBWWnVaVFJJb1RJT0ROZjRDTnkxR3VvVTVxNnpkM0hocjdNRy0zX0U3LW5HOVMycFlzTTFoU2doUzJFWXdhajBnejBERS1meTQxcWVKaXlHZFVwRnpDZnNubmhqTzBaaE1hNjhuS1djWkUtei11YUJVYXFYd3hCeWFFQ2lpMTlOeWZ4WlZocG9zLVZiUHlxTUhxTjF5cnfSAcgBQVVfeXFMTlEwakRpTDNHdFE4RDRkazRpX2RPWVdJalB0bUtlWUQwN2VLelAzQVNYTXNsbDd1c0VaNVREVTFFTzl0enkxMlBOX1ltSFJpNE5seFR0XzRQRDl5UTB2ck1LdW5tZU9IeFZxeFZYc1VxQ2szdWRtenVReGo0SzVNYW5uODhnTFFpbnBRUk5IemJ5dENZenNqUW1IZXc0OU1tbTJlMEExY2JCUkhBbmZvdDFROFVSVkNlQ2dpSnpNUmwwWHBzZWNYTDg?oc=5"
-    },
-    {
-     "nome": "UOL Notícias",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORDQ0UV9hWFl3aTIwbE8zQ3Qya2VaQkY2RFE4bTJOcl96NnB3MWw0ZWR4ZndjT0NsbkFEZjRtYjVKT2hiN3QtVjJkWnNpc0NLY19tNGJDUEFpV1dldVBlT1RDcjJ4eHEzZGNXRjFUV2RPbndFWjdVZ3FWX3ZCTmRiMUI0QWZjQ2hQVW03cC1WSUpVbmxUMWU3UjlZQ1FIdlIxb1FlWGZDeW9UclVub1lxb0VaSW1UWWdobXc?oc=5"
-    },
-    {
-     "nome": "O GLOBO",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNb2lPSzU3a3pHZnFPMnc1YVRKVlUyUVdpM091c0V0V2lrUU9RU3VFOEFROFZNNVVjazZBWjA4S1V6WHNiZkJEM19MU2dEdXctSGpBOVVBektnTXhQcU1kd3dUdmQyUHBTREctclBXZzZLS3pHTjVoT1p1WFJHN05GcWpDUWczZEN5WlBYb3ZobTZINkd3a0l5V0JUMmVWNEpVRW9JZmtYOVp3a0J2MU8yLTI2R0xEX09wYy05SUlmejlfSkZYYjNsdUJhUmFtdk9ZTHIyQ0pOT2hmQ2xEemdSYXVfbm42NkRsUVRmODlhWm1tTm9MUEJyeHNRdWdRV19GeVN3WGZwV2bSAZcCQVVfeXFMT2VlV2FpNWNyYVlOTVJtc2loWnJEN2ZBSU03eDE2M0ZiZlM4M25CVHZNRFRTT2o1ZWVhOXBZM0lkSHF1M0VxSFBEM1piekZKaEY1MTJxak90emJyNHJQVENqS3FGYnF6TWI2ZFdPU2w1enYyMnBRQUVIZ0k1clZPNWU0RTNrWTllNEdhUEswS1E2N0c3QmtJWm1icU50ZjBDYkR6TmxHRGI1NmFacFpDQTJXNVpZMWM2Qjl4cHJXb1dHRGRyRF9YbUxQY2xmVHY5N0ZiX1ZWR3dWU21DT21xdjNib1Rnc1R5bWxMUkVCSWs1WDRmS0tLREY1M1hyYlhFd1d4dWZuRVlwQ0FrdUZuX1B4akdpOVZV?oc=5"
-    }
-   ],
-   "cidade": "São Paulo"
-  },
-  {
-   "id": "70b10b2042aa",
-   "titulo": "Sem definição sobre 13º salário, servidores estaduais do RN são convocados para protesto unificado",
-   "tipo": "convocacao",
-   "uf": "RN",
-   "publicadoEm": "2026-12-15T19:14:17.000Z",
-   "fonte": {
-    "nome": "BNews RN",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNXl3Z1RzUUUzSE9vcTZzUEc4WXVTb2RKV1QtTVVwVzBtdVhsZWhJMW1zaXFJbUQyZzA1V1hQYlNFNEZRTzN0V2dBTjlQeE1kYkl0Z0x3Tk56UTg5NXVuSHVVWTZLdGJGek4xTFBVSkp5d1hlbmFUZFJCNm1oT1M3N2Z6SGZGUjB0Mi1DaHF6RTc2bG5wTTA2M2lxcVloTnE1WWh6bTlHenNnbi1RVzQ2Z211bXh2ODRXZ1F2Y21YMmNDOWxMUEkyWS1jZjBXRUZLZ1N6RUdmVlB0VzlSbjFv0gHkAUFVX3lxTE5YeEhuclBfUjZTMEI0S3ZlUDUxS2ZxTXJnTVhEZ1ZoQmR2dE1nQ04xeG85OTdmUU8xbHNZT0p4c3FaMkhoSTdObmxnQ0ZId2JneFVMWW1uZlV2YU9aNW9yQ3lhWHg5WnBJQ1lyVWRmRU53Q0dFV2FCa09HRHg1eDR3MVBVRWY4UmVDWklSNU5ETzdpOWJOQkc1NjdDUnZVcE9rZDZzLVo3ZEJWNHdfcmRQamFORV94UzNDV0h3aE9hMzgyLWlDTHZfczlFa2pYNmZybTFPeTNzejJoV0dvZ0xxOUhxZA?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Saulo Vale",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVlheVEwWFBld1hwZF96MHNhMS0wRUV2YkRZa1ZhZEtOdzJqemZkS3NaNnNKSGk3NUlUYVRLZlRNbk9BcERnTnI4a3d3T1F2YmFoMU9WNVBva1l6LThZZDFjOWFKa19OZVRMZ29jVndmaWVBTU1wUGdJbXpkRG1rTjZEWkFsdHdQVy13cEc1SFNqNDVu?oc=5"
-    },
-    {
-     "nome": "Agora RN",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KQjJsSURWZS1QRzlXcFliMnBmNlJESTlrMzRoZHZEbGlRVzZhMXd5Yk5PdEMycmhtbGVYZng0RUotSF9Lbk1UWVJmUVdzeTVhWWY4Uk00X094TmdiZ3ZOZ2MwREt6MVBueHVxM3NWX1l5M090N3U5aw?oc=5"
-    },
-    {
-     "nome": "G1",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWWRva0k3ZVluYWtWOFJvNVdxajRBZzNSbzRjNmZVeUtiTXhPNzYtUURab0ttbzlqV3RtMDVsay1oWldVOGNjYW1CRFpmZVlfTVRjYTBCZjgtaHRrYU1JWmtkRGl4d0RhaFVxcTlnTm9oR0V3SlVmRVFERHgwNkZZcEF4alItckU4RDkzQUxSV2NMWU9Vejh1WHhDRTVROU5YdzRIXzdELVREbTFOVE00WU9JWUVQZ013dHozbXpMVy1KRlI1TGfSAdQBQVVfeXFMUHVtRnpTR3VrMHl4YU9DcXdBS0hsM3hRU3A1a3RJOVViMFlMS3hIU0hFZnNqZktNSzhGaTBwTlVnb2c4TmZoWTZlNHdpbHBIbWYtTEtCbkVlZTZjSkVfWEI1OXNRVTV0NHYyX2R6R19Xd3Iza0RXbElvX1VNOHk1c05vcmE1SE56RXFPcGtGcXlxS1dMX3FnckhzN0ZqcTZvZ3NmVGZwYklwMmFHY1ZuSDU5Szh2a1FHY3ByR0JaMkM5LUdmUG5xcjZOM2tJeWFxNVhZNjE?oc=5"
-    }
-   ],
-   "cidade": "Natal"
-  },
-  {
-   "id": "cd784509a8cb",
-   "titulo": "APLB convoca professores de Feira para protesto e cobra reformulação do Plano de Carreira",
-   "tipo": "convocacao",
-   "uf": "BA",
-   "publicadoEm": "2026-12-15T17:58:08.000Z",
-   "fonte": {
-    "nome": "Blog do Velame",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcnFtd25RbmtfbTd4ZVFhQkpNTnI4SW5TWTRiSFdWLUphZk43dzd0dU54NWRYUTNESzRURzJLUW5kR0c0Nms1QmhIemE4a3I3Y1lQQnR2Q0FMSzJhQlhYUk93czh2ejIyLTNtUVd0X1RPU0ZqV0s1V1VwVnpzdlN4ZktIMExhUVZJMWp5eURzakZmRmVtVEFTUzNrNEJQV2wtakpBN1F0V1VwQ3ZpYzRSNUVXWV9ySGV4TWMw?oc=5"
-   }
   }
  ]
 }
