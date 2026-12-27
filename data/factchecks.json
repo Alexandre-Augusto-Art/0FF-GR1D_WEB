@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T22:10:00.699Z",
+ "updatedAt": "2026-12-27T22:31:05.910Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -14,7 +14,7 @@
   {
    "name": "Boatos.org",
    "ok": true,
-   "count": 19
+   "count": 21
   },
   {
    "name": "E-farsas",
@@ -33,6 +33,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Deepfake do Papa Leão XIV promove sete orações secretas para enganar fiéis e vender conteúdo",
+   "link": "https://www.boatos.org/religiao/papa-leao-xiv-revelou-sete-oracoes-secretas-capazes-de-realizar-milagres.html",
+   "source": "Boatos.org",
+   "date": "2026-12-27T16:15:47.000Z",
+   "rating": "FEITO COM IA",
+   "summary": "Boatos.org Boato – O Papa Leão XIV revelou sete orações secretas capazes de quebrar maldições, afastar inimigos e realizar milagres. O material pode ser adquirido por meio de um link divulgado nas redes sociais. Análise Um vídeo publicado no TikTok utiliza a imagem e a voz do…"
+  },
+  {
+   "title": "Vídeo que mostra marido flagrado com amante durante ceia de Natal é encenação",
+   "link": "https://www.boatos.org/brasil/marido-deixa-esposa-e-filha-em-casa-para-passar-ceia-de-natal-com-a-amante.html",
+   "source": "Boatos.org",
+   "date": "2026-12-27T16:14:38.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Boatos.org Boato – Um homem deixou a esposa e a filha esperando em casa para passar a ceia de Natal com a amante, mas acabou sendo surpreendido pela mulher. Análise Um vídeo que circula nas redes sociais mostra uma mulher surpreendendo o marido durante uma confraternização de…"
+  },
   {
    "title": "Mensagem que ameaça cancelar linha telefônica e cobra pagamento em site externo é golpe",
    "link": "https://www.boatos.org/tecnologia/mensagem-enviada-pelo-whatsapp-promete-evitar-o-cancelamento-da-linha-da-vivo-claro-e-tim-mediante-pagamento-em-site-externo.html",
