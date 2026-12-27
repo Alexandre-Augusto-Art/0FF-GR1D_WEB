@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T22:26:18.762Z",
+ "updatedAt": "2026-12-27T16:11:49.567Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -20,26 +20,26 @@
   },
   {
    "busca": "AC",
-   "ok": true,
-   "manchetes": 45,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "AL",
-   "ok": true,
-   "manchetes": 56,
-   "atos": 2
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 35,
+   "manchetes": 34,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 48,
    "atos": 1
   },
   {
@@ -50,38 +50,38 @@
   },
   {
    "busca": "CE",
-   "ok": true,
-   "manchetes": 61,
-   "atos": 1
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 38,
+   "manchetes": 40,
    "atos": 0
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 35,
+   "manchetes": 31,
    "atos": 0
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 40,
    "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 60,
    "atos": 0
   },
   {
@@ -93,26 +93,26 @@
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 58,
+   "manchetes": 59,
    "atos": 0
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 58,
+   "manchetes": 59,
    "atos": 0
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 51,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 57,
-   "atos": 4
+   "manchetes": 60,
+   "atos": 1
   },
   {
    "busca": "PE",
@@ -123,80 +123,80 @@
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 53,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 63,
    "atos": 1
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 66,
    "atos": 1
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 63,
    "atos": 1
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 46,
    "atos": 0
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 37,
+   "manchetes": 32,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 65,
    "atos": 0
   },
   {
    "busca": "SP",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 68,
+   "atos": 1
   },
   {
    "busca": "SE",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 52,
+   "atos": 1
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 51,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
    "manchetes": 52,
-   "atos": 1
+   "atos": 0
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 48,
-   "atos": 3
+   "manchetes": 51,
+   "atos": 0
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 62,
-   "atos": 3
+   "manchetes": 60,
+   "atos": 0
   },
   {
    "busca": "pautas",
@@ -302,49 +302,15 @@
    }
   },
   {
-   "id": "9ff09288c686",
-   "titulo": "‘Queremos deitar sem medo de despejo’: comunidade Irmã Dorothy marcha por reforma agrária no Paraná",
+   "id": "6eba1dcce960",
+   "titulo": "Comunidade Irmã Dorothy marcha no PR por terra e contra despejo",
    "tipo": "cobertura",
    "uf": "PR",
-   "publicadoEm": "2026-12-23T20:53:00.000Z",
+   "publicadoEm": "2026-12-24T09:09:29.000Z",
    "fonte": {
-    "nome": "Brasil de Fato",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeUdiellsWG5rT0NUV0FZTzdONHZ0WVV2NGVMZnA1VnZmVzdEYmhZamdTR2FzV25NcVhHYU5yN0ZBVWI2SHJESEZHN0ltYnZVeXd0Y0dXOEhZT0k4UmV3aDdkUGtqRE9yTHQzRHV2RldQQno4N0NJeDhJQVpQT25uaVRwMEs2MndGUi02cjU0THFTaXJWWXBGVDdBMjBMalltd05zRlBuc0FsN2FYdUtJdGxOS0ZLN1lCX2NLdUdad3dQS25KeXgwNDZyN1ozZk1aeUtRdkNLYw?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "bra1.com.br",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeG10SUtCcmRuSTNNT1V2aGRYV1NlWEo3Yl9zRW5qdDd0dUtZYzlXVUZYcHRucW1NTWVrZ01GQkhDeGJhNHktUmE0OWJubllUelRjbWJ0RlZ1dFBUVm1SLTNta0xQX1RwY3BYWEdHUlhXODdpWEhyYzUtbUIwN2dfcnlQV3MwSXR1WVFBM25aLVhlSng2c1ZLWDdoYzIzdnFMR1BtR3haRTFfZw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "9b08a3fd9a8c",
-   "titulo": "Trabalhadores do GHC protestam contra mudanças nas escalas e cobram jornada de 30 horas",
-   "tipo": "cobertura",
-   "uf": "RS",
-   "publicadoEm": "2026-12-23T16:48:00.000Z",
-   "fonte": {
-    "nome": "Sul 21",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSW1SXzRvTjZZczFYcDFTQ0x3cGRUd2dVTUg3STh5ZWJmb25penFFVEZDOUZaWXJOTElsV09xaXhBVXdfMGVPR2xUX0pCRk5CVVpIdUxuZXZmSVBWekdxNGhNcU9iaDhIa3JmQmpDOFhPdk1uRHdXRWVRV1JQNzlpMnhCeVhscmhHN0IxZ0staW85MmZEenFNeVlOUjBiT1lOX0NHVTFocWwxZXN5UWJfcVNqOXFrSWVVdjY3VUFnbk5COFhOaVRQQjZ0M3U?oc=5"
+    "nome": "bra1.com.br",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeG10SUtCcmRuSTNNT1V2aGRYV1NlWEo3Yl9zRW5qdDd0dUtZYzlXVUZYcHRucW1NTWVrZ01GQkhDeGJhNHktUmE0OWJubllUelRjbWJ0RlZ1dFBUVm1SLTNta0xQX1RwY3BYWEdHUlhXODdpWEhyYzUtbUIwN2dfcnlQV3MwSXR1WVFBM25aLVhlSng2c1ZLWDdoYzIzdnFMR1BtR3haRTFfZw?oc=5"
    }
-  },
-  {
-   "id": "14f2e90c1d21",
-   "titulo": "Comunidade do MST com mais de 20 anos de luta faz marcha para cobrar efetivação da Reforma Agrária, no Paraná",
-   "tipo": "cobertura",
-   "uf": "PR",
-   "publicadoEm": "2026-12-23T13:35:06.000Z",
-   "fonte": {
-    "nome": "mst.org.br",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSmhjMS1lbWx0aVF6endEYm43aXZnNWJkUlIxaVVhZ3MzSGQ3amFCVk1kSXAzODFZZ1hJaVF1bVZjLVV4SkJoSmxmX2xQdG9NZm9wOW45SlduSUhnSTgxMEJibjhUMzMzX0xQS1kzZG43SkVzdno5SVpRWHIzYkM0eWxjSHF5Zk5rcTJNRHhfcmVfQUpTUnZ1TjE4Q3hyU1dLX29qOGNDOVVNcUZYaUNGczBlS0NBTFZrTmNUOEFZUWt3X0hpOWZSMjEzNTNjRzdMRi14Y01n?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Blog da Jornalista Luciana Pombo",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZXF6WEFTV1ZtdWE3NE1zek1KbnlLRzBuVHF3VzJjNmMwbnFGM0x6TXNKUUlJemFtbWpIRkw3aVEzamFxcjJ6QWdDQTNjdXBZR1RvZnRKR0hvMXloaFVnQzV3bFlXUTA3aEI1UWEyZEpKOHhhY1M0eFlVTHhneng2bTZ4YmhSblhFSlJGYXUtM3NSbkttWGVvTklMZmc2TUM4TFpuWUM4c3htVWY2SVhfVkx0a01EckQ4TnRDRld2LUtxQUlxQ2cwV1JIWjA3RVBRU0xZQVJreTBSamVIc1ZHeNIB3wFBVV95cUxPNWtmVjNLRTJxTVhDbURBenBQT09DZi1sMVF4eTBoYjZ2LTJyeWdLejBaNHdOWldNWWJkYXBYRU5JMXNKS1R3ZS1KY3AweG1adnVaQTh4amZ6bmxXWFo3WWZILWI5X1E5WWprOXFheUZvZi00ZEN0Z3pxZS1KeWFhbUVQUlhEVnpBaVdwRWFpcG14VHRfSURObnh5YlNlM3pyRHN2YnlrZGhGRURsTHdfaVVxNno2Vk1VS0hMYS0zeE1fc1FidF9mNGZ4S0lYZmw2ZjgxMGU0MUJoTTV5bk9r?oc=5"
-    }
-   ]
   },
   {
    "id": "30ab3f97fe4c",
@@ -436,67 +402,6 @@
     {
      "nome": "O Chefão da Notícia",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcGdCTERDUWo3UGctdE55YlppRlhzSkRYTURNT081Ykx5QWtYdXc1WVhRYzZoWjZfYVRzclVXSERZRlJ0ZDlUSXRRdHQ2MUpaS0xNVzV6cnBwZmxOVHNFa1pwRnZQZWc0LXJzU0dOVXJKZm5zT182aGJSdE8wS1JBQllzY0tDcDUtMU9jdTZCY0ZVUEpKdDhCUWxwX25ZbGxkWmhzeDFvaTJWOE0?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "d743ad69bcc6",
-   "titulo": "Sinteal convoca servidores para ato contra reforma da Previdência e cobra salários em Maceió",
-   "tipo": "convocacao",
-   "uf": "AL",
-   "publicadoEm": "2026-12-16T19:37:21.000Z",
-   "fonte": {
-    "nome": "082noticias.com",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWR3SjRzYTVIanhYNF83c3NHbjdaN2ZXV0pXZ0RVQjlxSDJ4bTRueXV0UVdMVFV6YURSdDRyVnBqX1JhTGYtVGc0SEFHa0tPV2JQbkpmMm4yWXJFUlVFRnNuMlJ6OV9CU0JXUENrVmduOVRuUUt2UENMNUcwajljMHV3LTVoVFhGcWtMeUlFbXZVQTRyb1UteUVsWlNWcTVqZWNYQWsxZFRrT1RWUzNIQWdaaG5tUVl6NEFmdVcwYkVvUQ?oc=5"
-   },
-   "cidade": "Maceió",
-   "outrasFontes": [
-    {
-     "nome": "CBN Maceió",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWDAzVWFBMFN0YVVFa1hlbnVTTWtaYW9OczRCaGp2cFZDSmZJSXZNbHZNWmt5RWM4dVYyd05tNmFTLWpKRExNYnJhUEFOc24xUnBZeHM0R0JNX09xV0lqcmJKUW9nRnhtSGJpa2c5TVRONFo5c3RhYmNSYmFRYi03VGs4RnR4M3EtYWR1aktmYzRwU29IbEhNMjlzSFp0VUZIVnRBWkI0OXFYU1Y2cEgyT0FWSEp0cnlaZ0dSV084eTJyMHlXNmhPNWI2bXp4cFFO?oc=5"
-    },
-    {
-     "nome": "Instagram",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XNTRsWU9QVmFoa1ZPVFFvM1ZwZzhfcWpUajZfQjdJOWtyUmNvQ21ZUFhoazRzQ2ZCQjVZVmZWSlFVQ1lfQTJjWEpid2I4ZktVbGFmYnZ3?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "cee3b9dcf1df",
-   "titulo": "Sindicato convoca protesto por falta de calendário do 13º no RN",
-   "tipo": "convocacao",
-   "uf": "RN",
-   "publicadoEm": "2026-12-16T13:56:34.000Z",
-   "fonte": {
-    "nome": "Portal do RN",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmV3TVM3d0ZSbHdVS3NpS1hJaXpQNElGRE1kNk5qR3BCbHlxUnlCNDdqREhUb016U0JpZHVROWlxU2VlY0xRLXdoc24yTXFyd0hib20zS2lOaEctZHA4SVA2OHU4Z2hUVFRsdWNKNDYyZmJjZjlLdG9fRmtycnQwTHZuYlhNVHB0XzBFZlp3LW8?oc=5"
-   }
-  },
-  {
-   "id": "75601fa1a89d",
-   "titulo": "Sindicato convoca protesto na Governadoria por definição do pagamento do 13º salário no RN",
-   "tipo": "convocacao",
-   "uf": "RN",
-   "publicadoEm": "2026-12-16T13:15:40.000Z",
-   "fonte": {
-    "nome": "Ponta Negra News",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSDg1VDRabHBzX05YOUtKUlVKMEVQYlFPS3pjYk03LXNXU2lVTXNOVTg1UFltVW9ua1VWRzJHSExWWWNXVUdjOURMTXh1U2xIUnpGQWZHbVZ1YUdwVUdwR0o3aUFBU25hWkVlck5CN0prTWpUR1N2VUV2RllHZ0RIYVBGTDI3aW04RUJFT0pCd2XSAZYBQVVfeXFMT1lMZVJxVFpwM1NLQ0lZdlNNV2pLZUlKVlUwN0Vac0c3NnJuRWtrSXdOVnR3OWdvZlFCeFdvMnhQNE12YW9vQWtCZk90MWdPMVM0aTlWNVBtMUdzSGZXRDY1T3BJR0I2ZjZUTjB6SUl5RDRQRzBSSERlSmhOaWVNcXdyTG50eV9sU0pZSlFJRTdYdzc4UmJn?oc=5"
-   }
-  },
-  {
-   "id": "65a9653849a2",
-   "titulo": "Sem data para o 13º, servidores do RN convocam ato em frente à Governadoria",
-   "tipo": "convocacao",
-   "uf": "RN",
-   "publicadoEm": "2026-12-16T11:58:39.000Z",
-   "fonte": {
-    "nome": "mossoró news",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQblRCSWNRdlV1TmZSc3NMSHN4dVRtbWp4Q2pNZkNoZFJIajBHX1pQeVdnSnFoMVNDX1F4X2VDM2xTRDBhbUtxT3FabXVPb0hqZTR3OTNPMmVZSWdmaTFDRWVvbjJhTDZQc2U1VENtbUQ2cG1ycHNiUUtxRUN6RjBEdnktbVltVjJUU2ZZUUNpWnpoU0RSSnVrN0tWRUV0V083UHNVMA?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "G1",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORkhma0cyckl6UDJwWVgxVEQ5emM2TzkxQlVZbmhQTlBXSElfVTNsUnFsdDkxTFJlVVlraHNFVXBRam5IX29YNGlhNHdaekVlbUo3MFNlSkxCTzQxZUVLQ1hPUG0wS1pVdzhPUnRmNWk4Q2dJa3dwMnBESWFTaHRSV3hpNDFYV19TbkYxb290QXNXU0Exb1JRcHo1U3RoZGtiN0JZc2RKTVpnVC12T0ZHazh2X0diWFVXbFHSAcgBQVVfeXFMUHlHZ2Zpd0FPTnJVNXcwWHpSNEVNZG1DZzc3Z2dVN0FXdHFSa2ttY1VVbGZvcW5aTzZWZzBFRWdWc0NWOWV2TVo1R2hRbnNKUWN3OTZGblNwMWZjdFRGdnNPamdDRWxzSWlyendnQ25Db0lPTWRNaEI0bk5PdHB6VzVSQ2ExRkZfM2dJZFI4aUdnNTRJMkhQSThUNXR2bWF2QjNhZmlyVkJsSWVDaW9pRnczeTF1dzBSVDI0Y0NZdzNBdHBfLUxoYkI?oc=5"
     }
    ]
   }
