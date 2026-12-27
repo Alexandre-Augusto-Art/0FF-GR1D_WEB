@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T16:11:49.567Z",
+ "updatedAt": "2026-12-27T22:40:09.603Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -20,164 +20,164 @@
   },
   {
    "busca": "AC",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
-  },
-  {
-   "busca": "AL",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
-  },
-  {
-   "busca": "AP",
-   "ok": true,
-   "manchetes": 34,
-   "atos": 0
-  },
-  {
-   "busca": "AM",
-   "ok": true,
-   "manchetes": 48,
-   "atos": 1
-  },
-  {
-   "busca": "BA",
-   "ok": true,
-   "manchetes": 64,
-   "atos": 0
-  },
-  {
-   "busca": "CE",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
-  },
-  {
-   "busca": "DF",
-   "ok": true,
-   "manchetes": 40,
-   "atos": 0
-  },
-  {
-   "busca": "ES",
-   "ok": true,
-   "manchetes": 31,
-   "atos": 0
-  },
-  {
-   "busca": "GO",
    "ok": true,
    "manchetes": 47,
    "atos": 0
   },
   {
-   "busca": "MA",
+   "busca": "AL",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 50,
    "atos": 0
   },
   {
-   "busca": "MT",
-   "ok": true,
-   "manchetes": 60,
-   "atos": 0
-  },
-  {
-   "busca": "MS",
-   "ok": true,
-   "manchetes": 57,
-   "atos": 0
-  },
-  {
-   "busca": "MG",
-   "ok": true,
-   "manchetes": 59,
-   "atos": 0
-  },
-  {
-   "busca": "PA",
-   "ok": true,
-   "manchetes": 59,
-   "atos": 0
-  },
-  {
-   "busca": "PB",
-   "ok": true,
-   "manchetes": 51,
-   "atos": 0
-  },
-  {
-   "busca": "PR",
-   "ok": true,
-   "manchetes": 60,
-   "atos": 1
-  },
-  {
-   "busca": "PE",
-   "ok": true,
-   "manchetes": 56,
-   "atos": 0
-  },
-  {
-   "busca": "PI",
-   "ok": true,
-   "manchetes": 53,
-   "atos": 0
-  },
-  {
-   "busca": "RJ",
-   "ok": true,
-   "manchetes": 63,
-   "atos": 1
-  },
-  {
-   "busca": "RN",
-   "ok": true,
-   "manchetes": 66,
-   "atos": 1
-  },
-  {
-   "busca": "RS",
-   "ok": true,
-   "manchetes": 63,
-   "atos": 1
-  },
-  {
-   "busca": "RO",
-   "ok": true,
-   "manchetes": 46,
-   "atos": 0
-  },
-  {
-   "busca": "RR",
+   "busca": "AP",
    "ok": true,
    "manchetes": 32,
    "atos": 0
   },
   {
-   "busca": "SC",
+   "busca": "AM",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 46,
+   "atos": 1
+  },
+  {
+   "busca": "BA",
+   "ok": true,
+   "manchetes": 67,
    "atos": 0
   },
   {
-   "busca": "SP",
+   "busca": "CE",
+   "ok": true,
+   "manchetes": 58,
+   "atos": 0
+  },
+  {
+   "busca": "DF",
+   "ok": true,
+   "manchetes": 41,
+   "atos": 0
+  },
+  {
+   "busca": "ES",
+   "ok": true,
+   "manchetes": 27,
+   "atos": 0
+  },
+  {
+   "busca": "GO",
+   "ok": true,
+   "manchetes": 45,
+   "atos": 0
+  },
+  {
+   "busca": "MA",
+   "ok": true,
+   "manchetes": 33,
+   "atos": 0
+  },
+  {
+   "busca": "MT",
+   "ok": true,
+   "manchetes": 59,
+   "atos": 0
+  },
+  {
+   "busca": "MS",
+   "ok": true,
+   "manchetes": 60,
+   "atos": 0
+  },
+  {
+   "busca": "MG",
+   "ok": true,
+   "manchetes": 62,
+   "atos": 0
+  },
+  {
+   "busca": "PA",
+   "ok": true,
+   "manchetes": 63,
+   "atos": 0
+  },
+  {
+   "busca": "PB",
+   "ok": true,
+   "manchetes": 50,
+   "atos": 0
+  },
+  {
+   "busca": "PR",
+   "ok": true,
+   "manchetes": 63,
+   "atos": 1
+  },
+  {
+   "busca": "PE",
+   "ok": true,
+   "manchetes": 57,
+   "atos": 0
+  },
+  {
+   "busca": "PI",
+   "ok": true,
+   "manchetes": 49,
+   "atos": 0
+  },
+  {
+   "busca": "RJ",
+   "ok": true,
+   "manchetes": 67,
+   "atos": 1
+  },
+  {
+   "busca": "RN",
    "ok": true,
    "manchetes": 68,
    "atos": 1
   },
   {
+   "busca": "RS",
+   "ok": true,
+   "manchetes": 55,
+   "atos": 1
+  },
+  {
+   "busca": "RO",
+   "ok": true,
+   "manchetes": 42,
+   "atos": 0
+  },
+  {
+   "busca": "RR",
+   "ok": true,
+   "manchetes": 29,
+   "atos": 0
+  },
+  {
+   "busca": "SC",
+   "ok": true,
+   "manchetes": 61,
+   "atos": 0
+  },
+  {
+   "busca": "SP",
+   "ok": true,
+   "manchetes": 65,
+   "atos": 1
+  },
+  {
    "busca": "SE",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 48,
    "atos": 1
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 48,
    "atos": 0
   },
   {
@@ -195,13 +195,13 @@
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 58,
    "atos": 0
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 61,
    "atos": 0
   }
  ],
