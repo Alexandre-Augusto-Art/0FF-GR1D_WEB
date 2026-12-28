@@ -1,10 +1,11 @@
 {
- "updatedAt": "2026-12-27T22:31:05.910Z",
+ "updatedAt": "2026-12-28T22:48:18.706Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 404"
   },
   {
    "name": "Agência Lupa",
@@ -33,6 +34,46 @@
   }
  ],
  "items": [
+  {
+   "title": "É #FAKE que vídeo de grupo resistindo a tanques foi gravado em Cuba após ataque dos EUA; cenas foram feitas no Líbano",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/28/e-fake-que-video-de-grupo-resistindo-a-tanques-foi-gravado-em-cuba-apos-ataque-dos-eua-cenas-foram-feitas-no-libano.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-28T17:50:06.000Z",
+   "rating": "FALSO",
+   "summary": "É #FAKE que vídeo de população resistindo a tanques foi gravado em Cuba após ataque dos EUA; cenas foram feitas no Líbano Reprodução Circula nas redes sociais um vídeo que mostra uma fileira de tanques blindados diante de manifestantes que bloqueiam uma estrada e colocam fogo…"
+  },
+  {
+   "title": "É falso que Beth Carvalho foi assassinada pela família e teve corpo exumado sete anos depois",
+   "link": "https://www.boatos.org/entretenimento/beth-carvalho-foi-assassinada-pela-familia-e-teve-corpo-exumado.html",
+   "source": "Boatos.org",
+   "date": "2026-12-28T17:42:43.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Beth Carvalho foi assassinada por um familiar em 2019, e o crime só foi descoberto sete anos depois, quando uma juíza determinou a exumação do corpo da cantora e um legista encontrou marcas de violência e vestígios de outra pessoa. Análise Um vídeo…"
+  },
+  {
+   "title": "Oferta do Robô do Pix que promete multiplicar depósitos e dinheiro é golpe",
+   "link": "https://www.boatos.org/tecnologia/robo-do-pix-e-um-aplicativo-que-garante-dinheiro-de-volta-apos-deposito.html",
+   "source": "Boatos.org",
+   "date": "2026-12-28T17:39:52.000Z",
+   "rating": "GOLPE",
+   "summary": "Boatos.org Boato – Um aplicativo chamado Robô do Pix garante dinheiro de volta após um depósito ou permite ganhar prêmios em sorteios na internet. Algumas ofertas prometem transferir até R$ 8 mil para quem enviar R$ 500. Análise Publicações que circulam nas redes sociais…"
+  },
+  {
+   "title": "É #FAKE que vídeo com fogo e destroços em avenida mostre ataque dos EUA a Cuba; cenas são de queda de avião na Filadélfia em 2025",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/28/e-fake-que-video-com-fogo-e-destrocos-em-avenida-mostre-ataque-dos-eua-a-cuba-cenas-sao-de-queda-de-aviao-na-filadelfia-em-2025.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-28T14:26:39.000Z",
+   "rating": "FALSO",
+   "summary": "É #FAKE que vídeo de destroços em avenida mostre ataque dos EUA a Cuba; cenas são de queda de avião em 2025 Reprodução Circula pelas redes sociais um vídeo que mostra fogo e destroços ao som de sirenes em uma avenida em área urbana, acompanhado de legenda que afirma que a…"
+  },
+  {
+   "title": "Gastos de campanhas com inteligência artificial disparam, mas transparência não acompanha",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/28/gastos-de-campanhas-com-inteligencia-artificial-disparam-mas-transparencia-nao-acompanha",
+   "source": "Agência Lupa",
+   "date": "2026-12-28T11:00:00.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Campanhas eleitorais gastaram mais de R$ 400 mil com empresas de IA em 2026, quase 900% a mais que em 2024. Ao menos 15 candidatos declararam gastos com empresas que vendem serviços de IA para campanhas eleitorais"
+  },
   {
    "title": "Deepfake do Papa Leão XIV promove sete orações secretas para enganar fiéis e vender conteúdo",
    "link": "https://www.boatos.org/religiao/papa-leao-xiv-revelou-sete-oracoes-secretas-capazes-de-realizar-milagres.html",
