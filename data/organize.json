@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T22:40:09.603Z",
+ "updatedAt": "2026-12-28T20:01:27.471Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -16,43 +16,43 @@
    "busca": "Esquerda nas Ruas",
    "ok": true,
    "manchetes": 1571,
-   "atos": 2
+   "atos": 1
   },
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 51,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 50,
-   "atos": 0
+   "manchetes": 52,
+   "atos": 1
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 32,
+   "manchetes": 28,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 46,
-   "atos": 1
+   "manchetes": 51,
+   "atos": 0
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 67,
+   "manchetes": 55,
    "atos": 0
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 58,
-   "atos": 0
+   "manchetes": 64,
+   "atos": 1
   },
   {
    "busca": "DF",
@@ -63,116 +63,116 @@
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 27,
+   "manchetes": 36,
    "atos": 0
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 33,
+   "manchetes": 36,
    "atos": 0
   },
   {
    "busca": "MT",
-   "ok": true,
-   "manchetes": 59,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "MS",
-   "ok": true,
-   "manchetes": 60,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "MG",
-   "ok": true,
-   "manchetes": 62,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "PA",
-   "ok": true,
-   "manchetes": 63,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "PB",
-   "ok": true,
-   "manchetes": 50,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 63,
-   "atos": 1
+   "manchetes": 60,
+   "atos": 0
   },
   {
    "busca": "PE",
-   "ok": true,
-   "manchetes": 57,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 38,
    "atos": 0
   },
   {
    "busca": "RJ",
-   "ok": true,
-   "manchetes": 67,
-   "atos": 1
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 68,
-   "atos": 1
+   "manchetes": 69,
+   "atos": 3
   },
   {
    "busca": "RS",
-   "ok": true,
-   "manchetes": 55,
-   "atos": 1
-  },
-  {
-   "busca": "RO",
-   "ok": true,
-   "manchetes": 42,
-   "atos": 0
-  },
-  {
-   "busca": "RR",
-   "ok": true,
-   "manchetes": 29,
-   "atos": 0
-  },
-  {
-   "busca": "SC",
    "ok": true,
    "manchetes": 61,
    "atos": 0
   },
   {
+   "busca": "RO",
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
+  },
+  {
+   "busca": "RR",
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
+  },
+  {
+   "busca": "SC",
+   "ok": true,
+   "manchetes": 62,
+   "atos": 0
+  },
+  {
    "busca": "SP",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 25,
    "atos": 1
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 48,
-   "atos": 1
+   "manchetes": 44,
+   "atos": 0
   },
   {
    "busca": "TO",
@@ -183,53 +183,41 @@
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 52,
-   "atos": 0
+   "manchetes": 61,
+   "atos": 2
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 51,
-   "atos": 0
+   "manchetes": 52,
+   "atos": 2
   },
   {
    "busca": "sindicatos",
-   "ok": true,
-   "manchetes": 58,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 58,
    "atos": 0
   }
  ],
  "eventos": [
   {
-   "id": "enr-api-bca7c8fc-14e2-4fcd-9d5f-2a3cea7cce56",
-   "titulo": "Consulta Pública Nacional Vozes das Mulheres para a CSW71 (até 27/12)",
+   "id": "bd1c5fdc2d22",
+   "titulo": "Ato em apoio a Cuba reúne PT e movimentos sociais em Brasília nesta segunda",
    "tipo": "convocacao",
-   "origem": "esquerda-nas-ruas",
-   "categoria": "ato",
    "uf": "DF",
-   "cidade": "Brasília",
-   "data": "2026-12-27",
-   "publicadoEm": "2026-12-01T11:06:57.456Z",
+   "publicadoEm": "2026-12-28T19:41:00.000Z",
    "fonte": {
-    "nome": "Esquerda nas Ruas",
-    "url": "https://esquerda-nas-ruas.com.br/atos/2026-12-27-brasilia-df-online-plataforma-brasil-participativo/"
+    "nome": "Agenda do Poder",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOclA3N2JucGt5eXBGeFUzanJYRWZZSjdSWTQ0VUI0d09ub0JUbm9ZS25Za2ZGc2VCT0lsWDFKRWs5OEhrTzdjY2xDWTZJRUxvWFhqbGRKNzNiS3U0SkdobzYxQzByWjYyRHdrei1rQmxQY3JmZmZqYVB3OTZ6UEVoeDlWbGpyWWtLMm42WnlkNmxyMThZWGJ4UU4zMTllcDR3LWNteFhSc2c?oc=5"
    },
-   "local": "Online – plataforma Brasil Participativo",
-   "endereco": "Online – plataforma Brasil Participativo",
-   "online": true,
-   "notas": "Consulta pública do Ministério das Mulheres, aberta de 27/11 a 27/12, para reunir propostas da sociedade para a participação brasileira na 71ª Sessão da Comissão sobre a Situação da Mulher da ONU: igualdade de gênero, autonomia econômica, justiça climática, participação política e enfrentamento à violência. De 30/11 a 04/12 há diálogos temáticos virtuais. Data cadastrada = prazo final.",
-   "outrasFontes": [
-    {
-     "nome": "Post do Ministério das Mulheres",
-     "url": "https://www.instagram.com/p/DgQT19wPrrH/"
-    }
-   ]
+   "cidade": "Brasília",
+   "data": "2026-12-28"
   },
   {
    "id": "enr-api-ec0fdf23-e5d3-4939-8710-51cda4eeb715",
@@ -268,6 +256,83 @@
    "data": "2027-01-12"
   },
   {
+   "id": "b89ec72d3b06",
+   "titulo": "PT e movimentos sociais convocam ato em solidariedade a Cuba em Brasília",
+   "tipo": "convocacao",
+   "uf": "DF",
+   "publicadoEm": "2026-12-28T19:27:00.000Z",
+   "fonte": {
+    "nome": "Metrópoles",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQemdRM2xUZm9fSHd3Y3JmVzRRNGR6VllxaEV0MzRha3M2QW0wMXZHQmhIRlhqeTZsajZfRE50OVFmSVlGYnhCNXVGNnBaVVB1YjhkbFdFREExX1pwSUtGcVdBbEc5ZlZBS19NV3R3ZGhIUVNHbGdmQlowR29NVXJ1X09ySi1hLW53Q2N1MmF0bE8xMHIxbGFSNDNLM0lSZVdmRV9LYlo2VWF2OEUxSVc2eGVQZHAzaWhyRl9VRnlXTHo?oc=5"
+   },
+   "cidade": "Brasília"
+  },
+  {
+   "id": "8bdfffcc234a",
+   "titulo": "Militantes do PCB realizam protesto e bloqueiam parcialmente via em São Paulo",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-28T16:43:10.000Z",
+   "fonte": {
+    "nome": "Portal VV8",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLUtXZ20yV3NDWExLV1hCMGRMcVpXSnhSQlg4amkwZTl4NTZvM2xnckpZNG82RWtfRWZrNFBDSFZxT01KUDIzVEd3aW1Ba1Zndy1yQ2xMT0RNb0FSdEN2Y2Q0V01wVEdCbHBCNVY4VnVDbnZ3eThmVWxNdnFoV2JHS1o1c0RLTmhNaFJhczNIbjZtVllYaUhHNS1vT09yWW1FQnZucTdRdC1KSWtaX1hlQ3ZGWC1jNjQ?oc=5"
+   },
+   "cidade": "São Paulo"
+  },
+  {
+   "id": "c88ad5cd9527",
+   "titulo": "Trabalhadores da higienização de hospitais estaduais fazem protesto em Natal por pagamento do 13º salário",
+   "tipo": "cobertura",
+   "uf": "RN",
+   "publicadoEm": "2026-12-28T13:28:00.000Z",
+   "fonte": {
+    "nome": "Portal da Tropical",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUlcxeEZCQ1Z3LXdmX1F1aWVpODFsZUVrT2VjNkhGWS1wZDh1QWhYVGpxRVljRDlSSGMwMHd0cXk4dnZYcjYzNDFRVmNUWlByTHVGRmlkeE1SbEV6dldUNkFBQktMLURnRUplb3FJbTY0dzEtZWdFU0E1Zk1rbnczZlBQN1dzT1RUb1F3eDVYTE9NZTVHeFZZdEtlYW12ajVELVdSVV96R0dsdFpFZEF6dTJtelFoR0FYQWVkMDQ3Q1BxdjJhem1SbmI0SUUybE5OTG5KalU2dlZLQQ?oc=5"
+   },
+   "cidade": "Natal"
+  },
+  {
+   "id": "3a0ab8773794",
+   "titulo": "Movimentos populares convocam atos em solidariedade a Cuba em todo o país; veja a agenda",
+   "tipo": "convocacao",
+   "uf": "BR",
+   "publicadoEm": "2026-12-28T13:27:00.000Z",
+   "fonte": {
+    "nome": "Brasil de Fato",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeWdKNWpqNUdKT3NVSkNiZ0pWZUg1Z1F6QzBhd1lBRnBFalE4ODdPYlJmaldXdm4xZnE0NmItdmRtTHNOc2E0UXMxcWFtZ0VYdG1fUlNTWkZEbEhoSUkzM2VaY25uV2lBSU9EbDJKOUZDVTNRcmFJSU54TVU0aUFTS1lZM2pRMFV4Xzh3bVpKQ1RWWkFfU1JQaUZVN29ON2tid0xBQXFtWUlFRWhzUVYxc0NmWm1QTEhaRk04MjFGX1E1bGFXbVFkZFdhaw?oc=5"
+   }
+  },
+  {
+   "id": "dc83d96b6872",
+   "titulo": "Trabalhadores da saúde fazem protesto em frente ao Hospital Walfredo Gurgel, em Natal",
+   "tipo": "cobertura",
+   "uf": "RN",
+   "publicadoEm": "2026-12-28T12:25:37.000Z",
+   "fonte": {
+    "nome": "Ponta Negra News",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbnFZWDJuRlJOcFIwZ1VCa0JkS3Zja0JGWE53azNkRVVrTVBOaXVzRDVVX1hRZ3NNZDluQnEwUmM4TGdaVDl0cGV3b05pR3RUR1B2TFdHOElfUm15ZUdIVG1kUFZvY1NlRE05bERFdWRWTS1KVkFlWllPY0x6T3BPeVFuUjdNQU9lVE1yZWt3VzF4OFnSAZgBQVVfeXFMTmN6Y2JPWUc3NkNrTjFnTExnNFFEdllRVmF3OE5oY0VSbWhFMklyaEJiUENGM2NuU0lDN1Vqck5TX05OcGJiU0ItZlFYay1Fb21tbVJVSk9YLVdJcUFsa3lHa21BY0tXenZvX3h3UkxPZVNQMXRlRjNWc0lScUFLaXhSOGRFM29UQVExeDducDdRaWtPYmNudG8?oc=5"
+   },
+   "cidade": "Natal",
+   "outrasFontes": [
+    {
+     "nome": "Blog de Daltro Emerenciano",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX2pEZk9pazVQb05vM1lBY1IzY3NCd2xtUmlmaU9qei1FcUs2SjhzRktETTZzMGlBMmdTaEwyRjRfbVhhQmNZSlhsMmRRamphenNOMXp1dmJlZnVidnkzd0RvVGY4cEJLZG1mVHZfS05DUEFVSUNDZ0t2YzkxMHdkSF9yNzh1WTc0aERGVmp2Uk5CUXpPS1AxaXdoQ0o2MzNwUFQydFRXV3JPRFN5T2FRR1Q1LXJ0N2xHOWFwQWdSQWZoWjJ4a09MM0lxbw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "915a7d06e65f",
+   "titulo": "Movimento convoca ato na Ponta Verde após violência contra mulheres na noite de Natal",
+   "tipo": "convocacao",
+   "uf": "RN",
+   "publicadoEm": "2026-12-28T11:09:04.000Z",
+   "fonte": {
+    "nome": "GazetaWeb",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdVpvWWR0NFY1QlItWEpaVVpuWDNpOGQ4WTZqT3ptUVRBT3NsVkdYb1RVaTVhLUZUd2sySXp3V2xfanRsVVJXWjc0bDdxblZXS3pEcEk3X1ZQdkR6eWtRRzVsOXlvN1pKWkpIMEJJZWluTkFPQU5jRVhJMnhLTGpobi1BaF9vME1EWmxTZzU3RXVJdVlWTk9JcHVkaFlHV0ZodnUxWjAyY1pjb1lQOEotbFh6dWQzUldONjdZU1pXNUVMeTg4a3p0d0tYemxIY2fSAdcBQVVfeXFMTkVtRW9DdHhrcFFQUXl4amJ4RjlaaGJIbE9VUTFKMmRFd1VXamlJeVY0X2Y2S0xfdFFxTU9YZG5BbTBjakRpTkI3bWNYeUh4bTRiME5zVl9WdlprTF82NFY5aktlZDdOUGJmc25TZUtBSXVQQ2hmX1BGZWJ6cXkwd3FWRlFCVUVnSkczbVhQMW5YOUtJN2dySExuWVctY1dLZVVzOWpjamlocHhsRjY1RzcwUmJzZllNVHQ4anFhNkdkb2pTLWJtS2dJSFJVaS1NLW5uejItRFE?oc=5"
+   },
+   "cidade": "Natal"
+  },
+  {
    "id": "3c70882d4fc0",
    "titulo": "Marcha internacional contra o genocídio é realizada em Salvador",
    "tipo": "cobertura",
@@ -278,39 +343,6 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjZ2NllfdmlqSnB1R1VOTXpLMFM2T1d2Nzhkcjl2ak5KUlFZUW0xZ0QtZmU2U09VQkRzS2pyN3cwcGVxU0tfVDV1bGVXczg4Q2hMMFlEVGpPVU1JVG10SnhxX3BCNC1VSlhkWG5jMEZ1MHZvVUtNa2ZNWmM1bVRzTWhsd0RfWHhMeEVwSDFxdU5Qck11ZGNncDl1MGVmNk54aFE0RDd6RzN6RDJy?oc=5"
    },
    "cidade": "Salvador"
-  },
-  {
-   "id": "d91e25fb24c4",
-   "titulo": "Motoristas por aplicativo anunciam protesto contra IPVA e cobram isenção no Amazonas",
-   "tipo": "cobertura",
-   "uf": "AM",
-   "publicadoEm": "2026-12-24T18:25:00.000Z",
-   "fonte": {
-    "nome": "Amazonas1",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaXE0R3VoYkt0TGJGZ0FZU2VXMU9IZG9IaVg3MzBNNm1NTmNhckVGdGNod3JjR1ZpdFJ1LVRkd2cwbHdzTlNqR2t0XzEtRzZ2N2FwVjUyc3ZBMjlxU3VoOVNISGhzUnMwNXVBVlVZVWI1dWtvWjlSOHpKaTZWQUVlNmNMSk85aGNPdEMzZGdrVHJoM3FhZ0V6X3IzdkVtdnhoNEdmU0RoMmZFZE5oa19n?oc=5"
-   }
-  },
-  {
-   "id": "ec09f770df86",
-   "titulo": "Operários da obra da BYD encontrados no interior de Sergipe após protesto fecham acordo e voltam à China",
-   "tipo": "cobertura",
-   "uf": "SE",
-   "publicadoEm": "2026-12-24T13:00:03.000Z",
-   "fonte": {
-    "nome": "Notícias Automotivas",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUk5TlFvQmpndGwtSl9NQ0NaTTRhQXhtVl90RHJaeHhHdGs0eHlUQ1h3WE15RnJWa0pqUUdFZmZTVjV5cFJ2REprelh5QXBqcnN5OVBiNHE1QzByR1N0VG9YSk5QZ0Z6QWMzbnpjaWlwbTVaWFA5WDRMa2h0eERrc2w1cHZieXFpSFc5NEdXMA?oc=5"
-   }
-  },
-  {
-   "id": "6eba1dcce960",
-   "titulo": "Comunidade Irmã Dorothy marcha no PR por terra e contra despejo",
-   "tipo": "cobertura",
-   "uf": "PR",
-   "publicadoEm": "2026-12-24T09:09:29.000Z",
-   "fonte": {
-    "nome": "bra1.com.br",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeG10SUtCcmRuSTNNT1V2aGRYV1NlWEo3Yl9zRW5qdDd0dUtZYzlXVUZYcHRucW1NTWVrZ01GQkhDeGJhNHktUmE0OWJubllUelRjbWJ0RlZ1dFBUVm1SLTNta0xQX1RwY3BYWEdHUlhXODdpWEhyYzUtbUIwN2dfcnlQV3MwSXR1WVFBM25aLVhlSng2c1ZLWDdoYzIzdnFMR1BtR3haRTFfZw?oc=5"
-   }
   },
   {
    "id": "30ab3f97fe4c",
@@ -329,81 +361,6 @@
     }
    ],
    "cidade": "Natal"
-  },
-  {
-   "id": "bd2cb952bcf5",
-   "titulo": "PROTESTO: Movimentos sociais planejam atos em supermercados de Natal por doação de cestas básicas e congelamento de preços",
-   "tipo": "convocacao",
-   "uf": "RN",
-   "publicadoEm": "2026-12-17T18:28:05.000Z",
-   "fonte": {
-    "nome": "Blog do BG",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZDc5NkEtWGhrSzMxTHBhYkVKdXIxTGI0VFpYYlZuNVNFRmFGVXNKSEh2eXZHTE9yb1NFekRBWW5RRG5jMVJ2SUN1MWhUNDBMN0JzUnl3elV2eTFzQ1ViMUZ5SXc3YzdpZ05FMjVYTWJuajYxTU5FQXlrWmh5djlSRDJlamRqcFFFNzVMbVlXY2RKdVpBNU5lRmstQmttWjdnSndPcGp1aUlJdlJBWkVTQmk1VkhORDl1ZkZ5NXpZN085dW83eFhoQVpKeWJqemVZRGp6OGMwNTRBNi0zOVE3S3VuX1A?oc=5"
-   },
-   "cidade": "Natal"
-  },
-  {
-   "id": "99ddd04d0a08",
-   "titulo": "Apeoesp convoca manifestação contra demissões de professores e cobrança do piso salarial em São Paulo",
-   "tipo": "convocacao",
-   "uf": "SP",
-   "publicadoEm": "2026-12-17T15:35:34.000Z",
-   "fonte": {
-    "nome": "TVT News",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTWlJXzBGZG5WN0x2QTl6eVdWNWNVNWhXMEplZkFlTkhhdDZVaEk3U3RUM0tCOTVyRWtQZF9LbDNOQnQ1bTF2bWlnLThkXzJmcWdHcV9naXpNSGdFY1IwdkFCNzhBd1Z3aXJSakZYcUxQa0p2ZzVSUEZRamE2Wk1mMw?oc=5"
-   },
-   "cidade": "São Paulo"
-  },
-  {
-   "id": "e681bd302832",
-   "titulo": "Médicos farão protesto em Manaus para alertar sobre precarização",
-   "tipo": "convocacao",
-   "uf": "AM",
-   "publicadoEm": "2026-12-17T13:10:00.000Z",
-   "fonte": {
-    "nome": "amazonas atual",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0xPREJBRnhBaEp6eENkbTIwVFBDYTdzWjBaWXh1MW1hUGladEk1UUg0VlJrbDFVQ0JRdTMzRWFpc2phdUVwMkJidVl3UG15alloaVhpTU5xTmpqdmFjcEVZM2FaYmZCWVl4eHBCbTRNY0c4cG9VODQxckxHT2ZKYURCN0ZGRk9pdWYyRF9wRVZpa2E0a01UYWtGV184dw?oc=5"
-   },
-   "cidade": "Manaus",
-   "outrasFontes": [
-    {
-     "nome": "Amazonas1",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdWNiUlVFUV9SZ2J4RlVEai1oTVNGU1FGWkk2VFpUVlNwMm80Y1dnSGpMc195bmFFUjBiZHJJRERoWDgtVV9Db001ZmRzQ1FPektZcVl4ZWE0c0IxYXk5blZzTVBWVENqTkJ1ZV9ydEVnNFNtUG1GOHE0ZG1UVUJMRVRMMi14YWhvLXoySTBVT3V4b0dHNUtzX3VKb3pmRGc?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "54877866b32b",
-   "titulo": "PT prepara ato com Lula para receber Boulos, Erika Hilton e parlamentares do PSOL; veja nomes",
-   "tipo": "convocacao",
-   "uf": "BR",
-   "publicadoEm": "2026-12-17T12:36:46.000Z",
-   "fonte": {
-    "nome": "Acesse Política",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU1FFQmh1ZWY4ekxCYWZsZWxmSjdxTmZVRTlPNVRaS0F5N0ZpVmZCbXFtR1VaSkpxUmg4dUFSZG9DVDF0NFhCemZ0Ni1QZU83MHRpQWZTQ3RybDdrV3ByWlBtbXctbS02LW9nRVJHdGJuLU5ScjFQWDZXeW15Z2hTVk5OQXhweGlHSExPaUdHd0R1QjNNa1dCRkRFTW5uTTZSdEU2UE5sUGVhU0dVbDJkWDJ4SVNrYnhJMXlWQXJJWXhVRm5OeXBUVEJ3bmlDQmdVYlE?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Revista Oeste",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWl9SSkgwZDJJekFpWHU0NXRYMTN3VHctSlVMX3pzZzVBSjZDdHB2ZTFiT3BRa3RyWkxEOHFOcjNfZ2pKSGttM0p6cFU1Ti1KUUlzVzZGQ3ZueU5nYlNDVHNxanZ3T3ZfOFdGZkhvcWQ1UlRiNDV3OHNtV2I4cTVmMEQ3ZGFuOGhBcW5DbHpaQkVNbUVHdjYw?oc=5"
-    },
-    {
-     "nome": "CartaCapital",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa2ZPMFJ2VWw2SVN2UVRNRUd3LXlWdzBwWERUUjNkWnVINFpJOGtlX1V1TFdpOHZTREtCZ3lSZ0xxSVh1RUtPUG50MFByRTJ4YmNRbGJJam5oVk9pYUdrcEZsa1lBc0FjaXl0TnNmN0xZVFNvWTZGeEN5cEt3aHU1LS1pYTZDNTBVcHJraHl6U0RudjlTN1hEY0QxUQ?oc=5"
-    },
-    {
-     "nome": "Poder360",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmFpUkJpTDNIRjUtRFRRdUdCVGFDSUtVS2NVMWIzcUJxVFdpWDlSdE13czNmSno2X29XdlVXd18wYUY5Y3FkQ1pqSkh3NG04bG9VUUtseEtxb05ZNi1ha3U1LURMeVBKdWtmNTN1bnhaZ3BtbHZ1c0pqNFJGQS1qTzltXy1EbTV3LWRKd0dHNTdmLU4zNXdYS3VTZzNGcF9FdFZkd2podWxvWm5rYVcyaVV3?oc=5"
-    },
-    {
-     "nome": "Diário da Manhã",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUc5ZmxPSDdkSjVSd1FfakkyaEVPYThoSVc5RVRsODg3QlpPOVJQNjcwNnpZWmVGSHJUWHJNRDhJS2lORG5FcjkzV0V5VXpyTkRjNTFSWkhUN21ZNjFCQ0VZQ045MDlBOEdGWHcwd2kyOVVLSVRINzVsNHVZODNESFFndkVxb2xCNjRrOGExQjM2T3hmYlNweFZUZFNud25QMXM0ZQ?oc=5"
-    },
-    {
-     "nome": "O Chefão da Notícia",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcGdCTERDUWo3UGctdE55YlppRlhzSkRYTURNT081Ykx5QWtYdXc1WVhRYzZoWjZfYVRzclVXSERZRlJ0ZDlUSXRRdHQ2MUpaS0xNVzV6cnBwZmxOVHNFa1pwRnZQZWc0LXJzU0dOVXJKZm5zT182aGJSdE8wS1JBQllzY0tDcDUtMU9jdTZCY0ZVUEpKdDhCUWxwX25ZbGxkWmhzeDFvaTJWOE0?oc=5"
-    }
-   ]
   }
  ]
 }
