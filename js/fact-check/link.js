@@ -1,4 +1,4 @@
-/* DEDSEC - Fact Check: análise de links
+/* 0FF GR1D - Fact Check: análise de links
  *
  * Olha só o ENDEREÇO: o site nunca é aberto nem baixado, e nada sai do aparelho.
  * Funções puras, sem DOM: o navegador usa window.FactCheckLink e os testes usam require().

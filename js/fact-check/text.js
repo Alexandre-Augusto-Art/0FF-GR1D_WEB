@@ -1,4 +1,4 @@
-/* DEDSEC - Fact Check: mensagens (WhatsApp, Telegram...) e base de checagens
+/* 0FF GR1D - Fact Check: mensagens (WhatsApp, Telegram...) e base de checagens
  *
  * analyzeMessage: procura padrões de boato e de golpe no texto colado.
  * matchFactchecks: procura checagens parecidas em data/factchecks.json (busca por palavras;

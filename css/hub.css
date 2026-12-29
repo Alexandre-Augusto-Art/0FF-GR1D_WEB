@@ -1,4 +1,4 @@
-/* ===== HOME (body.hub): tela de apps, como o app do DedSec no Watch Dogs 2 =====
+/* ===== HOME (body.hub): tela de apps, inspirada no celular do Watch Dogs 2 =====
    Topo com a caveira pontilhada e grade de apps. Os desenhos vêm de js/arte.js. */
 
 .hub {
@@ -29,21 +29,43 @@
 .hub .main-container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 1rem 1.25rem 2.5rem; flex: 1; }
 .hub .notify-cta { margin-bottom: 1.4rem; }
 
+/* ---------- título de cada seção ---------- */
+.hub-section, .tile {
+  /* roxo = ferramentas */
+  --cat: #8a2fc9; --cat-claro: #cf9bff; --cat-escuro: #7420ad;
+}
+/* laranja = entretenimento */
+.hub-section--play, .tile--play { --cat: #d2620f; --cat-claro: #ffa35c; --cat-escuro: #a34500; }
+
+.hub-section {
+  display: flex; align-items: center; gap: 0.8rem;
+  background: #141414;
+  border: solid var(--cat); border-width: 3px 0;
+  padding: 0.4rem 0.9rem;
+  margin: 0 0 1.1rem;
+  scroll-margin-top: 1rem;
+}
+.hub-grid + .hub-section { margin-top: 2.2rem; }
+.hub-section-ico {
+  width: 34px; height: 34px; flex: none; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--cat); color: #fff;
+  font: 700 0.95rem 'Oswald', sans-serif;
+}
+.hub-section h2 { font: 700 1.9rem/1.2 'Oswald', sans-serif; color: #fff; text-transform: uppercase; }
+.hub-section-tag { margin-left: auto; font: 400 1.3rem 'VT323', monospace; color: var(--cat-claro); white-space: nowrap; }
+
 /* ---------- grade de apps ---------- */
 .hub-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 
 .tile {
   --c: #ffffff;
-  /* roxo = ferramenta */
-  --cat: #8a2fc9; --cat-claro: #cf9bff; --cat-escuro: #7420ad;
   position: relative;
   display: flex; flex-direction: column;
   background: #3a3a3a; border: 3px solid #4a4a4a;
   color: #fff; text-decoration: none;
   font-family: Arial, Helvetica, sans-serif;
 }
-/* laranja = entretenimento */
-.tile--play { --cat: #d2620f; --cat-claro: #ffa35c; --cat-escuro: #a34500; }
 
 .tile-art {
   position: relative; display: grid; place-items: center;
@@ -60,9 +82,9 @@
 
 .tile-label { display: flex; align-items: stretch; min-height: 52px; flex: 1; }
 .tile-ico { flex: none; width: 44px; display: grid; place-items: center; background: var(--cat); }
-.tile-ico svg { width: 26px; height: 26px; fill: #fff; }
+.tile-ico svg { width: 26px; height: 26px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: square; stroke-linejoin: miter; }
 .tile-text { padding: 7px 10px; min-width: 0; line-height: 1.15; }
-.tile-cat { display: block; font-size: 0.75rem; color: var(--cat-claro); margin-bottom: 2px; }
+.tile-sub { display: block; font-size: 0.8rem; color: var(--cat-claro); margin-top: 3px; }
 .tile-title { display: block; font-size: 1.05rem; overflow-wrap: anywhere; }
 
 .tile-badge {
@@ -75,7 +97,7 @@
 /* app selecionado: etiqueta branca, como no jogo */
 .tile:hover, .tile:focus-visible { border-color: #fff; outline: none; }
 .tile:hover .tile-label, .tile:focus-visible .tile-label { background: #fff; color: #000; }
-.tile:hover .tile-cat, .tile:focus-visible .tile-cat { color: var(--cat-escuro); }
+.tile:hover .tile-sub, .tile:focus-visible .tile-sub { color: var(--cat-escuro); }
 
 @media (max-width: 700px) {
   .hub .header.hub-hero { height: 220px; }
@@ -92,6 +114,7 @@
   .tile-ico svg { width: 20px; height: 20px; }
   .tile-text { padding: 6px 7px; }
   .tile-title { font-size: 0.9rem; }
-  .tile-cat { font-size: 0.69rem; }
+  .tile-sub { font-size: 0.72rem; }
+  .hub-section h2 { font-size: 1.5rem; }
   .tile-badge { top: -7px; right: -5px; }
 }

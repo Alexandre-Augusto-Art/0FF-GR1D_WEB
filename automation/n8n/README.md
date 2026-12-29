@@ -46,7 +46,7 @@ continua com o conteúdo de ontem.
 
 ```js
 const atual = JSON.parse($('GitHub: ler arquivo').first().json.conteudo || '[]');
-const novo = addEntry(atual, { date: '2026-11-12', content: 'frase gerada', author: 'DEDSEC' });
+const novo = addEntry(atual, { date: '2026-11-12', content: 'frase gerada', author: '0FF GR1D' });
 ```
 
 ### Receber aviso quando falhar

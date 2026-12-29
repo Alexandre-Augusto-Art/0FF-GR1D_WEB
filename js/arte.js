@@ -1,9 +1,9 @@
 // Arte pontilhada do tema (css/app.css e css/hub.css), desenhada na hora:
-// a caveira do banner (assets/Banners/Home.jpg) vira pontos no topo da home e das páginas,
+// a caveira do banner (assets/Banners/Caveira.png) vira pontos no topo da home e das páginas,
 // e cada app da home ganha manchas de tinta na cor dele (--c).
 // É só enfeite: sem JavaScript, as páginas continuam com o fundo preto.
 (function () {
-  const BANNER = 'assets/Banners/Home.jpg';
+  const BANNER = 'assets/Banners/Caveira.png';
   const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
   const limiar = (x, y) => (BAYER[(y % 4) * 4 + (x % 4)] + 1) / 17;
 

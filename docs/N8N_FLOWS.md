@@ -401,7 +401,7 @@ Publicar = `publish-entry.js` (data de hoje, `addEntry`, validação) + `validat
 | botão 🔄 Outra | escolhe outra (não repete as recusadas), mantendo o tema |
 | `/frase` | proposta nova na hora |
 | `/frase jogos vorazes` (obra, tema, personagem ou `jogo`/`série`) | proposta nessa linha; se o banco não tiver nada, avisa e escolhe entre as gerais |
-| `frase: texto — obra` | a sua própria frase vira a proposta (autor = o que vem depois do travessão, ou DEDSEC) |
+| `frase: texto — obra` | a sua própria frase vira a proposta (autor = o que vem depois do travessão, ou 0FF GR1D) |
 
 Para **acrescentar frases**, edite `automation/motivacao/frases.json`
 (`id` único, `text` em português, `speaker`, `work`, `kind`, `year`, `tags`) e rode o
@@ -438,7 +438,7 @@ A referência oficial é o comentário de cada validador em `automation/validato
 `data/motivations.json` (Motivação): lista, mais recente primeiro.
 
 ```json
-{ "date": "AAAA-MM-DD", "content": "frase de 10 a 500 caracteres", "author": "DEDSEC" }
+{ "date": "AAAA-MM-DD", "content": "frase de 10 a 500 caracteres", "author": "0FF GR1D" }
 ```
 
 `data/organize.json` (Organize-se): objeto com `updatedAt`, `buscas` e `eventos`
