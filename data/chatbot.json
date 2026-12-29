@@ -228,17 +228,19 @@
     },
     {
       "id": "art",
-      "title": "ARt",
-      "answer": "O ARt é um aplicativo de Realidade Aumentada para criar e ver arte no seu ambiente: visualização em AR, criação de arte interativa, galeria virtual e compartilhamento das obras. O link de download será publicado na página.",
+      "title": "AR-t",
+      "answer": "O AR-t é um aplicativo de Realidade Aumentada para criar e ver arte no seu ambiente: visualização em AR, criação de arte interativa, galeria virtual e compartilhamento das obras. O botão de download para Android está na página.",
       "link": "art.html",
+      "linkLabel": "ABRIR AR-t →",
       "examples": [
-        "o que é o art",
+        "o que é o AR-t",
         "aplicativo de realidade aumentada",
         "como baixar o app",
         "arte em ar",
         "ver arte no celular com a câmera"
       ],
       "keywords": [
+        "ar-t",
         "art",
         "arte",
         "ar",
@@ -342,7 +344,7 @@
     {
       "id": "jogos",
       "title": "Entretenimento",
-      "answer": "Na área de ENTRETENIMENTO você encontra: ARt (arte em realidade aumentada), Tarot, Cyber Luck Gacha, Breach Protocol e Combate com IA.",
+      "answer": "Na área de ENTRETENIMENTO você encontra: AR-t (arte em realidade aumentada), Tarot, Cyber Luck Gacha, Breach Protocol e Combate com IA.",
       "link": "index.html",
       "examples": [
         "quais jogos tem",
