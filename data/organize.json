@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T02:05:50.583Z",
+ "updatedAt": "2026-12-29T17:16:36.143Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,122 +21,122 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 48,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 47,
-   "atos": 1
+   "manchetes": 46,
+   "atos": 2
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 22,
+   "manchetes": 27,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 47,
-   "atos": 0
+   "manchetes": 53,
+   "atos": 1
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 64,
    "atos": 0
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 62,
-   "atos": 1
+   "manchetes": 65,
+   "atos": 2
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 24,
+   "manchetes": 19,
    "atos": 0
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 52,
    "atos": 0
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 40,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 39,
    "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 61,
-   "atos": 0
+   "manchetes": 65,
+   "atos": 1
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 53,
-   "atos": 0
+   "manchetes": 54,
+   "atos": 1
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 64,
    "atos": 0
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 68,
    "atos": 0
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 31,
+   "manchetes": 45,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 59,
    "atos": 0
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 58,
+   "manchetes": 54,
    "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 38,
+   "manchetes": 42,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 75,
    "atos": 5
   },
   {
    "busca": "RN",
    "ok": true,
    "manchetes": 61,
-   "atos": 2
+   "atos": 3
   },
   {
    "busca": "RS",
@@ -147,25 +147,25 @@
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 38,
+   "manchetes": 54,
    "atos": 1
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 18,
+   "manchetes": 36,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 60,
    "atos": 0
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 38,
+   "manchetes": 42,
    "atos": 2
   },
   {
@@ -177,47 +177,47 @@
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 43,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 68,
-   "atos": 4
+   "manchetes": 74,
+   "atos": 6
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 55,
-   "atos": 4
+   "manchetes": 53,
+   "atos": 3
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 50,
-   "atos": 3
+   "manchetes": 51,
+   "atos": 2
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 53,
    "atos": 0
   }
  ],
  "eventos": [
   {
-   "id": "bd1c5fdc2d22",
-   "titulo": "Ato em apoio a Cuba reúne PT e movimentos sociais em Brasília nesta segunda",
+   "id": "5887b9ec072f",
+   "titulo": "PT e aliados convocam ato em defesa de Cuba no centro de Campo Grande nesta terça-feira",
    "tipo": "convocacao",
-   "uf": "DF",
-   "publicadoEm": "2026-12-28T19:41:00.000Z",
+   "uf": "MS",
+   "publicadoEm": "2026-12-29T10:45:00.000Z",
    "fonte": {
-    "nome": "Agenda do Poder",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOclA3N2JucGt5eXBGeFUzanJYRWZZSjdSWTQ0VUI0d09ub0JUbm9ZS25Za2ZGc2VCT0lsWDFKRWs5OEhrTzdjY2xDWTZJRUxvWFhqbGRKNzNiS3U0SkdobzYxQzByWjYyRHdrei1rQmxQY3JmZmZqYVB3OTZ6UEVoeDlWbGpyWWtLMm42WnlkNmxyMThZWGJ4UU4zMTllcDR3LWNteFhSc2c?oc=5"
+    "nome": "Midiamax",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm8zVGNjMnZ4Y3VXeEdJck9kNGI4Uk5icURmelNaSHZJN3AtbHVwZ2VyRWVMS1VpcWRKTDNOWXF2RHlBQTJyQ3loSU5Mc25PdmVOSmpWVFBaVUV0S2dwMUxaUEx4SmtEN2FQcHVRY3Y0Z0pON3QzYWpMVEVkRGFMVmtCYkdOQmdESDMzUFZGb2VDRXlqVE1wRXV6MkFFQjF2VTZIT2VlcUNfWjNQV2JSd0VR?oc=5"
    },
-   "cidade": "Brasília",
-   "data": "2026-12-28"
+   "cidade": "Campo Grande",
+   "data": "2026-12-29"
   },
   {
    "id": "392af47bbd42",
@@ -283,6 +283,41 @@
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT3lha1JxWTktbjhRUEU4ekQ5S1dhcUVuRDFXZzVGZXJBRFVkbk5ncXZMS283SEV1emFvYWg4d3FESnBYT1F0cHY0RmtNajBTM2NKT1hWRm95WE9yQzRBLUVYNElVYk5yclVvM2xoMzl5d21NdDZZSTRwcU8yYmdNZWU0N2luNWptYmNPMXFYVzZzbWVWWkJFOHkxR081c2R6Tkk0ZEg3enVrS3J3aklTeVBsU2k5ZWw0dXRlZkpfMGlEWHhoZnFzSkdhZWxQSEdYQjAtX0lZTV9RWkZ5QTFROEQzcnRHR2lP?oc=5"
    },
    "data": "2027-01-12"
+  },
+  {
+   "id": "4e7e3a51747e",
+   "titulo": "Servidores da educação protestam e cobram pagamento do abono do Fundeb no AM",
+   "tipo": "cobertura",
+   "uf": "AM",
+   "publicadoEm": "2026-12-29T15:29:21.000Z",
+   "fonte": {
+    "nome": "Portal Tucumã",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdTBLVHFLR0Zycjg4NW52REg3ZnNuU3VYaWh4Q2JGbXBuTVZvcXZ4U3lyZHlwX19WYzRxMTkySGpXNHoyWU1HZUpIcDdpa2pBLTk5YURZSHd6cF9RWUJLZlNDVzFkelZHLWU4SlBQcEVEUl83UmZidnpvejdBODk5WWszTjNmblZ2ZHpGcGxXTFU3RHJ2cUZvNVlTNE90c0tONVNPb0x2Z08?oc=5"
+   }
+  },
+  {
+   "id": "b233ef1f4ba7",
+   "titulo": "Movimento convoca ato em defesa das mulheres em Maceió após casos de violência no Natal",
+   "tipo": "convocacao",
+   "uf": "AL",
+   "publicadoEm": "2026-12-29T15:24:27.000Z",
+   "fonte": {
+    "nome": "Cadaminuto",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYXcyVTNwSzFuRW50YzFqZFljM3U1ZzFMMER0MGFnV3pvSWdoeF9HdjVQMGkwSFN0X29GSDJqZ1F5c1dtcW01dXl3UzZpaVg3UFY4VkJwU1VCSGlDdzFCR0dHbDkteW1iSDZhSGVNWVpoMEZhcmlxeDFMYW1iY25DWGNuWmFYX1FjWTNCSVY5eG83MXh0d0VaVm9wNHFyTjI0X00xR01mUFplRHUzVDNwS2pCX2RJNVJ1YU5tWmM4S2hFS2x3VWNKMHhKUzZ3RTRHTVE?oc=5"
+   },
+   "cidade": "Maceió"
+  },
+  {
+   "id": "509be819b70d",
+   "titulo": "Terceirizados da saúde mantêm greve e protestam por 13º salário em Natal",
+   "tipo": "cobertura",
+   "uf": "RN",
+   "publicadoEm": "2026-12-29T09:49:33.000Z",
+   "fonte": {
+    "nome": "BNews RN",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNF90eDBiQUJmbXZLNjVVb1ZIUW5DMTRvclJYeEtoY3lsYncxT0RmRGFDdTJKOHlidjRmRHdPUm1HZk9uTkFuS2ZJV210UWlZN29jck83dFJyUEpZSUpoRU5BRS1NOFhuTnlHeW4tVHJiRVB3OFZ1Y2Uza2ZJencyWWUtMllSc1p1aGpib01VajJyUjhBdnYxNmZwb3FHeC1WMTFtaDFtNEwtNnRyZG1nbTRERnh6cWRwTW5nR9IBwgFBVV95cUxQWDhSZVN1NHlTTFUwSlpnTHNfekdGWXlOM0lfWV9xUWNpUmRjVldUVDFyVndaYkxOeWxLNHdxSHpxaFNEZ0lFT2JtRHRUM0FLekY5d2lrZGt2VWJuVUc2bzY1bWllS0FFeTFBVWk2enN5cEZMd0gzdm1TbE1iVnZsZHRtQmlYR2tRY2NzV1FKYkl3ZURkZHN0VURuWDBtVmZQbTNFN2JzMWNDV3p5NVZsd0RFZzRfR0p3aHYzQXRMalZVdw?oc=5"
+   },
+   "cidade": "Natal"
   },
   {
    "id": "f1f3f32a65a4",
@@ -376,7 +411,7 @@
    "titulo": "Trabalhadores da saúde fazem protesto em frente ao Hospital Walfredo Gurgel, em Natal",
    "tipo": "cobertura",
    "uf": "RN",
-   "publicadoEm": "2026-12-28T12:25:37.000Z",
+   "publicadoEm": "2026-12-28T12:28:36.000Z",
    "fonte": {
     "nome": "Ponta Negra News",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbnFZWDJuRlJOcFIwZ1VCa0JkS3Zja0JGWE53azNkRVVrTVBOaXVzRDVVX1hRZ3NNZDluQnEwUmM4TGdaVDl0cGV3b05pR3RUR1B2TFdHOElfUm15ZUdIVG1kUFZvY1NlRE05bERFdWRWTS1KVkFlWllPY0x6T3BPeVFuUjdNQU9lVE1yZWt3VzF4OFnSAZgBQVVfeXFMTmN6Y2JPWUc3NkNrTjFnTExnNFFEdllRVmF3OE5oY0VSbWhFMklyaEJiUENGM2NuU0lDN1Vqck5TX05OcGJiU0ItZlFYay1Fb21tbVJVSk9YLVdJcUFsa3lHa21BY0tXenZvX3h3UkxPZVNQMXRlRjNWc0lScUFLaXhSOGRFM29UQVExeDducDdRaWtPYmNudG8?oc=5"
@@ -418,24 +453,6 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjZ2NllfdmlqSnB1R1VOTXpLMFM2T1d2Nzhkcjl2ak5KUlFZUW0xZ0QtZmU2U09VQkRzS2pyN3cwcGVxU0tfVDV1bGVXczg4Q2hMMFlEVGpPVU1JVG10SnhxX3BCNC1VSlhkWG5jMEZ1MHZvVUtNa2ZNWmM1bVRzTWhsd0RfWHhMeEVwSDFxdU5Qck11ZGNncDl1MGVmNk54aFE0RDd6RzN6RDJy?oc=5"
    },
    "cidade": "Salvador"
-  },
-  {
-   "id": "30ab3f97fe4c",
-   "titulo": "Servidores do RN convocam novo protesto para cobrar pagamento do 13º salário",
-   "tipo": "convocacao",
-   "uf": "RN",
-   "publicadoEm": "2026-12-18T19:35:28.000Z",
-   "fonte": {
-    "nome": "BNews RN",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWmY0Ujl5Mi1PMWwwRGVlT2czTzVJTHh0eWNhdHJSdHRmTGVuMzc4Rk50VHBlbnQtNFFVWGxWUXRHc19zVEdkREdIVl9wWnVROVJyNHhISDJ2aTAwZVNhS0RKWlJ2ZVRmbm9FYnFDc1ZiNmt3NlkwTHJVR0pUODY5ekcxLXJ5ZXRjNGRWLWJwWGNiVzViRVJIajhOM0JhaEd2S0tsVG55dWxDY2NzM2JISGpJcUhSUHg5eDd6b2RZMNIBxAFBVV95cUxNTnRmTTZsYnpINUJ6cG85QWRxQVc4NmdxNTMyZ2RodW5INmczX3JjYWlKMHBKRmtwYTMxam9Cd29zSEV1Rmw2ajRhcGxnM1FiWXM3ZDM0a1pSaWxabTlpVXBHN2dVakdURXNSTUdFMnlqb3UtQWFUNkpxa09TVkgydVY0Wi1VeVZfWmNsbWU5cFhlaUY2N0tVdXNlQWVSeWdUYlpCQnFHNE5Sa1RDWjhvdVhVSTBBc243NHhfMmNxMzZsRFF5?oc=5"
-   },
-   "outrasFontes": [
-    {
-     "nome": "Ponta Negra News",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNREpRUVIwbDQwUGxEWFpBQnQzdU5zX1NLc1Awc3dBaXNxaTdkR2d0dHYzd1lOUl94aGhPNi05ZWc1Ny01bVNkdzNWcmdOU3ZLTHU2ZTlhNUVYZEgyRE5SWG9USnlRbWF6OHRzRnF0cklDT0NrUVFDbmZIMlFjM2hFUFJ3SjZtQjRrMDhDWGExSUJuMXdXaVQ5N2Y4QVFUZ9IBowFBVV95cUxQV2Z2cmtBbk9pdnJGcVRndXdiVjBwUFJnOXhweFBQbnFJS01XbE5iOEVKcktzalUyX2c2RDJ3X3Fxd0owdGZjLWVfdzRPTXY3dktnUktKZ2lWNkFQbjNFVHlkM09VRzM1eERETlRjQ2hQalp1djRIQVhqbkg2YlF6dTZVcVpjU0FMLVc0emVGeDl5MmR2aTFoSWYxOThpVmpiX3RN?oc=5"
-    }
-   ],
-   "cidade": "Natal"
   }
  ]
 }
