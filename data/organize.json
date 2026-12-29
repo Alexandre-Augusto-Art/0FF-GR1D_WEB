@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T17:16:36.143Z",
+ "updatedAt": "2026-12-29T23:56:37.664Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,67 +21,67 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 46,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 48,
    "atos": 2
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 27,
+   "manchetes": 25,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 53,
-   "atos": 1
+   "manchetes": 47,
+   "atos": 0
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 62,
    "atos": 0
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 65,
-   "atos": 2
+   "manchetes": 64,
+   "atos": 1
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 19,
+   "manchetes": 20,
    "atos": 0
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 48,
    "atos": 0
   },
   {
    "busca": "GO",
-   "ok": true,
-   "manchetes": 40,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 39,
+   "manchetes": 46,
    "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 61,
    "atos": 1
   },
   {
@@ -93,8 +93,8 @@
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 64,
-   "atos": 0
+   "manchetes": 59,
+   "atos": 1
   },
   {
    "busca": "PA",
@@ -105,13 +105,13 @@
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 46,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 62,
    "atos": 0
   },
   {
@@ -123,43 +123,43 @@
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 42,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 75,
+   "manchetes": 84,
    "atos": 5
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 61,
-   "atos": 3
+   "manchetes": 64,
+   "atos": 4
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 59,
    "atos": 0
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 53,
    "atos": 1
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 36,
+   "manchetes": 28,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 65,
    "atos": 0
   },
   {
@@ -171,31 +171,31 @@
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 41,
-   "atos": 0
+   "manchetes": 40,
+   "atos": 1
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 43,
+   "manchetes": 40,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 74,
+   "manchetes": 76,
    "atos": 6
   },
   {
    "busca": "movimentos",
    "ok": true,
    "manchetes": 53,
-   "atos": 3
+   "atos": 4
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 53,
    "atos": 2
   },
   {
@@ -285,6 +285,29 @@
    "data": "2027-01-12"
   },
   {
+   "id": "205078bf8dc0",
+   "titulo": "Manifestantes protestam em Juiz de Fora contra aumento da passagem",
+   "tipo": "cobertura",
+   "uf": "MG",
+   "publicadoEm": "2026-12-29T22:09:49.000Z",
+   "fonte": {
+    "nome": "RCWTV - Notícias de Juiz de Fora e Região",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFo2REVMTnZYQXRWZUVaZzI0cWVoaTFJZ1RZMF9hakZHQkE0a2tlWExLSUp3SXNTNHZvVmctNVdjZ0RWbGJpMDVDbDkwejlSX1RwRnFCSXFwbF9EbXBtakU5VXk2M1lzVFd5aF84Rld4dlg1MkFJYnFFSHZFbXdpN2Jwd24ydkx3bXlfdEtkUFFJanh3di1zTDFSbWJtNU1XODJv0gGjAUFVX3lxTE80WjZERUxOdlhBdFZlRVpnMjRxZWhpMUlnVFkwX2FqRkdCQTRra2VYTEtJSndJc1M0dm9WZy01V2NnRFZsYmkwNUNsOTB6OVJfVHBGcUJJcXBsX0RtcG1qRTlVeTYzWXNUV3loXzhGV3h2WDUyQUlicUVIdkVtd2k3YnB3bjJ2THdteV90S2RQUUlqeHd2LXNMMVJtYm01TVc4Mm8?oc=5"
+   },
+   "cidade": "Juiz de Fora"
+  },
+  {
+   "id": "7908ad9be953",
+   "titulo": "PF indicia 4 suspeitos por ataque a vereadora do PT durante ato pró-Lula",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-29T17:43:00.000Z",
+   "fonte": {
+    "nome": "Metrópoles",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYldjMnBtNUk0ajVQOWtPa3pwMU54bjhDcjNhcjJBQXh5bEp6dUMzdVZWTER1UlpNLWp2M1NWNGowLXF0em9RWFRGMHE4eTlwX2owZFZocHVIbUdkX2ZTNnBBUGljTTV4aTdkNzVZV1RnLXBQR3d5RkJ6X1YxdFVDRkM2R1NuMHh3RTRaR3lqbDljZlNvQ2I4amM2T1N5RGRZUkl5akJtcFJCZVNHdFFfNmF3?oc=5"
+   }
+  },
+  {
    "id": "4e7e3a51747e",
    "titulo": "Servidores da educação protestam e cobram pagamento do abono do Fundeb no AM",
    "tipo": "cobertura",
@@ -300,7 +323,7 @@
    "titulo": "Movimento convoca ato em defesa das mulheres em Maceió após casos de violência no Natal",
    "tipo": "convocacao",
    "uf": "AL",
-   "publicadoEm": "2026-12-29T15:24:27.000Z",
+   "publicadoEm": "2026-12-29T15:24:00.000Z",
    "fonte": {
     "nome": "Cadaminuto",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYXcyVTNwSzFuRW50YzFqZFljM3U1ZzFMMER0MGFnV3pvSWdoeF9HdjVQMGkwSFN0X29GSDJqZ1F5c1dtcW01dXl3UzZpaVg3UFY4VkJwU1VCSGlDdzFCR0dHbDkteW1iSDZhSGVNWVpoMEZhcmlxeDFMYW1iY25DWGNuWmFYX1FjWTNCSVY5eG83MXh0d0VaVm9wNHFyTjI0X00xR01mUFplRHUzVDNwS2pCX2RJNVJ1YU5tWmM4S2hFS2x3VWNKMHhKUzZ3RTRHTVE?oc=5"
@@ -340,7 +363,13 @@
     "nome": "Hora do Povo",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMms2OS1aMmxNSFN5RG8wMDRtWEJCWU9rdUE4bEJFYUNUOFJQRC12aFhLTGRkZVNmQ2xtazA1MVFTdXU3c0ktWXcwVGtCemczQUlyUC1lbWJkdTlnTGFXbEkxMVVSOHJ0OVNjOWhwWTREcnpYZzdYczNiU1pYNkZSMk1WU3VxaldvSGVJazJzam11NUJKZGJJbzd3?oc=5"
    },
-   "cidade": "São Paulo"
+   "cidade": "São Paulo",
+   "outrasFontes": [
+    {
+     "nome": "Expresso222",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU3hsa0RCNjlPZnlEQXEtdFFkMFJQUjZjMEhOQ083MnNld1haVkxhUTYyQXFRS2UteGpQd1pjZ0paZm92M2tieUV0RHVYYnlyQWZWb3FJZFVpNmVwYVB3NDBvTGRYX3MzLU9kZkFIMHFWS0phQTVERk5FcjJJdy10YmdxbzlESVJrTkZuWG5YLXl5RGpBbGxBUTZSeTlDNUxOd3JN?oc=5"
+    }
+   ]
   },
   {
    "id": "831d57b62849",
@@ -416,7 +445,13 @@
     "nome": "Ponta Negra News",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbnFZWDJuRlJOcFIwZ1VCa0JkS3Zja0JGWE53azNkRVVrTVBOaXVzRDVVX1hRZ3NNZDluQnEwUmM4TGdaVDl0cGV3b05pR3RUR1B2TFdHOElfUm15ZUdIVG1kUFZvY1NlRE05bERFdWRWTS1KVkFlWllPY0x6T3BPeVFuUjdNQU9lVE1yZWt3VzF4OFnSAZgBQVVfeXFMTmN6Y2JPWUc3NkNrTjFnTExnNFFEdllRVmF3OE5oY0VSbWhFMklyaEJiUENGM2NuU0lDN1Vqck5TX05OcGJiU0ItZlFYay1Fb21tbVJVSk9YLVdJcUFsa3lHa21BY0tXenZvX3h3UkxPZVNQMXRlRjNWc0lScUFLaXhSOGRFM29UQVExeDducDdRaWtPYmNudG8?oc=5"
    },
-   "cidade": "Natal"
+   "cidade": "Natal",
+   "outrasFontes": [
+    {
+     "nome": "Blog de Daltro Emerenciano",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX2pEZk9pazVQb05vM1lBY1IzY3NCd2xtUmlmaU9qei1FcUs2SjhzRktETTZzMGlBMmdTaEwyRjRfbVhhQmNZSlhsMmRRamphenNOMXp1dmJlZnVidnkzd0RvVGY4cEJLZG1mVHZfS05DUEFVSUNDZ0t2YzkxMHdkSF9yNzh1WTc0aERGVmp2Uk5CUXpPS1AxaXdoQ0o2MzNwUFQydFRXV3JPRFN5T2FRR1Q1LXJ0N2xHOWFwQWdSQWZoWjJ4a09MM0lxbw?oc=5"
+    }
+   ]
   },
   {
    "id": "915a7d06e65f",
