@@ -1,0 +1,927 @@
+{
+  "atualizadoEm": "2026-12-29",
+  "fonte": "Vendas e Estoque (aba Estoque)",
+  "categorias": {
+    "prints": "Prints",
+    "adesivos": "Adesivos",
+    "bottons": "Bottons",
+    "chaveiros": "Chaveiros"
+  },
+  "produtos": [
+    {
+      "ref": "adesivos-autorais",
+      "nome": "Adesivos Autorais",
+      "linha": "Autoral",
+      "categorias": [
+        "adesivos"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Cartela de adesivo",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "animal-liberation",
+      "nome": "Animal Liberation",
+      "linha": "Autoral",
+      "categorias": [
+        "chaveiros",
+        "bottons"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Chaveiro basico",
+          "preco": "R$ 6,00",
+          "status": "esgotado"
+        },
+        {
+          "tipo": "Botton",
+          "preco": "R$ 4,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "animal-liberation-black",
+      "nome": "Animal Liberation Black",
+      "linha": "Autoral",
+      "categorias": [
+        "prints",
+        "adesivos"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Adesivo",
+          "preco": "R$ 2,50",
+          "status": "ultimas"
+        }
+      ]
+    },
+    {
+      "ref": "animal-liberation-white",
+      "nome": "Animal Liberation White",
+      "linha": "Autoral",
+      "categorias": [
+        "prints"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "bad-religion",
+      "nome": "Bad Religion",
+      "linha": "Autoral",
+      "categorias": [
+        "prints"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "big-data",
+      "nome": "Big Data",
+      "linha": "Autoral",
+      "categorias": [
+        "prints"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "break-free",
+      "nome": "Break Free",
+      "linha": "Autoral",
+      "categorias": [
+        "prints"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "cyberpunk-scope",
+      "nome": "Cyberpunk Scope",
+      "linha": "Concept",
+      "categorias": [
+        "prints"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "delete-capitalism",
+      "nome": "Delete Capitalism",
+      "linha": "Autoral",
+      "categorias": [
+        "prints"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "dopamine",
+      "nome": "Dopamine",
+      "linha": "Autoral",
+      "categorias": [
+        "prints",
+        "chaveiros",
+        "bottons",
+        "adesivos"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "esgotado"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "esgotado"
+        },
+        {
+          "tipo": "Chaveiro basico",
+          "preco": "R$ 6,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Botton",
+          "preco": "R$ 4,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Adesivo",
+          "preco": "R$ 2,50",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "hack-the-system",
+      "nome": "Hack The System",
+      "linha": "Autoral",
+      "categorias": [
+        "prints",
+        "chaveiros",
+        "bottons",
+        "adesivos"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "esgotado"
+        },
+        {
+          "tipo": "Chaveiro basico",
+          "preco": "R$ 6,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Botton",
+          "preco": "R$ 4,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Adesivo",
+          "preco": "R$ 2,50",
+          "status": "ultimas"
+        }
+      ]
+    },
+    {
+      "ref": "icon-404",
+      "nome": "Icon 404",
+      "linha": "Autoral",
+      "categorias": [
+        "bottons"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Botton",
+          "preco": "R$ 4,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "join-the-resistence",
+      "nome": "Join The Resistence",
+      "linha": "Autoral",
+      "categorias": [
+        "chaveiros"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Chaveiro basico",
+          "preco": "R$ 6,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "know-your-enemy",
+      "nome": "Know Your Enemy",
+      "linha": "Autoral",
+      "categorias": [
+        "prints",
+        "adesivos"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Adesivo",
+          "preco": "R$ 2,50",
+          "status": "ultimas"
+        }
+      ]
+    },
+    {
+      "ref": "logo-icon",
+      "nome": "Logo Icon",
+      "linha": "Autoral",
+      "categorias": [
+        "chaveiros",
+        "bottons"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Chaveiro basico",
+          "preco": "R$ 6,00",
+          "status": "esgotado"
+        },
+        {
+          "tipo": "Botton",
+          "preco": "R$ 4,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "logo-icon-g",
+      "nome": "Logo Icon G",
+      "linha": "Autoral",
+      "categorias": [
+        "chaveiros"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Chaveiro basico",
+          "preco": "R$ 6,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "logo-icon-p",
+      "nome": "Logo Icon P",
+      "linha": "Autoral",
+      "categorias": [
+        "chaveiros"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Chaveiro basico",
+          "preco": "R$ 6,00",
+          "status": "ultimas"
+        }
+      ]
+    },
+    {
+      "ref": "mind-control",
+      "nome": "Mind Control",
+      "linha": "Autoral",
+      "categorias": [
+        "chaveiros",
+        "bottons"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Chaveiro basico",
+          "preco": "R$ 6,00",
+          "status": "esgotado"
+        },
+        {
+          "tipo": "Botton",
+          "preco": "R$ 4,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "no-ai",
+      "nome": "No AI",
+      "linha": "Autoral",
+      "categorias": [
+        "prints"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "no-future",
+      "nome": "No Future",
+      "linha": "Autoral",
+      "categorias": [
+        "chaveiros",
+        "bottons",
+        "adesivos"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Chaveiro basico",
+          "preco": "R$ 6,00",
+          "status": "esgotado"
+        },
+        {
+          "tipo": "Botton",
+          "preco": "R$ 4,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Adesivo",
+          "preco": "R$ 2,50",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "no-gods-no-technofacists",
+      "nome": "No Gods No Technofacists",
+      "linha": "Autoral",
+      "categorias": [
+        "chaveiros",
+        "bottons",
+        "adesivos"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Chaveiro basico",
+          "preco": "R$ 6,00",
+          "status": "esgotado"
+        },
+        {
+          "tipo": "Botton",
+          "preco": "R$ 4,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Adesivo",
+          "preco": "R$ 2,50",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "off-grid-credit-card-050",
+      "nome": "Off-Grid Credit Card 050",
+      "linha": "Props",
+      "categorias": [
+        "chaveiros"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Chaveiro especial",
+          "preco": "R$ 30,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "off-grid-credit-card-100",
+      "nome": "Off-Grid Credit Card 100",
+      "linha": "Props",
+      "categorias": [
+        "chaveiros"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Chaveiro especial",
+          "preco": "R$ 30,00",
+          "status": "ultimas"
+        }
+      ]
+    },
+    {
+      "ref": "off-grid-credit-card-500",
+      "nome": "Off-Grid Credit Card 500",
+      "linha": "Props",
+      "categorias": [
+        "chaveiros"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Chaveiro especial",
+          "preco": "R$ 30,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "off-grid-credit-card-xxx",
+      "nome": "Off-Grid Credit Card XXX",
+      "linha": "Props",
+      "categorias": [
+        "chaveiros"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Pack-Chaveiro especial",
+          "preco": "R$ 75,00",
+          "status": "ultimas"
+        }
+      ]
+    },
+    {
+      "ref": "punch-the-fascist",
+      "nome": "Punch The Fascist",
+      "linha": "Autoral",
+      "categorias": [
+        "prints",
+        "chaveiros",
+        "bottons",
+        "adesivos"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Gravura",
+          "preco": "R$ 60,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "esgotado"
+        },
+        {
+          "tipo": "Chaveiro basico",
+          "preco": "R$ 6,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Botton",
+          "preco": "R$ 4,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Adesivo",
+          "preco": "R$ 2,50",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "skull-brass-knuckles",
+      "nome": "Skull Brass Knuckles",
+      "linha": "Props",
+      "categorias": [
+        "chaveiros"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Chaveiro especial",
+          "preco": "R$ 30,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "sss-aaa-404",
+      "nome": "SSS AAA-404",
+      "linha": "Concept",
+      "categorias": [
+        "prints",
+        "adesivos"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Adesivo",
+          "preco": "R$ 2,50",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "sss-characters",
+      "nome": "SSS Characters",
+      "linha": "Concept",
+      "categorias": [
+        "prints"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "sss-deadscope",
+      "nome": "SSS DeadScope",
+      "linha": "Concept",
+      "categorias": [
+        "prints",
+        "adesivos"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Adesivo",
+          "preco": "R$ 2,50",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "sss-k9",
+      "nome": "SSS K9",
+      "linha": "Concept",
+      "categorias": [
+        "prints"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "sss-key-art",
+      "nome": "SSS Key Art",
+      "linha": "Concept",
+      "categorias": [
+        "prints"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "sss-logo",
+      "nome": "SSS Logo",
+      "linha": "Concept",
+      "categorias": [
+        "chaveiros",
+        "bottons",
+        "adesivos"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Chaveiro basico",
+          "preco": "R$ 6,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Botton",
+          "preco": "R$ 4,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Adesivo",
+          "preco": "R$ 2,50",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "sss-nyra",
+      "nome": "SSS Nyra",
+      "linha": "Concept",
+      "categorias": [
+        "prints",
+        "adesivos"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Adesivo",
+          "preco": "R$ 2,50",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "until-every-cage-is-empty",
+      "nome": "Until Every Cage Is Empty",
+      "linha": "Autoral",
+      "categorias": [
+        "prints",
+        "adesivos"
+      ],
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Print A3",
+          "preco": "R$ 40,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A4",
+          "preco": "R$ 20,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Print A5",
+          "preco": "R$ 10,00",
+          "status": "disponivel"
+        },
+        {
+          "tipo": "Adesivo",
+          "preco": "R$ 2,50",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "404",
+      "nome": "404",
+      "linha": "Autoral",
+      "categorias": [
+        "chaveiros"
+      ],
+      "status": "esgotado",
+      "variantes": [
+        {
+          "tipo": "Chaveiro basico",
+          "preco": "R$ 6,00",
+          "status": "esgotado"
+        }
+      ]
+    }
+  ]
+}
