@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T22:48:18.706Z",
+ "updatedAt": "2026-12-29T20:14:10.887Z",
  "sources": [
   {
    "name": "Aos Fatos",
@@ -15,7 +15,7 @@
   {
    "name": "Boatos.org",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "name": "E-farsas",
@@ -34,6 +34,46 @@
   }
  ],
  "items": [
+  {
+   "title": "É falso que Hytalo Santos foi encontrado morto no presídio em dezembro de 2026",
+   "link": "https://www.boatos.org/entretenimento/hytalo-santos-morreu-na-cadeia-em-dezembro-de-2026.html",
+   "source": "Boatos.org",
+   "date": "2026-12-29T18:43:16.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Hytalo Santos foi encontrado sem vida no Presídio do Róger, na Paraíba, em dezembro de 2026. A Polícia Civil estaria investigando o caso, que teria sido noticiado pelo G1. Análise Uma imagem que circula nas redes sociais simula uma notícia do G1 e afirma…"
+  },
+  {
+   "title": "Texto atribuído a Drummond sobre o Ano-Novo é uma montagem de trechos de outros autores",
+   "link": "https://www.boatos.org/entretenimento/carlos-drummond-de-andrade-e-o-autor-do-texto-cortar-o-tempo-sobre-o-ano-novo.html",
+   "source": "Boatos.org",
+   "date": "2026-12-29T18:41:44.000Z",
+   "rating": "MONTAGEM",
+   "summary": "Boatos.org Boato – Carlos Drummond de Andrade escreveu o texto “Cortar o Tempo”, que fala sobre a passagem do ano, a renovação das esperanças e o desejo de uma vida melhor. Análise Uma publicação no Facebook compartilha um texto sobre a passagem do ano e a renovação das…"
+  },
+  {
+   "title": "Video of Chinese military plane does not prove landing in Cuba with transponder turned off",
+   "link": "https://www.boatos.org/english/did-a-chinese-military-plane-land-in-cuba-with-its-transponder-turned-off.html",
+   "source": "Boatos.org",
+   "date": "2026-12-29T18:40:55.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Boatos.org Rumor – A Chinese military plane landed in Cuba with its transponder turned off and allegedly transported air defense equipment, drones, ammunition, and military advisers to Havana. Analysis A social media post claims that a Chinese military transport plane landed…"
+  },
+  {
+   "title": "Vídeo de avião militar chinês não comprova pouso em Cuba com transponder desligado",
+   "link": "https://www.boatos.org/mundo/aviao-militar-chines-pousou-em-cuba-com-o-transponder-desligado.html",
+   "source": "Boatos.org",
+   "date": "2026-12-29T18:39:42.000Z",
+   "rating": "ENGANOSO",
+   "summary": "Boatos.org Boato – Um avião militar chinês pousou em Cuba com o transponder desligado e teria levado equipamentos de defesa aérea, drones, munições e conselheiros militares para Havana. Análise Uma publicação nas redes sociais afirma que um avião militar de transporte da…"
+  },
+  {
+   "title": "Retrospectiva 2026 das fake news",
+   "link": "https://www.boatos.org/lista/retrospectiva-2026-das-fake-news.html",
+   "source": "Boatos.org",
+   "date": "2026-12-29T17:03:30.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Como é tradição, o Boatos.org realiza a sua retrospectiva das fake news de 2026. Veja o que de melhor e pior ocorreu em termos de desinformação no ano. Em mais de 13 anos de história do Boatos.org, este foi, sem dúvida, o ano mais desafiador em termos de…"
+  },
   {
    "title": "É #FAKE que vídeo de grupo resistindo a tanques foi gravado em Cuba após ataque dos EUA; cenas foram feitas no Líbano",
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/28/e-fake-que-video-de-grupo-resistindo-a-tanques-foi-gravado-em-cuba-apos-ataque-dos-eua-cenas-foram-feitas-no-libano.ghtml",
