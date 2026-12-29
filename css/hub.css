@@ -1,195 +1,97 @@
-/* ===== HUB estilo "app de celular" (só a home, body.hub) =====
-   Banner de operação,
-   grade de tiles com rótulo. */
+/* ===== HOME (body.hub): tela de apps, como o app do DedSec no Watch Dogs 2 =====
+   Topo com a caveira pontilhada e grade de apps. Os desenhos vêm de js/arte.js. */
 
 .hub {
-  --hub-gray: #d6d6d6;
-  --hub-label: #3b3b3b;
-  --hub-magenta: #c013c8;
-  --hub-green: #7cff3a;
-  background: #000;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1.2px);
-  background-size: 6px 6px;
-  font-family: 'VT323', 'Share Tech Mono', monospace;
-  padding-bottom: 1rem;
+  background: #050505 radial-gradient(#1c1c1c 1px, transparent 1.3px) 0 0 / 6px 6px;
+  display: flex; flex-direction: column;
 }
+.hub-shell { flex: 1; display: flex; flex-direction: column; }
 
-.hub-shell {
-  max-width: 1100px;
-  margin: 0 auto;
-}
-
-/* ---------- banner de operação (classe .header: o app 2B esconde) ---------- */
+/* ---------- topo (classe .header: o app 2B esconde) ---------- */
 .hub .header.hub-hero {
-  position: relative;
-  height: clamp(220px, 42vw, 380px);
-  overflow: hidden;
-  border-bottom: 3px solid #000;
+  position: relative; height: 300px;
+  display: grid; place-items: end center;
+  overflow: hidden; background: #000;
 }
-.hub-hero img {
-  width: 100%; height: 100%; object-fit: cover; object-position: center 30%;
-  display: block;
-  filter: contrast(1.15) saturate(1.2);
-}
-.hub-hero::before {
-  /* retícula por cima da arte */
-  content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-  background: radial-gradient(rgba(0, 0, 0, 0.35) 1px, transparent 1.4px);
-  background-size: 4px 4px;
-}
-.hub-hero::after {
-  content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-  background: linear-gradient(to bottom, transparent 45%, rgba(0, 0, 0, 0.9) 100%);
-}
-.hub-hero-label {
-  position: absolute; left: 50%; bottom: 0.9rem; transform: translateX(-50%);
-  z-index: 2; text-align: center; white-space: nowrap;
-}
-.hub-hero-kicker {
-  display: inline-block;
-  background: #000; color: #fff;
-  font-size: 1.4rem; letter-spacing: 0.12em;
-  padding: 0.05rem 0.8rem;
+.hub-hero-art {
+  position: absolute; left: 50%; top: 0; transform: translateX(-50%);
+  image-rendering: pixelated;
 }
 .hub-hero-title {
-  font-family: 'VT323', monospace;
-  font-size: clamp(3rem, 9vw, 4.6rem);
-  line-height: 0.9;
-  color: #fff;
-  letter-spacing: 0.08em;
-  text-shadow: 3px 0 0 #ff1f8f, -3px 0 0 #18d4ff;
-  margin: 0.15rem 0 0;
+  position: relative;
+  font: 400 7.5rem/0.75 'VT323', monospace;
+  color: #fff; white-space: nowrap;
+  padding-bottom: 0.9rem;
+  text-shadow: 0 6px 0 #000, 6px 0 0 #000, -6px 0 0 #000, 0 -6px 0 #000,
+    5px 5px 0 #000, -5px -5px 0 #000, 5px -5px 0 #000, -5px 5px 0 #000;
 }
 
-/* ---------- aviso (cartão cinza do app) ---------- */
-.hub .main-container { margin: 0 auto; padding: 1rem 0.6rem 0; max-width: none; }
-.hub .notify-cta {
-  display: flex; align-items: center; gap: 0.8rem;
-  background: var(--hub-gray); color: #222;
-  border: 3px solid #8a8a8a; border-radius: 0;
-  box-shadow: none;
-  padding: 0.6rem 0.9rem;
-  margin: 0 0 1.2rem;
-  text-decoration: none;
-  font-family: 'VT323', monospace;
-}
-.hub .notify-cta:hover { background: #fff; transform: none; }
-.hub .notify-cta-icon { filter: grayscale(1) contrast(2); font-size: 1.5rem; }
-.hub .notify-cta-text strong { display: block; font-size: 1.4rem; letter-spacing: 0.06em; color: #000; font-weight: 400; text-transform: uppercase; }
-.hub .notify-cta-text small { font-size: 1.15rem; color: #444; }
+.hub .main-container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 1rem 1.25rem 2.5rem; flex: 1; }
+.hub .notify-cta { margin-bottom: 1.4rem; }
 
-/* ---------- cabeçalho de seção (estilo "YOUR MUSIC") ---------- */
-.hub-section {
-  display: flex; align-items: center; gap: 0.8rem;
-  border-top: 3px solid var(--hub-green);
-  border-bottom: 3px solid var(--hub-green);
-  background: #141414;
-  padding: 0.35rem 0.9rem;
-  margin: 1.6rem -0.6rem 0.8rem;
-  scroll-margin-top: 1rem;
-}
-.hub-section-ico {
-  width: 34px; height: 34px; border-radius: 50%;
-  border: 3px solid #8a8a8a; color: #8a8a8a;
-  display: grid; place-items: center; font-size: 0.9rem;
-  font-family: 'Oswald', sans-serif;
-}
-.hub-section h2 {
-  font-family: 'Oswald', sans-serif; font-weight: 700;
-  font-size: 2rem; letter-spacing: 0.02em; color: #d0d0d0;
-  margin: 0; text-transform: uppercase;
-}
-.hub-section-tag { margin-left: auto; color: var(--hub-green); font-size: 1.3rem; }
-
-/* ---------- grade de tiles ---------- */
-.hub-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 6px;
-}
-@media (min-width: 720px) { .hub-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (min-width: 1000px) { .hub-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* ---------- grade de apps ---------- */
+.hub-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 
 .tile {
   --c: #ffffff;
+  /* roxo = ferramenta */
+  --cat: #8a2fc9; --cat-claro: #cf9bff; --cat-escuro: #7420ad;
   position: relative;
   display: flex; flex-direction: column;
-  background: #000;
-  border: 2px solid #6b6b6b;
+  background: #3a3a3a; border: 3px solid #4a4a4a;
   color: #fff; text-decoration: none;
-  outline: none;
+  font-family: Arial, Helvetica, sans-serif;
 }
+/* laranja = entretenimento */
+.tile--play { --cat: #d2620f; --cat-claro: #ffa35c; --cat-escuro: #a34500; }
+
 .tile-art {
-  position: relative; display: block;
-  aspect-ratio: 16 / 10;
-  overflow: hidden;
-  background: #000;
+  position: relative; display: grid; place-items: center;
+  aspect-ratio: 2 / 1; overflow: hidden; background: #000;
 }
-/* arte tipográfica: palavra gigante na cor do módulo sobre retícula */
-.tile-art--type {
-  display: grid; place-items: center;
-  background:
-    radial-gradient(color-mix(in srgb, var(--c) 45%, transparent) 1.1px, transparent 1.5px) 0 0 / 6px 6px,
-    #050505;
-}
-.tile-art--type b {
-  font-family: 'Oswald', sans-serif; font-weight: 700;
-  font-size: clamp(1.8rem, 7vw, 3rem);
-  line-height: 0.9; text-align: center;
-  color: var(--c);
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
-  text-shadow: 3px 3px 0 #000, 5px 5px 0 color-mix(in srgb, var(--c) 35%, #000);
+.tile-art canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+.tile-art b {
+  position: relative;
+  font: 700 clamp(2.4rem, 5.4vw, 3.6rem)/0.88 'Oswald', sans-serif;
+  color: #fff; text-align: center;
   transform: rotate(-4deg);
-  padding: 0 0.3rem;
-  transition: transform 0.25s ease;
+  text-shadow: 4px 4px 0 #000, -3px -3px 0 #000, 3px -3px 0 #000, -3px 3px 0 #000, 0 5px 0 #000, 5px 0 0 #000;
 }
-.tile-art--type b.pixel { font-family: 'VT323', monospace; font-weight: 400; font-size: clamp(2.2rem, 8vw, 3.6rem); }
 
-.tile-label {
-  display: flex; align-items: center; gap: 0.5rem;
-  background: linear-gradient(#4a4a4a, var(--hub-label));
-  border-top: 2px solid #6b6b6b;
-  padding: 0.25rem 0.5rem 0.3rem;
-  min-height: 2.6rem;
-  transition: background 0.15s ease, color 0.15s ease;
-}
-.tile-ico {
-  flex: none;
-  width: 1.6rem; height: 1.6rem;
-  display: grid; place-items: center;
-  background: #d6d6d6; border-radius: 50%;
-  font-size: 0.95rem;
-  filter: grayscale(1);
-}
-.tile-text { display: flex; flex-direction: column; min-width: 0; }
-.tile-title {
-  font-size: 1.3rem; line-height: 0.95; letter-spacing: 0.03em;
-  text-transform: uppercase;
-  overflow-wrap: anywhere;
-}
-.tile-sub {
-  font-size: 1.05rem; line-height: 1; color: #a8a8a8;
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-}
+.tile-label { display: flex; align-items: stretch; min-height: 52px; flex: 1; }
+.tile-ico { flex: none; width: 44px; display: grid; place-items: center; background: var(--cat); }
+.tile-ico svg { width: 26px; height: 26px; fill: #fff; }
+.tile-text { padding: 7px 10px; min-width: 0; line-height: 1.15; }
+.tile-cat { display: block; font-size: 0.75rem; color: var(--cat-claro); margin-bottom: 2px; }
+.tile-title { display: block; font-size: 1.05rem; overflow-wrap: anywhere; }
+
 .tile-badge {
-  position: absolute; top: 6px; right: 6px; z-index: 2;
-  background: #e3172d; color: #fff;
-  font-size: 1.1rem; line-height: 1; padding: 0.1rem 0.35rem;
+  position: absolute; top: -8px; right: -8px; z-index: 2;
+  background: #cf2b16; color: #fff;
+  font-weight: 700; font-size: 0.75rem; line-height: 1;
+  border-radius: 20px; padding: 6px 9px;
 }
 
-/* selecionado (hover / foco do teclado): rótulo vira branco, como no app */
-.tile:hover, .tile:focus-visible { border-color: #fff; }
-.tile:hover .tile-label, .tile:focus-visible .tile-label { background: #f2f2f2; color: #000; }
-.tile:hover .tile-sub, .tile:focus-visible .tile-sub { color: #444; }
-.tile:hover .tile-ico, .tile:focus-visible .tile-ico { background: #000; filter: grayscale(1) invert(1); }
-.tile:hover .tile-art--type b { transform: rotate(-4deg) scale(1.06); }
-.tile:focus-visible { outline: 3px solid var(--hub-green); outline-offset: 2px; }
+/* app selecionado: etiqueta branca, como no jogo */
+.tile:hover, .tile:focus-visible { border-color: #fff; outline: none; }
+.tile:hover .tile-label, .tile:focus-visible .tile-label { background: #fff; color: #000; }
+.tile:hover .tile-cat, .tile:focus-visible .tile-cat { color: var(--cat-escuro); }
 
-.hub .footer { font-family: 'VT323', monospace; font-size: 1.2rem; background: transparent; }
-
-/* dentro do app 2B: o app já tem status e navegação próprios */
-
-@media (prefers-reduced-motion: reduce) {
-  .tile-art--type b { transition: none; }
+@media (max-width: 700px) {
+  .hub .header.hub-hero { height: 220px; }
+  .hub-hero-title { font-size: 5.75rem; padding-bottom: 1.1rem; }
+  .hub .main-container { padding: 0.75rem 0.65rem 1.75rem; }
+}
+@media (max-width: 700px) {
+  .hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 10px; }
+  .tile-art b {
+    font-size: clamp(1.45rem, 8vw, 3rem);
+    text-shadow: 3px 3px 0 #000, -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000;
+  }
+  .tile-ico { width: 30px; }
+  .tile-ico svg { width: 20px; height: 20px; }
+  .tile-text { padding: 6px 7px; }
+  .tile-title { font-size: 0.9rem; }
+  .tile-cat { font-size: 0.69rem; }
+  .tile-badge { top: -7px; right: -5px; }
 }
