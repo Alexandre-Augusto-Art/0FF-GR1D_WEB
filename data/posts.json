@@ -1,0 +1,38 @@
+{
+  "criador": {
+    "nome": "0FF GR1D",
+    "sobre": "Bastidores, ferramentas, arte e itens feitos por aqui. Acompanhe os posts e comente.",
+    "avatar": "assets/Banners/Home.jpg"
+  },
+  "categorias": {
+    "novidade": "Novidade",
+    "bastidores": "Bastidores",
+    "arte": "Arte",
+    "tutorial": "Tutorial",
+    "produto": "Produto"
+  },
+  "posts": [
+    {
+      "id": "kit-protesto-chegou",
+      "data": "2026-12-29",
+      "categoria": "produto",
+      "titulo": "Kit primeiros socorros para manifestação",
+      "texto": "Montei um kit básico para levar em ato: gaze, soro fisiológico, luvas e esparadrapo, tudo numa bolsinha que cabe no bolso.\n\nÉ o primeiro item da loja. Os próximos vão aparecendo aqui no mural primeiro.",
+      "imagem": "",
+      "produto": {
+        "nome": "Kit Primeiros Socorros",
+        "preco": "R$ 55,00",
+        "ref": "kit-primeiros-socorros",
+        "loja": "kit"
+      }
+    },
+    {
+      "id": "mural-no-ar",
+      "data": "2026-12-28",
+      "categoria": "novidade",
+      "titulo": "O mural está no ar",
+      "texto": "A partir de agora os bastidores, novidades e lançamentos saem primeiro aqui.\n\nCada post tem a sua própria página de comentários: abra o post e diga o que achou.",
+      "imagem": "assets/Banners/Home.jpg"
+    }
+  ]
+}

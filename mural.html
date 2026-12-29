@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MURAL - DEDSEC</title>
+  <script src="js/in-app.js?v=1"></script>
+  <link rel="stylesheet" href="css/style.css?v=11">
+  <link rel="stylesheet" href="css/app.css?v=3">
+  <link rel="stylesheet" href="css/mural.css?v=1">
+</head>
+<body class="app" data-kicker="MURAL" style="--c:#ff5a5f">
+  <header class="header">
+    <img src="assets/Banners/Home.jpg" alt="DEDSEC" class="header-image">
+    <div class="header-overlay">
+      <h1 class="logo glitch" data-text="DEDSEC">DEDSEC</h1>
+      <p class="subtitle">MURAL</p>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <a href="index.html" class="back-button">← VOLTAR</a>
+
+    <div class="page-header">
+      <h1 class="page-title">MURAL</h1>
+      <p class="page-subtitle">Posts, bastidores e lançamentos. Abra um post para comentar; posts de produto levam direto para a loja.</p>
+    </div>
+
+    <!-- Preenchido por js/mural.js a partir de data/posts.json -->
+    <div id="mural" aria-live="polite">
+      <p class="mural-empty">Carregando posts…</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>DEDSEC © 2024 | EXPECT US</p>
+  </footer>
+
+  <script src="js/chatbot.js?v=3" defer></script>
+  <script src="js/app-chrome.js?v=3" defer></script>
+  <script src="js/mural.js?v=1" defer></script>
+</body>
+</html>
