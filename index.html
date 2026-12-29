@@ -6,19 +6,16 @@
   <title>DEDSEC - HUB</title>
   <script src="js/in-app.js?v=1"></script>
   <link rel="stylesheet" href="css/style.css?v=11">
-  <link rel="stylesheet" href="css/app.css?v=3">
-  <link rel="stylesheet" href="css/hub.css?v=6">
+  <link rel="stylesheet" href="css/app.css?v=4">
+  <link rel="stylesheet" href="css/hub.css?v=7">
 </head>
 <body class="hub">
   <div class="hub-shell">
 
-    <!-- Banner de operação (classe .header: o app 2B esconde) -->
+    <!-- Topo (classe .header: o app 2B esconde) -->
     <header class="header hub-hero">
-      <img src="assets/Banners/Home.jpg" alt="">
-      <div class="hub-hero-label">
-        <span class="hub-hero-kicker">OPERAÇÃO PRINCIPAL</span>
-        <h1 class="hub-hero-title">0FF GR1D</h1>
-      </div>
+      <canvas class="hub-hero-art" aria-hidden="true"></canvas>
+      <h1 class="hub-hero-title">0FF GR1D</h1>
     </header>
 
     <main class="main-container">
@@ -31,94 +28,83 @@
         </span>
       </a>
 
-      <div class="hub-section" id="ferramentas">
-        <span class="hub-section-ico" aria-hidden="true">01</span>
-        <h2>Ferramentas</h2>
-        <span class="hub-section-tag" aria-hidden="true">// TOOLS</span>
-      </div>
+      <!-- Roxo = ferramenta; laranja (.tile--play) = entretenimento. As capas são desenhadas por js/arte.js -->
       <div class="hub-grid">
         <a href="w4k3-protocol.html" class="tile" style="--c:#ff8a1f" data-new>
-          <span class="tile-art tile-art--type" aria-hidden="true"><b class="pixel">06:00</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">⏰</span><span class="tile-text"><span class="tile-title">W4K3 PR0T0C0L</span><span class="tile-sub">Protocolo de Despertar</span></span></span>
+          <span class="tile-art" aria-hidden="true"><b>06:00</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 6l-4 4-4-4 4-4a7 7 0 0 0-9 9L2 18l4 4 7-7a7 7 0 0 0 9-9z"/></svg></span><span class="tile-text"><span class="tile-cat">Ferramenta</span><span class="tile-title">W4K3 PR0T0C0L</span></span></span>
           <span class="tile-badge">HOJE</span>
         </a>
         <a href="motivacao.html" class="tile" style="--c:#7cff3a">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b>F0RÇ4!</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">⚡</span><span class="tile-text"><span class="tile-title">Motivação diária</span><span class="tile-sub">Energize seu dia</span></span></span>
+          <span class="tile-art" aria-hidden="true"><b>F0RÇ4!</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 6l-4 4-4-4 4-4a7 7 0 0 0-9 9L2 18l4 4 7-7a7 7 0 0 0 9-9z"/></svg></span><span class="tile-text"><span class="tile-cat">Ferramenta</span><span class="tile-title">Motivação diária</span></span></span>
         </a>
         <a href="fact-check.html" class="tile" style="--c:#22d3ee">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b>F4K3?</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🔍</span><span class="tile-text"><span class="tile-title">Fact Check</span><span class="tile-sub">Imagens, links e vídeos</span></span></span>
+          <span class="tile-art" aria-hidden="true"><b>F4K3?</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 6l-4 4-4-4 4-4a7 7 0 0 0-9 9L2 18l4 4 7-7a7 7 0 0 0 9-9z"/></svg></span><span class="tile-text"><span class="tile-cat">Ferramenta</span><span class="tile-title">Fact Check</span></span></span>
         </a>
         <a href="eventos.html" class="tile" style="--c:#ff8a1f">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b class="pixel" id="hub-today">--.--</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">📅</span><span class="tile-text"><span class="tile-title">Eventos</span><span class="tile-sub">Onde eu vou estar</span></span></span>
+          <span class="tile-art" aria-hidden="true"><b id="hub-today">--.--</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 6l-4 4-4-4 4-4a7 7 0 0 0-9 9L2 18l4 4 7-7a7 7 0 0 0 9-9z"/></svg></span><span class="tile-text"><span class="tile-cat">Ferramenta</span><span class="tile-title">Eventos</span></span></span>
         </a>
         <a href="organize-se.html" class="tile" style="--c:#ff1f6b">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b>R1S3<br>UP</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">📍</span><span class="tile-text"><span class="tile-title">Organize-se</span><span class="tile-sub">Manifestações perto de você</span></span></span>
+          <span class="tile-art" aria-hidden="true"><b>R1S3<br>UP</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 6l-4 4-4-4 4-4a7 7 0 0 0-9 9L2 18l4 4 7-7a7 7 0 0 0 9-9z"/></svg></span><span class="tile-text"><span class="tile-cat">Ferramenta</span><span class="tile-title">Organize-se</span></span></span>
         </a>
         <a href="f4c3-sc4n.html" class="tile" style="--c:#a3e635">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b class="pixel">[ o_O ]</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🎭</span><span class="tile-text"><span class="tile-title">F4C3 SC4N</span><span class="tile-sub">Seu disfarce te protege?</span></span></span>
+          <span class="tile-art" aria-hidden="true"><b>[ o_O ]</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 6l-4 4-4-4 4-4a7 7 0 0 0-9 9L2 18l4 4 7-7a7 7 0 0 0 9-9z"/></svg></span><span class="tile-text"><span class="tile-cat">Ferramenta</span><span class="tile-title">F4C3 SC4N</span></span></span>
         </a>
         <a href="bitchat.html" class="tile" style="--c:#facc15">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b class="pixel">))) BT (((</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">📡</span><span class="tile-text"><span class="tile-title">Bitchat</span><span class="tile-sub">Chat offline via Bluetooth</span></span></span>
+          <span class="tile-art" aria-hidden="true"><b>))) BT (((</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 6l-4 4-4-4 4-4a7 7 0 0 0-9 9L2 18l4 4 7-7a7 7 0 0 0 9-9z"/></svg></span><span class="tile-text"><span class="tile-cat">Ferramenta</span><span class="tile-title">Bitchat</span></span></span>
         </a>
         <a href="alt-tools.html" class="tile" style="--c:#22d3ee">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b>N0 B1G<br>T3CH</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🔌</span><span class="tile-text"><span class="tile-title">ALT3RN4T1V3 T00LS</span><span class="tile-sub">Saia das big techs</span></span></span>
+          <span class="tile-art" aria-hidden="true"><b>N0 B1G<br>T3CH</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 6l-4 4-4-4 4-4a7 7 0 0 0-9 9L2 18l4 4 7-7a7 7 0 0 0 9-9z"/></svg></span><span class="tile-text"><span class="tile-cat">Ferramenta</span><span class="tile-title">ALT3RN4T1V3 T00LS</span></span></span>
         </a>
         <a href="revolution-assets.html" class="tile" style="--c:#ff6b00">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b>KIT<br>PR0T3ST0</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">✊</span><span class="tile-text"><span class="tile-title">Revolution Assets</span><span class="tile-sub">Itens úteis para protesto</span></span></span>
+          <span class="tile-art" aria-hidden="true"><b>KIT<br>PR0T3ST0</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 6l-4 4-4-4 4-4a7 7 0 0 0-9 9L2 18l4 4 7-7a7 7 0 0 0 9-9z"/></svg></span><span class="tile-text"><span class="tile-cat">Ferramenta</span><span class="tile-title">Revolution Assets</span></span></span>
         </a>
         <a href="diy.html" class="tile" style="--c:#facc15">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b>D.1.Y</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🔧</span><span class="tile-text"><span class="tile-title">DIY</span><span class="tile-sub">Projetos para fazer</span></span></span>
+          <span class="tile-art" aria-hidden="true"><b>D.1.Y</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 6l-4 4-4-4 4-4a7 7 0 0 0-9 9L2 18l4 4 7-7a7 7 0 0 0 9-9z"/></svg></span><span class="tile-text"><span class="tile-cat">Ferramenta</span><span class="tile-title">DIY</span></span></span>
         </a>
         <a href="2b-app.html" class="tile" style="--c:#ff3b8f">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b class="pixel">2B<br>.APK</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">📲</span><span class="tile-text"><span class="tile-title">App da 2B</span><span class="tile-sub">IA no Android e Windows</span></span></span>
+          <span class="tile-art" aria-hidden="true"><b>2B<br>.APK</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 6l-4 4-4-4 4-4a7 7 0 0 0-9 9L2 18l4 4 7-7a7 7 0 0 0 9-9z"/></svg></span><span class="tile-text"><span class="tile-cat">Ferramenta</span><span class="tile-title">App da 2B</span></span></span>
           <span class="tile-badge">NOVO</span>
         </a>
-      </div>
 
-      <div class="hub-section" id="diversao">
-        <span class="hub-section-ico" aria-hidden="true">02</span>
-        <h2>Entretenimento</h2>
-        <span class="hub-section-tag" aria-hidden="true">// PLAY</span>
-      </div>
-      <div class="hub-grid">
-        <a href="mural.html" class="tile" style="--c:#ff5a5f" data-new>
-          <span class="tile-art tile-art--type" aria-hidden="true"><b>MUR4L</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">📝</span><span class="tile-text"><span class="tile-title">Mural</span><span class="tile-sub">Posts, bastidores e lançamentos</span></span></span>
+        <a href="mural.html" class="tile tile--play" style="--c:#ff5a5f" data-new>
+          <span class="tile-art" aria-hidden="true"><b>MUR4L</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 6h12c4 0 6 12 3 13-2 1-4-4-6-4H9c-2 0-4 5-6 4C0 18 2 6 6 6zm1 3v2H5v2h2v2h2v-2h2v-2H9V9zm9 0v2h2V9zm-2 3v2h2v-2z"/></svg></span><span class="tile-text"><span class="tile-cat">Entretenimento</span><span class="tile-title">Mural</span></span></span>
           <span class="tile-badge">NOVO</span>
         </a>
-        <a href="catalogo.html" class="tile" style="--c:#e040fb">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b>4RQU1V0</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🗂️</span><span class="tile-text"><span class="tile-title">Catálogo</span><span class="tile-sub">Explore nossa coleção</span></span></span>
+        <a href="catalogo.html" class="tile tile--play" style="--c:#e040fb">
+          <span class="tile-art" aria-hidden="true"><b>4RQU1V0</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 6h12c4 0 6 12 3 13-2 1-4-4-6-4H9c-2 0-4 5-6 4C0 18 2 6 6 6zm1 3v2H5v2h2v2h2v-2h2v-2H9V9zm9 0v2h2V9zm-2 3v2h2v-2z"/></svg></span><span class="tile-text"><span class="tile-cat">Entretenimento</span><span class="tile-title">Catálogo</span></span></span>
         </a>
-        <a href="art.html" class="tile" style="--c:#ff2b2b">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b class="pixel">&lt;AR&gt;</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🥽</span><span class="tile-text"><span class="tile-title" style="text-transform: none">AR-t</span><span class="tile-sub">Aplicativo AR</span></span></span>
+        <a href="art.html" class="tile tile--play" style="--c:#ff2b2b">
+          <span class="tile-art" aria-hidden="true"><b>&lt;AR&gt;</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 6h12c4 0 6 12 3 13-2 1-4-4-6-4H9c-2 0-4 5-6 4C0 18 2 6 6 6zm1 3v2H5v2h2v2h2v-2h2v-2H9V9zm9 0v2h2V9zm-2 3v2h2v-2z"/></svg></span><span class="tile-text"><span class="tile-cat">Entretenimento</span><span class="tile-title">AR-t</span></span></span>
         </a>
-        <a href="tarot.html" class="tile" style="--c:#b388ff">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b>T4R0T</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🔮</span><span class="tile-text"><span class="tile-title">Tarot</span><span class="tile-sub">Descubra seu destino</span></span></span>
+        <a href="tarot.html" class="tile tile--play" style="--c:#b388ff">
+          <span class="tile-art" aria-hidden="true"><b>T4R0T</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 6h12c4 0 6 12 3 13-2 1-4-4-6-4H9c-2 0-4 5-6 4C0 18 2 6 6 6zm1 3v2H5v2h2v2h2v-2h2v-2H9V9zm9 0v2h2V9zm-2 3v2h2v-2z"/></svg></span><span class="tile-text"><span class="tile-cat">Entretenimento</span><span class="tile-title">Tarot</span></span></span>
         </a>
-        <a href="https://alexandre-augusto-art.github.io/GachaProject/" class="tile" style="--c:#38bdf8">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b class="pixel">7 7 7</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">🎰</span><span class="tile-text"><span class="tile-title">Cyber Luck Gacha</span><span class="tile-sub">Watch Dogs Style</span></span></span>
+        <a href="https://alexandre-augusto-art.github.io/GachaProject/" class="tile tile--play" style="--c:#38bdf8">
+          <span class="tile-art" aria-hidden="true"><b>7 7 7</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 6h12c4 0 6 12 3 13-2 1-4-4-6-4H9c-2 0-4 5-6 4C0 18 2 6 6 6zm1 3v2H5v2h2v2h2v-2h2v-2H9V9zm9 0v2h2V9zm-2 3v2h2v-2z"/></svg></span><span class="tile-text"><span class="tile-cat">Entretenimento</span><span class="tile-title">Cyber Luck Gacha</span></span></span>
         </a>
-        <a href="https://alexandre-augusto-art.github.io/HackThePrice/" class="tile" style="--c:#22c55e">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b class="pixel">1C 55<br>BD E9</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">💻</span><span class="tile-text"><span class="tile-title">Breach Protocol</span><span class="tile-sub">Mini-game</span></span></span>
+        <a href="https://alexandre-augusto-art.github.io/HackThePrice/" class="tile tile--play" style="--c:#22c55e">
+          <span class="tile-art" aria-hidden="true"><b>1C 55<br>BD E9</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 6h12c4 0 6 12 3 13-2 1-4-4-6-4H9c-2 0-4 5-6 4C0 18 2 6 6 6zm1 3v2H5v2h2v2h2v-2h2v-2H9V9zm9 0v2h2V9zm-2 3v2h2v-2z"/></svg></span><span class="tile-text"><span class="tile-cat">Entretenimento</span><span class="tile-title">Breach Protocol</span></span></span>
         </a>
-        <a href="https://alexandre-augusto-art.github.io/SSS_GameDemo/" class="tile" style="--c:#a78bfa">
-          <span class="tile-art tile-art--type" aria-hidden="true"><b>VS<br>A.I.</b></span>
-          <span class="tile-label"><span class="tile-ico" aria-hidden="true">⚔️</span><span class="tile-text"><span class="tile-title">Combate com IA</span><span class="tile-sub">Demo jogável</span></span></span>
+        <a href="https://alexandre-augusto-art.github.io/SSS_GameDemo/" class="tile tile--play" style="--c:#a78bfa">
+          <span class="tile-art" aria-hidden="true"><b>VS<br>A.I.</b></span>
+          <span class="tile-label"><span class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 6h12c4 0 6 12 3 13-2 1-4-4-6-4H9c-2 0-4 5-6 4C0 18 2 6 6 6zm1 3v2H5v2h2v2h2v-2h2v-2H9V9zm9 0v2h2V9zm-2 3v2h2v-2z"/></svg></span><span class="tile-text"><span class="tile-cat">Entretenimento</span><span class="tile-title">Combate com IA</span></span></span>
         </a>
       </div>
     </main>
@@ -139,6 +125,7 @@
     })();
   </script>
 
-  <script src="js/chatbot.js?v=3" defer></script>
+  <script src="js/arte.js?v=1" defer></script>
+  <script src="js/chatbot.js?v=4" defer></script>
 </body>
 </html>

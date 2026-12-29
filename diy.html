@@ -6,9 +6,9 @@
   <title>DIY - DEDSEC</title>
   <script src="js/in-app.js?v=1"></script>
   <link rel="stylesheet" href="css/style.css?v=11">
-  <link rel="stylesheet" href="css/app.css?v=3">
+  <link rel="stylesheet" href="css/app.css?v=4">
 </head>
-<body class="app" data-kicker="PROJETOS" style="--c:#facc15">
+<body class="app" style="--c:#facc15">
   <!-- BG Triangles (dynamic mesh) -->
   <canvas id="bg-triangles"></canvas>
   
@@ -38,31 +38,8 @@
         Baixe os arquivos e comece a criar seus próprios projetos!
       </p>
       
-      <div style="text-align: center; margin: 3rem 0;">
-        <a 
-          href="https://drive.google.com/drive/folders/1-bHrhT3gjvoJf5ona6QzftAIO_lcfEsl?usp=sharing" 
-          target="_blank" 
-          rel="noopener noreferrer"
-          style="
-            display: inline-block;
-            padding: 1.5rem 3rem;
-            background: rgba(250, 204, 21, 0.1);
-            border: 3px solid #facc15;
-            color: #facc15;
-            text-decoration: none;
-            font-family: 'Share Tech Mono', monospace;
-            font-weight: 700;
-            font-size: 1.2rem;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            transition: all 0.3s ease;
-            box-shadow: 0 0 20px rgba(250, 204, 21, 0.3);
-          "
-          onmouseover="this.style.background='rgba(250, 204, 21, 0.2)'; this.style.boxShadow='0 0 30px rgba(250, 204, 21, 0.6)'; this.style.transform='translateY(-3px)';"
-          onmouseout="this.style.background='rgba(250, 204, 21, 0.1)'; this.style.boxShadow='0 0 20px rgba(250, 204, 21, 0.3)'; this.style.transform='translateY(0)';"
-        >
-          📁 ACESSAR PASTA DO DRIVE
-        </a>
+      <div style="text-align: center; margin: 1.5rem 0 0.5rem;">
+        <a href="https://drive.google.com/drive/folders/1-bHrhT3gjvoJf5ona6QzftAIO_lcfEsl?usp=sharing" class="back-button" style="margin-bottom: 0;" target="_blank" rel="noopener noreferrer">📁 ACESSAR PASTA DO DRIVE</a>
       </div>
     </div>
 
@@ -205,8 +182,9 @@
       requestAnimationFrame(animateTriangles);
     }
   </script>
-  <script src="js/chatbot.js?v=3" defer></script>
-  <script src="js/app-chrome.js?v=3" defer></script>
+  <script src="js/chatbot.js?v=4" defer></script>
+  <script src="js/arte.js?v=1" defer></script>
+  <script src="js/app-chrome.js?v=4" defer></script>
   <script src="js/comments.js?v=2" defer></script>
 </body>
 </html>

@@ -1,39 +1,16 @@
-// Moldura "app de celular" das páginas internas (css/app.css, body.app).
-// Monta o rótulo do banner e a barra do painel: Voltar + "i" com a explicação da página.
-// A explicação vem de data/chatbot.json (a entrada cujo link é esta página);
-// sem entrada, usa o subtítulo da página.
-// A página escolhe o rótulo e a arte no <body>: data-kicker e data-hero.
+// Moldura das páginas internas (css/app.css, body.app): "Voltar", "i" e o painel
+// "Sobre esta página", que no computador fica sempre aberto ao lado do conteúdo.
+// A explicação vem de data-info no <body> ou de data/chatbot.json (a entrada cujo link
+// é esta página); sem nenhuma das duas, usa o subtítulo da página.
+// data-layout="largo" no <body>: conteúdo na largura toda e explicação só pelo "i".
 (function () {
   const body = document.body;
   if (!body || !body.classList.contains('app')) return;
 
-  // Banner: arte própria da página e rótulo "operação + título"
-  const header = document.querySelector('.header');
-  const titleEl = document.querySelector('.page-title');
-  if (header) {
-    const img = header.querySelector('.header-image');
-    if (img && body.dataset.hero) img.src = body.dataset.hero;
-    if (img) img.alt = '';
-    const overlay = header.querySelector('.header-overlay');
-    if (overlay) {
-      const label = document.createElement('div');
-      label.className = 'app-hero-label';
-      label.setAttribute('aria-hidden', 'true');
-      const kicker = document.createElement('span');
-      kicker.className = 'app-hero-kicker';
-      kicker.textContent = body.dataset.kicker || 'OPERAÇÃO';
-      const title = document.createElement('span');
-      title.className = 'app-hero-title';
-      title.textContent = titleEl ? titleEl.textContent.trim() : document.title.split(' - ')[0];
-      label.append(kicker, title);
-      overlay.append(label);
-    }
-  }
-
   const content = document.querySelector('.page-content');
   if (!content) return;
 
-  // O "← VOLTAR" do topo vai para a barra do painel
+  // O "← VOLTAR" do topo vai para a barra
   const topBack = content.querySelector(':scope > .back-button[href="index.html"]');
   if (topBack) topBack.classList.add('app-moved');
 
@@ -52,37 +29,45 @@
   infoBtn.innerHTML = '<span aria-hidden="true">i</span>';
   bar.append(back, infoBtn);
 
-  const info = document.createElement('section');
+  const info = document.createElement('aside');
   info.className = 'app-info';
   info.id = 'app-info';
-  info.hidden = true;
   info.setAttribute('aria-label', 'Sobre esta página');
   const infoTitle = document.createElement('strong');
   infoTitle.className = 'app-info-title';
-  infoTitle.textContent = '// SOBRE ESTA PÁGINA';
+  infoTitle.textContent = 'Sobre esta página';
   const infoText = document.createElement('p');
   const sub = content.querySelector('.page-subtitle');
-  infoText.textContent = sub ? sub.textContent.trim() : '';
-  info.append(infoTitle, infoText);
+  infoText.textContent = body.dataset.info || (sub ? sub.textContent.trim() : '');
+  const mark = document.createElement('div');
+  mark.className = 'app-info-mark';
+  mark.setAttribute('aria-hidden', 'true');
+  const eyes = '<img src="assets/icons/assistente-2b.svg" alt="">';
+  mark.innerHTML = eyes + '<span>DEDSEC</span>' + eyes;
+  info.append(infoTitle, infoText, mark);
 
-  const spacer = document.createElement('div');
-  spacer.className = 'app-panel-spacer';
-  content.prepend(bar, info, spacer);
+  // A barra vem antes de tudo e a explicação logo depois do título
+  content.prepend(bar);
+  const head = content.querySelector(':scope > .page-header');
+  (head || bar).after(info);
 
+  // is-open só conta onde o painel não está sempre visível (celular e páginas largas)
   infoBtn.addEventListener('click', () => {
-    info.hidden = !info.hidden;
-    infoBtn.setAttribute('aria-expanded', String(!info.hidden));
+    const open = info.classList.toggle('is-open');
+    infoBtn.setAttribute('aria-expanded', String(open));
   });
 
   // Texto da explicação: a mesma base do chatbot 2B
-  const page = location.pathname.split('/').pop() || 'index.html';
-  fetch('data/chatbot.json')
-    .then(r => (r.ok ? r.json() : null))
-    .then(kb => {
-      const entry = kb && kb.entries.find(e => e.link === page);
-      if (entry && entry.answer) infoText.textContent = entry.answer;
-    })
-    .catch(() => {});
+  if (!body.dataset.info) {
+    const page = location.pathname.split('/').pop() || 'index.html';
+    fetch('data/chatbot.json')
+      .then(r => (r.ok ? r.json() : null))
+      .then(kb => {
+        const entry = kb && kb.entries.find(e => e.link === page);
+        if (entry && entry.answer) infoText.textContent = entry.answer;
+      })
+      .catch(() => {});
+  }
 
   // Voltar: se veio de outra página do site, volta no histórico; senão, vai ao hub
   back.addEventListener('click', e => {
