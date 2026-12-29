@@ -159,7 +159,7 @@
     root.replaceChildren(back, card(post, data.categorias || {}, true), comments);
     // comments.js monta as caixas [data-comments] que existem quando ele carrega
     const s = document.createElement('script');
-    s.src = 'js/comments.js?v=1';
+    s.src = 'js/comments.js?v=2';
     document.body.append(s);
     if (location.hash === '#comentarios') s.addEventListener('load', () => comments.scrollIntoView());
   }

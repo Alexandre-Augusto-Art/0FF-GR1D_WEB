@@ -1,0 +1,47 @@
+name: Comentários - carteiro de reserva
+
+# Busca nos relays do Nostr os comentários do site e grava os novos em data/comments.json.
+# O carteiro principal roda no PC de casa a cada 15 min (automation/run-comments.ps1); esta Action
+# cobre os períodos com o PC desligado. Os dois podem rodar juntos: nenhum comentário é gravado duas vezes.
+on:
+  schedule:
+    - cron: '41 */6 * * *'   # a cada 6 horas
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: comments
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Buscar comentários
+        run: node automation/comments/sync.js
+      - name: Validar
+        run: node automation/validate.js
+      - name: Publicar se mudou
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898283+github-actions[bot]@users.noreply.github.com'
+          git add data/comments.json
+          if git diff --cached --quiet; then
+            echo 'Nada novo.'
+            exit 0
+          fi
+          git commit -m "Comentários: atualizados $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1

@@ -1,0 +1,11 @@
+{
+  "topic": "0ffgr1d-comentarios-chrce5bvq64u",
+  "relays": [
+    "wss://relay.damus.io",
+    "wss://nos.lol",
+    "wss://relay.primal.net",
+    "wss://nostr.mom"
+  ],
+  "hidden": [],
+  "pages": {}
+}

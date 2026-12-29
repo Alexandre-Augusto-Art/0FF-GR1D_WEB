@@ -291,15 +291,43 @@ function addEntry(list, entry, max = 60) {
   return [entry, ...rest].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0)).slice(0, max);
 }
 
+/** data/comments.json: comentários sem cadastro, via Nostr (js/comments.js + automation/comments/sync.js). */
+function validateComments(data) {
+  const errors = [];
+  if (!isObj(data)) return ['o arquivo deve ser um objeto { topic, relays, hidden, pages }'];
+  if (!/^[\w-]{8,64}$/.test(data.topic || '')) errors.push('topic: hashtag que marca os comentários do site no Nostr (8 a 64 letras, números, - ou _)');
+  if (!Array.isArray(data.relays) || !data.relays.length || data.relays.some(r => !/^wss:\/\/[^\s/]+\/?$/.test(r))) errors.push('relays: lista de endereços wss://');
+  if (!Array.isArray(data.hidden) || data.hidden.some(id => !/^[a-f0-9]{64}$/.test(id))) errors.push('hidden: lista de ids de comentário ou chaves "pk" (64 caracteres hexadecimais)');
+  if (!isObj(data.pages)) return errors.concat('pages: objeto { "nome-da-pagina": [comentários] }');
+  for (const [page, list] of Object.entries(data.pages)) {
+    if (!/^[a-z0-9-]{1,40}$/.test(page)) errors.push(`pages.${page}: nome de página inválido`);
+    if (!Array.isArray(list)) { errors.push(`pages.${page}: deve ser uma lista`); continue; }
+    const ids = new Set();
+    list.forEach((c, i) => {
+      const p = `pages.${page}[${i}]`;
+      if (!isObj(c)) { errors.push(`${p}: deve ser um objeto`); return; }
+      if (!/^[a-f0-9]{64}$/.test(c.id || '')) errors.push(`${p}.id: 64 caracteres hexadecimais`);
+      else if (ids.has(c.id)) errors.push(`${p}.id: repetido (${c.id})`);
+      ids.add(c.id);
+      if (!isText(c.n) || c.n.length > 32) errors.push(`${p}.n: apelido de 1 a 32 caracteres`);
+      if (!isText(c.t, 2) || c.t.length > 800) errors.push(`${p}.t: comentário de 2 a 800 caracteres`);
+      if (typeof c.at !== 'string' || isNaN(Date.parse(c.at))) errors.push(`${p}.at: data ISO (2026-12-29T12:00:00.000Z)`);
+      if (!/^[a-f0-9]{64}$/.test(c.pk || '')) errors.push(`${p}.pk: chave pública, 64 caracteres hexadecimais`);
+    });
+  }
+  return errors;
+}
+
 const FEEDS = {
   'data/reflections.json': validateW4K3,
   'data/motivations.json': validateMotivacao,
   'data/organize.json': validateOrganize,
   'data/factcheck.json': validateFactCheck,
   'data/factchecks.json': validateFactChecks,
-  'data/eventos.json': validateEventos
+  'data/eventos.json': validateEventos,
+  'data/comments.json': validateComments
 };
 
 if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { validateW4K3, validateMotivacao, validateOrganize, validateFactCheck, validateFactChecks, validateEventos, addEntry, FEEDS };
+  module.exports = { validateW4K3, validateMotivacao, validateOrganize, validateFactCheck, validateFactChecks, validateEventos, validateComments, addEntry, FEEDS };
 }

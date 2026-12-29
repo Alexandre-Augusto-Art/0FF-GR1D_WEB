@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- Conexões externas liberadas só para o chatbot baixar a IA dele (jsDelivr e Hugging Face).
+  <!-- Conexões externas liberadas só para o chatbot baixar a IA dele (jsDelivr e Hugging Face)
+       e para os comentários do fim da página (relays do Nostr, só o que você escreve lá).
        Links, fotos, vídeos e mensagens são analisados aqui: nada é enviado. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdn.jsdelivr.net; worker-src 'self' blob:; connect-src 'self' data: https://cdn.jsdelivr.net https://huggingface.co https://*.huggingface.co https://*.hf.co; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; form-action 'none'; base-uri 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdn.jsdelivr.net; worker-src 'self' blob:; connect-src 'self' data: https://cdn.jsdelivr.net https://huggingface.co https://*.huggingface.co https://*.hf.co wss://relay.damus.io wss://nos.lol wss://relay.primal.net wss://nostr.mom; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; form-action 'none'; base-uri 'self'">
   <meta name="referrer" content="no-referrer">
   <title>FACT CHECK - DEDSEC</title>
   <script src="js/in-app.js?v=1"></script>
@@ -266,6 +267,7 @@
         Dúvidas? Pergunte ao assistente (botão <span class="font-mono">&gt;_</span>): ele roda no seu aparelho.
       </p>
     </div>
+    <section class="comments" data-comments="fact-check"></section>
   </main>
 
   <footer class="footer">
@@ -382,5 +384,6 @@
   <script src="js/fact-check/message-page.js?v=2" defer></script>
   <script src="js/chatbot.js?v=3" defer></script>
   <script src="js/app-chrome.js?v=3" defer></script>
+  <script src="js/comments.js?v=2" defer></script>
 </body>
 </html>
