@@ -13,7 +13,7 @@
     {"id": "catalogo", "title": "CATÁLOGO", "glyph": "C4T", "code": "CT", "color": "#D946EF", "motif": "stripes", "page": "catalogo.html", "about": "A coleção", "keywords": ["catálogo", "coleção", "arquivo"]},
     {"id": "revolution", "title": "REVOLUTION ASSETS", "glyph": "R3V", "code": "RV", "color": "#FF6B00", "motif": "rays", "page": "revolution-assets.html", "about": "Itens para protesto", "keywords": ["equipamento", "máscara de gás", "capacete", "megafone", "primeiros socorros"]},
     {"id": "diy", "title": "DIY", "glyph": "D1Y", "code": "DY", "color": "#FACC15", "motif": "static", "page": "diy.html", "about": "Projetos para fazer", "keywords": ["faça você mesmo", "diy", "projeto", "montar"]},
-    {"id": "art", "title": "ARt", "glyph": "4Rt", "code": "AR", "color": "#FF2D55", "motif": "rings", "page": "art.html", "about": "Aplicativo AR", "keywords": ["realidade aumentada", "arte"]},
+    {"id": "art", "title": "AR-t", "glyph": "4Rt", "code": "AR", "color": "#FF2D55", "motif": "rings", "page": "art.html", "about": "Aplicativo AR", "keywords": ["realidade aumentada", "arte"]},
     {"id": "tarot", "title": "TAROT", "glyph": "T4R0T", "code": "TR", "color": "#FACC15", "motif": "orbs", "page": "tarot.html", "about": "Descubra seu destino", "keywords": ["tarot", "tarô", "carta", "destino"]},
     {"id": "gacha", "title": "CYBER LUCK GACHA", "glyph": "G4CH4", "code": "GC", "color": "#38BDF8", "motif": "waves", "page": "https://alexandre-augusto-art.github.io/GachaProject/", "about": "Jogo", "keywords": ["gacha", "jogo", "sorteio"]}
   ]
