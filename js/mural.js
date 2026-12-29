@@ -150,7 +150,7 @@
   }
 
   function renderPost(data, post) {
-    document.title = post.titulo + ' - MURAL - DEDSEC';
+    document.title = post.titulo + ' - MURAL - 0FF GR1D';
     const back = el('a', 'mural-back', '◀ Todos os posts');
     back.href = 'mural.html';
     const comments = el('section', 'comments');

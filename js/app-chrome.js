@@ -43,7 +43,7 @@
   mark.className = 'app-info-mark';
   mark.setAttribute('aria-hidden', 'true');
   const eyes = '<img src="assets/icons/assistente-2b.svg" alt="">';
-  mark.innerHTML = eyes + '<span>DEDSEC</span>' + eyes;
+  mark.innerHTML = eyes + '<span>0FF GR1D</span>' + eyes;
   info.append(infoTitle, infoText, mark);
 
   // A barra vem antes de tudo e a explicação logo depois do título

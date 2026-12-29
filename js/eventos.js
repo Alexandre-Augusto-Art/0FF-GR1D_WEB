@@ -61,7 +61,7 @@
       when = [`DTSTART;VALUE=DATE:${icsDate(e.data)}`, `DTEND;VALUE=DATE:${icsDate(fim)}`];
     }
     return [
-      'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//DEDSEC//Eventos//PT', 'BEGIN:VEVENT',
+      'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//0FF GR1D//Eventos//PT', 'BEGIN:VEVENT',
       `UID:${e.id}@0ff-gr1d`,
       `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`,
       ...when,

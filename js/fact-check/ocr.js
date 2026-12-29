@@ -1,4 +1,4 @@
-/* DEDSEC - Fact Check: leitura do texto de prints e memes (OCR).
+/* 0FF GR1D - Fact Check: leitura do texto de prints e memes (OCR).
  * Roda no próprio navegador com Tesseract.js (WebAssembly). A imagem não sai do aparelho:
  * o que se baixa da internet é só o programa e o dicionário de português (~5 MB, uma vez; depois fica guardado).
  * cleanText() é pura e testada no Node; read() só existe no navegador.

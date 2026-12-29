@@ -336,7 +336,7 @@ function Handle-Mot([string]$t, [string]$action) {
   $own = [regex]::Match($t, '^(?i)(frase|motiva[cç][aã]o)\s*:\s*(.+)$', 'Singleline')
   if ($own.Success) {
     $body = $own.Groups[2].Value.Trim()
-    $author = 'DEDSEC'
+    $author = '0FF GR1D'
     $m = [regex]::Match($body, '^(.*\S)\s+[—–-]\s+([^—–]+)$', 'Singleline')
     if ($m.Success) { $body = $m.Groups[1].Value; $author = $m.Groups[2].Value.Trim() }
     $body = $body.Trim().Trim('"', '“', '”', "'").Trim()
