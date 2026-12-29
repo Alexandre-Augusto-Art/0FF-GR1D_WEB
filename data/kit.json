@@ -1,0 +1,89 @@
+{
+  "categorias": {},
+  "produtos": [
+    {
+      "ref": "kit-primeiros-socorros",
+      "nome": "Kit Primeiros Socorros",
+      "descricao": "Kit básico de primeiros socorros para manifestações",
+      "emoji": "💧",
+      "status": "disponivel",
+      "variantes": [
+        {
+          "tipo": "Unidade",
+          "preco": "R$ 55,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "mascara-de-gas",
+      "nome": "Máscara de Gás",
+      "descricao": "Proteção respiratória essencial para manifestações",
+      "emoji": "📦",
+      "status": "em-breve",
+      "variantes": [
+        {
+          "tipo": "Unidade",
+          "preco": "R$ 89,90",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "capacete-de-protecao",
+      "nome": "Capacete de Proteção",
+      "descricao": "Capacete resistente para segurança em protestos",
+      "emoji": "🛡️",
+      "status": "em-breve",
+      "variantes": [
+        {
+          "tipo": "Unidade",
+          "preco": "R$ 45,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "oculos-de-protecao",
+      "nome": "Óculos de Proteção",
+      "descricao": "Proteção ocular contra gás lacrimogêneo",
+      "emoji": "🥽",
+      "status": "em-breve",
+      "variantes": [
+        {
+          "tipo": "Unidade",
+          "preco": "R$ 25,90",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "megafone-portatil",
+      "nome": "Megafone Portátil",
+      "descricao": "Amplificador de voz para manifestações",
+      "emoji": "📢",
+      "status": "em-breve",
+      "variantes": [
+        {
+          "tipo": "Unidade",
+          "preco": "R$ 120,00",
+          "status": "disponivel"
+        }
+      ]
+    },
+    {
+      "ref": "bandeiras-e-faixas",
+      "nome": "Bandeiras e Faixas",
+      "descricao": "Kit com bandeiras e faixas personalizadas",
+      "emoji": "🚩",
+      "status": "em-breve",
+      "variantes": [
+        {
+          "tipo": "Unidade",
+          "preco": "R$ 35,00",
+          "status": "disponivel"
+        }
+      ]
+    }
+  ]
+}

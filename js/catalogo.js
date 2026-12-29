@@ -8,7 +8,14 @@
  * Cada produto: { ref, nome, linha, categorias: [...], status, descricao?, imagem?, link?, post?,
  *                 variantes: [{ tipo, preco, status: disponivel | ultimas | esgotado }] }
  *   - ref vira o id do card (produto-<ref>): é para onde o COMPRAR dos posts do mural aponta.
- *   - link: para onde o COMPRAR leva. Sem link o botão fica como EM BREVE.
+ *   - link: opcional, leva o COMPRAR para uma página externa em vez do pedido por mensagem.
+ *
+ * A mesma página serve o Kit Protesto (revolution-assets.html, data-loja="kit"), que lê data/kit.json.
+ * Esse arquivo é editado à mão, no mesmo formato, e aceita ainda:
+ *   - status "em-breve" no produto: aparece, mas não dá para pedir.
+ *   - emoji: desenho do card enquanto não há imagem.
+ *
+ * Carrinho e pedido ficam em js/carrinho.js (carregado antes deste arquivo).
  */
 (function () {
   'use strict';
@@ -19,6 +26,7 @@
 
   const root = document.getElementById('catalogo');
   if (!root) return;
+  const store = root.dataset.loja || 'catalogo';
 
   function el(tag, cls, text) {
     const e = document.createElement(tag);
@@ -30,11 +38,15 @@
     u = String(u || '').trim();
     return /^(https?:\/\/|mailto:|[a-z0-9-]+\.html)/i.test(u) ? u : '';
   }
-  const price = s => Number(String(s).replace(/[^\d,]/g, '').replace(',', '.'));
 
   function card(p) {
     const variants = Array.isArray(p.variantes) ? p.variantes : [];
     const soldOut = p.status === 'esgotado';
+    const soon = p.status === 'em-breve';
+    const link = safeUrl(p.link);
+    const avail = soldOut || soon ? [] : variants.filter(v => v.status !== 'esgotado');
+    const canOrder = !link && avail.length > 0;
+    let chosen = avail[0];
     const art = el('article', 'product-card catalog-card');
     art.id = 'produto-' + p.ref;
     if (soldOut) art.classList.add('catalog-card--esgotado');
@@ -47,11 +59,11 @@
       img.loading = 'lazy';
       media.append(img);
     } else {
-      const ph = el('div', 'product-placeholder', EMOJI[(p.categorias || [])[0]] || '📦');
+      const ph = el('div', 'product-placeholder', p.emoji || EMOJI[(p.categorias || [])[0]] || '📦');
       ph.setAttribute('aria-hidden', 'true');
       media.append(ph);
     }
-    if (soldOut) media.append(el('span', 'catalog-flag', 'ESGOTADO'));
+    if (soldOut || soon) media.append(el('span', 'catalog-flag', soldOut ? 'ESGOTADO' : 'EM BREVE'));
 
     const info = el('div', 'product-info');
     if (p.linha) info.append(el('span', 'catalog-cat', p.linha));
@@ -65,7 +77,17 @@
       if (v.status === 'esgotado') li.classList.add('catalog-variant--esgotado');
       const name = el('span', 'catalog-variant-type', v.tipo);
       if (VARIANT[v.status]) name.append(el('small', 'catalog-variant-note', VARIANT[v.status]));
-      li.append(name, el('span', 'catalog-variant-price', v.preco));
+      const cost = el('span', 'catalog-variant-price', v.preco);
+      if (canOrder && avail.length > 1 && v.status !== 'esgotado') {
+        const pick = el('input');
+        pick.type = 'radio';
+        pick.name = 'opcao-' + p.ref;
+        pick.checked = v === chosen;
+        pick.addEventListener('change', () => { chosen = v; showPrice(); });
+        const label = el('label');
+        label.append(pick, name, cost);
+        li.append(label);
+      } else li.append(name, cost);
       list.append(li);
     }
     info.append(list);
@@ -77,26 +99,38 @@
     }
 
     const foot = el('div', 'product-footer');
-    const avail = variants.filter(v => v.status !== 'esgotado').map(v => price(v.preco)).filter(n => n > 0);
     const from = el('span', 'product-price');
-    if (avail.length) {
-      const min = Math.min(...avail);
-      if (avail.length > 1) from.append(el('small', 'catalog-from', 'a partir de'));
-      from.append('R$ ' + min.toFixed(2).replace('.', ','));
-    }
+    function showPrice() { from.textContent = chosen ? chosen.preco : ''; }
+    showPrice();
     foot.append(from);
-    const link = safeUrl(p.link);
-    if (!soldOut && link) {
+    const actions = el('div', 'catalog-actions');
+    if (canOrder) {
+      const item = () => ({ loja: store, ref: p.ref, nome: p.nome, tipo: chosen.tipo });
+      const add = el('button', 'product-buy-btn', '+ CARRINHO');
+      add.type = 'button';
+      let timer;
+      add.addEventListener('click', () => {
+        const ok = Loja.add(item(), chosen.status === 'ultimas' ? Loja.MAX_LAST : Loja.MAX_QTY);
+        add.textContent = ok ? 'ADICIONADO ✓' : 'LIMITE ATINGIDO';
+        clearTimeout(timer);
+        timer = setTimeout(() => { add.textContent = '+ CARRINHO'; }, 1500);
+      });
+      const now = el('button', 'product-buy-btn product-buy-btn--main', 'PEDIR AGORA');
+      now.type = 'button';
+      now.addEventListener('click', () => Loja.order(item()));
+      actions.append(add, now);
+    } else if (avail.length) {
       const buy = el('a', 'product-buy-btn', 'COMPRAR');
       buy.href = link;
       if (/^https?:/i.test(link)) { buy.target = '_blank'; buy.rel = 'noopener noreferrer'; }
-      foot.append(buy);
+      actions.append(buy);
     } else {
-      const off = el('button', 'product-buy-btn', soldOut ? 'ESGOTADO' : 'EM BREVE');
+      const off = el('button', 'product-buy-btn', soon ? 'EM BREVE' : 'ESGOTADO');
       off.type = 'button';
       off.disabled = true;
-      foot.append(off);
+      actions.append(off);
     }
+    foot.append(actions);
     info.append(foot);
     art.append(media, info);
     return art;
@@ -141,7 +175,7 @@
     }
   }
 
-  fetch('data/catalogo.json', { cache: 'no-cache' })
+  fetch(Loja.STORES[store], { cache: 'no-cache' })
     .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(render)
     .catch(() => root.replaceChildren(el('p', 'catalog-empty', 'Não foi possível carregar o catálogo agora.')));

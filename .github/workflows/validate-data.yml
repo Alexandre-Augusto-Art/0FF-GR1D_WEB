@@ -12,6 +12,8 @@ on:
       - 'tests/comments/**'
       - 'tests/catalogo/**'
       - 'js/comments.js'
+      - 'tests/loja/**'
+      - 'js/carrinho.js'
   pull_request:
     paths:
       - 'data/**'
@@ -23,6 +25,8 @@ on:
       - 'tests/comments/**'
       - 'tests/catalogo/**'
       - 'js/comments.js'
+      - 'tests/loja/**'
+      - 'js/carrinho.js'
   workflow_dispatch:
 
 permissions:
@@ -46,3 +50,4 @@ jobs:
       - run: node tests/bot-2b/run.test.js
       - run: node tests/comments/sync.test.js
       - run: node tests/catalogo/from-sheet.test.js
+      - run: node tests/loja/carrinho.test.js

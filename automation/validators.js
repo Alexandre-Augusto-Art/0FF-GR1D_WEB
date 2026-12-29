@@ -318,6 +318,45 @@ function validateComments(data) {
   return errors;
 }
 
+/* ---------- Loja: data/loja.json (contatos; "" = canal desligado) e data/kit.json (Kit Protesto) ---------- */
+function validateLoja(data) {
+  if (!isObj(data)) return ['o arquivo deve ser um objeto {}'];
+  const rules = {
+    whatsapp: [/^\d{10,15}$/, 'só números, com 55 e DDD (ex.: 5511999998888)'],
+    telegram: [/^[a-z]\w{3,31}$/i, 'nome de usuário sem @'],
+    email: [/^[^\s@?&]+@[^\s@?&]+\.[^\s@?&]+$/, 'endereço inválido']
+  };
+  return Object.entries(rules)
+    .filter(([k, [re]]) => data[k] !== '' && !(typeof data[k] === 'string' && re.test(data[k])))
+    .map(([k, [, msg]]) => `${k}: ${msg}, ou "" para desligar`);
+}
+
+function validateKit(data) {
+  if (!isObj(data) || !Array.isArray(data.produtos)) return ['produtos: deve ser uma lista []'];
+  const errors = [];
+  const refs = new Set();
+  data.produtos.forEach((p, i) => {
+    const at = `produtos[${i}]`;
+    if (!isObj(p)) { errors.push(`${at}: deve ser um objeto`); return; }
+    if (!/^[a-z0-9-]{1,35}$/.test(String(p.ref || ''))) errors.push(`${at}.ref: minúsculas, números e hífen, até 35`);
+    if (refs.has(p.ref)) errors.push(`${at}.ref: "${p.ref}" repetido`);
+    refs.add(p.ref);
+    if (!isText(p.nome)) errors.push(`${at}.nome: vazio`);
+    if (!['disponivel', 'em-breve', 'esgotado'].includes(p.status)) errors.push(`${at}.status: use disponivel, em-breve ou esgotado`);
+    if (!Array.isArray(p.variantes) || !p.variantes.length) { errors.push(`${at}.variantes: ao menos uma`); return; }
+    const tipos = new Set();
+    p.variantes.forEach((v, j) => {
+      const vt = `${at}.variantes[${j}]`;
+      if (!isObj(v)) { errors.push(`${vt}: deve ser um objeto`); return; }
+      if (!isText(v.tipo) || tipos.has(v.tipo)) errors.push(`${vt}.tipo: vazio ou repetido`);
+      tipos.add(v.tipo);
+      if (!/^R\$ \d{1,3}(\.?\d{3})*,\d{2}$/.test(String(v.preco))) errors.push(`${vt}.preco: use "R$ 00,00"`);
+      if (!['disponivel', 'ultimas', 'esgotado'].includes(v.status)) errors.push(`${vt}.status: use disponivel, ultimas ou esgotado`);
+    });
+  });
+  return errors;
+}
+
 const FEEDS = {
   'data/reflections.json': validateW4K3,
   'data/motivations.json': validateMotivacao,
@@ -325,9 +364,11 @@ const FEEDS = {
   'data/factcheck.json': validateFactCheck,
   'data/factchecks.json': validateFactChecks,
   'data/eventos.json': validateEventos,
-  'data/comments.json': validateComments
+  'data/comments.json': validateComments,
+  'data/loja.json': validateLoja,
+  'data/kit.json': validateKit
 };
 
 if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { validateW4K3, validateMotivacao, validateOrganize, validateFactCheck, validateFactChecks, validateEventos, validateComments, addEntry, FEEDS };
+  module.exports = { validateW4K3, validateMotivacao, validateOrganize, validateFactCheck, validateFactChecks, validateEventos, validateComments, validateLoja, validateKit, addEntry, FEEDS };
 }

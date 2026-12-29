@@ -68,4 +68,3 @@
 .catalog-variant--esgotado { opacity: 0.45; }
 .catalog-variant--esgotado .catalog-variant-price { text-decoration: line-through; }
 .catalog-variant--esgotado .catalog-variant-note { color: inherit; }
-.catalog-from { display: block; font-size: 0.75rem; opacity: 0.7; font-weight: 400; }

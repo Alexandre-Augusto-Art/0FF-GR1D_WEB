@@ -151,7 +151,7 @@
     {
       "id": "catalogo",
       "title": "Catálogo",
-      "answer": "O Catálogo reúne a coleção de itens e conteúdos da DEDSEC, organizados por categoria. Os itens estão sendo adicionados aos poucos.",
+      "answer": "O Catálogo reúne a coleção de itens e conteúdos da DEDSEC, organizados por categoria. Escolha a opção e toque em Pedir agora ou junte tudo no carrinho: o pedido vira uma mensagem pronta, e o pagamento e o frete são combinados na conversa.",
       "link": "catalogo.html",
       "examples": [
         "o que é o catálogo",
@@ -170,7 +170,7 @@
     {
       "id": "revolution",
       "title": "Revolution Assets",
-      "answer": "O Revolution Assets lista itens úteis para manifestações: máscara de gás, capacete, óculos de proteção, megafone, bandeiras e kit de primeiros socorros, cada um com preço.",
+      "answer": "O Revolution Assets lista itens úteis para manifestações: máscara de gás, capacete, óculos de proteção, megafone, bandeiras e kit de primeiros socorros, cada um com preço. Alguns ainda estão marcados como em breve. O pedido vira uma mensagem pronta, e o pagamento e o frete são combinados na conversa.",
       "link": "revolution-assets.html",
       "examples": [
         "o que é o revolution assets",
