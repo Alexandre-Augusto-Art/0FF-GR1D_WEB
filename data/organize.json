@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T20:01:27.471Z",
+ "updatedAt": "2026-12-29T02:05:50.583Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,25 +21,25 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 47,
    "atos": 1
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 28,
+   "manchetes": 22,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 51,
+   "manchetes": 47,
    "atos": 0
   },
   {
@@ -51,73 +51,73 @@
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 62,
    "atos": 1
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 24,
    "atos": 0
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 36,
+   "manchetes": 60,
    "atos": 0
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 45,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 36,
+   "manchetes": 40,
    "atos": 0
   },
   {
    "busca": "MT",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 61,
    "atos": 0
   },
   {
    "busca": "MS",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 53,
    "atos": 0
   },
   {
    "busca": "MG",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 61,
    "atos": 0
   },
   {
    "busca": "PA",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 54,
    "atos": 0
   },
   {
    "busca": "PB",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 31,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 56,
    "atos": 0
   },
   {
    "busca": "PE",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 58,
    "atos": 0
   },
   {
@@ -128,80 +128,80 @@
   },
   {
    "busca": "RJ",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 51,
+   "atos": 5
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 69,
-   "atos": 3
+   "manchetes": 61,
+   "atos": 2
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 57,
    "atos": 0
   },
   {
    "busca": "RO",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 38,
+   "atos": 1
   },
   {
    "busca": "RR",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 18,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 61,
    "atos": 0
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 25,
-   "atos": 1
+   "manchetes": 38,
+   "atos": 2
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 41,
    "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 44,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 61,
-   "atos": 2
+   "manchetes": 68,
+   "atos": 4
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 52,
-   "atos": 2
+   "manchetes": 55,
+   "atos": 4
   },
   {
    "busca": "sindicatos",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 50,
+   "atos": 3
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 58,
+   "manchetes": 56,
    "atos": 0
   }
  ],
@@ -218,6 +218,35 @@
    },
    "cidade": "Brasília",
    "data": "2026-12-28"
+  },
+  {
+   "id": "392af47bbd42",
+   "titulo": "Movimentos sociais e partidos de esquerda realizam ato em defesa da soberania de Cuba em Belém nesta terça-feira (29)",
+   "tipo": "convocacao",
+   "uf": "PA",
+   "publicadoEm": "2026-12-28T22:24:31.000Z",
+   "fonte": {
+    "nome": "ponto de pauta",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY3Fla3RYSTMtOFJXUHJrNUQyZjJTeWlkQndabzE2OHRQVUIzcVVCcWwwSVBXSDRuNW9mUF9rR0YydnQxQjN4S3dmV2swWVk1a0lLYlI1M3c5Z3FRcFNyYXQ2RjVSMTYtbWl5Z1lCYWhLRDRlM0lwRXlBVkR0M2NkejRPaVdlbWdVTzRObWhhWmYyV05ZTlNUMzNBRmN4VzRFNUp2WUxXbjAxMEhaRnFydTJQS3dqbjBqNkI5Y1JzS1JkU3lLWVotNk9jWWZLQ2lTdGlvbThyNkdoRjlJWmZQelBNTktHcVE?oc=5"
+   },
+   "cidade": "Belém",
+   "data": "2026-12-29"
+  },
+  {
+   "id": "7206a7af226e",
+   "titulo": "Assinada horas antes da ceia de Natal, uma decisão do Supremo Tribunal Federal cortou quase um terço da pena do ex-policial militar reformado de Rondônia William Ferreira da Silva, condenado pelos atos golpistas de 8…",
+   "tipo": "convocacao",
+   "uf": "BR",
+   "publicadoEm": "2026-12-29T00:42:03.000Z",
+   "fonte": {
+    "nome": "Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xWjh2VGNodzhwdG5idVpEMElTMU8xRTJpbGN2QkZwZGpULUVJTFVnQ3loeEp2TFllQTNyUUlMWnZybG1IMS1zbE14d2ZkUlZmekE?oc=5"
+   },
+   "estados": [
+    "RN",
+    "DF"
+   ],
+   "data": "2027-01-08"
   },
   {
    "id": "enr-api-ec0fdf23-e5d3-4939-8710-51cda4eeb715",
@@ -256,6 +285,40 @@
    "data": "2027-01-12"
   },
   {
+   "id": "f1f3f32a65a4",
+   "titulo": "Servidores municipais vão às ruas cobrar revisão de cortes no 13º salário em Presidente Figueiredo (AM)",
+   "tipo": "convocacao",
+   "uf": "AM",
+   "publicadoEm": "2026-12-28T21:45:05.000Z",
+   "fonte": {
+    "nome": "Dia a Dia Notícia",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZmtCdHJ3NE1OMkVWbndxWWZpcU9Hbml1SWxuZDhtT1VWOFJpMTFFR08zQlljN3cyU1M3aWdjQVFKZlhVX2N2T01aa0lyajBZb01jalRCNlc4WGVqUFh3VVhVRGRhZTAyYUs5VXNWaDUweGpNZWpEam14dHJhb2paVy1HQ3JoMU5XUkR3amZ3eG1veTZJMUplNERieGJRY3RkdXRBUDRVdUoyQUdtNHNueTYzQ3FFTWlFR01taE8zZndIQXQxZUR5RDdUdDg?oc=5"
+   }
+  },
+  {
+   "id": "29101fd771e1",
+   "titulo": "Ato em São Paulo reúne movimentos populares em solidariedade a Cuba",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-28T21:41:59.000Z",
+   "fonte": {
+    "nome": "Hora do Povo",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMms2OS1aMmxNSFN5RG8wMDRtWEJCWU9rdUE4bEJFYUNUOFJQRC12aFhLTGRkZVNmQ2xtazA1MVFTdXU3c0ktWXcwVGtCemczQUlyUC1lbWJkdTlnTGFXbEkxMVVSOHJ0OVNjOWhwWTREcnpYZzdYczNiU1pYNkZSMk1WU3VxaldvSGVJazJzam11NUJKZGJJbzd3?oc=5"
+   },
+   "cidade": "São Paulo"
+  },
+  {
+   "id": "831d57b62849",
+   "titulo": "‘Fora ianques da América Latina!’: confira os atos em defesa de Cuba por todo o Brasil",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-28T21:08:37.000Z",
+   "fonte": {
+    "nome": "A Nova Democracia",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mYmVzLXh6MjZjTlpibXFWZTlJRml1d1ZuWDFsR24wd3R1SWlGdDVaOEgtdHlnVTRici03RTNoT3p4djNHS1NXMExxVXlTalVab29Cc09CeUtpa3lPUGtVT2c4MmpUZjF1Wk00eUZ6dExKT2ZBLUozVm1Tb21ZbFk?oc=5"
+   }
+  },
+  {
    "id": "b89ec72d3b06",
    "titulo": "PT e movimentos sociais convocam ato em solidariedade a Cuba em Brasília",
    "tipo": "convocacao",
@@ -265,7 +328,13 @@
     "nome": "Metrópoles",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQemdRM2xUZm9fSHd3Y3JmVzRRNGR6VllxaEV0MzRha3M2QW0wMXZHQmhIRlhqeTZsajZfRE50OVFmSVlGYnhCNXVGNnBaVVB1YjhkbFdFREExX1pwSUtGcVdBbEc5ZlZBS19NV3R3ZGhIUVNHbGdmQlowR29NVXJ1X09ySi1hLW53Q2N1MmF0bE8xMHIxbGFSNDNLM0lSZVdmRV9LYlo2VWF2OEUxSVc2eGVQZHAzaWhyRl9VRnlXTHo?oc=5"
    },
-   "cidade": "Brasília"
+   "cidade": "Brasília",
+   "outrasFontes": [
+    {
+     "nome": "Poder360",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVjBqNFhVdG9IYXpDSnRSUmNxU1h5ZExXY0VTbExtNjRlWlBfekNaTFlyaWtqYjNPcjAxdDEwZmN4VkduTU1obnd3bkZSbUViZ0NELXlBT2ZwUjVTSmdhaURENWpsYm85bHNNNy1kSjVDQTVtMlI2eGRQMHRkZk45UkI3cC1ITGZRajBYbkdLYVVWTVgtN0JCRjVmNjZhRk9m?oc=5"
+    }
+   ]
   },
   {
    "id": "8bdfffcc234a",
@@ -312,13 +381,7 @@
     "nome": "Ponta Negra News",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbnFZWDJuRlJOcFIwZ1VCa0JkS3Zja0JGWE53azNkRVVrTVBOaXVzRDVVX1hRZ3NNZDluQnEwUmM4TGdaVDl0cGV3b05pR3RUR1B2TFdHOElfUm15ZUdIVG1kUFZvY1NlRE05bERFdWRWTS1KVkFlWllPY0x6T3BPeVFuUjdNQU9lVE1yZWt3VzF4OFnSAZgBQVVfeXFMTmN6Y2JPWUc3NkNrTjFnTExnNFFEdllRVmF3OE5oY0VSbWhFMklyaEJiUENGM2NuU0lDN1Vqck5TX05OcGJiU0ItZlFYay1Fb21tbVJVSk9YLVdJcUFsa3lHa21BY0tXenZvX3h3UkxPZVNQMXRlRjNWc0lScUFLaXhSOGRFM29UQVExeDducDdRaWtPYmNudG8?oc=5"
    },
-   "cidade": "Natal",
-   "outrasFontes": [
-    {
-     "nome": "Blog de Daltro Emerenciano",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX2pEZk9pazVQb05vM1lBY1IzY3NCd2xtUmlmaU9qei1FcUs2SjhzRktETTZzMGlBMmdTaEwyRjRfbVhhQmNZSlhsMmRRamphenNOMXp1dmJlZnVidnkzd0RvVGY4cEJLZG1mVHZfS05DUEFVSUNDZ0t2YzkxMHdkSF9yNzh1WTc0aERGVmp2Uk5CUXpPS1AxaXdoQ0o2MzNwUFQydFRXV3JPRFN5T2FRR1Q1LXJ0N2xHOWFwQWdSQWZoWjJ4a09MM0lxbw?oc=5"
-    }
-   ]
+   "cidade": "Natal"
   },
   {
    "id": "915a7d06e65f",
@@ -331,6 +394,18 @@
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdVpvWWR0NFY1QlItWEpaVVpuWDNpOGQ4WTZqT3ptUVRBT3NsVkdYb1RVaTVhLUZUd2sySXp3V2xfanRsVVJXWjc0bDdxblZXS3pEcEk3X1ZQdkR6eWtRRzVsOXlvN1pKWkpIMEJJZWluTkFPQU5jRVhJMnhLTGpobi1BaF9vME1EWmxTZzU3RXVJdVlWTk9JcHVkaFlHV0ZodnUxWjAyY1pjb1lQOEotbFh6dWQzUldONjdZU1pXNUVMeTg4a3p0d0tYemxIY2fSAdcBQVVfeXFMTkVtRW9DdHhrcFFQUXl4amJ4RjlaaGJIbE9VUTFKMmRFd1VXamlJeVY0X2Y2S0xfdFFxTU9YZG5BbTBjakRpTkI3bWNYeUh4bTRiME5zVl9WdlprTF82NFY5aktlZDdOUGJmc25TZUtBSXVQQ2hmX1BGZWJ6cXkwd3FWRlFCVUVnSkczbVhQMW5YOUtJN2dySExuWVctY1dLZVVzOWpjamlocHhsRjY1RzcwUmJzZllNVHQ4anFhNkdkb2pTLWJtS2dJSFJVaS1NLW5uejItRFE?oc=5"
    },
    "cidade": "Natal"
+  },
+  {
+   "id": "f541c7e8966b",
+   "titulo": "Marcha Trans & Travesti reúne participantes no Rio em defesa da democracia",
+   "tipo": "cobertura",
+   "uf": "RJ",
+   "publicadoEm": "2026-12-27T22:55:35.000Z",
+   "fonte": {
+    "nome": "Diário da Guanabara",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb3RsNXZlVnlOdmY3WDJhUl92T1dnMFJTeHRaVmc1dVpxRHVmMUVSa1NZSWwyc2lBTjZzNlM1YU5BMXVSa1NReUxzUFVERDJSOFdjRGZXYnk1bXJDRWszYnhncGY1QXRYYjZoOW8tYk5yZ2cyX1ZsTVVGMHpsYnB5SHB1Q2hjMndGcVg5czI4ZDVFeUpWWnRQUUlMdDFlaV9mZmc?oc=5"
+   },
+   "cidade": "Rio de Janeiro"
   },
   {
    "id": "3c70882d4fc0",
