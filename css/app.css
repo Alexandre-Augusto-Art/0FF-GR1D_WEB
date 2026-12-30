@@ -1,7 +1,7 @@
 /* ===== Tema Watch Dogs 2 =====
    .hub = a home (css/hub.css completa o resto).
    .app = páginas internas, no estilo dos menus do jogo: letra de terminal, seleção em
-   azul, valores em verde e janelas brancas. A cor da página (--c) pinta a caveira do
+   azul, valores em verde e janelas brancas. A cor da página (--c) pinta as manchas do
    fundo (js/arte.js). "Voltar", "i" e "Sobre esta página" vêm de js/app-chrome.js. */
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=VT323&display=swap');
 
@@ -40,6 +40,17 @@
   font-family: 'VT323', monospace; font-size: 1.15rem; letter-spacing: 0.03em;
 }
 .app .footer a { color: inherit; }
+
+/* ---------- idioma PT | EN, no canto de cima (js/i18n.js) ---------- */
+.lang-switch { display: inline-flex; z-index: 3; background: #000; border: 2px solid var(--wd-paper); }
+.lang-switch button {
+  min-width: 42px; min-height: 40px; border: 0; cursor: pointer;
+  background: transparent; color: #fff;
+  font: 400 1.3rem/1 'VT323', monospace;
+}
+.lang-switch button[aria-pressed="true"] { background: var(--wd-paper); color: #111; }
+.lang-switch button:hover, .lang-switch button:focus-visible { background: var(--wd-blue); color: #fff; outline: none; }
+.lang-note { color: #bdbdbd; margin: 0 0 1rem; font-style: italic; }
 
 /* =====================================================================
    PÁGINAS INTERNAS (body.app)
@@ -89,6 +100,7 @@ body.app *, body.app *::before, body.app *::after {
 .app .page-content > .page-header { grid-column: 1 / -1; }
 
 .app-panel-bar { display: flex; justify-content: space-between; }
+.app-panel-end { display: flex; gap: 8px; }
 .app-back, .app-info-btn {
   display: inline-flex; align-items: center; justify-content: center;
   min-width: 44px; min-height: 44px;
@@ -254,6 +266,6 @@ body.app .fc-verdict {
 .in-app .app .page-header, .in-app .app[data-layout="largo"] .page-header { min-height: 0; margin: 0 0 0.75rem; }
 
 @media print {
-  .app-art, .app-panel-bar, .app .page-content > .app-info { display: none !important; }
+  .app-art, .lang-switch, .app-panel-bar, .app .page-content > .app-info { display: none !important; }
   .app .page-content { display: block; }
 }

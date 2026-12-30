@@ -10,7 +10,8 @@
   const SCRIPT_URL = document.currentScript ? document.currentScript.src : location.href;
   // O CSS e a base herdam o ?v= do script: subir a versão na página atualiza os três.
   const VERSION = new URL(SCRIPT_URL).search;
-  const KB_URL = new URL('../data/chatbot.json' + VERSION, SCRIPT_URL).href;
+  const EN = !!window.I18N && window.I18N.lang === 'en'; // js/i18n.js
+  const KB_URL = new URL((EN ? '../data/chatbot.en.json' : '../data/chatbot.json') + VERSION, SCRIPT_URL).href;
   const CSS_URL = new URL('../css/chatbot.css' + VERSION, SCRIPT_URL).href;
   const TRANSFORMERS_URL = 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.0.2/dist/transformers.min.js';
   const MODEL_ID = 'Xenova/paraphrase-multilingual-MiniLM-L12-v2';
@@ -20,7 +21,8 @@
   const STOPWORDS = new Set(('a o as os um uma uns umas de do da dos das em no na nos nas por para pra com sem e ou que ' +
     'se me te eu voce voces ele ela isso isto esse essa este esta aqui ai la como qual quais quando onde ' +
     'quero queria tem ter tenho sobre mais muito pouco ja nao sim e eh ser sao estou esta meu minha seu sua ' +
-    'algum alguma coisa favor oi ola fala explica explicar saber').split(' '));
+    'algum alguma coisa favor oi ola fala explica explicar saber ' +
+    (EN ? 'the an of to in on at for and or is are was be it this that these those what which how when where who do does can could would should my your you we they have has with from about tell me want' : '')).split(' '));
 
   let kb = null;
   let extractor = null;       // pipeline do Transformers.js

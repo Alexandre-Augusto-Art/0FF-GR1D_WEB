@@ -18,6 +18,10 @@
       "categoria": "produto",
       "titulo": "Kit primeiros socorros para manifestação",
       "texto": "Montei um kit básico para levar em ato: gaze, soro fisiológico, luvas e esparadrapo, tudo numa bolsinha que cabe no bolso.\n\nÉ o primeiro item da loja. Os próximos vão aparecendo aqui no mural primeiro.",
+      "en": {
+        "titulo": "First aid kit for protests",
+        "texto": "I put together a basic kit to take to protests: gauze, saline solution, gloves and medical tape, all in a little pouch that fits in your pocket.\n\nIt's the first item in the shop. The next ones will show up here on the wall first."
+      },
       "imagem": "",
       "produto": {
         "nome": "Kit Primeiros Socorros",
@@ -32,6 +36,10 @@
       "categoria": "novidade",
       "titulo": "O mural está no ar",
       "texto": "A partir de agora os bastidores, novidades e lançamentos saem primeiro aqui.\n\nCada post tem a sua própria página de comentários: abra o post e diga o que achou.",
+      "en": {
+        "titulo": "The wall is live",
+        "texto": "From now on, behind the scenes, news and releases come out here first.\n\nEach post has its own comments page: open the post and tell me what you think."
+      },
       "imagem": "assets/Banners/Mural.png"
     }
   ]

@@ -1,6 +1,9 @@
 /* ===== 0FF GR1D - ESTILOS (Baseado no GachaProject) ===== */
 @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Share+Tech+Mono&display=swap');
 
+/* inglês: espera a tradução para não piscar o português (js/i18n.js) */
+.i18n-espera body { visibility: hidden; }
+
 :root {
   --color-bg: #1b191c;
   --color-primary: #ffffff;

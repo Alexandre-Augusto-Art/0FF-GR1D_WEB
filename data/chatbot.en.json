@@ -1,0 +1,528 @@
+{
+  "greeting": "Connection established. I'm 2B. Ask me about any tool on the site.",
+  "fallback": "I found nothing about that in the system. Try rephrasing your question.",
+  "entries": [
+    {
+      "id": "site",
+      "title": "What 0FF GR1D is",
+      "answer": "0FF GR1D is a hub of tools with a hacker aesthetic. The site has two areas: TOOLS, to stay informed, check facts and get organized, and ENTERTAINMENT, with games, tarot and augmented reality art. Everything is free and runs right in your browser.",
+      "link": "index.html",
+      "examples": [
+        "what is this site",
+        "what is off grid",
+        "what is this website for",
+        "who made this site",
+        "what can I find here",
+        "explain the site",
+        "which tools are there",
+        "what do you do",
+        "what is the goal of the project"
+      ],
+      "keywords": [
+        "off grid",
+        "site",
+        "website",
+        "hub",
+        "page",
+        "tools",
+        "about"
+      ],
+      "linkLabel": "GO TO THE HOME PAGE →"
+    },
+    {
+      "id": "w4k3",
+      "title": "W4K3 PR0T0C0L",
+      "answer": "W4K3 PR0T0C0L is the 'wake-up protocol': a feed of the day's news and updates, generated and updated automatically and published in Portuguese. Open it whenever you want to know what's going on.",
+      "link": "w4k3-protocol.html",
+      "examples": [
+        "what is the w4k3 protocol",
+        "where do I see the news",
+        "is there news of the day",
+        "I want to know what is happening",
+        "wake up protocol",
+        "daily updates",
+        "latest news"
+      ],
+      "keywords": [
+        "w4k3",
+        "wake",
+        "protocol",
+        "news",
+        "updates",
+        "headlines"
+      ]
+    },
+    {
+      "id": "motivacao",
+      "title": "Daily Motivation",
+      "answer": "Daily Motivation brings a message of the day and quotes to start your day with energy. The quotes are published in Portuguese. Just open the page and read.",
+      "link": "motivacao.html",
+      "examples": [
+        "what is daily motivation",
+        "I want a motivational quote",
+        "I feel discouraged",
+        "I need inspiration",
+        "message of the day",
+        "quote of the day"
+      ],
+      "keywords": [
+        "motivation",
+        "motivational",
+        "quote",
+        "inspiration",
+        "energy",
+        "message",
+        "discouraged"
+      ]
+    },
+    {
+      "id": "factcheck",
+      "title": "Fact Check",
+      "answer": "Fact Check has four tabs. LINK opens the news story or Instagram video, picks out what it claims and compares it with other outlets and fact-checking agencies, showing the sources. IMAGE reads the photo's hidden data (camera, date, GPS, AI mark), compares it with the original thumbnail, shows retouching and reads text in screenshots to look for fact-checks. VIDEO picks out the scenes for a reverse search. MESSAGE points out rumor and scam tricks and looks for existing fact-checks. Only the link from the first tab is sent, encrypted, to the project's computer; the rest runs on your device. It works best with content in Portuguese.",
+      "link": "fact-check.html",
+      "examples": [
+        "how do I know if a news story is fake",
+        "is this photo real",
+        "how to verify a video",
+        "is this fake news",
+        "check if a link is trustworthy",
+        "was this image made by artificial intelligence",
+        "what is fact check",
+        "verify facts",
+        "is this screenshot fake",
+        "how to spot a deepfake",
+        "I got a suspicious message on whatsapp",
+        "is it a scam or true"
+      ],
+      "keywords": [
+        "fact",
+        "check",
+        "verify",
+        "fake",
+        "false",
+        "rumor",
+        "image",
+        "photo",
+        "video",
+        "link",
+        "truth",
+        "screenshot",
+        "deepfake",
+        "scam",
+        "whatsapp",
+        "suspicious",
+        "edited"
+      ]
+    },
+    {
+      "id": "organize",
+      "title": "Get Organized",
+      "answer": "Get Organized shows protests and rallies by grassroots movements in each Brazilian state. The list updates itself every day from the news. Choose a state, confirm the date and place at the source, and use the checklist of what to bring, the safety tips and what to do if you are detained.",
+      "link": "organize-se.html",
+      "examples": [
+        "where is there a protest near me",
+        "how to find a protest",
+        "what to bring to a protest",
+        "what is the route of the march",
+        "how to join a protest safely",
+        "what is get organized",
+        "when is the next protest"
+      ],
+      "keywords": [
+        "organize",
+        "organized",
+        "protest",
+        "protests",
+        "rally",
+        "march",
+        "demonstration",
+        "route",
+        "near",
+        "bring",
+        "checklist"
+      ]
+    },
+    {
+      "id": "catalogo",
+      "title": "Catalog",
+      "answer": "The Catalog gathers 0FF GR1D's collection of items, organized by category. Choose an option and tap Order now, or put everything in the cart: your order becomes a ready-made message, and payment and shipping are arranged in the chat.",
+      "link": "catalogo.html",
+      "examples": [
+        "what is the catalog",
+        "what is in the collection",
+        "I want to see the items",
+        "list of products"
+      ],
+      "keywords": [
+        "catalog",
+        "collection",
+        "items",
+        "products",
+        "categories",
+        "list",
+        "prints",
+        "stickers"
+      ]
+    },
+    {
+      "id": "revolution",
+      "title": "Revolution Assets",
+      "answer": "Revolution Assets lists useful items for protests: gas mask, helmet, safety goggles, megaphone, flags and a first aid kit, each with its price. Some are still marked as coming soon. Your order becomes a ready-made message, and payment and shipping are arranged in the chat.",
+      "link": "revolution-assets.html",
+      "examples": [
+        "what is revolution assets",
+        "what to buy for a protest",
+        "where do I buy a gas mask",
+        "protective gear for protests",
+        "first aid kit",
+        "items for protests",
+        "how much is the megaphone",
+        "where can I get a helmet",
+        "I need safety goggles"
+      ],
+      "keywords": [
+        "revolution",
+        "assets",
+        "buy",
+        "shop",
+        "store",
+        "mask",
+        "gas",
+        "helmet",
+        "goggles",
+        "megaphone",
+        "flag",
+        "aid",
+        "gear",
+        "equipment",
+        "price"
+      ]
+    },
+    {
+      "id": "diy",
+      "title": "DIY",
+      "answer": "DIY ('do it yourself') has projects for you to build. The files are in a Google Drive folder: go in, choose a project, download it and follow the instructions that come with it.",
+      "link": "diy.html",
+      "examples": [
+        "what is diy",
+        "do it yourself",
+        "I want a project to make at home",
+        "where do I download the projects",
+        "tutorials to build things",
+        "drive folder"
+      ],
+      "keywords": [
+        "diy",
+        "yourself",
+        "project",
+        "projects",
+        "drive",
+        "download",
+        "build",
+        "make",
+        "tutorial"
+      ]
+    },
+    {
+      "id": "art",
+      "title": "AR-t",
+      "answer": "AR-t is an Augmented Reality app for creating and viewing art in your surroundings: AR viewing, interactive art creation, a virtual gallery and artwork sharing. The Android download button is on the page.",
+      "link": "art.html",
+      "linkLabel": "OPEN AR-t →",
+      "examples": [
+        "what is AR-t",
+        "augmented reality app",
+        "how to download the app",
+        "art in ar",
+        "see art on my phone with the camera"
+      ],
+      "keywords": [
+        "ar-t",
+        "art",
+        "ar",
+        "reality",
+        "augmented",
+        "app",
+        "download",
+        "gallery"
+      ]
+    },
+    {
+      "id": "tarot",
+      "title": "Tarot",
+      "answer": "Cyberpunk Tarot draws a card for you. Press PLAY, wait for the draw and see the card and its meaning. It's entertainment.",
+      "link": "tarot.html",
+      "examples": [
+        "what is the tarot",
+        "I want to draw a card",
+        "read my fortune",
+        "what is my destiny",
+        "how does the tarot work"
+      ],
+      "keywords": [
+        "tarot",
+        "card",
+        "cards",
+        "fortune",
+        "destiny",
+        "fate",
+        "reading"
+      ]
+    },
+    {
+      "id": "gacha",
+      "title": "Cyber Luck Gacha",
+      "answer": "Cyber Luck Gacha is a prize draw game (gacha) with a hacker aesthetic: you spin and try to get rare items. Opens on another page.",
+      "link": "https://alexandre-augusto-art.github.io/GachaProject/",
+      "examples": [
+        "what is gacha",
+        "cyber luck gacha",
+        "prize draw game",
+        "I want to spin",
+        "how to win rare items"
+      ],
+      "keywords": [
+        "gacha",
+        "cyber",
+        "luck",
+        "draw",
+        "roulette",
+        "rare",
+        "spin"
+      ]
+    },
+    {
+      "id": "breach",
+      "title": "Breach Protocol",
+      "answer": "Breach Protocol is a hacking mini-game: solve the sequence to break into the system. Opens on another page.",
+      "link": "https://alexandre-augusto-art.github.io/HackThePrice/",
+      "examples": [
+        "what is breach protocol",
+        "hacker game",
+        "hacking minigame",
+        "I want to hack",
+        "hack the price"
+      ],
+      "keywords": [
+        "breach",
+        "hack",
+        "hacker",
+        "hacking",
+        "minigame",
+        "mini-game",
+        "price"
+      ]
+    },
+    {
+      "id": "combate",
+      "title": "Fight the AI",
+      "answer": "Fight the AI is a playable fighting demo in which you face an opponent controlled by artificial intelligence. Opens on another page.",
+      "link": "https://alexandre-augusto-art.github.io/SSS_GameDemo/",
+      "examples": [
+        "what is fight the ai",
+        "fighting game",
+        "I want to fight the artificial intelligence",
+        "game demo",
+        "is there a combat game"
+      ],
+      "keywords": [
+        "combat",
+        "fight",
+        "fighting",
+        "battle",
+        "demo",
+        "ai",
+        "intelligence"
+      ]
+    },
+    {
+      "id": "jogos",
+      "title": "Entertainment",
+      "answer": "In the ENTERTAINMENT area you'll find: AR-t (augmented reality art), Tarot, Cyber Luck Gacha, Breach Protocol and Fight the AI.",
+      "link": "index.html",
+      "examples": [
+        "what games are there",
+        "I want to play something",
+        "anything fun here",
+        "I am bored",
+        "entertainment area",
+        "something to pass the time"
+      ],
+      "keywords": [
+        "game",
+        "games",
+        "play",
+        "entertainment",
+        "fun",
+        "bored",
+        "distract"
+      ],
+      "linkLabel": "SEE ON THE HOME PAGE →"
+    },
+    {
+      "id": "facescan",
+      "title": "F4C3 SC4N",
+      "answer": "F4C3 SC4N tests whether your disguise protects your identity. You take a selfie with no disguise and a photo with a mask, glasses or cap, and three local AIs tell you whether the face and body are found and whether the photo is still linked to you. Everything runs on your device: no photo is sent.",
+      "link": "f4c3-sc4n.html",
+      "examples": [
+        "does my disguise work",
+        "am I protected against facial recognition",
+        "test if the camera recognizes me",
+        "how to hide my face at a protest",
+        "does a mask stop facial recognition",
+        "test mask and glasses",
+        "can cameras identify me",
+        "how not to be identified at a protest"
+      ],
+      "keywords": [
+        "face",
+        "scan",
+        "disguise",
+        "recognition",
+        "facial",
+        "identity",
+        "identified",
+        "camera",
+        "cameras",
+        "hide",
+        "anonymous",
+        "anonymity",
+        "surveillance"
+      ]
+    },
+    {
+      "id": "protecao-identidade",
+      "title": "Protecting your identity at protests",
+      "answer": "What protects you most is hiding your face and looking like the rest of the group. Dark glasses + a mask (N95 or surgical) + a brimmed cap defeat facial recognition. An umbrella blocks high cameras and drones. Plain clothes that match the group, with no logos and tattoos covered, keep you from being followed from camera to camera; bring a change of clothes for when you leave. Check local laws: in some places covering your face at protests is restricted. Test your disguise on F4C3 SC4N.",
+      "link": "f4c3-sc4n.html",
+      "examples": [
+        "how to protect my identity at a protest",
+        "how not to be recognized at a protest",
+        "what to wear so I am not identified",
+        "protest safety tips",
+        "how to protect myself from cameras",
+        "do masks and glasses work against cameras",
+        "does an umbrella protect from cameras",
+        "what clothes to wear to a protest"
+      ],
+      "keywords": [
+        "protect",
+        "protection",
+        "safety",
+        "identity",
+        "recognized",
+        "identified",
+        "protest",
+        "glasses",
+        "cap",
+        "umbrella",
+        "clothes",
+        "tattoo",
+        "drone",
+        "wear"
+      ]
+    },
+    {
+      "id": "celular-protesto",
+      "title": "Phones at protests",
+      "answer": "Your phone identifies you more than any camera: cell towers record which devices were at the location. The safest option is to leave your phone at home or bring a spare one without your personal accounts. If you must bring yours, keep it off or in airplane mode, with a passcode lock (not face or fingerprint) and location turned off.",
+      "examples": [
+        "should I bring my phone to a protest",
+        "does my phone identify me",
+        "how to use a phone at a protest",
+        "does airplane mode protect me",
+        "do the police track phones",
+        "spare phone for protests"
+      ],
+      "keywords": [
+        "phone",
+        "cell",
+        "cellphone",
+        "mobile",
+        "tower",
+        "tracking",
+        "track",
+        "location",
+        "gps",
+        "airplane",
+        "passcode",
+        "unlock"
+      ]
+    },
+    {
+      "id": "estampas-anti-ia",
+      "title": "Anti-recognition patterns",
+      "answer": "\"Anti-AI\" patterns and clothes (fake faces, adversarial patterns) fool old detectors well, but current models find the person and the face anyway, and each pattern usually works only against the model it was made for. Worse: flashy clothes make you easier to follow from camera to camera. Hiding your face and wearing ordinary clothes works better.",
+      "link": "f4c3-sc4n.html",
+      "examples": [
+        "do anti facial recognition shirts work",
+        "pattern that fools the camera",
+        "clothes that hide you from artificial intelligence",
+        "makeup against facial recognition",
+        "does urban camouflage work",
+        "does hyperface work"
+      ],
+      "keywords": [
+        "pattern",
+        "patterns",
+        "shirt",
+        "camouflage",
+        "adversarial",
+        "makeup",
+        "hyperface",
+        "dazzle",
+        "fool"
+      ]
+    },
+    {
+      "id": "facescan-limites",
+      "title": "F4C3 SC4N limits",
+      "answer": "F4C3 SC4N photos never leave your device: they are analyzed in the browser and disappear when you close the page. But passing the test does not guarantee anonymity. It uses three light, open AIs; police and corporate systems use stronger models, better cameras and combine other clues, such as clothes, the way you walk and your phone. Use the result to compare disguises, not as a guarantee.",
+      "link": "f4c3-sc4n.html",
+      "examples": [
+        "are my photos sent anywhere",
+        "does face scan keep my photo",
+        "I passed the test am I safe",
+        "is the f4c3 sc4n result guaranteed",
+        "is it safe to use my selfie",
+        "do the police use the same ai"
+      ],
+      "keywords": [
+        "photo",
+        "photos",
+        "selfie",
+        "selfies",
+        "sent",
+        "guarantee",
+        "guaranteed",
+        "result",
+        "test",
+        "limits",
+        "anonymity"
+      ]
+    },
+    {
+      "id": "privacidade",
+      "title": "Chat privacy",
+      "answer": "This assistant runs entirely in your browser. The AI is downloaded once and stays on your device, and no question you type is sent to any server.",
+      "examples": [
+        "do you keep my questions",
+        "are my conversations sent",
+        "is it safe to use this chat",
+        "are you an artificial intelligence",
+        "how do you work",
+        "who are you"
+      ],
+      "keywords": [
+        "privacy",
+        "safe",
+        "data",
+        "keep",
+        "sent",
+        "bot",
+        "assistant",
+        "work"
+      ]
+    }
+  ]
+}

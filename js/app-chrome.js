@@ -1,4 +1,4 @@
-// Moldura das páginas internas (css/app.css, body.app): "Voltar", "i" e o painel
+// Moldura das páginas internas (css/app.css, body.app): "Voltar", idioma, "i" e o painel
 // "Sobre esta página", que no computador fica sempre aberto ao lado do conteúdo.
 // A explicação vem de data-info no <body> ou de data/chatbot.json (a entrada cujo link
 // é esta página); sem nenhuma das duas, usa o subtítulo da página.
@@ -27,7 +27,11 @@
   infoBtn.setAttribute('aria-expanded', 'false');
   infoBtn.setAttribute('aria-controls', 'app-info');
   infoBtn.innerHTML = '<span aria-hidden="true">i</span>';
-  bar.append(back, infoBtn);
+  const end = document.createElement('div');
+  end.className = 'app-panel-end';
+  if (window.I18N) end.append(window.I18N.botao()); // PT | EN (js/i18n.js)
+  end.append(infoBtn);
+  bar.append(back, end);
 
   const info = document.createElement('aside');
   info.className = 'app-info';
@@ -60,7 +64,7 @@
   // Texto da explicação: a mesma base do chatbot 2B
   if (!body.dataset.info) {
     const page = location.pathname.split('/').pop() || 'index.html';
-    fetch('data/chatbot.json')
+    fetch(window.I18N && window.I18N.lang === 'en' ? 'data/chatbot.en.json' : 'data/chatbot.json')
       .then(r => (r.ok ? r.json() : null))
       .then(kb => {
         const entry = kb && kb.entries.find(e => e.link === page);
