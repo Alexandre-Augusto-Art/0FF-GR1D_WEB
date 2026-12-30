@@ -9,6 +9,7 @@
  *   - id: minúsculas, números e hífen, até 35 caracteres (vira o endereço e a chave dos comentários)
  *   - categoria: uma das chaves de "categorias"
  *   - imagem: opcional
+ *   - "en": { "titulo": "...", "texto": "..." }: opcional, a versão em inglês
  * Post de produto: "categoria": "produto" e um bloco
  *   "produto": { "nome": "...", "preco": "R$ 00,00", "ref": "id-do-produto" }
  * O botão COMPRAR leva para o Catálogo (PRODUCTS_PAGE#produto-<ref>).
@@ -167,6 +168,8 @@
   fetch('data/posts.json', { cache: 'no-cache' })
     .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(data => {
+      // tradução do post, quando houver: "en": { "titulo": "...", "texto": "..." }
+      if (window.I18N && window.I18N.lang === 'en') (data.posts || []).forEach(p => p && p.en && Object.assign(p, p.en));
       data.posts = (data.posts || []).filter(p => p && ID_RE.test(String(p.id || '')) && p.titulo)
         .sort((a, b) => (a.data < b.data ? 1 : a.data > b.data ? -1 : 0));
       const id = new URLSearchParams(location.search).get('post');

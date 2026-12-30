@@ -1,5 +1,5 @@
 /* ===== HOME (body.hub): tela de apps, inspirada no celular do Watch Dogs 2 =====
-   Topo com a caveira pontilhada e grade de apps. Os desenhos vêm de js/arte.js. */
+   Topo com manchas de tinta e grade de apps. Os desenhos vêm de js/arte.js. */
 
 .hub {
   background: #050505 radial-gradient(#1c1c1c 1px, transparent 1.3px) 0 0 / 6px 6px;
@@ -25,6 +25,8 @@
   text-shadow: 0 6px 0 #000, 6px 0 0 #000, -6px 0 0 #000, 0 -6px 0 #000,
     5px 5px 0 #000, -5px -5px 0 #000, 5px -5px 0 #000, -5px 5px 0 #000;
 }
+
+.hub-hero .lang-switch { position: absolute; top: 18px; right: max(1.25rem, calc((100% - 1140px) / 2 + 1.25rem)); }
 
 .hub .main-container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 1rem 1.25rem 2.5rem; flex: 1; }
 .hub .notify-cta { margin-bottom: 1.4rem; }
@@ -102,6 +104,7 @@
 @media (max-width: 700px) {
   .hub .header.hub-hero { height: 220px; }
   .hub-hero-title { font-size: 5.75rem; padding-bottom: 1.1rem; }
+  .hub-hero .lang-switch { top: 12px; right: 0.65rem; }
   .hub .main-container { padding: 0.75rem 0.65rem 1.75rem; }
 }
 @media (max-width: 700px) {
