@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T23:56:37.664Z",
+ "updatedAt": "2026-12-30T17:00:49.106Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,109 +21,109 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 49,
    "atos": 0
   },
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 49,
    "atos": 2
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 25,
+   "manchetes": 23,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 47,
-   "atos": 0
+   "manchetes": 48,
+   "atos": 1
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 59,
    "atos": 0
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 65,
    "atos": 1
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 20,
+   "manchetes": 33,
    "atos": 0
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 50,
    "atos": 0
   },
   {
    "busca": "GO",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 44,
    "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 61,
-   "atos": 1
+   "manchetes": 60,
+   "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 54,
-   "atos": 1
+   "manchetes": 55,
+   "atos": 0
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 65,
    "atos": 1
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 68,
-   "atos": 0
+   "manchetes": 67,
+   "atos": 1
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 65,
    "atos": 0
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 63,
    "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 41,
+   "manchetes": 45,
    "atos": 0
   },
   {
@@ -135,31 +135,31 @@
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 64,
-   "atos": 4
+   "manchetes": 65,
+   "atos": 2
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 60,
    "atos": 0
   },
   {
    "busca": "RO",
    "ok": true,
    "manchetes": 53,
-   "atos": 1
+   "atos": 4
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 28,
+   "manchetes": 30,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 69,
    "atos": 0
   },
   {
@@ -171,67 +171,41 @@
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 38,
    "atos": 1
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 40,
+   "manchetes": 42,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 76,
-   "atos": 6
+   "manchetes": 78,
+   "atos": 5
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 53,
-   "atos": 4
+   "manchetes": 55,
+   "atos": 6
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 53,
-   "atos": 2
+   "manchetes": 48,
+   "atos": 1
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 53,
-   "atos": 0
+   "manchetes": 54,
+   "atos": 1
   }
  ],
  "eventos": [
-  {
-   "id": "5887b9ec072f",
-   "titulo": "PT e aliados convocam ato em defesa de Cuba no centro de Campo Grande nesta terça-feira",
-   "tipo": "convocacao",
-   "uf": "MS",
-   "publicadoEm": "2026-12-29T10:45:00.000Z",
-   "fonte": {
-    "nome": "Midiamax",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm8zVGNjMnZ4Y3VXeEdJck9kNGI4Uk5icURmelNaSHZJN3AtbHVwZ2VyRWVMS1VpcWRKTDNOWXF2RHlBQTJyQ3loSU5Mc25PdmVOSmpWVFBaVUV0S2dwMUxaUEx4SmtEN2FQcHVRY3Y0Z0pON3QzYWpMVEVkRGFMVmtCYkdOQmdESDMzUFZGb2VDRXlqVE1wRXV6MkFFQjF2VTZIT2VlcUNfWjNQV2JSd0VR?oc=5"
-   },
-   "cidade": "Campo Grande",
-   "data": "2026-12-29"
-  },
-  {
-   "id": "392af47bbd42",
-   "titulo": "Movimentos sociais e partidos de esquerda realizam ato em defesa da soberania de Cuba em Belém nesta terça-feira (29)",
-   "tipo": "convocacao",
-   "uf": "PA",
-   "publicadoEm": "2026-12-28T22:24:31.000Z",
-   "fonte": {
-    "nome": "ponto de pauta",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY3Fla3RYSTMtOFJXUHJrNUQyZjJTeWlkQndabzE2OHRQVUIzcVVCcWwwSVBXSDRuNW9mUF9rR0YydnQxQjN4S3dmV2swWVk1a0lLYlI1M3c5Z3FRcFNyYXQ2RjVSMTYtbWl5Z1lCYWhLRDRlM0lwRXlBVkR0M2NkejRPaVdlbWdVTzRObWhhWmYyV05ZTlNUMzNBRmN4VzRFNUp2WUxXbjAxMEhaRnFydTJQS3dqbjBqNkI5Y1JzS1JkU3lLWVotNk9jWWZLQ2lTdGlvbThyNkdoRjlJWmZQelBNTktHcVE?oc=5"
-   },
-   "cidade": "Belém",
-   "data": "2026-12-29"
-  },
   {
    "id": "7206a7af226e",
    "titulo": "Assinada horas antes da ceia de Natal, uma decisão do Supremo Tribunal Federal cortou quase um terço da pena do ex-policial militar reformado de Rondônia William Ferreira da Silva, condenado pelos atos golpistas de 8…",
@@ -283,6 +257,56 @@
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT3lha1JxWTktbjhRUEU4ekQ5S1dhcUVuRDFXZzVGZXJBRFVkbk5ncXZMS283SEV1emFvYWg4d3FESnBYT1F0cHY0RmtNajBTM2NKT1hWRm95WE9yQzRBLUVYNElVYk5yclVvM2xoMzl5d21NdDZZSTRwcU8yYmdNZWU0N2luNWptYmNPMXFYVzZzbWVWWkJFOHkxR081c2R6Tkk0ZEg3enVrS3J3aklTeVBsU2k5ZWw0dXRlZkpfMGlEWHhoZnFzSkdhZWxQSEdYQjAtX0lZTV9RWkZ5QTFROEQzcnRHR2lP?oc=5"
    },
    "data": "2027-01-12"
+  },
+  {
+   "id": "4a3ec734f379",
+   "titulo": "Indígenas e movimentos sociais ocupam Prefeitura de Santarém em protesto contra queimadas e fumaça",
+   "tipo": "cobertura",
+   "uf": "PA",
+   "publicadoEm": "2026-12-30T16:27:01.000Z",
+   "fonte": {
+    "nome": "Estado do Pará Online",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS1NmdmxPNkZ5cHFyT3dNSVhkMzVlcnNZQ2xUQ2VxQXdaMjJDajd0TURFUm1oNjNVcmppY3ltQ0tJX1pqVDY5QWR1UXd5RjNvTFEtWFlzdjMzX1g0TXNOZzB2WHpXX28zcEs3NGpRTks2T3hTMXFJWGNubmlwRG1oTlNyZE1YLTAwR2NnLVpOb3FPeVRnZGFxeUpyV3BDdWlwOEFsdW92UUUtc0FrOHp6NU5STXB1TWtsWndFaHlzYWxVNEw0NjFOUnp3?oc=5"
+   },
+   "cidade": "Santarém"
+  },
+  {
+   "id": "93083fc87cdd",
+   "titulo": "PT de Campinas faz ato no Centro em defesa da ‘soberania’ de Cuba; Lula divulga carta",
+   "tipo": "cobertura",
+   "uf": "SP",
+   "publicadoEm": "2026-12-30T16:00:10.000Z",
+   "fonte": {
+    "nome": "Hora Campinas",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZGtzdUQwQ191TW5GQU83ZnlrMW1hWjZVOFRuOG1icUlDTWZTVnVoQlRCTGRLQTBmajZrMG9TR18yUFB1RFpmUTZYYWpYVWN0REpGX0d2cmluLVpOUE8tNEp5UUZCeF9QYVM1bU1xTDRTQ1NxZ212Tko2U2d3REdJMVZ0ZkNnYzhVQmtqdy03Sy1HVEZTUE5ackY3OWRtMWFqOGJQbHNCRVR5OWh4U19OZA?oc=5"
+   },
+   "cidade": "Campinas"
+  },
+  {
+   "id": "eff204cbc0d0",
+   "titulo": "Estudantes fazem ato em solidariedade a Cuba em Porto Velho",
+   "tipo": "cobertura",
+   "uf": "RO",
+   "publicadoEm": "2026-12-30T01:50:00.000Z",
+   "fonte": {
+    "nome": "oobservador.com",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdmpoOTJ3dEYyb1l5eElWQmhWOUNyOHVGSWFFX3NPdkZhQjdUWmZfbkJtUGtmcEx5emZpS2lMX0paR3BQRVlSNVlRaHhTbG5OenNXMnpQUWRkRU1Xbl9sRWVQM0RvUGlxYjJhc3YxUGh4Y0xzZ2psSDRsdEV2ZzBhVUUwNUQ?oc=5"
+   },
+   "cidade": "Porto Velho",
+   "outrasFontes": [
+    {
+     "nome": "oobservador.com",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaEZmb2thTkJQODNkSWJacl9rZ3FGTUtheDFQbDV5aUdRWlRSV2FUNEtXdDZLNGZYWnJPTktHcWpMMmJFaFdncTdkbnRDRS1rd2VVUHVCTEFRcFVYVWFGNjg4LVJ0S1RGeUNhR19zU0ctcU5hRS02MVA3NUtySEF6NC1fRVBsYUNKWlJyVXZIUzlOVFk?oc=5"
+    },
+    {
+     "nome": "Jaru Online",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOERKRi1yaWd5b3hOTkFOOWFrRGZ0ZS10UHNlYlZqTnhpakJZQjFGYk5PWlo4NUl4ZFJZM1dDdWNZZDMyc2kwa1laNHlySmVXVjYzTFQwYVVRa0E5WHJ6ZlZ5Vk8zek4xZThkUkFISVJvOE5iQUloVmY3ZmJ1ckFkcFBwRUQtQTloY1FhUnBDWTZMd3VnRngtRHJPX3NUV1U2U1pidU9rRzNPaFV4?oc=5"
+    },
+    {
+     "nome": "Portal SGC",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX1VOLXpCM01TemF2T0RyUkN0UzVQQmtiVWFIM011SEJ0MU01WGViTlAxLTRlMU90T2t2N0xpSjJCa0dkTGdBTkdHS09KbzF6UVY3UWM2Wkg5MGRtUlRtY2FUYmhWanBjUHRxMkdsb1NWc1NCVzRTUl9scUZLUU5ZM2N4X0Q5QUlzb18wWDlnLVpQczZheG80bnZuYlZ5LW1xRHUwTkxrUGhBb3AyajBVbGI4T3U4dDZyOGc?oc=5"
+    }
+   ]
   },
   {
    "id": "205078bf8dc0",
@@ -476,18 +500,6 @@
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb3RsNXZlVnlOdmY3WDJhUl92T1dnMFJTeHRaVmc1dVpxRHVmMUVSa1NZSWwyc2lBTjZzNlM1YU5BMXVSa1NReUxzUFVERDJSOFdjRGZXYnk1bXJDRWszYnhncGY1QXRYYjZoOW8tYk5yZ2cyX1ZsTVVGMHpsYnB5SHB1Q2hjMndGcVg5czI4ZDVFeUpWWnRQUUlMdDFlaV9mZmc?oc=5"
    },
    "cidade": "Rio de Janeiro"
-  },
-  {
-   "id": "3c70882d4fc0",
-   "titulo": "Marcha internacional contra o genocídio é realizada em Salvador",
-   "tipo": "cobertura",
-   "uf": "BA",
-   "publicadoEm": "2026-12-26T06:56:07.000Z",
-   "fonte": {
-    "nome": "Tribuna Feirense",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjZ2NllfdmlqSnB1R1VOTXpLMFM2T1d2Nzhkcjl2ak5KUlFZUW0xZ0QtZmU2U09VQkRzS2pyN3cwcGVxU0tfVDV1bGVXczg4Q2hMMFlEVGpPVU1JVG10SnhxX3BCNC1VSlhkWG5jMEZ1MHZvVUtNa2ZNWmM1bVRzTWhsd0RfWHhMeEVwSDFxdU5Qck11ZGNncDl1MGVmNk54aFE0RDd6RzN6RDJy?oc=5"
-   },
-   "cidade": "Salvador"
   }
  ]
 }
