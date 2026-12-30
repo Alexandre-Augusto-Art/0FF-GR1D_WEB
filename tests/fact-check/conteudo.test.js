@@ -50,6 +50,41 @@ check('uma fonte por veículo e nunca o próprio link analisado', () => {
   assert.deepStrictEqual(f.map(x => x.veiculo), ['UOL', 'CBN']);
 });
 
+check('checagem publicada em jornal conta como agência', () => {
+  const n = (veiculo, titulo) => ({ titulo, veiculo, link: 'https://' + veiculo.length + '.test/a', resumo: '', data: '' });
+  const f = V.escolherFontes('Geladeira cancela Bolsa Família', 'geladeira Bolsa Família', [n('Estadão', 'Compra de geladeira não cancela Bolsa Família'), n('Jornal X', 'Geladeira e Bolsa Família: entenda'), n('Aos Fatos', 'Bolsa Família e a geladeira')],
+    [{ title: 'Compra de geladeira não cancela Bolsa Família', link: 'https://e.test', source: 'Estadão Verifica', date: '2020-01-01T00:00:00Z' }].map(c => ({ ...c, rating: 'CHECAGEM' })), { url: 'https://x.test/a', veiculo: 'X', autor: '' });
+  const de = v => f.find(x => x.veiculo === v);
+  assert.ok(de('Aos Fatos').agencia && !de('Jornal X').agencia, JSON.stringify(f));
+  assert.ok(f.filter(x => /não cancela/.test(x.titulo)).every(x => x.agencia));
+});
+
+check('áudio sem fala não vira afirmação', () => {
+  for (const t of ['you', 'Thank you for watching!', 'JEEE CREAK', '', null]) assert.strictEqual(C.limparFala(t), '');
+  assert.strictEqual(C.limparFala('O governo anunciou  a obra. Obrigado por assistir!'), 'O governo anunciou a obra.');
+});
+
+check('relação só vale se as duas leituras concordarem', () => {
+  const c = V.conciliar;
+  assert.deepStrictEqual([c('desmente', 'desmente'), c('confirma', 'confirma'), c('diverge', 'desmente')], ['desmente', 'confirma', 'diverge']);
+  for (const [a, b] of [['desmente', 'nada'], ['confirma', 'nada'], ['confirma', 'desmente'], ['diverge', 'nada'], ['desmente', undefined]]) assert.strictEqual(c(a, b), 'nao_trata');
+});
+
+check('post antigo verdadeiro não é acusado, mas ganha aviso', () => {
+  const f = titulo => ({ titulo, data: '2026-12-21' });
+  assert.ok(V.soDizQueEAntigo(f('Vídeo que mostra Fulano chegando em São Paulo é de 2025'), '2025-12-15'));
+  assert.ok(V.soDizQueEAntigo(f('Não é recente vídeo que mostra Fulano em SP'), '2025-12-15'));
+  assert.ok(!V.soDizQueEAntigo(f('Não é recente vídeo que mostra Fulano em SP'), '2026-12-19')); // quem repassa agora continua desmentido
+  assert.ok(!V.soDizQueEAntigo(f('É falso que Fulano morreu'), '2025-12-15'));
+  const agora = Date.parse('2026-12-30T12:00:00Z');
+  assert.ok(/15\/12\/2025/.test(V.avisoDeIdade('2025-12-15T15:00:00Z', agora)));
+  assert.strictEqual(V.avisoDeIdade('2026-12-20T15:00:00Z', agora) + V.avisoDeIdade('', agora), '');
+});
+
+check('explicação só cita as relações que ficaram', () => {
+  assert.strictEqual(V.explicar([{ relacao: 'confirma', veiculo: 'UOL' }, { relacao: 'confirma', veiculo: 'CBN' }, { relacao: 'desmente', veiculo: 'Lupa' }]), 'Confirma: UOL, CBN. Desmente: Lupa.');
+});
+
 check('"confirmado" exige dois veículos; "desmentido", quem desminta', () => {
   const v = V.vereditoDaAfirmacao;
   assert.strictEqual(v([]), 'sem_confirmacao');
@@ -60,7 +95,7 @@ check('"confirmado" exige dois veículos; "desmentido", quem desminta', () => {
   assert.strictEqual(v([F('desmente'), F('desmente')]), 'desmentido');
   assert.strictEqual(v([F('desmente')]), 'divergente');
   assert.strictEqual(v([F('desmente'), F('confirma'), F('confirma')]), 'divergente');
-  assert.strictEqual(v([F('diverge')]), 'sem_confirmacao');
+  assert.strictEqual(v([F('diverge'), F('diverge')]), 'sem_confirmacao');
 });
 
 check('matéria que desmente um boato não é tratada como boato', () => {

@@ -22,6 +22,7 @@ const TRANSCREVER = path.join(__dirname, '..', 'reels', 'transcrever.py');
 const WHISPER = process.env.W4K3_WHISPER || 'small';
 const MAX_BYTES = 4 * 1024 * 1024;
 const MAX_VIDEO_S = 600;
+const LONGO = 'vídeo longo demais (máximo de 10 minutos)';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36';
 const SOCIAL = ['instagram.com', 'instagr.am', 'tiktok.com', 'youtube.com', 'youtu.be', 'facebook.com', 'fb.watch', 'x.com', 'twitter.com', 'kwai.com', 'threads.com', 'threads.net'];
 
@@ -147,6 +148,11 @@ function extrairMateria(html, url) {
 }
 
 /* ---------- vídeo / post ---------- */
+/** Em vídeo só com música o Whisper inventa frases curtas ou de encerramento: não é fala. */
+function limparFala(s) {
+  const t = String(s || '').replace(/(thank you for watching|thanks for watching|legendas? pela comunidade( amara\.org)?|obrigad[oa] por assistir)[.!]*/gi, ' ').replace(/\s+/g, ' ').trim();
+  return t.split(' ').length < 4 ? '' : t;
+}
 const ehSocial = host => SOCIAL.some(d => host === d || host.endsWith('.' + d));
 
 async function lerSocial(url, passo) {
@@ -169,20 +175,23 @@ async function lerSocial(url, passo) {
     if (/youtube/i.test(out.veiculo)) out.titulo = it.title || '';
     const video = itens.find(e => Array.isArray(e.formats) && e.formats.length);
     if (video) {
-      if (video.duration > MAX_VIDEO_S) throw new Error('vídeo longo demais (máximo de 10 minutos)');
+      if (video.duration > MAX_VIDEO_S) throw new Error(LONGO);
       passo('BAIXANDO O VÍDEO');
       await yt(['--playlist-items', '1', '-f', 'b[height<=720]/bv*[height<=720]+ba/b', '--max-filesize', '150M', '-o', path.join(tmp, 'v.%(ext)s')], 300000);
       const f = fs.readdirSync(tmp).find(n => /^v\.(mp4|webm|mkv|mov)$/i.test(n));
       if (f) {
         const v = path.join(tmp, f), tj = path.join(tmp, 't.json');
+        // o Instagram não informa a duração: mede no arquivo
+        const dur = +(await execFile('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', v], { windowsHide: true, timeout: 30000 })).stdout || 20;
+        if (dur > MAX_VIDEO_S) throw new Error(LONGO);
         passo('OUVINDO O VÍDEO');
         try {
           await run([TRANSCREVER, v, tj, WHISPER], 900000);
           const t = JSON.parse(fs.readFileSync(tj, 'utf8'));
-          out.fala = t.texto || ''; out.idioma = t.idioma || '';
+          out.fala = limparFala(t.texto); out.idioma = t.idioma || '';
         } catch { /* vídeo sem áudio */ }
         // quatro momentos do vídeo num quadro só: a manchete escrita na tela costuma ser a notícia
-        const dur = video.duration || 20, jpg = path.join(tmp, 'q.jpg');
+        const jpg = path.join(tmp, 'q.jpg');
         try {
           await execFile('ffmpeg', ['-y', '-v', 'error', '-i', v, '-vf', `fps=${(4 / dur).toFixed(5)},scale=480:-2,tile=2x2`, '-frames:v', '1', '-q:v', '4', jpg], { windowsHide: true, timeout: 120000 });
           out.imagens.push(fs.readFileSync(jpg).toString('base64'));
@@ -221,4 +230,4 @@ async function lerLink(link, passo = () => {}) {
   return { tipo: 'materia', url: r.url, ...m };
 }
 
-module.exports = { lerLink, baixar, extrairMateria, validarUrl, ipPublico, ehSocial, semTags, decode };
+module.exports = { lerLink, baixar, extrairMateria, validarUrl, limparFala, ipPublico, ehSocial, semTags, decode };

@@ -48,22 +48,29 @@ async function verImagens(imagens) {
   return { texto: String(o.texto).slice(0, 1200), descricao: String(o.descricao).slice(0, 400) };
 }
 
-async function separarAfirmacoes(c, hoje) {
+async function separarAfirmacoes(c, hoje, checagens) {
   const material = c.tipo === 'materia'
     ? `TÍTULO: ${c.titulo}\nVEÍCULO: ${c.veiculo}\nDATA: ${c.data || '?'}\nTEXTO:\n${(c.texto || c.descricao).slice(0, 7000)}`
-    : `AUTOR DO POST: ${c.autor || '?'}\nDATA: ${c.data || '?'}\n${c.titulo ? 'TÍTULO: ' + c.titulo + '\n' : ''}LEGENDA:\n${c.legenda.slice(0, 2500)}\n\nFALA DO VÍDEO:\n${c.fala.slice(0, 5000) || '(sem fala)'}\n\nTEXTO NA TELA:\n${c.tela ? c.tela.texto : ''}\nO QUE APARECE: ${c.tela ? c.tela.descricao : ''}`;
+    : `AUTOR DO POST: ${c.autor || '?'}\nDATA: ${c.data || '?'}\n${c.titulo ? 'TÍTULO: ' + c.titulo + '\n' : ''}LEGENDA:\n${c.legenda.slice(0, 2500)}\n\nFALA DO VÍDEO (transcrição automática, pode trocar palavras como "sem" e "tem"; se a legenda ou a tela disserem outra coisa, valem elas; ignore trecho sem sentido):\n${c.fala.slice(0, 5000) || '(sem fala)'}\n\nTEXTO NA TELA:\n${c.tela ? c.tela.texto : ''}\nO QUE APARECE: ${c.tela ? c.tela.descricao : ''}`;
+  const texto = c.tipo === 'materia' ? c.titulo + ' ' + (c.texto || c.descricao).slice(0, 1500) : [c.legenda, c.fala, c.tela && c.tela.texto].filter(Boolean).join(' ').slice(0, 3000);
+  const relacionadas = T.matchFactchecks(texto, checagens, 3).map(m => m.item);
+  const parecidas = relacionadas.map(x => '- ' + x.title).join('\n');
   const o = await ia('Você é checador de fatos. ' + DADOS,
-    `Hoje é ${hoje}. Leia o conteúdo e separe o que dá para checar.\n<<<\n${material}\n>>>\n
+    `Hoje é ${hoje}. Leia o conteúdo e separe o que dá para checar.\n<<<\n${material}\n>>>\n${parecidas ? `\nChecagens já publicadas sobre assunto parecido:\n<<<\n${parecidas}\n>>>\nSe o conteúdo repete o boato de alguma delas, esse boato tem de ser uma das afirmações, nas palavras do conteúdo. Se não repete, ignore.\n` : ''}
 - resumo: 1 ou 2 frases com o que o conteúdo diz.
 - natureza: "noticia", "opiniao", "humor" (sátira, meme, ficção), "propaganda" ou "outro".
-- afirmacoes: as ${MAX_AFIRMACOES} afirmações factuais mais importantes, começando pela principal. Cada uma traz UM fato só (separe os detalhes que podem ser verdade ou mentira por conta própria) e é uma frase completa que se entende sozinha, com nomes, lugar e data quando houver, fiel ao conteúdo. Não corrija nem suavize o que é dito. Não inclua opinião, previsão nem detalhe trivial. Lista vazia se não houver fato verificável.
+- afirmacoes: até ${MAX_AFIRMACOES} afirmações factuais. A PRIMEIRA é a que a pessoa sai acreditando e repassa: o fato que dá motivo ao post, não a circunstância em volta (se o post diz que alguém fugiu de um jantar, a primeira é a fuga, não que houve jantar). Em vídeo, a manchete escrita na tela e a legenda costumam dizer qual é. Cada uma traz UM fato só e é uma frase completa que se entende sozinha, com nomes, lugar e data quando houver, fiel ao conteúdo. Não corrija nem suavize o que é dito.
+  Se alguém conta um caso para dizer que algo acontece, escreva o que acontece ("Ter geladeira cara faz perder o benefício"), não "a mulher disse que...".
+  Se o post apresenta o vídeo como prova de um acontecimento, uma afirmação é que o vídeo mostra esse acontecimento, com quem, onde e quando segundo o post.
+  Não inclua opinião, previsão do futuro (vidente, palpite), descrição da cena (roupas, cenário) nem detalhe trivial. Lista vazia se não sobrar fato verificável.
+- tipo: "fato" (já aconteceu, acontece ou está marcado oficialmente), "previsao" (palpite, vidência, promessa), "opiniao" ou "cena" (só descreve o que se vê).
 - posicao: "afirma" se o conteúdo trata aquilo como verdade; "nega" se o conteúdo existe para dizer que aquilo é falso (checagem de boato). Quando for "nega", escreva em texto o boato em si, sem "é falso que".
 - busca: para cada afirmação, 3 a 7 palavras-chave para achar notícias sobre o fato (nomes próprios e o acontecimento, sem "falso" ou "verdade").`,
     obj({
       resumo: str, natureza: { type: 'string', enum: ['noticia', 'opiniao', 'humor', 'propaganda', 'outro'] },
-      afirmacoes: { type: 'array', maxItems: MAX_AFIRMACOES, items: obj({ texto: str, posicao: { type: 'string', enum: ['afirma', 'nega'] }, busca: str }) }
+      afirmacoes: { type: 'array', maxItems: MAX_AFIRMACOES, items: obj({ texto: str, tipo: { type: 'string', enum: ['fato', 'previsao', 'opiniao', 'cena'] }, posicao: { type: 'string', enum: ['afirma', 'nega'] }, busca: str }) }
     }));
-  return { ...o, afirmacoes: o.afirmacoes.filter(a => a.texto.trim() && a.busca.trim()).slice(0, MAX_AFIRMACOES) };
+  return { ...o, relacionadas, afirmacoes: o.afirmacoes.filter(a => a.tipo === 'fato' && a.texto.trim() && a.busca.trim()).slice(0, MAX_AFIRMACOES) };
 }
 
 /* ---------- fontes ---------- */
@@ -98,11 +105,14 @@ const chave = s => T.norm(String(s || '')).replace(/[^a-z0-9]/g, '');
 const marca = v => chave(String(v || '').replace(/\.(com|org|net|gov|jor)(\.br)?$|\.br$/i, '').replace(/(not[ií]cias|brasil|online|portal|jornal o|rss feeds|\.com|\.br)/gi, ' '));
 const dominio = u => { try { return new URL(u).hostname.replace(/^(www|m|amp)\./, ''); } catch { return ''; } };
 
+const AGENCIA = /aos ?fatos|ag[eê]ncia lupa|^lupa$|estad[aã]o verifica|boatos\.org|fato ou fake|comprova|e-?farsas|afp checamos/i;
+
 /** As fontes mais parecidas com a afirmação, uma por veículo, sem o próprio link analisado. */
 function escolherFontes(afirmacao, busca, noticias, checagens, original) {
   const quer = new Set(T.terms(afirmacao + ' ' + busca));
   const donos = new Set([marca(original.veiculo), marca(original.autor), dominio(original.url)].filter(Boolean));
   const vistos = new Set(), out = [];
+  const titulos = new Set(checagens.map(c => chave(c.title)));
   for (const m of T.matchFactchecks(afirmacao, checagens, 2)) {
     if (m.item.link === original.url) continue;
     vistos.add(marca(m.item.source));
@@ -115,7 +125,7 @@ function escolherFontes(afirmacao, busca, noticias, checagens, original) {
     if (out.length >= MAX_FONTES) break;
     if (vistos.has(v) || donos.has(v) || donos.has(dominio(n.link))) continue;
     vistos.add(v);
-    out.push(n);
+    out.push(AGENCIA.test(n.veiculo) || titulos.has(chave(n.titulo)) ? { ...n, agencia: true } : n);
   }
   return out;
 }
@@ -145,14 +155,51 @@ relacao: compare o fato da fonte com a afirmação.
 - "desmente": a fonte diz que a afirmação é falsa, ou traz um dado que não pode ser verdade ao mesmo tempo.
 - "diverge": é o mesmo fato, mas um detalhe importante (número, data, quem fez) é diferente, está invertido ou foi exagerado.
 - "nao_trata": fala de outro caso, só do mesmo tema, ou não dá para saber. Na dúvida, use esta.
-Atenção: fonte que noticia que ALGUÉM DISSE algo só confirma que a pessoa disse. Checagem que chama o boato de falso "desmente" a afirmação que repete o boato.
-explicacao: 1 ou 2 frases por afirmação, só com o que está nas fontes. Cite os veículos pelo nome, nunca pelo número da fonte.`,
+Atenção: fonte que noticia que ALGUÉM DISSE algo só confirma que a pessoa disse. Checagem que chama o boato de falso "desmente" a afirmação que repete o boato.`,
     obj({ resultados: { type: 'array', items: obj({
       afirmacao: { type: 'integer' },
-      fontes: { type: 'array', items: obj({ fonte: { type: 'integer' }, fato: str, relacao: { type: 'string', enum: ['confirma', 'desmente', 'diverge', 'nao_trata'] } }) },
-      explicacao: str
+      fontes: { type: 'array', items: obj({ fonte: { type: 'integer' }, fato: str, relacao: { type: 'string', enum: ['confirma', 'desmente', 'diverge', 'nao_trata'] } }) }
     }) } }), { max: 1600 });
   return o.resultados;
+}
+
+/** Uma relação só vale se as duas leituras concordarem; na dúvida, a fonte não conta. */
+function conciliar(primeira, segunda) {
+  if (primeira === segunda) return primeira;
+  return primeira === 'diverge' && segunda !== 'nada' ? 'diverge' : 'nao_trata';
+}
+
+/** Segunda leitura: checagem de OUTRO boato do mesmo tema não desmente a afirmação, nem notícia parecida confirma. */
+async function conferirRelacoes(afirmacoes) {
+  const pares = afirmacoes.flatMap(a => a.fontes.filter(f => f.relacao && f.relacao !== 'nao_trata').map(f => ({ a, f })));
+  if (!pares.length) return;
+  const o = await ia('Você é checador de fatos. ' + DADOS,
+    `Em cada par, a FONTE pode confirmar, desmentir ou não tratar da AFIRMAÇÃO. Primeiro escreva quem e o que acontece em cada uma, em poucas palavras.
+- "desmente": o acontecimento que a fonte nega é o MESMO da afirmação (mesma pessoa, mesma ação).
+- "confirma": a fonte relata que o acontecimento da afirmação ocorreu.
+- "nada": pessoa diferente, ação diferente, ou a fonte nega outra coisa do mesmo tema.
+Responda um item por par, na ordem.\n<<<\n${pares.map(({ a, f }, i) => `PAR ${i + 1}\nAFIRMAÇÃO: ${a.texto}\nFONTE: ${f.titulo}. ${f.resumo.slice(0, 300)}`).join('\n')}\n>>>`,
+    obj({ pares: { type: 'array', minItems: pares.length, maxItems: pares.length, items: obj({ quem_na_afirmacao: str, quem_na_fonte: str, a_fonte_diz_que: str, relacao: { type: 'string', enum: ['confirma', 'desmente', 'nada'] } }) } }), { max: 2600 });
+  pares.forEach(({ f }, i) => { f.relacao = conciliar(f.relacao, (o.pares[i] || {}).relacao); });
+}
+
+const DIAS_ANTIGO = 60;
+const diasEntre = (a, b) => (new Date(b) - new Date(a)) / 864e5;
+/** "Não é recente", "é de 2025": a checagem desmente quem repassa como novo, não o post original daquela época. */
+function soDizQueEAntigo(fonte, dataConteudo) {
+  return !!dataConteudo && diasEntre(dataConteudo, fonte.data) > DIAS_ANTIGO &&
+    (T.ratingOf(fonte.titulo) === 'ANTIGO' || /n[aã]o [eé] (recente|atual)|[eé] (de|antigo)( \w+ de)? 20\d\d|[eé] antig/i.test(fonte.titulo));
+}
+/** Aviso para quem recebeu um conteúdo velho como se fosse de agora. */
+function avisoDeIdade(data, agora = Date.now()) {
+  return data && diasEntre(data, agora) > DIAS_ANTIGO ? ` Atenção: isto foi publicado em ${new Date(data).toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' })}, não é de agora.` : '';
+}
+
+/** Explicação montada só com as relações que ficaram de pé. */
+function explicar(fontes) {
+  const quem = r => [...new Set(fontes.filter(f => f.relacao === r).map(f => f.veiculo))].join(', ');
+  return [['confirma', 'Confirma'], ['desmente', 'Desmente'], ['diverge', 'Conta diferente']]
+    .filter(([r]) => quem(r)).map(([r, t]) => `${t}: ${quem(r)}.`).join(' ');
 }
 
 /* ---------- veredito (regras no código, não na IA) ---------- */
@@ -162,13 +209,14 @@ const relacaoComConteudo = (relacao, posicao) => (posicao === 'nega' ? INVERSO[r
 
 function vereditoDaAfirmacao(fontes) {
   const n = r => fontes.filter(f => f.relacao === r).length;
-  const conf = n('confirma'), desm = n('desmente'), div = n('diverge');
+  const conf = n('confirma'), desm = n('desmente');
   // checagem publicada ("É falso que...") vale sozinha, seja de agência ou de jornal
   const agenciaDesmente = fontes.some(f => f.relacao === 'desmente' && (f.agencia || T.ratingOf(f.titulo || '') === 'FALSO'));
   if (agenciaDesmente && conf < 2) return 'desmentido';
   if (desm && conf) return 'divergente';
   if (desm >= 2) return 'desmentido';
-  if (desm || div >= 2 && div >= conf) return 'divergente';
+  // "conta diferente" aparece na lista, mas não condena sozinho: costuma ser número de outra data
+  if (desm) return 'divergente';
   if (conf >= 2) return 'confirmado';
   if (conf === 1) return 'uma_fonte';
   return 'sem_confirmacao';
@@ -208,9 +256,9 @@ async function verificar(link, passo = () => {}) {
     if (!(c.fala || c.legenda || (c.tela && (c.tela.texto || c.tela.descricao)))) throw new Error('o post não tem fala, texto nem legenda para checar');
   }
   passo('SEPARANDO AS AFIRMAÇÕES');
-  const a = await separarAfirmacoes(c, hoje);
+  const checagens = JSON.parse(fs.readFileSync(process.env.FACT_BASE || BASE, 'utf8')).items.filter(x => x.link !== c.url);
+  const a = await separarAfirmacoes(c, hoje, checagens);
   passo('BUSCANDO EM OUTROS VEÍCULOS');
-  const checagens = JSON.parse(fs.readFileSync(process.env.FACT_BASE || BASE, 'utf8')).items;
   await Promise.all(a.afirmacoes.map(async x => {
     x.fontes = escolherFontes(x.texto, x.busca, await buscarNoticias(x.busca), checagens, c);
     await aprofundar(x.fontes, x.texto);
@@ -220,28 +268,30 @@ async function verificar(link, passo = () => {}) {
     for (const r of await compararFontes(a.afirmacoes, hoje)) {
       const alvo = a.afirmacoes[r.afirmacao - 1];
       if (!alvo) continue;
-      alvo.explicacao = r.explicacao;
       for (const f of r.fontes) if (alvo.fontes[f.fonte - 1]) alvo.fontes[f.fonte - 1].relacao = f.relacao;
     }
   }
+  await conferirRelacoes(a.afirmacoes);
+  for (const x of a.afirmacoes) for (const f of x.fontes) if (f.relacao === 'desmente' && soDizQueEAntigo(f, c.data)) f.relacao = 'nao_trata';
   const afirmacoes = a.afirmacoes.map(x => {
     const fontes = x.fontes.filter(f => f.relacao && f.relacao !== 'nao_trata').map(f => ({ ...f, relacao: relacaoComConteudo(f.relacao, x.posicao) }));
     return {
       texto: x.posicao === 'nega' ? 'O conteúdo diz que é falso: ' + x.texto : x.texto, veredito: vereditoDaAfirmacao(fontes),
-      explicacao: fontes.length ? x.explicacao || '' : 'Nenhuma das fontes encontradas trata deste fato.',
+      explicacao: fontes.length ? explicar(fontes) : 'Nenhuma das fontes encontradas trata deste fato.',
       fontes: fontes.map(({ titulo, link: l, veiculo, data, relacao, agencia }) => ({ titulo, link: l, veiculo, data, relacao, ...(agencia ? { agencia } : {}) }))
     };
   });
   const veredito = vereditoGeral(a.natureza, afirmacoes);
   return {
     ok: true, url: c.url, tipo: c.tipo, titulo: c.titulo, veiculo: c.veiculo, autor: c.autor, data: c.data, resumo: a.resumo, natureza: a.natureza,
-    veredito, rotulo: VEREDITOS[veredito][0], frase: VEREDITOS[veredito][1], afirmacoes,
+    veredito, rotulo: VEREDITOS[veredito][0], frase: VEREDITOS[veredito][1] + avisoDeIdade(c.data), afirmacoes,
+    relacionadas: a.relacionadas.filter(x => !afirmacoes.some(y => y.fontes.some(f => f.link === x.link))).map(x => ({ titulo: x.title, link: x.link, veiculo: x.source, data: x.date.slice(0, 10) })),
     ...(c.tipo === 'post' ? { lido: { fala: c.fala.slice(0, 600), tela: c.tela || null } } : {}),
     segundos: Math.round((Date.now() - t0) / 1000)
   };
 }
 
-module.exports = { verificar, relacaoComConteudo, vereditoDaAfirmacao, vereditoGeral, lerRss, escolherFontes, VEREDITOS };
+module.exports = { verificar, relacaoComConteudo, vereditoDaAfirmacao, vereditoGeral, lerRss, escolherFontes, explicar, conciliar, soDizQueEAntigo, avisoDeIdade, VEREDITOS };
 
 if (require.main === module) {
   const link = process.argv[2];

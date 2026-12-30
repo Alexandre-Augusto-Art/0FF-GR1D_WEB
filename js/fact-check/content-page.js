@@ -26,22 +26,26 @@
   }
   const dataBr = iso => { const d = new Date(iso); return !iso || isNaN(d) ? '' : d.toLocaleDateString('pt-BR', { timeZone: 'UTC' }); };
 
+  function listaDeFontes(lista) {
+    const fontes = (lista || []).filter(f => /^https?:\/\//i.test(f.link));
+    if (!fontes.length) return null;
+    const ul = el('ul', 'fc-sources');
+    for (const f of fontes) {
+      const item = el('li'), link = el('a', '', f.titulo + ' ↗');
+      link.href = f.link; link.target = '_blank'; link.rel = 'noopener noreferrer';
+      item.append(el('span', 'fc-source-meta', [f.veiculo, dataBr(f.data), RELACAO[f.relacao]].filter(Boolean).join(' · ')), link);
+      ul.append(item);
+    }
+    return ul;
+  }
+
   function cartaoAfirmacao(a) {
     const [nivel, icone, rotulo] = AFIRMACAO[a.veredito] || AFIRMACAO.sem_confirmacao;
     const li = el('li', 'fc-signal is-' + nivel);
     const corpo = el('div', 'fc-signal-body');
     corpo.append(el('strong', 'fc-signal-title', rotulo), el('p', 'fc-claim', a.texto), el('p', 'fc-signal-detail', a.explicacao));
-    const fontes = (a.fontes || []).filter(f => /^https?:\/\//i.test(f.link));
-    if (fontes.length) {
-      const ul = el('ul', 'fc-sources');
-      for (const f of fontes) {
-        const item = el('li'), link = el('a', '', f.titulo + ' ↗');
-        link.href = f.link; link.target = '_blank'; link.rel = 'noopener noreferrer';
-        item.append(el('span', 'fc-source-meta', [f.veiculo, dataBr(f.data), RELACAO[f.relacao]].filter(Boolean).join(' · ')), link);
-        ul.append(item);
-      }
-      corpo.append(ul);
-    }
+    const ul = listaDeFontes(a.fontes);
+    if (ul) corpo.append(ul);
     li.append(el('span', 'fc-signal-icon', icone), corpo);
     return li;
   }
@@ -57,6 +61,8 @@
       ul.append(...r.afirmacoes.map(cartaoAfirmacao));
       partes.push(el('h3', 'fc-subheading', 'AFIRMAÇÕES CONFERIDAS'), ul);
     }
+    const outras = listaDeFontes(r.relacionadas);
+    if (outras) partes.push(el('h3', 'fc-subheading', 'BOATOS JÁ CHECADOS SOBRE O ASSUNTO'), el('p', 'fc-note', 'Podem não ser sobre este conteúdo: compare antes de repassar.'), outras);
     partes.push(el('p', 'fc-note', 'Feito por uma IA que compara o conteúdo com notícias e checagens publicadas. Ela pode errar: abra as fontes antes de decidir.' +
       (r.tipo === 'post' ? ' Ela confere o que é dito, não se a imagem ou a voz foi manipulada.' : '')));
     box().replaceChildren(...partes);
@@ -84,7 +90,7 @@
     parar();
     const eu = atual = new AbortController();
     const passo = el('span', 'fc-verdict-tag', 'CHAMANDO O VERIFICADOR');
-    const texto = el('p', 'fc-verdict-text', 'Vou abrir o link, ler ou assistir ao conteúdo e comparar com outros veículos. Costuma levar de 1 a 3 minutos: pode deixar esta página aberta.');
+    const texto = el('p', 'fc-verdict-text', 'Vou abrir o link, ler ou assistir ao conteúdo e comparar com outros veículos. Costuma levar de 2 a 5 minutos: pode deixar esta página aberta.');
     const relogio = el('p', 'fc-note');
     const caixa = el('div', 'fc-verdict is-unknown fc-working');
     caixa.append(passo, texto, relogio);
