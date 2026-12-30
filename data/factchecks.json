@@ -1,11 +1,10 @@
 {
- "updatedAt": "2026-12-29T20:14:10.887Z",
+ "updatedAt": "2026-12-30T06:55:04.589Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 404"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "Agência Lupa",
@@ -34,6 +33,22 @@
   }
  ],
  "items": [
+  {
+   "title": "É falso que Sistema Guandu será fechado por sete dias a partir de 30 de dezembro de 2026",
+   "link": "https://www.boatos.org/brasil/guandu-sera-fechado-por-sete-dias-e-rio-de-janeiro-ficara-sem-agua-a-partir-de-30-de-dezembro-de-2026.html",
+   "source": "Boatos.org",
+   "date": "2026-12-30T02:56:01.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – O Sistema Guandu será fechado por sete dias a partir de 30 de dezembro de 2026, segundo um anúncio atribuído à Águas do Rio e à Prefeitura do Rio de Janeiro. Análise Uma imagem que circula nas redes sociais afirma que o Sistema Guandu será fechado por sete…"
+  },
+  {
+   "title": "É #FAKE que Anvisa tenha liberado polilaminina para uso no SUS",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/29/e-fake-que-anvisa-tenha-liberado-polilaminina-para-uso-geral-no-sus.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-29T23:23:54.000Z",
+   "rating": "FALSO",
+   "summary": "Publicação com notícia falsa usa foto da pesquisadora brasileira Tatiana Lobo Coelho de Sampaio g1 Circula nas redes sociais um post afirmando que a polilaminina, proteína estudada para tratamento de lesões medulares, foi aprovada pela Agência Nacional de Vigilância Sanitária…"
+  },
   {
    "title": "É falso que Hytalo Santos foi encontrado morto no presídio em dezembro de 2026",
    "link": "https://www.boatos.org/entretenimento/hytalo-santos-morreu-na-cadeia-em-dezembro-de-2026.html",
