@@ -6,6 +6,7 @@
 
   const L = window.FactCheckLink;
   const UI = window.FactCheckUI;
+  const FactCheckContent = window.FactCheckContent;
   const { el } = UI;
   const $ = id => document.getElementById(id);
   const RULES_URL = 'data/factcheck.json?v=3';
@@ -91,11 +92,21 @@
     const r = L.analyze($('fc-link-input').value, rules);
     $('fc-link-clear').hidden = false;
     if (!r.ok) {
+      FactCheckContent.parar();
       $('fc-link-result').hidden = true;
       UI.setStatus(status, r.error, true);
       return;
     }
     UI.setStatus(status, '');
+    // golpe não merece visita: aí o endereço vem primeiro e ninguém abre o link
+    const golpe = r.verdict === 'danger';
+    const inicial = r.url.pathname === '/' && !r.url.search;
+    if (golpe) FactCheckContent.parar();
+    else if (inicial) {
+      FactCheckContent.parar();
+      FactCheckContent.aviso('ESTE LINK É A PÁGINA INICIAL', 'Para eu conferir o conteúdo, cole o link da matéria, do post ou do vídeo.');
+    } else FactCheckContent.verificar(r.url.href);
+    $('fc-address').open = golpe || inicial;
     UI.setVerdict($('fc-verdict'), r.verdict, LINK_VERDICTS);
     renderHost(r);
     UI.renderSignals($('fc-signals'), r.signals);
@@ -106,6 +117,7 @@
   }
 
   function clearLink() {
+    FactCheckContent.parar();
     $('fc-link-input').value = '';
     $('fc-link-result').hidden = true;
     $('fc-link-clear').hidden = true;
@@ -128,7 +140,7 @@
 
   /* ---------- início ---------- */
   async function init() {
-    if (!L || !UI) return;
+    if (!L || !UI || !FactCheckContent) return;
     initTabs();
     const status = $('fc-link-status');
     $('fc-link-form').addEventListener('submit', analyzeLink);
@@ -157,7 +169,7 @@
    * O app 2B abre esta página escondida e chama a função declarada em data/tools.json ("run").
    * Contrato: window.OFFGRID_2B[nome](texto) devolve uma Promise com
    *   { ok, title, text, items: [{ level, title, detail }], links: [{ title, url }] }
-   * Só texto e links: a 2B mostra na conversa. A análise é a mesma da aba LINK e nada sai do aparelho.
+   * Só texto e links: a 2B mostra na conversa. É a análise do ENDEREÇO da aba LINK, sem a verificação do conteúdo: nada sai do aparelho.
    */
   const LEVEL = { danger: 0, warn: 1, ok: 2, info: 3 };
   window.OFFGRID_2B = Object.assign(window.OFFGRID_2B || {}, {

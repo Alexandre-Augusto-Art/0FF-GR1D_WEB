@@ -1,0 +1,10 @@
+{
+  "topico": "0ffgr1d-fact-checagem-v1",
+  "chave": "BARPngG2wG1tKvV5KRcxiF79a476AsvdOOHC2llOZNCl2E0uK8nn1Il+dOW1M6odykU2KXxQzyOeNjsMtdJucvE=",
+  "relays": [
+    "wss://relay.damus.io",
+    "wss://nos.lol",
+    "wss://relay.primal.net",
+    "wss://nostr.mom"
+  ]
+}
