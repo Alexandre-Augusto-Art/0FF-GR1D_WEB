@@ -2,7 +2,7 @@
   "criador": {
     "nome": "0FF GR1D",
     "sobre": "Bastidores, ferramentas, arte e itens feitos por aqui. Acompanhe os posts e comente.",
-    "avatar": "assets/Banners/Home.jpg"
+    "avatar": "assets/Banners/Avatar.png"
   },
   "categorias": {
     "novidade": "Novidade",
@@ -32,7 +32,7 @@
       "categoria": "novidade",
       "titulo": "O mural está no ar",
       "texto": "A partir de agora os bastidores, novidades e lançamentos saem primeiro aqui.\n\nCada post tem a sua própria página de comentários: abra o post e diga o que achou.",
-      "imagem": "assets/Banners/Home.jpg"
+      "imagem": "assets/Banners/Mural.png"
     }
   ]
 }

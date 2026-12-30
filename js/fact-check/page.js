@@ -1,4 +1,4 @@
-/* DEDSEC - Fact Check: abas, aba LINK e "checar o assunto".
+/* 0FF GR1D - Fact Check: abas, aba LINK e "checar o assunto".
  * Carrega data/factcheck.json e avisa as outras abas (image/video/message) por window.FactCheckApp.
  */
 (function () {

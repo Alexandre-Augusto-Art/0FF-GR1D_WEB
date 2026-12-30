@@ -4,12 +4,12 @@
   "entries": [
     {
       "id": "site",
-      "title": "O que é a DEDSEC",
-      "answer": "A DEDSEC é um hub de ferramentas com estética hacker. O site tem duas áreas: FERRAMENTAS, para se informar, verificar fatos e se organizar, e ENTRETENIMENTO, com jogos, tarô e arte em realidade aumentada. Tudo é gratuito e funciona direto no navegador.",
+      "title": "O que é o 0FF GR1D",
+      "answer": "O 0FF GR1D é um hub de ferramentas com estética hacker. O site tem duas áreas: FERRAMENTAS, para se informar, verificar fatos e se organizar, e ENTRETENIMENTO, com jogos, tarô e arte em realidade aumentada. Tudo é gratuito e funciona direto no navegador.",
       "link": "index.html",
       "examples": [
         "o que é esse site",
-        "o que é a dedsec",
+        "o que é o off grid",
         "para que serve este site",
         "do que se trata essa página",
         "quem fez esse site",
@@ -20,7 +20,7 @@
         "qual o objetivo do projeto"
       ],
       "keywords": [
-        "dedsec",
+        "off grid",
         "site",
         "hub",
         "pagina",
@@ -151,7 +151,7 @@
     {
       "id": "catalogo",
       "title": "Catálogo",
-      "answer": "O Catálogo reúne a coleção de itens e conteúdos da DEDSEC, organizados por categoria. Escolha a opção e toque em Pedir agora ou junte tudo no carrinho: o pedido vira uma mensagem pronta, e o pagamento e o frete são combinados na conversa.",
+      "answer": "O Catálogo reúne a coleção de itens e conteúdos do 0FF GR1D, organizados por categoria. Escolha a opção e toque em Pedir agora ou junte tudo no carrinho: o pedido vira uma mensagem pronta, e o pagamento e o frete são combinados na conversa.",
       "link": "catalogo.html",
       "examples": [
         "o que é o catálogo",

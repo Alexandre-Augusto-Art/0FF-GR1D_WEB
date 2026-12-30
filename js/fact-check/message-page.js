@@ -1,4 +1,4 @@
-/* DEDSEC - Fact Check: aba MENSAGEM.
+/* 0FF GR1D - Fact Check: aba MENSAGEM.
  * Procura padrões de boato/golpe no texto (text.js), analisa os links dele (link.js) e compara com as
  * checagens recentes das agências (data/factchecks.json, atualizado pelo GitHub Actions).
  * A "busca inteligente" usa a IA local do assistente (js/chatbot.js), que roda no aparelho.

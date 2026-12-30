@@ -1,4 +1,4 @@
-/* DEDSEC - Fact Check: leitura de metadados de imagens e vídeos
+/* 0FF GR1D - Fact Check: leitura de metadados de imagens e vídeos
  *
  * Lê os bytes do arquivo no próprio aparelho (nada é enviado) e tira o que interessa para checagem:
  * câmera, programa de edição, datas, GPS, miniatura embutida, Content Credentials (C2PA) e

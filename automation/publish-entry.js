@@ -22,7 +22,7 @@ const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Sao_Pa
 let entry, validate, label;
 if (isMotivacao) {
   // Só os campos que vão para o site (a proposta traz também motivo, direcionamento etc.)
-  entry = { date: today, content: String(draft.content || '').trim(), author: draft.author || 'DEDSEC' };
+  entry = { date: today, content: String(draft.content || '').trim(), author: draft.author || '0FF GR1D' };
   for (const k of ['work', 'kind', 'bankId']) if (draft[k]) entry[k] = draft[k];
   validate = validateMotivacao;
   label = entry.content;

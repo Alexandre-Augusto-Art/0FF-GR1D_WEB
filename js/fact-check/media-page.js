@@ -1,4 +1,4 @@
-/* DEDSEC - Fact Check: abas IMAGEM e VÍDEO.
+/* 0FF GR1D - Fact Check: abas IMAGEM e VÍDEO.
  * O arquivo é lido no próprio navegador (FileReader / canvas). Nada é enviado.
  *  - Imagem: metadados (media-meta.js), miniatura embutida x foto, ELA (análise de nível de erro).
  *  - Vídeo: metadados da caixa "moov" e quadros-chave para busca reversa.

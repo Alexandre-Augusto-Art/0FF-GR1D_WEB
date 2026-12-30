@@ -1,4 +1,4 @@
-/* DEDSEC - Fact Check: peças de tela usadas por todas as abas.
+/* 0FF GR1D - Fact Check: peças de tela usadas por todas as abas.
  * Todo texto entra com textContent: nada do que a pessoa cola ou envia vira HTML.
  */
 (function () {

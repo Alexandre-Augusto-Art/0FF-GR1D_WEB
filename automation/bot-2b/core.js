@@ -50,7 +50,7 @@ function ufMenu(p) {
   return { text: `<b>Organize-se:</b> de quais estados?\nAgora: ${ufsLabel(p)}.\n\nAtos nacionais também chegam.`, keyboard: rows };
 }
 const HELP = [
-  '<b>2B</b>, do 0FF-GR1D / DEDSEC. Aviso quando sai conteúdo novo no site.',
+  '<b>2B</b>, do 0FF GR1D. Aviso quando sai conteúdo novo no site.',
   '',
   '/avisos escolher o que receber',
   '/parar desligar tudo e apagar seus dados',
