@@ -1,10 +1,11 @@
 {
- "updatedAt": "2026-12-30T06:55:04.589Z",
+ "updatedAt": "2026-12-30T19:46:08.761Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 404"
   },
   {
    "name": "Agência Lupa",
@@ -33,6 +34,54 @@
   }
  ],
  "items": [
+  {
+   "title": "Os cinco textos mais lidos de 2026 no Boatos.org",
+   "link": "https://www.boatos.org/lista/cinco-textos-mais-lidos-do-boatos-org-em-2026.html",
+   "source": "Boatos.org",
+   "date": "2026-12-30T15:57:27.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Boatos.org Na penúltima parte da nossa retrospectiva das fake news, você confere os cinco textos mais lidos de 2026 no Boatos.org. Em um ano no qual a IA causou uma revolução (também) na forma como a desinformação é apresentada e tratada na internet, um fato nos chama a…"
+  },
+  {
+   "title": "É falsa a história de que porteiro comprou apartamento no condomínio onde trabalhava e foi rejeitado pelos moradores",
+   "link": "https://www.boatos.org/brasil/porteiro-comprou-apartamento-no-condominio-onde-trabalhava-e-foi-rejeitado-pelos-moradores.html",
+   "source": "Boatos.org",
+   "date": "2026-12-30T15:57:04.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Um porteiro chamado Airton Vieira comprou um apartamento no mesmo condomínio onde trabalhava, mas passou a sofrer preconceito dos moradores depois de realizar o sonho da casa própria. Análise Uma publicação nas redes sociais apresenta a história de um…"
+  },
+  {
+   "title": "É falso que o Exército do Lula e de Janones esteja sendo convocado para lutar em Cuba",
+   "link": "https://www.boatos.org/politica/exercito-do-lula-e-de-janones-esta-sendo-convocado-para-lutar-em-cuba-contra-os-eua.html",
+   "source": "Boatos.org",
+   "date": "2026-12-30T15:56:27.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Apoiadores de Lula e do deputado André Janones estão sendo convocados para viajar a Cuba e combater os Estados Unidos após a ofensiva militar americana contra a ilha. Análise Publicações nas redes sociais ironizam o chamado “Exército do Lula” e afirmam que…"
+  },
+  {
+   "title": "O melhor de 2026 do Boatos.org, por Edgard Matsuki",
+   "link": "https://www.boatos.org/lista/o-melhor-de-2026-do-boatos-org-por-edgard-matsuki.html",
+   "source": "Boatos.org",
+   "date": "2026-12-30T14:10:36.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Boatos.org Confira quais são as cinco fake news que mais impactaram o editor do Boatos.org, Edgard Matsuki, em 2026. Assim como faço desde 2013, ano de nascimento deste espaço de combate à desinformação ou caça-boatos, venho ao final do ano para listar os cinco textos que…"
+  },
+  {
+   "title": "É #FAKE que vídeo de manifestação noturna com tochas tenha ocorrido após ataque dos EUA a Cuba; imagens são de janeiro de 2026",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/30/e-fake-que-video-de-manifestacao-noturna-com-tochas-tenha-ocorrido-apos-ataque-dos-eua-a-cuba-imagens-sao-de-janeiro-de-2026.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2026-12-30T11:19:30.000Z",
+   "rating": "FALSO",
+   "summary": "É #FAKE que vídeo de manifestação noturna com tochas tenha ocorrido após ataque dos EUA a Cuba; imagens são de janeiro de 2026 Reprodução Circula pelas redes sociais um vídeo que mostra centenas de pessoas marchando à noite com tochas acesas, acompanhado de legendas que…"
+  },
+  {
+   "title": "Lula e eleições lideram ranking de verificações mais lidas da Lupa em 2026",
+   "link": "https://www.agencialupa.org/reportagem/2026/12/30/lula-e-eleicoes-lideram-ranking-de-verificacoes-mais-lidas-da-lupa-em-2026",
+   "source": "Agência Lupa",
+   "date": "2026-12-30T11:00:00.000Z",
+   "rating": "CHECAGEM",
+   "summary": "Conteúdos falsos sobre o presidente, imagens geradas por IA e golpes estão entre os temas das checagens mais acessadas do ano"
+  },
   {
    "title": "É falso que Sistema Guandu será fechado por sete dias a partir de 30 de dezembro de 2026",
    "link": "https://www.boatos.org/brasil/guandu-sera-fechado-por-sete-dias-e-rio-de-janeiro-ficara-sem-agua-a-partir-de-30-de-dezembro-de-2026.html",
