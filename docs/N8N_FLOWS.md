@@ -41,9 +41,20 @@ descreve **o estado real**: quais fluxos existem, onde estão e o que está ou n
 | chatbot (`js/chatbot.js`) | `data/chatbot.json` | manual |
 | `fact-check.html` (`js/fact-check/`) | `data/factcheck.json` (regras: sites oficiais, encurtadores, palavras de golpe, agências) | manual; validado por `validateFactCheck` |
 | `fact-check.html`, aba MENSAGEM | `data/factchecks.json` (checagens recentes das agências) | **GitHub Actions**, não o n8n: `.github/workflows/factchecks.yml` roda `automation/factchecks/fetch.js` a cada 6 h e faz commit no `main`. Validado por `validateFactChecks` |
+| `fact-check.html`, aba LINK | `data/fact-worker.json` (tópico, chave pública do PC e relays) | manual; validado por `validateFactWorker`. Veja "Verificação do conteúdo dos links" abaixo |
 
 Testes do Fact Check (também rodam na Action "Validar feeds"): `node tests/fact-check/link.test.js`,
-`node tests/fact-check/media.test.js`, `node tests/fact-check/text.test.js` e `node tests/fact-check/ocr.test.js`.
+`node tests/fact-check/media.test.js`, `node tests/fact-check/text.test.js`, `ocr.test.js`, `conteudo.test.js` e `canal.test.js`.
+
+**Verificação do conteúdo dos links.** O site é estático e não consegue abrir outros sites, então a aba LINK pede
+ao PC de casa, pelos relays do Nostr, com o link cifrado (`js/fact-check/canal.js`). No PC, `automation/fact-check/servidor.js`
+atende um pedido por vez: lê a matéria ou baixa e transcreve o vídeo (`conteudo.js`), separa as afirmações, busca em
+notícias e checagens e dá o veredito com regras fixas (`verificar.js`). Só conexões de saída, nenhuma porta aberta.
+- Instalar ou atualizar: `powershell -ExecutionPolicy Bypass -File automation\fact-check\install.ps1`
+- Pausar: `Stop-ScheduledTask -TaskName '0FF - Fact Check'` (a página avisa que está fora do ar)
+- Testar um link: `node automation/fact-check/verificar.js <link>`
+- Limites (fila, pedidos por hora, cache): `LIMITES` em `servidor.js`
+- Trocou de PC: `node automation/fact-check/servidor.js --chave` e ponha a chave em `data/fact-worker.json`
 
 O coletor das checagens não usa IA nem o PC de casa, por isso roda no GitHub. Ele faz `git pull --rebase`
 antes do push; os scripts locais (`run-w4k3.ps1`, `run-motivacao.ps1`) atualizam o clone logo antes de

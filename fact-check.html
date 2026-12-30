@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Conexões externas liberadas só para o chatbot baixar a IA dele (jsDelivr e Hugging Face)
-       e para os comentários do fim da página (relays do Nostr, só o que você escreve lá).
-       Links, fotos, vídeos e mensagens são analisados aqui: nada é enviado. -->
+       e para os relays do Nostr: os comentários do fim da página e o pedido de verificação da aba LINK
+       (cifrado, só o link). Fotos, vídeos e mensagens são analisados aqui: nada é enviado. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdn.jsdelivr.net; worker-src 'self' blob:; connect-src 'self' data: https://cdn.jsdelivr.net https://huggingface.co https://*.huggingface.co https://*.hf.co wss://relay.damus.io wss://nos.lol wss://relay.primal.net wss://nostr.mom; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; form-action 'none'; base-uri 'self'">
   <meta name="referrer" content="no-referrer">
   <title>FACT CHECK - 0FF GR1D</title>
   <script src="js/in-app.js?v=1"></script>
   <link rel="stylesheet" href="css/style.css?v=11">
   <link rel="stylesheet" href="css/app.css?v=4">
-  <link rel="stylesheet" href="css/fact-check.css?v=3">
+  <link rel="stylesheet" href="css/fact-check.css?v=4">
 </head>
 <body class="app" style="--c:#22d3ee">
   <!-- BG Triangles (dynamic mesh) -->
@@ -30,10 +30,12 @@
     </div>
 
     <div class="content-section">
-      <h2 class="fc-heading">// NADA SAI DO SEU APARELHO</h2>
+      <h2 class="fc-heading">// O QUE SAI DO SEU APARELHO</h2>
       <p class="feed-text">
-        Tudo é analisado aqui mesmo, no seu navegador: links, fotos, vídeos e mensagens
-        <strong>não são enviados</strong> para nós nem para ninguém, e o site suspeito não é aberto.
+        Fotos, vídeos e mensagens são analisados aqui mesmo, no seu navegador, e
+        <strong>não são enviados</strong> para ninguém. Na aba LINK, <strong>só o link</strong> vai,
+        cifrado e sem identificar você, para o computador do projeto, que abre a página ou o vídeo no seu
+        lugar e pesquisa o assunto em sites de notícias.
         Os botões de consulta abrem sites externos (Registro.br, Google, agências de checagem) numa
         nova aba, e só quando você clica.
       </p>
@@ -48,19 +50,23 @@
 
     <section class="content-section" id="fc-panel-link" role="tabpanel" aria-labelledby="fc-tab-link">
       <h2 class="fc-heading">ANALISAR UM LINK</h2>
-      <p class="feed-text">Cole o link ou a mensagem inteira que você recebeu: eu acho o link nela.</p>
+      <p class="feed-text">Cole o link de uma notícia, de um blog ou de um vídeo do Instagram. Eu leio ou assisto ao conteúdo e comparo o que ele diz com outros veículos e com as agências de checagem.</p>
       <form class="fc-form" id="fc-link-form" autocomplete="off">
         <label class="fc-label" for="fc-link-input">LINK OU MENSAGEM</label>
         <textarea id="fc-link-input" class="fc-input" rows="3" spellcheck="false"
           placeholder="https://site.com/noticia-urgente"></textarea>
         <div class="fc-actions">
-          <button type="submit" class="fc-btn" id="fc-link-submit" disabled>ANALISAR</button>
+          <button type="submit" class="fc-btn" id="fc-link-submit" disabled>VERIFICAR CONTEÚDO</button>
           <button type="button" class="fc-btn fc-btn-ghost" id="fc-link-clear" hidden>LIMPAR</button>
         </div>
         <p class="fc-note" id="fc-link-status" aria-live="polite">CARREGANDO AS REGRAS...</p>
       </form>
 
       <div class="fc-result" id="fc-link-result" hidden>
+        <div id="fc-content"></div>
+
+        <details class="fc-details" id="fc-address">
+        <summary>SOBRE O ENDEREÇO DO LINK</summary>
         <div class="fc-verdict" id="fc-verdict">
           <span class="fc-verdict-tag" id="fc-verdict-tag"></span>
           <p class="fc-verdict-text" id="fc-verdict-text"></p>
@@ -75,6 +81,7 @@
 
         <h3 class="fc-subheading">INVESTIGAR O SITE</h3>
         <div class="fc-links" id="fc-investigate"></div>
+        </details>
       </div>
     </section>
 
@@ -251,9 +258,10 @@
     <div class="content-section fc-warning">
       <h2 class="fc-heading">// LIMITES</h2>
       <p class="feed-text">
-        Esta ferramenta mostra <strong>sinais</strong>, não dá veredito. Ela olha o endereço contra uma lista
-        de sites conhecidos e truques comuns de golpe; um link limpo pode levar a uma mentira, e um site
-        desconhecido pode ser sério. Quem decide é você, depois de checar.
+        A verificação do link é feita por uma IA que compara o conteúdo com o que outros veículos publicaram.
+        <strong>Ela pode errar</strong>, não vê fatos que ninguém noticiou e não detecta vídeo manipulado
+        (deepfake). Posts privados, matérias só para assinantes e vídeos com mais de 10 minutos ficam de fora.
+        As outras abas mostram <strong>sinais</strong>, não veredito. Quem decide é você, depois de abrir as fontes.
       </p>
       <p class="feed-text">
         Dúvidas? Pergunte à 2B (botão com o rosto dela, no canto da tela): ela roda no seu aparelho.
@@ -370,7 +378,9 @@
   <script src="js/fact-check/media-meta.js?v=2" defer></script>
   <script src="js/fact-check/text.js?v=2" defer></script>
   <script src="js/fact-check/ui.js?v=1" defer></script>
-  <script src="js/fact-check/page.js?v=3" defer></script>
+  <script src="js/fact-check/canal.js?v=1" defer></script>
+  <script src="js/fact-check/content-page.js?v=1" defer></script>
+  <script src="js/fact-check/page.js?v=4" defer></script>
   <script src="js/fact-check/ocr.js?v=1" defer></script>
   <script src="js/fact-check/media-page.js?v=3" defer></script>
   <script src="js/fact-check/message-page.js?v=2" defer></script>

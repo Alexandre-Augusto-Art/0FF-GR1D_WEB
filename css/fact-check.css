@@ -501,3 +501,17 @@
 #fc-ocr-text {
   min-height: 8rem;
 }
+
+/* ===== Verificação do conteúdo ===== */
+.fc-working .fc-verdict-tag { animation: fc-pulse 1.4s ease-in-out infinite; }
+@keyframes fc-pulse { 50% { opacity: 0.45; } }
+@media (prefers-reduced-motion: reduce) { .fc-working .fc-verdict-tag { animation: none; } }
+
+.fc-content-summary { margin-top: 0.6rem; line-height: 1.6; }
+.fc-claim { font-weight: 700; line-height: 1.5; margin-bottom: 0.4rem; overflow-wrap: anywhere; }
+.fc-signal-body { min-width: 0; }
+.fc-retry { margin-top: 1rem; }
+
+.fc-sources { list-style: none; display: grid; gap: 0.6rem; margin-top: 0.8rem; }
+.fc-sources a { display: block; color: var(--fc-accent); line-height: 1.45; overflow-wrap: anywhere; }
+.fc-source-meta { font-family: 'Share Tech Mono', monospace; font-size: 0.8rem; color: var(--fc-muted); }

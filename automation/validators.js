@@ -357,12 +357,23 @@ function validateKit(data) {
   return errors;
 }
 
+/* ---------- Fact Check: data/fact-worker.json (como a página fala com o PC que verifica links) ---------- */
+function validateFactWorker(data) {
+  if (!isObj(data)) return ['o arquivo deve ser um objeto {}'];
+  const errors = [];
+  if (!/^[a-z0-9-]{8,64}$/.test(data.topico || '')) errors.push('topico: minúsculas, números e hífen, de 8 a 64');
+  if (!/^B[A-Za-z0-9+/]{86}=$/.test(data.chave || '')) errors.push('chave: chave pública do PC (node automation/fact-check/servidor.js --chave)');
+  if (!Array.isArray(data.relays) || !data.relays.length || data.relays.some(r => !/^wss:\/\/[a-z0-9.-]+$/.test(r))) errors.push('relays: lista de endereços wss://');
+  return errors;
+}
+
 const FEEDS = {
   'data/reflections.json': validateW4K3,
   'data/motivations.json': validateMotivacao,
   'data/organize.json': validateOrganize,
   'data/factcheck.json': validateFactCheck,
   'data/factchecks.json': validateFactChecks,
+  'data/fact-worker.json': validateFactWorker,
   'data/eventos.json': validateEventos,
   'data/comments.json': validateComments,
   'data/loja.json': validateLoja,
@@ -370,5 +381,5 @@ const FEEDS = {
 };
 
 if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { validateW4K3, validateMotivacao, validateOrganize, validateFactCheck, validateFactChecks, validateEventos, validateComments, validateLoja, validateKit, addEntry, FEEDS };
+  module.exports = { validateW4K3, validateMotivacao, validateOrganize, validateFactCheck, validateFactChecks, validateFactWorker, validateEventos, validateComments, validateLoja, validateKit, addEntry, FEEDS };
 }
