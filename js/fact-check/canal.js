@@ -1,4 +1,4 @@
-/* DEDSEC - Fact Check: canal cifrado entre a página e o PC que verifica o conteúdo dos links.
+/* Fact Check: canal cifrado entre a página e o PC que verifica o conteúdo dos links.
  *
  * A página não consegue abrir outros sites nem baixar vídeos, então ela pede ao PC
  * (automation/fact-check/servidor.js). O pedido passa pelos relays do Nostr, os mesmos dos comentários:

@@ -1,4 +1,4 @@
-/* DEDSEC - Fact Check: mostra na aba LINK se o CONTEÚDO do link é verdade.
+/* Fact Check: mostra na aba LINK se o CONTEÚDO do link é verdade.
  * Quem lê a matéria ou assiste ao vídeo é o PC do projeto; a página só pede e mostra (js/fact-check/canal.js).
  * Tudo entra com textContent e só links http(s) viram botão.
  */
