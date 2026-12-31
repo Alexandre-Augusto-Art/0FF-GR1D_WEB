@@ -5,7 +5,7 @@
     {
       "id": "site",
       "title": "What 0FF GR1D is",
-      "answer": "0FF GR1D is a hub of tools with a hacker aesthetic. The site has two areas: TOOLS, to stay informed, check facts and get organized, and ENTERTAINMENT, with games, tarot and augmented reality art. Everything is free and runs right in your browser.",
+      "answer": "0FF GR1D is a hub of tools with a hacker aesthetic. The site has two areas: TOOLS, to stay informed, check facts and get organized, and ENTERTAINMENT, with events, games, tarot and augmented reality art. Everything is free and runs right in your browser.",
       "link": "index.html",
       "examples": [
         "what is this site",
@@ -338,7 +338,7 @@
     {
       "id": "jogos",
       "title": "Entertainment",
-      "answer": "In the ENTERTAINMENT area you'll find: AR-t (augmented reality art), Tarot, Cyber Luck Gacha, Breach Protocol and Fight the AI.",
+      "answer": "In the ENTERTAINMENT area you'll find: the Wall, Events, the Catalog, AR-t (augmented reality art), Tarot, Cyber Luck Gacha, Breach Protocol and Fight the AI.",
       "link": "index.html",
       "examples": [
         "what games are there",
