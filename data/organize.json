@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T17:13:05.023Z",
+ "updatedAt": "2026-12-31T23:54:48.249Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -27,37 +27,37 @@
   {
    "busca": "AL",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 50,
    "atos": 0
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 22,
+   "manchetes": 21,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 46,
-   "atos": 0
+   "manchetes": 50,
+   "atos": 1
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 56,
+   "manchetes": 54,
    "atos": 0
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 59,
    "atos": 1
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 42,
+   "manchetes": 47,
    "atos": 0
   },
   {
@@ -75,19 +75,19 @@
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 46,
    "atos": 0
   },
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 58,
+   "manchetes": 57,
    "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 53,
    "atos": 0
   },
   {
@@ -99,19 +99,19 @@
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 43,
+   "manchetes": 46,
    "atos": 2
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 45,
    "atos": 0
   },
   {
    "busca": "PR",
    "ok": true,
-   "manchetes": 63,
+   "manchetes": 62,
    "atos": 0
   },
   {
@@ -123,31 +123,31 @@
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 84,
+   "manchetes": 86,
    "atos": 4
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 58,
    "atos": 1
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 63,
    "atos": 0
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 47,
    "atos": 4
   },
   {
@@ -159,25 +159,25 @@
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 69,
+   "manchetes": 67,
    "atos": 0
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 43,
+   "manchetes": 44,
    "atos": 1
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 43,
+   "manchetes": 33,
    "atos": 0
   },
   {
    "busca": "TO",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 45,
    "atos": 0
   },
   {
@@ -190,18 +190,18 @@
    "busca": "movimentos",
    "ok": true,
    "manchetes": 59,
-   "atos": 7
+   "atos": 8
   },
   {
    "busca": "sindicatos",
    "ok": true,
    "manchetes": 51,
-   "atos": 1
+   "atos": 2
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 52,
    "atos": 5
   }
  ],
@@ -257,6 +257,18 @@
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT3lha1JxWTktbjhRUEU4ekQ5S1dhcUVuRDFXZzVGZXJBRFVkbk5ncXZMS283SEV1emFvYWg4d3FESnBYT1F0cHY0RmtNajBTM2NKT1hWRm95WE9yQzRBLUVYNElVYk5yclVvM2xoMzl5d21NdDZZSTRwcU8yYmdNZWU0N2luNWptYmNPMXFYVzZzbWVWWkJFOHkxR081c2R6Tkk0ZEg3enVrS3J3aklTeVBsU2k5ZWw0dXRlZkpfMGlEWHhoZnFzSkdhZWxQSEdYQjAtX0lZTV9RWkZ5QTFROEQzcnRHR2lP?oc=5"
    },
    "data": "2027-01-12"
+  },
+  {
+   "id": "3e65581f2002",
+   "titulo": "Cortina de fumaça? Protesto de professores na Prefeitura de Manaus levanta suspeita de articulação política em meio à crise do Fundeb",
+   "tipo": "cobertura",
+   "uf": "AM",
+   "publicadoEm": "2026-12-31T17:23:32.000Z",
+   "fonte": {
+    "nome": "AM POST",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeTQxdUF6d3dIam40cWp2VWVaRHdDNUx5eWx1ZTBJUjVmY3F6N0I5LVVCM3RkS2RLeWZEM3I5TTRYb1p2ZXBxUXMwX09HenlKbU05S2NqZmt4V1haaTRqVEVaM3prVC1FQ0dGb0dnck1lS2hmaUNOcnFtc2tDTXBmLUpHRWdpdnVudFY0QTMzWV9WQ1pzVUo3anVsajhCZ0c1MEJwOVY5RVU3SGJBSDg4amVxZGFfampnR2F6eDRmUlpNNmtqb2pLemh0LWpGUzlHV2JFQmNfOUNZNlJDT1oza2FPOHZ3MWs1cVlnazJDNlV3T2lY?oc=5"
+   },
+   "cidade": "Manaus"
   },
   {
    "id": "b9ac8e5bd914",
