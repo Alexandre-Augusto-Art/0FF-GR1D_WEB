@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T00:02:35.092Z",
+ "updatedAt": "2026-12-31T17:13:05.023Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,61 +21,61 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 52,
+   "manchetes": 50,
    "atos": 0
   },
   {
    "busca": "AL",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 49,
    "atos": 0
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 21,
+   "manchetes": 22,
    "atos": 0
   },
   {
    "busca": "AM",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 46,
    "atos": 0
   },
   {
    "busca": "BA",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 56,
    "atos": 0
   },
   {
    "busca": "CE",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 61,
+   "atos": 1
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 34,
+   "manchetes": 42,
    "atos": 0
   },
   {
    "busca": "ES",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 53,
    "atos": 0
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 49,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 45,
    "atos": 0
   },
   {
@@ -92,56 +92,56 @@
   },
   {
    "busca": "MG",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
+   "ok": true,
+   "manchetes": 64,
+   "atos": 1
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 50,
-   "atos": 1
+   "manchetes": 43,
+   "atos": 2
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 47,
    "atos": 0
   },
   {
    "busca": "PR",
-   "ok": false,
-   "manchetes": 0,
+   "ok": true,
+   "manchetes": 63,
    "atos": 0
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 61,
    "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 48,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 86,
-   "atos": 5
+   "manchetes": 84,
+   "atos": 4
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 64,
-   "atos": 2
+   "manchetes": 60,
+   "atos": 1
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 58,
+   "manchetes": 65,
    "atos": 0
   },
   {
@@ -153,56 +153,56 @@
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 32,
+   "manchetes": 38,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 68,
+   "manchetes": 69,
    "atos": 0
   },
   {
    "busca": "SP",
-   "ok": false,
-   "manchetes": 0,
-   "atos": 0
-  },
-  {
-   "busca": "SE",
    "ok": true,
    "manchetes": 43,
    "atos": 1
   },
   {
-   "busca": "TO",
+   "busca": "SE",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 43,
+   "atos": 0
+  },
+  {
+   "busca": "TO",
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 79,
-   "atos": 6
+   "manchetes": 73,
+   "atos": 4
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 58,
-   "atos": 6
+   "manchetes": 59,
+   "atos": 7
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 51,
    "atos": 1
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 51,
-   "atos": 2
+   "manchetes": 54,
+   "atos": 5
   }
  ],
  "eventos": [
@@ -259,6 +259,41 @@
    "data": "2027-01-12"
   },
   {
+   "id": "b9ac8e5bd914",
+   "titulo": "Justiça manda indígenas desocuparem Prefeitura de Santarém em ato contra a fumaça",
+   "tipo": "cobertura",
+   "uf": "PA",
+   "publicadoEm": "2026-12-31T11:30:00.000Z",
+   "fonte": {
+    "nome": "O Cafezinho",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbExPdGdNZjREbXhuMUtlMW53SU12WFFnZzFIN0VmYUFZOHlxMFVEVVZieGxseGNMM0NyWVotTmZtR1l1X2N3ZFNzSEJRaDBiOGhfbE9DOXVGOE9zSzZzbU5vMy0wNjRLQmVfWVBVb2JnaWxqbWFua3RndUFULWQ0MVpSTHdPTkhLa2lGQWppQnl4c0poVkx2b2dPOHk0ODcyZklrRkluczEzbzBJMEh1ZTBwOGdENGZzdFU3ZNIBwgFBVV95cUxNYXlWX01HdkVJTjRLMUNRdE9mdWF4aFF0bHJ5NGpIUHNrTk9QbWlkbGdMRzUxLVBnc3Rvb1FnNm1pMHlNemVLSHh2UU5HSUFaMVV2M1piQ3h2VF9xWC1PZ2tFRTUtRUQtYXF5M2FUalhHVTE1MDZnaE5rSTk4cEpyT0RpQm00MUt4aDJUdWlUQ0Z4QTNFSVRPcFdhekVZV2pnUHZITF9DbGQ5c3R2YmRhMXY4bXdwblptQVJ4Mk15RFFldw?oc=5"
+   },
+   "cidade": "Santarém"
+  },
+  {
+   "id": "ad034bb5dbe8",
+   "titulo": "Ato em defesa de Cuba reúne lideranças e movimentos sociais em Vitória da Conquista",
+   "tipo": "cobertura",
+   "uf": "ES",
+   "publicadoEm": "2026-12-31T00:58:13.000Z",
+   "fonte": {
+    "nome": "Blog do Rodrigo Ferraz",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaVpkUFBocmxZcjJUaXFJOVZJRzBBOXQtaTFKY2pGdXQwcHluek93SXFKajIzd1RRdFFvbVJ5a091bVdYTDFyeWhHRU9lSUhJb1R3TDJUVHh1MkJPa3JDTFZ0S3RsTmpQYmpJNGotNGlOb1BGNHllbUduTWM3aGdzWU5US0dxYmtjWFlaby01ZnZLTXdkaHc2U2V4LUktUWFZS0I5em9PY1ZpclJoS0J2ZHh1YXgwdGJYOFNPZnZuRVVOVWtTbG9fMFFtUktIQW8?oc=5"
+   },
+   "cidade": "Vitória"
+  },
+  {
+   "id": "887bc3bed38d",
+   "titulo": "Alcolumbre assina ato que eleva auxílio-moradia do Senado em até 90%",
+   "tipo": "cobertura",
+   "uf": "BR",
+   "publicadoEm": "2026-12-30T16:59:29.000Z",
+   "fonte": {
+    "nome": "TV Sim Brasil",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcUxmSFdtN2ZlcXpwWkhwamt6WVR6S05ycWs5VHZTV0owc0R4V3VkX3lBVUdJQWhRcjIyRlJaQ1VNYWtSWFdTYVhGVzNZX0VWei1vaU5ET0tMbk1BdHVMNDVZVDJ5RWtwdU14R0E2Y3A0RHF3cFNTUW5WQlYxR2QyVDc3RG5IUWx1VXJwd25WSUI2RlVBR3ZtQkNsRmpkT1NBSG9JS1JOcG5sSjZmNFlFQjhzemY?oc=5"
+   }
+  },
+  {
    "id": "93083fc87cdd",
    "titulo": "PT de Campinas faz ato no Centro em defesa da ‘soberania’ de Cuba",
    "tipo": "cobertura",
@@ -285,6 +320,10 @@
     {
      "nome": "Estado do Pará Online",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS1NmdmxPNkZ5cHFyT3dNSVhkMzVlcnNZQ2xUQ2VxQXdaMjJDajd0TURFUm1oNjNVcmppY3ltQ0tJX1pqVDY5QWR1UXd5RjNvTFEtWFlzdjMzX1g0TXNOZzB2WHpXX28zcEs3NGpRTks2T3hTMXFJWGNubmlwRG1oTlNyZE1YLTAwR2NnLVpOb3FPeVRnZGFxeUpyV3BDdWlwOEFsdW92UUUtc0FrOHp6NU5STXB1TWtsWndFaHlzYWxVNEw0NjFOUnp3?oc=5"
+    },
+    {
+     "nome": "Belém.com.br",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN1NjNTN3WmRhb1M5VnJ4UHJmal9BSWdzbkNrRjczLXRHdnRLU2Q5anFBNm50Z2Vsdk56UFJrNlZsa0tmeHhfT0o3dWQyWE5CNUhOZzZfZldWazdQX3g5YWs3VFd4WEtKNmg2djkxOVRycURYekpNNVBRSDBnZ0U5eEJETmN5N0hGOHpUSW5R?oc=5"
     }
    ]
   },
@@ -307,6 +346,14 @@
     {
      "nome": "Portal SGC",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX1VOLXpCM01TemF2T0RyUkN0UzVQQmtiVWFIM011SEJ0MU01WGViTlAxLTRlMU90T2t2N0xpSjJCa0dkTGdBTkdHS09KbzF6UVY3UWM2Wkg5MGRtUlRtY2FUYmhWanBjUHRxMkdsb1NWc1NCVzRTUl9scUZLUU5ZM2N4X0Q5QUlzb18wWDlnLVpQczZheG80bnZuYlZ5LW1xRHUwTkxrUGhBb3AyajBVbGI4T3U4dDZyOGc?oc=5"
+    },
+    {
+     "nome": "oobservador.com",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaEZmb2thTkJQODNkSWJacl9rZ3FGTUtheDFQbDV5aUdRWlRSV2FUNEtXdDZLNGZYWnJPTktHcWpMMmJFaFdncTdkbnRDRS1rd2VVUHVCTEFRcFVYVWFGNjg4LVJ0S1RGeUNhR19zU0ctcU5hRS02MVA3NUtySEF6NC1fRVBsYUNKWlJyVXZIUzlOVFk?oc=5"
+    },
+    {
+     "nome": "Portal SGC",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nOHBQQTlsMkFRZ2JJZG5EYk1wYVZCb3B4SGdMVDRnM1pKaThwcEljaHJiZDFJOVVTRm80OTlnVHduYnJNdVV4ZFdjRQ?oc=5"
     }
    ]
   },
@@ -389,13 +436,7 @@
     "nome": "Hora do Povo",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMms2OS1aMmxNSFN5RG8wMDRtWEJCWU9rdUE4bEJFYUNUOFJQRC12aFhLTGRkZVNmQ2xtazA1MVFTdXU3c0ktWXcwVGtCemczQUlyUC1lbWJkdTlnTGFXbEkxMVVSOHJ0OVNjOWhwWTREcnpYZzdYczNiU1pYNkZSMk1WU3VxaldvSGVJazJzam11NUJKZGJJbzd3?oc=5"
    },
-   "cidade": "São Paulo",
-   "outrasFontes": [
-    {
-     "nome": "Expresso222",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU3hsa0RCNjlPZnlEQXEtdFFkMFJQUjZjMEhOQ083MnNld1haVkxhUTYyQXFRS2UteGpQd1pjZ0paZm92M2tieUV0RHVYYnlyQWZWb3FJZFVpNmVwYVB3NDBvTGRYX3MzLU9kZkFIMHFWS0phQTVERk5FcjJJdy10YmdxbzlESVJrTkZuWG5YLXl5RGpBbGxBUTZSeTlDNUxOd3JN?oc=5"
-    }
-   ]
+   "cidade": "São Paulo"
   },
   {
    "id": "831d57b62849",
@@ -490,18 +531,6 @@
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdVpvWWR0NFY1QlItWEpaVVpuWDNpOGQ4WTZqT3ptUVRBT3NsVkdYb1RVaTVhLUZUd2sySXp3V2xfanRsVVJXWjc0bDdxblZXS3pEcEk3X1ZQdkR6eWtRRzVsOXlvN1pKWkpIMEJJZWluTkFPQU5jRVhJMnhLTGpobi1BaF9vME1EWmxTZzU3RXVJdVlWTk9JcHVkaFlHV0ZodnUxWjAyY1pjb1lQOEotbFh6dWQzUldONjdZU1pXNUVMeTg4a3p0d0tYemxIY2fSAdcBQVVfeXFMTkVtRW9DdHhrcFFQUXl4amJ4RjlaaGJIbE9VUTFKMmRFd1VXamlJeVY0X2Y2S0xfdFFxTU9YZG5BbTBjakRpTkI3bWNYeUh4bTRiME5zVl9WdlprTF82NFY5aktlZDdOUGJmc25TZUtBSXVQQ2hmX1BGZWJ6cXkwd3FWRlFCVUVnSkczbVhQMW5YOUtJN2dySExuWVctY1dLZVVzOWpjamlocHhsRjY1RzcwUmJzZllNVHQ4anFhNkdkb2pTLWJtS2dJSFJVaS1NLW5uejItRFE?oc=5"
    },
    "cidade": "Natal"
-  },
-  {
-   "id": "f541c7e8966b",
-   "titulo": "Marcha Trans & Travesti reúne participantes no Rio em defesa da democracia",
-   "tipo": "cobertura",
-   "uf": "RJ",
-   "publicadoEm": "2026-12-27T22:55:35.000Z",
-   "fonte": {
-    "nome": "Diário da Guanabara",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb3RsNXZlVnlOdmY3WDJhUl92T1dnMFJTeHRaVmc1dVpxRHVmMUVSa1NZSWwyc2lBTjZzNlM1YU5BMXVSa1NReUxzUFVERDJSOFdjRGZXYnk1bXJDRWszYnhncGY1QXRYYjZoOW8tYk5yZ2cyX1ZsTVVGMHpsYnB5SHB1Q2hjMndGcVg5czI4ZDVFeUpWWnRQUUlMdDFlaV9mZmc?oc=5"
-   },
-   "cidade": "Rio de Janeiro"
   }
  ]
 }
