@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:00:49.106Z",
+ "updatedAt": "2026-12-31T00:02:35.092Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,55 +21,55 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 52,
    "atos": 0
   },
   {
    "busca": "AL",
-   "ok": true,
-   "manchetes": 49,
-   "atos": 2
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 23,
+   "manchetes": 21,
    "atos": 0
   },
   {
    "busca": "AM",
-   "ok": true,
-   "manchetes": 48,
-   "atos": 1
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "BA",
-   "ok": true,
-   "manchetes": 59,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "CE",
-   "ok": true,
-   "manchetes": 65,
-   "atos": 1
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 33,
+   "manchetes": 34,
    "atos": 0
   },
   {
    "busca": "ES",
-   "ok": true,
-   "manchetes": 50,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 50,
    "atos": 0
   },
   {
@@ -81,128 +81,128 @@
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 58,
    "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 54,
    "atos": 0
   },
   {
    "busca": "MG",
-   "ok": true,
-   "manchetes": 65,
-   "atos": 1
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 67,
+   "manchetes": 50,
    "atos": 1
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 45,
    "atos": 0
   },
   {
    "busca": "PR",
-   "ok": true,
-   "manchetes": 65,
+   "ok": false,
+   "manchetes": 0,
    "atos": 0
   },
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 63,
+   "manchetes": 65,
    "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 50,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 84,
+   "manchetes": 86,
    "atos": 5
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 65,
+   "manchetes": 64,
    "atos": 2
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 58,
    "atos": 0
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 50,
    "atos": 4
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 30,
+   "manchetes": 32,
    "atos": 0
   },
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 69,
+   "manchetes": 68,
    "atos": 0
   },
   {
    "busca": "SP",
-   "ok": true,
-   "manchetes": 42,
-   "atos": 2
+   "ok": false,
+   "manchetes": 0,
+   "atos": 0
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 38,
+   "manchetes": 43,
    "atos": 1
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 42,
+   "manchetes": 45,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
-   "manchetes": 78,
-   "atos": 5
+   "manchetes": 79,
+   "atos": 6
   },
   {
    "busca": "movimentos",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 58,
    "atos": 6
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 48,
+   "manchetes": 49,
    "atos": 1
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 54,
-   "atos": 1
+   "manchetes": 51,
+   "atos": 2
   }
  ],
  "eventos": [
@@ -259,20 +259,8 @@
    "data": "2027-01-12"
   },
   {
-   "id": "4a3ec734f379",
-   "titulo": "Indígenas e movimentos sociais ocupam Prefeitura de Santarém em protesto contra queimadas e fumaça",
-   "tipo": "cobertura",
-   "uf": "PA",
-   "publicadoEm": "2026-12-30T16:27:01.000Z",
-   "fonte": {
-    "nome": "Estado do Pará Online",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS1NmdmxPNkZ5cHFyT3dNSVhkMzVlcnNZQ2xUQ2VxQXdaMjJDajd0TURFUm1oNjNVcmppY3ltQ0tJX1pqVDY5QWR1UXd5RjNvTFEtWFlzdjMzX1g0TXNOZzB2WHpXX28zcEs3NGpRTks2T3hTMXFJWGNubmlwRG1oTlNyZE1YLTAwR2NnLVpOb3FPeVRnZGFxeUpyV3BDdWlwOEFsdW92UUUtc0FrOHp6NU5STXB1TWtsWndFaHlzYWxVNEw0NjFOUnp3?oc=5"
-   },
-   "cidade": "Santarém"
-  },
-  {
    "id": "93083fc87cdd",
-   "titulo": "PT de Campinas faz ato no Centro em defesa da ‘soberania’ de Cuba; Lula divulga carta",
+   "titulo": "PT de Campinas faz ato no Centro em defesa da ‘soberania’ de Cuba",
    "tipo": "cobertura",
    "uf": "SP",
    "publicadoEm": "2026-12-30T16:00:10.000Z",
@@ -281,6 +269,24 @@
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZGtzdUQwQ191TW5GQU83ZnlrMW1hWjZVOFRuOG1icUlDTWZTVnVoQlRCTGRLQTBmajZrMG9TR18yUFB1RFpmUTZYYWpYVWN0REpGX0d2cmluLVpOUE8tNEp5UUZCeF9QYVM1bU1xTDRTQ1NxZ212Tko2U2d3REdJMVZ0ZkNnYzhVQmtqdy03Sy1HVEZTUE5ackY3OWRtMWFqOGJQbHNCRVR5OWh4U19OZA?oc=5"
    },
    "cidade": "Campinas"
+  },
+  {
+   "id": "08e6a7681c76",
+   "titulo": "Povos indígenas e movimentos sociais protestam contra queimadas em Santarém",
+   "tipo": "cobertura",
+   "uf": "PA",
+   "publicadoEm": "2026-12-30T13:36:00.000Z",
+   "fonte": {
+    "nome": "Cidade 091",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQlpaRkJSZ1FYelpuQWExVENtcVB5SFplUWkwM3hma1YySDFUUm00X29lNnE4N3g1d2dnRmxqcVRmU0FiMXo4TGFhY2VDUVFhaG43M0ZVbjdWQ1d1V2dVaDRiQzRGVl81VUNobmVrYjZHUW92VTZFcDFWNzF2RHJlcjk2X2hBc2twMFpHbGs2NlpKVzZqVEt6VjZDQ3ZHSlowTlNHOVNxaTdJRmdFaFE?oc=5"
+   },
+   "cidade": "Santarém",
+   "outrasFontes": [
+    {
+     "nome": "Estado do Pará Online",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS1NmdmxPNkZ5cHFyT3dNSVhkMzVlcnNZQ2xUQ2VxQXdaMjJDajd0TURFUm1oNjNVcmppY3ltQ0tJX1pqVDY5QWR1UXd5RjNvTFEtWFlzdjMzX1g0TXNOZzB2WHpXX28zcEs3NGpRTks2T3hTMXFJWGNubmlwRG1oTlNyZE1YLTAwR2NnLVpOb3FPeVRnZGFxeUpyV3BDdWlwOEFsdW92UUUtc0FrOHp6NU5STXB1TWtsWndFaHlzYWxVNEw0NjFOUnp3?oc=5"
+    }
+   ]
   },
   {
    "id": "eff204cbc0d0",
@@ -294,10 +300,6 @@
    },
    "cidade": "Porto Velho",
    "outrasFontes": [
-    {
-     "nome": "oobservador.com",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaEZmb2thTkJQODNkSWJacl9rZ3FGTUtheDFQbDV5aUdRWlRSV2FUNEtXdDZLNGZYWnJPTktHcWpMMmJFaFdncTdkbnRDRS1rd2VVUHVCTEFRcFVYVWFGNjg4LVJ0S1RGeUNhR19zU0ctcU5hRS02MVA3NUtySEF6NC1fRVBsYUNKWlJyVXZIUzlOVFk?oc=5"
-    },
     {
      "nome": "Jaru Online",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOERKRi1yaWd5b3hOTkFOOWFrRGZ0ZS10UHNlYlZqTnhpakJZQjFGYk5PWlo4NUl4ZFJZM1dDdWNZZDMyc2kwa1laNHlySmVXVjYzTFQwYVVRa0E5WHJ6ZlZ5Vk8zek4xZThkUkFISVJvOE5iQUloVmY3ZmJ1ckFkcFBwRUQtQTloY1FhUnBDWTZMd3VnRngtRHJPX3NUV1U2U1pidU9rRzNPaFV4?oc=5"
