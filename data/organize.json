@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:54:48.249Z",
+ "updatedAt": "2027-01-01T17:25:20.194Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -21,7 +21,7 @@
   {
    "busca": "AC",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 47,
    "atos": 0
   },
   {
@@ -33,13 +33,13 @@
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 21,
+   "manchetes": 28,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 50,
+   "manchetes": 44,
    "atos": 1
   },
   {
@@ -51,31 +51,31 @@
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 59,
+   "manchetes": 58,
    "atos": 1
   },
   {
    "busca": "DF",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 51,
    "atos": 0
   },
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 54,
    "atos": 0
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 49,
+   "manchetes": 55,
    "atos": 0
   },
   {
    "busca": "MA",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 48,
    "atos": 0
   },
   {
@@ -87,25 +87,25 @@
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 53,
+   "manchetes": 54,
    "atos": 0
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 63,
    "atos": 1
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 46,
+   "manchetes": 48,
    "atos": 2
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 43,
    "atos": 0
   },
   {
@@ -117,43 +117,43 @@
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 61,
+   "manchetes": 62,
    "atos": 0
   },
   {
    "busca": "PI",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 44,
    "atos": 0
   },
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 86,
-   "atos": 4
+   "manchetes": 83,
+   "atos": 3
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 58,
-   "atos": 1
+   "manchetes": 60,
+   "atos": 0
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 63,
+   "manchetes": 64,
    "atos": 0
   },
   {
    "busca": "RO",
    "ok": true,
-   "manchetes": 47,
+   "manchetes": 46,
    "atos": 4
   },
   {
    "busca": "RR",
    "ok": true,
-   "manchetes": 38,
+   "manchetes": 39,
    "atos": 0
   },
   {
@@ -166,18 +166,18 @@
    "busca": "SP",
    "ok": true,
    "manchetes": 44,
-   "atos": 1
+   "atos": 0
   },
   {
    "busca": "SE",
    "ok": true,
-   "manchetes": 33,
+   "manchetes": 35,
    "atos": 0
   },
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 45,
+   "manchetes": 43,
    "atos": 0
   },
   {
@@ -190,19 +190,19 @@
    "busca": "movimentos",
    "ok": true,
    "manchetes": 59,
-   "atos": 8
+   "atos": 6
   },
   {
    "busca": "sindicatos",
    "ok": true,
-   "manchetes": 51,
-   "atos": 2
+   "manchetes": 54,
+   "atos": 1
   },
   {
    "busca": "pautas",
    "ok": true,
-   "manchetes": 52,
-   "atos": 5
+   "manchetes": 55,
+   "atos": 4
   }
  ],
  "eventos": [
@@ -439,29 +439,6 @@
    }
   },
   {
-   "id": "29101fd771e1",
-   "titulo": "Ato em São Paulo reúne movimentos populares em solidariedade a Cuba",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-28T21:41:59.000Z",
-   "fonte": {
-    "nome": "Hora do Povo",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMms2OS1aMmxNSFN5RG8wMDRtWEJCWU9rdUE4bEJFYUNUOFJQRC12aFhLTGRkZVNmQ2xtazA1MVFTdXU3c0ktWXcwVGtCemczQUlyUC1lbWJkdTlnTGFXbEkxMVVSOHJ0OVNjOWhwWTREcnpYZzdYczNiU1pYNkZSMk1WU3VxaldvSGVJazJzam11NUJKZGJJbzd3?oc=5"
-   },
-   "cidade": "São Paulo"
-  },
-  {
-   "id": "831d57b62849",
-   "titulo": "‘Fora ianques da América Latina!’: confira os atos em defesa de Cuba por todo o Brasil",
-   "tipo": "cobertura",
-   "uf": "BR",
-   "publicadoEm": "2026-12-28T21:08:37.000Z",
-   "fonte": {
-    "nome": "A Nova Democracia",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mYmVzLXh6MjZjTlpibXFWZTlJRml1d1ZuWDFsR24wd3R1SWlGdDVaOEgtdHlnVTRici03RTNoT3p4djNHS1NXMExxVXlTalVab29Cc09CeUtpa3lPUGtVT2c4MmpUZjF1Wk00eUZ6dExKT2ZBLUozVm1Tb21ZbFk?oc=5"
-   }
-  },
-  {
    "id": "b89ec72d3b06",
    "titulo": "PT e movimentos sociais convocam ato em solidariedade a Cuba em Brasília",
    "tipo": "convocacao",
@@ -480,30 +457,6 @@
    ]
   },
   {
-   "id": "8bdfffcc234a",
-   "titulo": "Militantes do PCB realizam protesto e bloqueiam parcialmente via em São Paulo",
-   "tipo": "cobertura",
-   "uf": "SP",
-   "publicadoEm": "2026-12-28T16:43:10.000Z",
-   "fonte": {
-    "nome": "Portal VV8",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLUtXZ20yV3NDWExLV1hCMGRMcVpXSnhSQlg4amkwZTl4NTZvM2xnckpZNG82RWtfRWZrNFBDSFZxT01KUDIzVEd3aW1Ba1Zndy1yQ2xMT0RNb0FSdEN2Y2Q0V01wVEdCbHBCNVY4VnVDbnZ3eThmVWxNdnFoV2JHS1o1c0RLTmhNaFJhczNIbjZtVllYaUhHNS1vT09yWW1FQnZucTdRdC1KSWtaX1hlQ3ZGWC1jNjQ?oc=5"
-   },
-   "cidade": "São Paulo"
-  },
-  {
-   "id": "c88ad5cd9527",
-   "titulo": "Trabalhadores da higienização de hospitais estaduais fazem protesto em Natal por pagamento do 13º salário",
-   "tipo": "cobertura",
-   "uf": "RN",
-   "publicadoEm": "2026-12-28T13:28:00.000Z",
-   "fonte": {
-    "nome": "Portal da Tropical",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUlcxeEZCQ1Z3LXdmX1F1aWVpODFsZUVrT2VjNkhGWS1wZDh1QWhYVGpxRVljRDlSSGMwMHd0cXk4dnZYcjYzNDFRVmNUWlByTHVGRmlkeE1SbEV6dldUNkFBQktMLURnRUplb3FJbTY0dzEtZWdFU0E1Zk1rbnczZlBQN1dzT1RUb1F3eDVYTE9NZTVHeFZZdEtlYW12ajVELVdSVV96R0dsdFpFZEF6dTJtelFoR0FYQWVkMDQ3Q1BxdjJhem1SbmI0SUUybE5OTG5KalU2dlZLQQ?oc=5"
-   },
-   "cidade": "Natal"
-  },
-  {
    "id": "3a0ab8773794",
    "titulo": "Movimentos populares convocam atos em solidariedade a Cuba em todo o país; veja a agenda",
    "tipo": "convocacao",
@@ -513,24 +466,6 @@
     "nome": "Brasil de Fato",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeWdKNWpqNUdKT3NVSkNiZ0pWZUg1Z1F6QzBhd1lBRnBFalE4ODdPYlJmaldXdm4xZnE0NmItdmRtTHNOc2E0UXMxcWFtZ0VYdG1fUlNTWkZEbEhoSUkzM2VaY25uV2lBSU9EbDJKOUZDVTNRcmFJSU54TVU0aUFTS1lZM2pRMFV4Xzh3bVpKQ1RWWkFfU1JQaUZVN29ON2tid0xBQXFtWUlFRWhzUVYxc0NmWm1QTEhaRk04MjFGX1E1bGFXbVFkZFdhaw?oc=5"
    }
-  },
-  {
-   "id": "dc83d96b6872",
-   "titulo": "Trabalhadores da saúde fazem protesto em frente ao Hospital Walfredo Gurgel, em Natal",
-   "tipo": "cobertura",
-   "uf": "RN",
-   "publicadoEm": "2026-12-28T12:28:36.000Z",
-   "fonte": {
-    "nome": "Ponta Negra News",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbnFZWDJuRlJOcFIwZ1VCa0JkS3Zja0JGWE53azNkRVVrTVBOaXVzRDVVX1hRZ3NNZDluQnEwUmM4TGdaVDl0cGV3b05pR3RUR1B2TFdHOElfUm15ZUdIVG1kUFZvY1NlRE05bERFdWRWTS1KVkFlWllPY0x6T3BPeVFuUjdNQU9lVE1yZWt3VzF4OFnSAZgBQVVfeXFMTmN6Y2JPWUc3NkNrTjFnTExnNFFEdllRVmF3OE5oY0VSbWhFMklyaEJiUENGM2NuU0lDN1Vqck5TX05OcGJiU0ItZlFYay1Fb21tbVJVSk9YLVdJcUFsa3lHa21BY0tXenZvX3h3UkxPZVNQMXRlRjNWc0lScUFLaXhSOGRFM29UQVExeDducDdRaWtPYmNudG8?oc=5"
-   },
-   "cidade": "Natal",
-   "outrasFontes": [
-    {
-     "nome": "Blog de Daltro Emerenciano",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX2pEZk9pazVQb05vM1lBY1IzY3NCd2xtUmlmaU9qei1FcUs2SjhzRktETTZzMGlBMmdTaEwyRjRfbVhhQmNZSlhsMmRRamphenNOMXp1dmJlZnVidnkzd0RvVGY4cEJLZG1mVHZfS05DUEFVSUNDZ0t2YzkxMHdkSF9yNzh1WTc0aERGVmp2Uk5CUXpPS1AxaXdoQ0o2MzNwUFQydFRXV3JPRFN5T2FRR1Q1LXJ0N2xHOWFwQWdSQWZoWjJ4a09MM0lxbw?oc=5"
-    }
-   ]
   },
   {
    "id": "915a7d06e65f",
