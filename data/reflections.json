@@ -1,5 +1,103 @@
 [
   {
+    "id": "2027-01-02",
+    "date": "2027-01-02",
+    "news": {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "source": "Ars Technica",
+      "publishedDate": "2027-01-01"
+    },
+    "reflection": {
+      "title": "Empresas de tecnologia enviam drones para o seu bairro",
+      "content": "<p>Acorda. Isso é com você. Você acha que o drone acima de você entrega pizza? Repara.</p>\n<p><strong>Empresas de tecnologia transformaram o seu bairro em um campo de testes.</strong></p>\n<p>Te venderam conveniência. Mas o preço é a sua vigilância constante.</p>\n<p>Segundo o Ars Technica, robôs e drones foram usados em missões de guerra na Ucrânia e para entregas na Amazon.</p>\n<p>Drones de entrega pairam sobre bairros e máquinas de ataque avançam por campos de batalha.</p>\n<p><strong>Sejamos claros: quem fabrica a máquina que vigia e ataca é o próximo dono do seu medo.</strong></p>\n<p><strong>Você pede um pacote. Recebe um olho eletrônico.</strong></p>\n<p>Hora de acordar. Dá para esperar o próximo robô passar. Ou dá para se juntar a quem já está lutando contra isso na sua cidade.</p>\n<p><strong>Agora você sabe a verdade. Resistir é sua única opção.</strong></p>",
+      "excerpt": "IA física: de entregadores de pacotes a máquinas de guerra nas cidades.",
+      "beats": [
+        {
+          "lado": "chamado",
+          "fala": "Acorda. Isso é com você. Você acha que o drone acima de você entrega pizza? Repara.",
+          "legenda": "ENTREGA PIZZA",
+          "cena": "mascara"
+        },
+        {
+          "lado": "acusacao",
+          "fala": "Empresas de tecnologia transformaram o seu bairro em um campo de testes.",
+          "legenda": "CAMPO DE TESTES",
+          "cena": "marca"
+        },
+        {
+          "lado": "promessa",
+          "fala": "Te venderam conveniência. Mas o preço é a sua vigilância constante.",
+          "legenda": "venderam conveniência",
+          "cena": "comercial"
+        },
+        {
+          "lado": "prova",
+          "fala": "Segundo o Ars Technica, robôs e drones foram usados em missões de guerra na Ucrânia e para entregas na Amazon.",
+          "legenda": "DRONES FORAM USADOS",
+          "cena": "manchete"
+        },
+        {
+          "lado": "rosto",
+          "fala": "Drones de entrega pairam sobre bairros e máquinas de ataque avançam por campos de batalha.",
+          "legenda": "PAIRAM SOBRE BAIRROS",
+          "cena": "multidao"
+        },
+        {
+          "lado": "leitura",
+          "fala": "Sejamos claros: quem fabrica a máquina que vigia e ataca é o próximo dono do seu medo.",
+          "legenda": "SEJAMOS CLAROS",
+          "cena": "mascara"
+        },
+        {
+          "lado": "faca",
+          "fala": "Você pede um pacote. Recebe um olho eletrônico.",
+          "legenda": "OLHO ELETRÔNICO",
+          "cena": "cartela"
+        },
+        {
+          "lado": "escolha",
+          "fala": "Hora de acordar. Dá para esperar o próximo robô passar. Ou dá para se juntar a quem já está lutando contra isso na sua cidade.",
+          "legenda": "E VOCÊ?",
+          "cena": "portas"
+        },
+        {
+          "lado": "assinatura",
+          "fala": "Agora você sabe a verdade. Resistir é sua única opção.",
+          "legenda": "",
+          "cena": "assinatura"
+        }
+      ],
+      "denuncia": {
+        "alvo": "Empresas de tecnologia",
+        "situacao": "fato",
+        "vitima": "populações em zonas de guerra e moradores de bairros urbanos",
+        "jaz": "SUA PRIVACIDADE"
+      }
+    },
+    "sources": [
+      {
+        "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+        "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+        "source": "Ars Technica",
+        "date": "2027-01-01"
+      }
+    ],
+    "tags": [
+      "reflexão",
+      "notícia",
+      "antisistema",
+      "crítica",
+      "notícia-do-dia",
+      "Empresas de tecnologia"
+    ],
+    "video": {
+      "src": "assets/videos/w4k3/2027-01-02.mp4",
+      "poster": "assets/videos/w4k3/2027-01-02.jpg"
+    }
+  },
+  {
     "id": "2026-12-13",
     "date": "2026-12-13",
     "news": {
