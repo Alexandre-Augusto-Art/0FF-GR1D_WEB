@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T17:25:20.194Z",
+ "updatedAt": "2027-01-02T00:12:17.185Z",
  "creditos": [
   {
    "nome": "Esquerda nas Ruas",
@@ -33,25 +33,25 @@
   {
    "busca": "AP",
    "ok": true,
-   "manchetes": 28,
+   "manchetes": 31,
    "atos": 0
   },
   {
    "busca": "AM",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 49,
    "atos": 1
   },
   {
    "busca": "BA",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 50,
    "atos": 0
   },
   {
    "busca": "CE",
    "ok": true,
-   "manchetes": 58,
+   "manchetes": 57,
    "atos": 1
   },
   {
@@ -63,13 +63,13 @@
   {
    "busca": "ES",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 53,
    "atos": 0
   },
   {
    "busca": "GO",
    "ok": true,
-   "manchetes": 55,
+   "manchetes": 54,
    "atos": 0
   },
   {
@@ -81,31 +81,31 @@
   {
    "busca": "MT",
    "ok": true,
-   "manchetes": 57,
+   "manchetes": 55,
    "atos": 0
   },
   {
    "busca": "MS",
    "ok": true,
-   "manchetes": 54,
+   "manchetes": 55,
    "atos": 0
   },
   {
    "busca": "MG",
    "ok": true,
-   "manchetes": 63,
+   "manchetes": 61,
    "atos": 1
   },
   {
    "busca": "PA",
    "ok": true,
-   "manchetes": 48,
-   "atos": 2
+   "manchetes": 49,
+   "atos": 3
   },
   {
    "busca": "PB",
    "ok": true,
-   "manchetes": 43,
+   "manchetes": 44,
    "atos": 0
   },
   {
@@ -117,7 +117,7 @@
   {
    "busca": "PE",
    "ok": true,
-   "manchetes": 62,
+   "manchetes": 61,
    "atos": 0
   },
   {
@@ -129,19 +129,19 @@
   {
    "busca": "RJ",
    "ok": true,
-   "manchetes": 83,
+   "manchetes": 80,
    "atos": 3
   },
   {
    "busca": "RN",
    "ok": true,
-   "manchetes": 60,
+   "manchetes": 59,
    "atos": 0
   },
   {
    "busca": "RS",
    "ok": true,
-   "manchetes": 64,
+   "manchetes": 62,
    "atos": 0
   },
   {
@@ -159,13 +159,13 @@
   {
    "busca": "SC",
    "ok": true,
-   "manchetes": 67,
+   "manchetes": 66,
    "atos": 0
   },
   {
    "busca": "SP",
    "ok": true,
-   "manchetes": 44,
+   "manchetes": 42,
    "atos": 0
   },
   {
@@ -177,14 +177,14 @@
   {
    "busca": "TO",
    "ok": true,
-   "manchetes": 43,
+   "manchetes": 44,
    "atos": 0
   },
   {
    "busca": "convocações",
    "ok": true,
    "manchetes": 73,
-   "atos": 4
+   "atos": 5
   },
   {
    "busca": "movimentos",
@@ -206,6 +206,18 @@
   }
  ],
  "eventos": [
+  {
+   "id": "a7b8aa5c3d97",
+   "titulo": "FENAJ convoca mobilização nacional de jornalistas contra ampliação ilegal da jornada para o dia 4 de janeiro",
+   "tipo": "convocacao",
+   "uf": "BR",
+   "publicadoEm": "2027-01-01T20:17:49.000Z",
+   "fonte": {
+    "nome": "Portal de Notícias da Jornalista Luciana Pombo | Paraná e Brasil",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNY3FiSG5yd3lnWDVqTUdNeWZaeHozZnY2cW9UbHFEWlNGQktWclBZZGRlNGNnRmQ5Y3FVSWZ4dV9sWU5RUVpwWWR4S1B1YTVqS3JMRlNZTGdTU0tnZjBlYmxNdmJzTFdHaE9yUTJ5ODJoelFJb0lwMkdfMFhlVGtJOEI4WEwxel9palNQQnZnU3QzczA0VFF3elR3WUxTS0U0S3d0SGQyaU5LdnZ6RlFtUG81Slg3Ul8xN2NGaGZqTjJkTDQ4Z2RYTmZJc0Fhd2d5VHFNdGktaElKa2xDbG9MYtIB3wFBVV95cUxPaHZWaVItY2N1UzZvaWF5NEVFcG1ZTXliclR2d0R6WmZBak1YcUpYNFdOdFFzNXhfQ3JTZnhPV29fSXpMVUJ0c3dzbHJZUVV0bEg5NUFGbWZmVjV5TjhuYWtFZTBheXdmVnR2SVJDejhlRDRNTGtqSmRLejloZkR1aFl4b0pxZk1WMTVCV2diWmdBakZLajNRbVI3UHhPcjBEaExCMXlSNDM1ampndjZRQTRlOTQweW11TmhsWjA5M2k2blZFQ0RlZC14RTJpV0lpSjVSbnVxZUU3YzltLWtB?oc=5"
+   },
+   "data": "2027-01-04"
+  },
   {
    "id": "7206a7af226e",
    "titulo": "Assinada horas antes da ceia de Natal, uma decisão do Supremo Tribunal Federal cortou quase um terço da pena do ex-policial militar reformado de Rondônia William Ferreira da Silva, condenado pelos atos golpistas de 8…",
