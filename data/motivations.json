@@ -1,5 +1,13 @@
 [
   {
+    "date": "2027-01-02",
+    "content": "Eu sou Spartacus!",
+    "author": "Os escravizados rebelados — Spartacus (1960)",
+    "work": "Spartacus",
+    "kind": "filme",
+    "bankId": "spartacus-eu-sou"
+  },
+  {
     "date": "2026-12-31",
     "content": "Até a menor das pessoas pode mudar o curso do futuro.",
     "author": "Galadriel — O Senhor dos Anéis: A Sociedade do Anel (2001)",
