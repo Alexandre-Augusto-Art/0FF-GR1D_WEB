@@ -1,11 +1,10 @@
 {
- "updatedAt": "2027-01-01T20:10:27.940Z",
+ "updatedAt": "2027-01-02T18:37:33.946Z",
  "sources": [
   {
    "name": "Aos Fatos",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 404"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "Agência Lupa",
@@ -15,7 +14,7 @@
   {
    "name": "Boatos.org",
    "ok": true,
-   "count": 20
+   "count": 17
   },
   {
    "name": "E-farsas",
@@ -34,6 +33,46 @@
   }
  ],
  "items": [
+  {
+   "title": "É falso que Volkswagen lançou nova Brasília elétrica 2027 por R$ 59.900",
+   "link": "https://www.boatos.org/brasil/volkswagen-vai-lancar-nova-brasilia-eletrica-2027-por-r-59-900.html",
+   "source": "Boatos.org",
+   "date": "2027-01-02T18:30:03.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – A Volkswagen lançou uma nova Brasília elétrica para 2027, com preço de R$ 59.900 e previsão de chegada ao Brasil. O modelo teria motor de 95 cavalos, autonomia de 250 quilômetros e espaço para quatro pessoas. Análise Uma publicação nas redes sociais afirma…"
+  },
+  {
+   "title": "É falso que Papa Leão XIV tenha respondido a Trump dizendo que não trabalha para ele",
+   "link": "https://www.boatos.org/religiao/papa-leao-xiv-respondeu-a-trump-dizendo-que-nao-trabalha-para-ele.html",
+   "source": "Boatos.org",
+   "date": "2027-01-02T18:29:01.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – O Papa Leão XIV respondeu a Donald Trump dizendo que não trabalha para ele e que a Igreja Católica não recebe ordens da Casa Branca, após um suposto ultimato de 24 horas relacionado a Cuba. Análise Publicações nas redes sociais atribuem ao Papa Leão XIV uma…"
+  },
+  {
+   "title": "É falso que Trump deu ultimato de 24 horas para Papa Leão XIV pedir desculpas por Cuba",
+   "link": "https://www.boatos.org/religiao/trump-deu-24-horas-para-o-papa-leao-xiv-pedir-desculpas-por-cuba.html",
+   "source": "Boatos.org",
+   "date": "2027-01-02T18:27:53.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – Donald Trump deu 24 horas para o Papa Leão XIV pedir desculpas ao povo americano por suas declarações sobre o conflito em Cuba e ameaçou levar o confronto a outro nível. Análise Uma publicação nas redes sociais afirma que Donald Trump teria dado um ultimato…"
+  },
+  {
+   "title": "É falso que Palmeiras fechou acordo de US$ 800 milhões com Facebook e Meta",
+   "link": "https://www.boatos.org/esporte/palmeiras-fechou-acordo-de-us-800-milhoes-com-a-meta.html",
+   "source": "Boatos.org",
+   "date": "2027-01-02T18:26:27.000Z",
+   "rating": "FALSO",
+   "summary": "Boatos.org Boato – O Palmeiras fechou um acordo de patrocínio com a Meta, empresa responsável pelo Facebook, Instagram e WhatsApp, que poderia render até US$ 800 milhões ao clube. Mark Zuckerberg teria ido pessoalmente a São Paulo para assinar o contrato com Leila Pereira.…"
+  },
+  {
+   "title": "É #FAKE que vídeo de ataque a torre mostre míssil em Tel Aviv; imagens foram registradas em 2026, em Dubai",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2027/01/02/e-fake-que-video-de-ataque-a-torre-mostre-missil-em-tel-aviv-imagens-foram-registradas-em-2026-em-dubai.ghtml",
+   "source": "Fato ou Fake (g1)",
+   "date": "2027-01-02T17:36:57.000Z",
+   "rating": "FALSO",
+   "summary": "É #FAKE que vídeo de ataque a torre mostre míssil em Tel Aviv em 2 de janeiro; imagens foram registradas em 2026, em Dubai Reprodução Circula nas redes sociais vídeo feito à noite que fumaça saindo do topo de um arranha-céu, acompanhado de legenda que alega que a imagem é de…"
+  },
   {
    "title": "É falso que calor extremo tenha feito milho virar pipoca ainda na plantação",
    "link": "https://www.boatos.org/brasil/calor-extremo-faz-milho-estourar-e-virar-pipoca-em-plantacao-no-brasil.html",
